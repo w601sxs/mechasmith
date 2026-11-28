@@ -57,5 +57,9 @@ actually contain, and whether policies trained on them work on the correct model
 \paragraph{Agents and verifiers; simulation.}
 Agents improve with precise environment feedback~\citep{jimenez2024swebench,shinn2023reflexion,madaan2023selfrefine,romeraparedes2024funsearch,ma2024eureka}.
 Generative simulation creates tasks and assets for robot learning~\citep{wang2024robogen,wang2024gensim}
-on GPU simulators~\citep{freeman2021brax,makoviychuk2021isaac,rudin2021legged}. \ms supplies the
-robot model these pipelines take as given.
+on GPU simulators~\citep{freeman2021brax,makoviychuk2021isaac,rudin2021legged}. The Embodied First
+Exam~\citep{wang2026efe} scores coding agents on 1,156 tasks over 47 simulated robots, in which the
+agent controls a given robot (directly, by writing a controller, or by training a policy) and a
+separate verifier grades the outcome. \ms supplies the robot model these pipelines and benchmarks
+take as given, and \cref{sec:agents} asks the question they leave out: can an agent build that
+model correctly?
