@@ -1,5 +1,7 @@
-% Entries below the VERIFIED line were checked against arXiv / venue pages on 2026-11-25.
-% Entries above it are from memory and still need checking.
+% Every entry was checked against arXiv, proceedings or project pages (above the VERIFIED line on
+% 2026-11-28, below it on 2026-11-25). Venues resting on one secondary source: ROS (ICRA OSS
+% workshop, from the PDF's file name), SWE-bench and Eureka (ICLR 2024, from the authors' arXiv
+% comments), Articraft (NeurIPS 2026 poster page; track and proceedings not yet confirmed).
 
 @inproceedings{todorov2012mujoco,
   title     = {{MuJoCo}: A physics engine for model-based control},
@@ -13,13 +15,13 @@
   title        = {{MuJoCo Menagerie}: A collection of high-quality simulation models for {MuJoCo}},
   author       = {Zakka, Kevin and Tassa, Yuval and {MuJoCo Menagerie Contributors}},
   year         = {2022},
-  howpublished = {\url{https://github.com/google-deepmind/mujoco_menagerie}}
+  howpublished = {\url{http://github.com/google-deepmind/mujoco_menagerie}}
 }
 
 @inproceedings{quigley2009ros,
   title     = {{ROS}: an open-source Robot Operating System},
-  author    = {Quigley, Morgan and Conley, Ken and Gerkey, Brian and Faust, Josh and Foote, Tully and
-               Leibs, Jeremy and Wheeler, Rob and Ng, Andrew Y.},
+  author    = {Quigley, Morgan and Gerkey, Brian and Conley, Ken and Faust, Josh and Foote, Tully and
+               Leibs, Jeremy and Berger, Eric and Wheeler, Rob and Ng, Andrew},
   booktitle = {ICRA Workshop on Open Source Software},
   year      = {2009}
 }
@@ -28,16 +30,18 @@
   title     = {Brax -- A Differentiable Physics Engine for Large Scale Rigid Body Simulation},
   author    = {Freeman, C. Daniel and Frey, Erik and Raichuk, Anton and Girgin, Sertan and
                Mordatch, Igor and Bachem, Olivier},
-  booktitle = {NeurIPS Datasets and Benchmarks Track},
+  booktitle = {Proceedings of the Neural Information Processing Systems Track on Datasets and Benchmarks},
+  volume    = {1},
   year      = {2021}
 }
 
 @inproceedings{makoviychuk2021isaac,
-  title     = {Isaac Gym: High Performance {GPU}-Based Physics Simulation For Robot Learning},
+  title     = {Isaac Gym: High Performance {GPU} Based Physics Simulation For Robot Learning},
   author    = {Makoviychuk, Viktor and Wawrzyniak, Lukasz and Guo, Yunrong and Lu, Michelle and
                Storey, Kier and Macklin, Miles and Hoeller, David and Rudin, Nikita and
                Allshire, Arthur and Handa, Ankur and State, Gavriel},
-  booktitle = {NeurIPS Datasets and Benchmarks Track},
+  booktitle = {Proceedings of the Neural Information Processing Systems Track on Datasets and Benchmarks},
+  volume    = {1},
   year      = {2021}
 }
 
@@ -60,6 +64,8 @@
   title     = {Reflexion: Language Agents with Verbal Reinforcement Learning},
   author    = {Shinn, Noah and Cassano, Federico and Gopinath, Ashwin and Narasimhan, Karthik and Yao, Shunyu},
   booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  volume    = {36},
+  pages     = {8634--8652},
   year      = {2023}
 }
 
@@ -67,8 +73,11 @@
   title     = {Self-Refine: Iterative Refinement with Self-Feedback},
   author    = {Madaan, Aman and Tandon, Niket and Gupta, Prakhar and Hallinan, Skyler and Gao, Luyu and
                Wiegreffe, Sarah and Alon, Uri and Dziri, Nouha and Prabhumoye, Shrimai and Yang, Yiming and
-               others},
+               Gupta, Shashank and Majumder, Bodhisattwa Prasad and Hermann, Katherine and Welleck, Sean and
+               Yazdanbakhsh, Amir and Clark, Peter},
   booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  volume    = {36},
+  pages     = {46534--46594},
   year      = {2023}
 }
 
@@ -102,13 +111,16 @@
 @misc{cadquery,
   title        = {{CadQuery}},
   author       = {{CadQuery contributors}},
-  howpublished = {\url{https://github.com/CadQuery/cadquery}}
+  howpublished = {\url{https://github.com/CadQuery/cadquery}},
+  note         = {doi:10.5281/zenodo.3955118}
 }
 
 @misc{build123d,
-  title        = {build123d},
-  author       = {{build123d contributors}},
-  howpublished = {\url{https://github.com/gumyr/build123d}}
+  title        = {build123d: A Python-based parametric {CAD} library},
+  author       = {Maitland, Roger},
+  year         = {2025},
+  howpublished = {\url{https://github.com/gumyr/build123d}},
+  note         = {Version 0.9.1, doi:10.5281/zenodo.14872323}
 }
 
 % ======================= VERIFIED (2026-11-25) =======================
@@ -240,11 +252,16 @@
   title={{RoboMoRe}: {LLM}-based Robot Co-design via Joint Optimization of Morphology and Reward},
   author={Fang, Jiawei and Sun, Yuxuan and Ma, Chengtian and Lu, Qiuyu and Yao, Lining},
   journal={arXiv preprint arXiv:2506.00276}, year={2025}}
-@article{qiu2025debate2create,
-  title={{Debate2Create}: Robot Co-design via Multi-Agent {LLM} Debate},
-  author={Qiu, Kevin and Cygan, Marek},
-  journal={arXiv preprint arXiv:2510.25850}, year={2025},
-  note={project page lists ICML 2026; confirm}}
+@inproceedings{qiu2026debate2create,
+  title     = {{Debate2Create}: Robot Co-design via Multi-Agent {LLM} Debate},
+  author    = {Qiu, Kevin and Cygan, Marek},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning (ICML)},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {306},
+  pages     = {101918--101945},
+  publisher = {PMLR},
+  year      = {2026}
+}
 @inproceedings{bhatia2021evogym,
   title={Evolution Gym: A Large-Scale Benchmark for Evolving Soft Robots},
   author={Bhatia, Jagdeep Singh and Jackson, Holly and Tian, Yunsheng and Xu, Jie and Matusik, Wojciech},
