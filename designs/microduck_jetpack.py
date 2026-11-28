@@ -140,8 +140,9 @@ def jet(asm, p, pack: Component, side: int) -> None:
     yd = y_plate + side * 47.5                         # duct axis: its fairing just clears the yoke
     C = np.array([xd, yd, zc])
 
-    # Fairing (white), with a mount block reaching in to the yoke; orange lip; dark nozzle.
-    lo_y, hi_y = sorted((y_plate, yd - side * 40))
+    # Fairing (white), with a mount block from the yoke through to the bore: it ties the inner wall
+    # to the outer one (between the lip and the nozzle they are two separate tubes). Orange lip; dark nozzle.
+    lo_y, hi_y = sorted((y_plate, yd - side * 35))
     mount = box((xd - 11, lo_y, zc - 14), (xd + 11, hi_y, zc + 14)) - cyl(C, UP, 35.6, 80)
     duct = asm.attach(plate, Component.world(f"jet_{nm}_duct", ring(DUCT, NOZZLE_Z, LIP_Z, C) + mount, LW_PLA, WHITE,
                                              collision="box"))

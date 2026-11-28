@@ -88,9 +88,9 @@ Microduck; unmeasured).
 
 ## Next steps
 
-- [ ] Write the independent checker.
-- [ ] Assemble the Q2 task set (references not yet in `designs/`).
-- [ ] Run a pilot (3 tasks x 3 conditions) to size the budget.
+- [x] Write the independent checker (and calibrate it on Menagerie).
+- [x] Assemble the Q2 task set and harness (`experiments/q2`; oracle-checked).
+- [ ] Run a pilot (3 tasks x 3 conditions) to size the budget (needs an API key).
 - [ ] Axis-error columns in `collect_results.py`.
 - [ ] Figure 2: snippet, `AttachmentError`, report fragment.
 - [ ] Formal statement of the connectivity invariant.

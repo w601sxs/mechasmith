@@ -109,4 +109,6 @@ per-robot critique rounds are in [iterations/](iterations/).
   face, +31 g per hip, 14973 g in all) and Microduck's thigh covers (the bearing seat was cut as a
   ring, leaving the disc the knee servo's boss sits on as an island inside the bearing; it is now
   its own printed plug, attached to the bearing; mass, collisions and the stand test unchanged).
-  The jet pack's report is unchanged; the other designs build unchanged.
+  The jet pack's ducts also failed it: between the lip and the nozzle the fairing's inner and
+  outer walls are two separate tubes, and the mount block reached only the outer one. It now runs
+  through to the bore (+0.3 g, hover unchanged). The other designs build unchanged.

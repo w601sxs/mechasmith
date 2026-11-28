@@ -3,7 +3,7 @@
 Run everything from the repository root. Builds first: `uv run mechasmith build <design>` for
 every design (headless: `MUJOCO_GL=glfw xvfb-run -a -s "-screen 0 1280x1024x24" ...`).
 
-## checker/: the independent checker (Q2) and what each check catches
+## checker/: the independent checker and what each check catches
 
 `checker.py` scores any MJCF with MuJoCo plus exact mesh geometry (trimesh, manifold3d), and
 nothing from mechasmith: loads, mass, floating parts, detached bodies (touching, or pinned by a
@@ -19,6 +19,21 @@ uv run --with rtree python paper/experiments/checker/detect.py      # writes pap
 `detect.py` injects faults (part moved, joint moved, axis tilted or flipped) into every exported
 design and records which checks catch them: MuJoCo compiling, the standard joint metric, axis
 sign, and the checker's geometry. CPU only; slow on the large designs (minutes per check).
+
+`mutate.py` is the same question asked of mechasmith source: it edits each design's Python (a
+direction tilted 5 or 15 degrees or flipped, a coordinate changed by 1, 3 or 10 mm), builds every
+mutant in its own process and records whether mechasmith rejects it, its report flags it, the
+checker flags it, or it builds clean but differs from the original. Writes
+`paper/generated/mutate.json` and `table_mutate.tex`; `--merge` joins partial runs.
+
+`calibrate.py --menagerie <path> --touch 0.2 0.5 1 1.5 2` runs the checker on the MuJoCo Menagerie
+references and on our designs (its false-positive rate); `--table` writes `table_calibrate.tex`.
+`flag_sizes.py <xml>` prints the gap or overlap behind every flag.
+
+## q2/: coding agents designing robots
+
+See [q2/README.md](q2/README.md): tasks, the 7 conditions, scoring with `checker.py` only, and an
+`--oracle` mode that checks the pipeline without API calls.
 
 ## q3/: do authoring faults matter for learned policies?
 

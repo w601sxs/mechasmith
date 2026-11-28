@@ -478,6 +478,7 @@
   {
     "source": "mechasmith",
     "model": "duck_leg",
+    "touch_mm": 0.2,
     "valid": true,
     "parts": 17,
     "pieces": 17,
@@ -487,11 +488,12 @@
     "split_bodies": [],
     "overlaps": [],
     "split_parts": [],
-    "seconds": 2.5
+    "seconds": 3.0
   },
   {
     "source": "mechasmith",
     "model": "so101",
+    "touch_mm": 0.2,
     "valid": true,
     "parts": 19,
     "pieces": 19,
@@ -501,11 +503,12 @@
     "split_bodies": [],
     "overlaps": [],
     "split_parts": [],
-    "seconds": 13.5
+    "seconds": 18.9
   },
   {
     "source": "mechasmith",
     "model": "robotiq_2f85",
+    "touch_mm": 0.2,
     "valid": true,
     "parts": 12,
     "pieces": 16,
@@ -537,6 +540,7 @@
   {
     "source": "mechasmith",
     "model": "crazyflie2",
+    "touch_mm": 0.2,
     "valid": true,
     "parts": 18,
     "pieces": 18,
@@ -546,11 +550,12 @@
     "split_bodies": [],
     "overlaps": [],
     "split_parts": [],
-    "seconds": 1.8
+    "seconds": 2.0
   },
   {
     "source": "mechasmith",
     "model": "microduck",
+    "touch_mm": 0.2,
     "valid": true,
     "parts": 79,
     "pieces": 79,
@@ -560,42 +565,27 @@
     "split_bodies": [],
     "overlaps": [],
     "split_parts": [],
-    "seconds": 36.1
+    "seconds": 41.0
   },
   {
     "source": "mechasmith",
     "model": "microduck_jetpack",
+    "touch_mm": 0.2,
     "valid": true,
-    "parts": 106,
-    "pieces": 110,
+    "parts": 108,
+    "pieces": 108,
     "pins": 16,
     "floating": [],
     "detached": [],
     "split_bodies": [],
     "overlaps": [],
-    "split_parts": [
-      {
-        "geom": "left_thigh_cover_visual",
-        "pieces": 2
-      },
-      {
-        "geom": "jet_left_duct_visual",
-        "pieces": 2
-      },
-      {
-        "geom": "jet_right_duct_visual",
-        "pieces": 2
-      },
-      {
-        "geom": "right_thigh_cover_visual",
-        "pieces": 2
-      }
-    ],
-    "seconds": 47.7
+    "split_parts": [],
+    "seconds": 60.1
   },
   {
     "source": "mechasmith",
     "model": "go2",
+    "touch_mm": 0.2,
     "valid": true,
     "parts": 43,
     "pieces": 43,
@@ -605,11 +595,12 @@
     "split_bodies": [],
     "overlaps": [],
     "split_parts": [],
-    "seconds": 5.1
+    "seconds": 5.0
   },
   {
     "source": "mechasmith",
     "model": "g1",
+    "touch_mm": 0.2,
     "valid": true,
     "parts": 51,
     "pieces": 51,
@@ -619,6 +610,6 @@
     "split_bodies": [],
     "overlaps": [],
     "split_parts": [],
-    "seconds": 12.4
+    "seconds": 13.8
   }
 ]
