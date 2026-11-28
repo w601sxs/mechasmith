@@ -5,10 +5,44 @@ failure table, library change it drove, round-2 result.}
 
 \section{The independent checker}
 \label{app:checker}
-\planned{Describe checker.py: shapes (visual geoms as exact meshes), connection rule (touch within
-0.2\,mm, or a hinge axis within 3\,mm of both parts, the rule \ms enforces for its own pins),
-overlap threshold (1\,mm$^3$ by mesh boolean), joint metrics and the stand test. Report that it
-passes all eight bundled designs.}
+The checker (\code{paper/experiments/checker/checker.py}) reads only an MJCF file and uses
+MuJoCo, trimesh and manifold3d; it imports nothing from \ms. Every condition in
+\cref{sec:agents} is scored by it.
+
+\paragraph{Parts.} The visual geoms are the parts (all geoms if a model has none), as exact
+triangle meshes, not MuJoCo's convex hulls. A mesh is split into its pieces: patches that share
+edges, merged when they lie within the touch tolerance (CAD tessellations do not always share
+vertices along seams). A closed patch of negative volume is the wall of a cavity inside a
+hollow part and is not a piece. Each piece counts as a part, because one mesh file may hold
+several parts (one of the Crazyflie's meshes holds four identical pieces 25\,mm apart) and a part drawn apart from itself is several
+pieces.
+
+\paragraph{Connections.} Two pieces are connected if their surfaces lie within the touch
+tolerance and they belong to the same body or to a body and its parent, or if a hinge axis
+between those bodies passes within 3\,mm of both: a pin through a fork or a bored hole, which
+models leave out. This is the rule \ms enforces for its own pins. A model is \emph{valid} if it
+loads and has no \emph{floating part} (a piece not connected to the root), no \emph{detached
+body} (no connection to its parent), no \emph{split body} (pieces of one rigid body that hold
+together only through another body, such as a part resting against a neighbour across a joint)
+and no \emph{overlap} (two parts of different bodies whose mesh intersection exceeds
+1\,mm$^3$).
+
+\paragraph{Joints.} Joint errors follow \citet{le2025articulateanything}: the axis error is
+$\min(\theta, \pi-\theta)$ for the angle $\theta$ between the axes, the origin error is the
+distance between the two axis lines, and a joint succeeds if both are under 0.25\,rad and
+50\,mm. We add the axis sign, which that metric folds away. Fixed-base models are compared in
+the world frame and floating-base models in their root body's frame, at the zero pose.
+
+\paragraph{Calibration.} \planned{Table from \code{paper/generated/calibrate.json}: flags on the six
+Menagerie references and our eight designs, and how the connection flags on the references fall as
+the touch tolerance grows. The references' overlaps are real mesh intersections (19--194\,mm$^3$,
+at hinges).}
+
+\paragraph{What it does not see.} Contact counts as connection whatever its area: a part that
+touches its neighbour at one tangent point passes. An earlier, mesh-level version of the checker
+found such a case in our own Go2 (a hip housing whose arm stopped 26\,mm short of the motor ring,
+held only by the ring's tangency to the abduction flange); \ms now rejects any part whose solids
+do not all touch, and the design is fixed. A contact-area rule would close this for every model.
 
 \section{Agent study protocol}
 \label{app:protocol}
