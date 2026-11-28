@@ -139,12 +139,16 @@ def left_leg(asm: Assembly, p) -> None:
     knee_case = box((knee_x - 10, py - 1, knee_z - XL330.case_above), (knee_x + 10, py + 1, knee_z + XL330.case_below))
     outline = case_outline([pitch.case.world_shape, knee_case], pad=0.0)
     cap = tray(outline, "XZ", at=y_out + cap_wall, depth=-(y_out + cap_wall - cap_end), wall=cap_wall, round=3.0)
-    seat = (knee_x, y_out - 0.4, knee_z)            # the knee bearing's ring is pressed into the cap
-    cap -= cyl(seat, LEFT, BIG_BEARING[0] / 2, BIG_BEARING[2]) - cyl(seat, LEFT, BIG_BEARING[1] / 2, 9)
+    # The knee bearing's ring is pressed into a bore in the cap; a printed plug in the ring carries
+    # the knee servo's boss (two printed parts joined through the bearing).
+    seat = (knee_x, y_out - 0.4, knee_z)
+    plug = cap & cyl(seat, LEFT, BIG_BEARING[1] / 2, BIG_BEARING[2])
+    cap -= cyl(seat, LEFT, BIG_BEARING[0] / 2, BIG_BEARING[2])
     cover = asm.attach(pitch.case, Component.world("left_thigh_cover", cap, PLA, SHELL))
-    cover.connector("knee_seat", at=(knee_x, y_out, knee_z), normal=-LEFT, x=FWD)
-    asm.fasten(cover.c("knee_seat"), knee.case.c("boss"), spin=(knee.BODY, UP))
-    asm.attach(cover, bearing("left_knee_bearing", seat, LEFT, *BIG_BEARING))
+    ring = asm.attach(cover, bearing("left_knee_bearing", seat, LEFT, *BIG_BEARING))
+    plug = asm.attach(ring, Component.world("left_knee_plug", plug, PLA, SHELL))
+    plug.connector("knee_seat", at=(knee_x, y_out, knee_z), normal=-LEFT, x=FWD)
+    asm.fasten(plug.c("knee_seat"), knee.case.c("boss"), spin=(knee.BODY, UP))
     asm.joint("left_knee", knee, (-1.571, 1.571))
 
     # Shin: block on the knee horn, then a round-ended plate down the inside to the ankle

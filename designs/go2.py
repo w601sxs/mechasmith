@@ -91,7 +91,8 @@ def build(p):
         # Hip: a housing round the thigh motor, bolted to the abduction flange.
         fx = abd.face("face").point[0]
         housing = cyl((x, my, 0), Y, M.diameter / 2 + 3.5, M.length + 2) - cyl((x, my, 0), Y, M.diameter / 2, M.length + 4)
-        arm = box((min(fx, fx + sx * 8), hy - 28, -28), (max(fx, fx + sx * 8), my - M.diameter / 2 + 1, 28))
+        # The arm runs from the flange to the near end face of the housing.
+        arm = box((min(fx, fx + sx * 8), hy - 28, -28), (max(fx, fx + sx * 8), my - (M.length + 2) / 2, 28))
         hip = asm.attach(abd.horn, Component.world(f"{leg}_hip_housing", housing + arm, ALUMINIUM, METAL,
                                                    collision="cylinder"))
         thigh_motor = motor(f"{leg}_thigh_motor", M)

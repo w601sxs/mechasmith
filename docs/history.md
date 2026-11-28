@@ -102,3 +102,11 @@ per-robot critique rounds are in [iterations/](iterations/).
   G1: no overlaps at home, mass, stand test and every joint's usable range unchanged except waist pitch,
   now its full +-0.52 rad (was +-0.477). The other seven designs' reports are identical.
 
+- `asm.attach` now rejects a part whose solids do not all touch: a part drawn as `a + b` with a
+  gap between them attached by one solid and left the other floating, and nothing checked it. Found
+  by the paper's independent checker (split parts). Two designs had it: Go2's hip housings (the
+  arm to the abduction flange stopped 26 mm short of the motor ring; it now reaches the ring's end
+  face, +31 g per hip, 14973 g in all) and Microduck's thigh covers (the bearing seat was cut as a
+  ring, leaving the disc the knee servo's boss sits on as an island inside the bearing; it is now
+  its own printed plug, attached to the bearing; mass, collisions and the stand test unchanged).
+  The jet pack's report is unchanged; the other designs build unchanged.

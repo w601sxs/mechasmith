@@ -104,6 +104,22 @@ class Conn:
         return f"{self.comp.name}.{self.name or 'face(' + str(self.toward.round(2).tolist()) + ')'}"
 
 
+def _apart(shape: Shape) -> int:
+    """How many groups of a shape's solids are more than TOUCH_MM from each other."""
+    if getattr(shape, "_mesh", None) is not None:
+        return 1
+    solids = shape.solids()
+    if len(solids) < 2:
+        return 1
+    parent = list(range(len(solids)))
+    find = lambda i: i if parent[i] == i else find(parent[i])
+    for i in range(len(solids)):
+        for j in range(i + 1, len(solids)):
+            if find(i) != find(j) and (solids[i].distance_to(solids[j]) <= TOUCH_MM or _overlap(solids[i], solids[j])):
+                parent[find(i)] = find(j)
+    return len({find(i) for i in range(len(solids))})
+
+
 @dataclass
 class Component:
     """A rigid part with named connectors. `shape` is in the part's own frame;
@@ -342,12 +358,18 @@ class Assembly:
         return b.comp
 
     def attach(self, base: Component, part: Component) -> Component:
-        """Attach a part drawn in world coordinates; it must touch `base` (checked now)."""
+        """Attach a part drawn in world coordinates; it must be in one piece and touch `base`
+        (checked now). One piece: a part drawn as `a + b` where `a` and `b` do not touch would
+        attach by `b` alone and leave `a` floating."""
         self._require_placed(base, f"attach({base.name}, {part.name})")
         if part.pose is None:
             raise AttachmentError(f"attach: {part.name} has no position; make it with Component.world(...) "
                                   f"or connect it with fasten(...)")
         a, b = base.world_shape, part.world_shape
+        n = _apart(b)
+        if n > 1:
+            raise AttachmentError(f"{part.name} is in {n} pieces that do not touch each other; join them "
+                                  f"(each piece must reach the next)")
         if getattr(a, "_mesh", None) is not None or getattr(b, "_mesh", None) is not None:
             # covers from `enclose` are faceted: measure on their exact meshes (much faster)
             from .shells import _to_manifold

@@ -62,7 +62,7 @@
   {
     "design": "microduck",
     "kind": "biped",
-    "loc": 242,
+    "loc": 244,
     "mass_g": 691.6,
     "ref_mass_g": 737.0,
     "ref_source": "Pollen Microduck MJCF",
@@ -82,7 +82,7 @@
       "pd_stiffness_ratio": 0.38,
       "note": "servo stiffness alone cannot hold this pose upright (ratio < 1): it leans until the feet stop it; an active balance controller (e.g. an RL policy) is required"
     },
-    "build_s": 58.5
+    "build_s": 91.3
   },
   {
     "design": "microduck_jetpack",
@@ -113,10 +113,10 @@
     "design": "go2",
     "kind": "quadruped",
     "loc": 125,
-    "mass_g": 14847.0,
+    "mass_g": 14972.8,
     "ref_mass_g": 15210.0,
     "ref_source": "Menagerie unitree_go2",
-    "mass_err_pct": -2.386587771203156,
+    "mass_err_pct": -1.5595003287311027,
     "home_collisions": 0,
     "swept_joints": 12,
     "full_range_joints": 6,
@@ -127,12 +127,12 @@
       "seconds": 3.0,
       "settled_pitch_deg": -8.3,
       "settled_roll_deg": -0.0,
-      "height_drop_mm": 66.7,
-      "support_margin_mm": 176.3,
-      "pd_stiffness_ratio": 1.71,
+      "height_drop_mm": 67.0,
+      "support_margin_mm": 176.6,
+      "pd_stiffness_ratio": 1.69,
       "note": "servo stiffness alone can hold this pose upright"
     },
-    "build_s": 5.3
+    "build_s": 8.2
   },
   {
     "design": "g1",
