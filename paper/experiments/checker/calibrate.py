@@ -6,7 +6,8 @@ Runs the checker on the reference models from
 MuJoCo Menagerie (written by hand from vendor CAD, none by us) and on our exported designs, and
 writes one row per model with every flag it raises. A flag on a reference model is either a
 false positive of the checker or a real defect of the reference; the rows list them so they can
-be told apart by looking.
+be told apart by looking. With several --touch values it shows how the connection flags on the
+references fall as the touch tolerance grows (visual meshes of real robots have small gaps).
 """
 from __future__ import annotations
 
@@ -26,10 +27,10 @@ MENAGERIE = ["robotstudio_so101/so101.xml", "trs_so_arm100/so_arm100.xml", "robo
 OURS = ["duck_leg", "so101", "robotiq_2f85", "crazyflie2", "microduck", "microduck_jetpack", "go2", "g1"]
 
 
-def row(source: str, name: str, xml: Path) -> dict:
+def row(source: str, name: str, xml: Path, touch: float) -> dict:
     t = time.time()
-    r = check(str(xml))
-    return {"source": source, "model": name, "valid": r["valid"], "parts": r["parts"], "pieces": r["pieces"],
+    r = check(str(xml), touch_mm=touch)
+    return {"source": source, "model": name, "touch_mm": touch, "valid": r["valid"], "parts": r["parts"], "pieces": r["pieces"],
             "pins": r["pins"], "floating": r["floating_parts"], "detached": r["detached_bodies"],
             "split_bodies": r["split_bodies"], "overlaps": r["overlaps"], "split_parts": r["split_parts"],
             "seconds": round(time.time() - t, 1)}
@@ -40,12 +41,13 @@ def main():
     ap.add_argument("--menagerie", type=Path, required=True)
     ap.add_argument("--out", type=Path, default=ROOT / "paper" / "generated" / "calibrate.json")
     ap.add_argument("--only", choices=["menagerie", "ours"])
+    ap.add_argument("--touch", type=float, nargs="+", default=[0.2], help="touch tolerances to try, mm")
     a = ap.parse_args()
     rows = []
     if a.only != "ours":
-        rows += [row("menagerie", Path(p).stem, a.menagerie / p) for p in MENAGERIE]
+        rows += [row("menagerie", Path(p).stem, a.menagerie / p, t) for t in a.touch for p in MENAGERIE]
     if a.only != "menagerie":
-        rows += [row("mechasmith", d, ROOT / "build" / d / "robot.xml") for d in OURS]
+        rows += [row("mechasmith", d, ROOT / "build" / d / "robot.xml", t) for t in a.touch for d in OURS]
     for r in rows:
         print(json.dumps({k: (len(v) if isinstance(v, list) else v) for k, v in r.items()}), flush=True)
     a.out.parent.mkdir(parents=True, exist_ok=True)
