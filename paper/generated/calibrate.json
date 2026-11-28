@@ -1,0 +1,624 @@
+[
+  {
+    "source": "menagerie",
+    "model": "so101",
+    "valid": false,
+    "parts": 20,
+    "pieces": 20,
+    "pins": 6,
+    "floating": [],
+    "detached": [],
+    "split_bodies": [],
+    "overlaps": [
+      {
+        "a": "geom17",
+        "b": "geom20",
+        "bodies": [
+          "lower_arm",
+          "wrist"
+        ],
+        "overlap_mm3": 37.8
+      },
+      {
+        "a": "geom2",
+        "b": "geom8",
+        "bodies": [
+          "base",
+          "shoulder"
+        ],
+        "overlap_mm3": 1.6
+      }
+    ],
+    "split_parts": [],
+    "seconds": 314.1
+  },
+  {
+    "source": "menagerie",
+    "model": "so_arm100",
+    "valid": false,
+    "parts": 13,
+    "pieces": 13,
+    "pins": 6,
+    "floating": [],
+    "detached": [],
+    "split_bodies": [],
+    "overlaps": [
+      {
+        "a": "geom10",
+        "b": "geom12",
+        "bodies": [
+          "Lower_Arm",
+          "Wrist_Pitch_Roll"
+        ],
+        "overlap_mm3": 38.5
+      },
+      {
+        "a": "geom16",
+        "b": "geom23",
+        "bodies": [
+          "Fixed_Jaw",
+          "Moving_Jaw"
+        ],
+        "overlap_mm3": 1.1
+      }
+    ],
+    "split_parts": [],
+    "seconds": 12.7
+  },
+  {
+    "source": "menagerie",
+    "model": "2f85",
+    "valid": false,
+    "parts": 14,
+    "pieces": 14,
+    "pins": 8,
+    "floating": [],
+    "detached": [],
+    "split_bodies": [],
+    "overlaps": [
+      {
+        "a": "geom4",
+        "b": "geom6",
+        "bodies": [
+          "right_driver",
+          "right_coupler"
+        ],
+        "overlap_mm3": 194.3
+      },
+      {
+        "a": "geom16",
+        "b": "geom18",
+        "bodies": [
+          "left_driver",
+          "left_coupler"
+        ],
+        "overlap_mm3": 194.3
+      },
+      {
+        "a": "geom8",
+        "b": "geom10",
+        "bodies": [
+          "right_spring_link",
+          "right_follower"
+        ],
+        "overlap_mm3": 20.7
+      },
+      {
+        "a": "geom20",
+        "b": "geom22",
+        "bodies": [
+          "left_spring_link",
+          "left_follower"
+        ],
+        "overlap_mm3": 20.7
+      },
+      {
+        "a": "geom6",
+        "b": "geom10",
+        "bodies": [
+          "right_coupler",
+          "right_follower"
+        ],
+        "overlap_mm3": 19.4
+      },
+      {
+        "a": "geom18",
+        "b": "geom22",
+        "bodies": [
+          "left_coupler",
+          "left_follower"
+        ],
+        "overlap_mm3": 19.4
+      }
+    ],
+    "split_parts": [],
+    "seconds": 75.2
+  },
+  {
+    "source": "menagerie",
+    "model": "cf2",
+    "valid": true,
+    "parts": 7,
+    "pieces": 37,
+    "pins": 0,
+    "floating": [],
+    "detached": [],
+    "split_bodies": [],
+    "overlaps": [],
+    "split_parts": [
+      {
+        "geom": "geom0",
+        "pieces": 4
+      },
+      {
+        "geom": "geom2",
+        "pieces": 20
+      },
+      {
+        "geom": "geom4",
+        "pieces": 4
+      },
+      {
+        "geom": "geom5",
+        "pieces": 3
+      },
+      {
+        "geom": "geom6",
+        "pieces": 4
+      }
+    ],
+    "seconds": 3.3
+  },
+  {
+    "source": "menagerie",
+    "model": "go2",
+    "valid": false,
+    "parts": 33,
+    "pieces": 115,
+    "pins": 12,
+    "floating": [],
+    "detached": [],
+    "split_bodies": [
+      {
+        "body": "base",
+        "groups": 6,
+        "loose": [
+          "geom0",
+          "geom1",
+          "geom4"
+        ]
+      }
+    ],
+    "overlaps": [],
+    "split_parts": [
+      {
+        "geom": "geom2",
+        "pieces": 7
+      },
+      {
+        "geom": "geom3",
+        "pieces": 37
+      },
+      {
+        "geom": "geom4",
+        "pieces": 25
+      },
+      {
+        "geom": "geom8",
+        "pieces": 3
+      },
+      {
+        "geom": "geom12",
+        "pieces": 3
+      },
+      {
+        "geom": "geom20",
+        "pieces": 3
+      },
+      {
+        "geom": "geom24",
+        "pieces": 3
+      },
+      {
+        "geom": "geom32",
+        "pieces": 3
+      },
+      {
+        "geom": "geom36",
+        "pieces": 3
+      },
+      {
+        "geom": "geom44",
+        "pieces": 3
+      },
+      {
+        "geom": "geom48",
+        "pieces": 3
+      }
+    ],
+    "seconds": 139.3
+  },
+  {
+    "source": "menagerie",
+    "model": "g1",
+    "valid": false,
+    "parts": 35,
+    "pieces": 64,
+    "pins": 25,
+    "floating": [
+      {
+        "geom": "geom9",
+        "body": "left_knee_link",
+        "pieces": 4,
+        "of": 5
+      },
+      {
+        "geom": "geom13",
+        "body": "left_ankle_roll_link",
+        "pieces": 1,
+        "of": 3
+      },
+      {
+        "geom": "geom24",
+        "body": "right_knee_link",
+        "pieces": 4,
+        "of": 5
+      },
+      {
+        "geom": "geom28",
+        "body": "right_ankle_roll_link",
+        "pieces": 1,
+        "of": 3
+      },
+      {
+        "geom": "geom33",
+        "body": "waist_yaw_link",
+        "pieces": 2,
+        "of": 3
+      },
+      {
+        "geom": "geom34",
+        "body": "waist_roll_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom35",
+        "body": "torso_link",
+        "pieces": 2,
+        "of": 2
+      },
+      {
+        "geom": "geom37",
+        "body": "torso_link",
+        "pieces": 14,
+        "of": 14
+      },
+      {
+        "geom": "geom39",
+        "body": "torso_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom41",
+        "body": "left_shoulder_pitch_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom43",
+        "body": "left_shoulder_roll_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom45",
+        "body": "left_shoulder_yaw_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom47",
+        "body": "left_elbow_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom49",
+        "body": "left_wrist_roll_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom51",
+        "body": "left_wrist_pitch_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom53",
+        "body": "left_wrist_yaw_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom55",
+        "body": "left_wrist_yaw_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom56",
+        "body": "right_shoulder_pitch_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom58",
+        "body": "right_shoulder_roll_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom60",
+        "body": "right_shoulder_yaw_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom62",
+        "body": "right_elbow_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom64",
+        "body": "right_wrist_roll_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom66",
+        "body": "right_wrist_pitch_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom68",
+        "body": "right_wrist_yaw_link",
+        "pieces": 1,
+        "of": 1
+      },
+      {
+        "geom": "geom70",
+        "body": "right_wrist_yaw_link",
+        "pieces": 1,
+        "of": 1
+      }
+    ],
+    "detached": [
+      "waist_roll_link",
+      "torso_link"
+    ],
+    "split_bodies": [
+      {
+        "body": "left_knee_link",
+        "groups": 5,
+        "loose": [
+          "geom9"
+        ]
+      },
+      {
+        "body": "left_ankle_roll_link",
+        "groups": 3,
+        "loose": [
+          "geom13"
+        ]
+      },
+      {
+        "body": "right_knee_link",
+        "groups": 5,
+        "loose": [
+          "geom24"
+        ]
+      },
+      {
+        "body": "right_ankle_roll_link",
+        "groups": 3,
+        "loose": [
+          "geom28"
+        ]
+      },
+      {
+        "body": "waist_yaw_link",
+        "groups": 3,
+        "loose": [
+          "geom33"
+        ]
+      }
+    ],
+    "overlaps": [],
+    "split_parts": [
+      {
+        "geom": "geom1",
+        "pieces": 2
+      },
+      {
+        "geom": "geom9",
+        "pieces": 5
+      },
+      {
+        "geom": "geom13",
+        "pieces": 3
+      },
+      {
+        "geom": "geom24",
+        "pieces": 5
+      },
+      {
+        "geom": "geom28",
+        "pieces": 3
+      },
+      {
+        "geom": "geom33",
+        "pieces": 3
+      },
+      {
+        "geom": "geom35",
+        "pieces": 2
+      },
+      {
+        "geom": "geom37",
+        "pieces": 14
+      }
+    ],
+    "seconds": 114.2
+  },
+  {
+    "source": "mechasmith",
+    "model": "duck_leg",
+    "valid": true,
+    "parts": 17,
+    "pieces": 17,
+    "pins": 5,
+    "floating": [],
+    "detached": [],
+    "split_bodies": [],
+    "overlaps": [],
+    "split_parts": [],
+    "seconds": 2.5
+  },
+  {
+    "source": "mechasmith",
+    "model": "so101",
+    "valid": true,
+    "parts": 19,
+    "pieces": 19,
+    "pins": 6,
+    "floating": [],
+    "detached": [],
+    "split_bodies": [],
+    "overlaps": [],
+    "split_parts": [],
+    "seconds": 13.5
+  },
+  {
+    "source": "mechasmith",
+    "model": "robotiq_2f85",
+    "valid": true,
+    "parts": 12,
+    "pieces": 16,
+    "pins": 8,
+    "floating": [],
+    "detached": [],
+    "split_bodies": [],
+    "overlaps": [],
+    "split_parts": [
+      {
+        "geom": "right_coupler_visual",
+        "pieces": 2
+      },
+      {
+        "geom": "right_spring_link_visual",
+        "pieces": 2
+      },
+      {
+        "geom": "left_coupler_visual",
+        "pieces": 2
+      },
+      {
+        "geom": "left_spring_link_visual",
+        "pieces": 2
+      }
+    ],
+    "seconds": 2.1
+  },
+  {
+    "source": "mechasmith",
+    "model": "crazyflie2",
+    "valid": true,
+    "parts": 18,
+    "pieces": 18,
+    "pins": 0,
+    "floating": [],
+    "detached": [],
+    "split_bodies": [],
+    "overlaps": [],
+    "split_parts": [],
+    "seconds": 1.8
+  },
+  {
+    "source": "mechasmith",
+    "model": "microduck",
+    "valid": true,
+    "parts": 79,
+    "pieces": 79,
+    "pins": 14,
+    "floating": [],
+    "detached": [],
+    "split_bodies": [],
+    "overlaps": [],
+    "split_parts": [],
+    "seconds": 36.1
+  },
+  {
+    "source": "mechasmith",
+    "model": "microduck_jetpack",
+    "valid": true,
+    "parts": 106,
+    "pieces": 110,
+    "pins": 16,
+    "floating": [],
+    "detached": [],
+    "split_bodies": [],
+    "overlaps": [],
+    "split_parts": [
+      {
+        "geom": "left_thigh_cover_visual",
+        "pieces": 2
+      },
+      {
+        "geom": "jet_left_duct_visual",
+        "pieces": 2
+      },
+      {
+        "geom": "jet_right_duct_visual",
+        "pieces": 2
+      },
+      {
+        "geom": "right_thigh_cover_visual",
+        "pieces": 2
+      }
+    ],
+    "seconds": 47.7
+  },
+  {
+    "source": "mechasmith",
+    "model": "go2",
+    "valid": true,
+    "parts": 43,
+    "pieces": 43,
+    "pins": 12,
+    "floating": [],
+    "detached": [],
+    "split_bodies": [],
+    "overlaps": [],
+    "split_parts": [],
+    "seconds": 5.1
+  },
+  {
+    "source": "mechasmith",
+    "model": "g1",
+    "valid": true,
+    "parts": 51,
+    "pieces": 51,
+    "pins": 21,
+    "floating": [],
+    "detached": [],
+    "split_bodies": [],
+    "overlaps": [],
+    "split_parts": [],
+    "seconds": 12.4
+  }
+]
