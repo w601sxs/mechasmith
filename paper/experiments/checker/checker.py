@@ -20,7 +20,8 @@ mechasmith are judged by identical code. Output is one JSON object:
                      axis-line distance as defined by Le et al. (Articulate-Anything, ICLR 2025):
                      axis error = min(angle, pi - angle); origin error = distance between the two
                      axis lines (revolute) or anchors (prismatic); success = both under 0.25 rad
-                     and 50 mm. Both models are taken at qpos0, in the frame of their root body.
+                     and 50 mm. Both models are taken at qpos0, in the world frame (fixed base) or
+                     the frame of their root body (floating base).
   stand              with --stand, floating-base models: holds the home keyframe (or qpos0) for 3 s
                      on its actuators and reports whether it stays up (tilt under 30 deg, root height
                      over 70% of the start). Position actuators track the pose; torque actuators
@@ -274,9 +275,14 @@ def _root_body(m: mujoco.MjModel) -> int:
 
 
 def joint_lines(m: mujoco.MjModel, d: mujoco.MjData) -> dict:
-    """Per non-free joint: (type, axis, anchor) in the root body's frame, at the current pose."""
-    r = _root_body(m)
-    R, p = d.xmat[r].reshape(3, 3), d.xpos[r]
+    """Per non-free joint: (type, axis, anchor) at the current pose, in the world frame for a fixed
+    base and in the root body's frame for a floating one (where the world pose of the base is
+    arbitrary). A fixed base's root body frame is an export detail: exporters place it differently."""
+    if any(m.jnt_type[j] == FREE for j in range(m.njnt)):
+        r = _root_body(m)
+        R, p = d.xmat[r].reshape(3, 3), d.xpos[r]
+    else:
+        R, p = np.eye(3), np.zeros(3)
     out = {}
     for j in range(m.njnt):
         if m.jnt_type[j] == FREE:

@@ -71,7 +71,9 @@ def facts(xml: Path) -> dict:
     d = mujoco.MjData(m)
     mujoco.mj_forward(m, d)
     r = _root(m)
-    R, p = d.xmat[r].reshape(3, 3), d.xpos[r]
+    floating = any(m.jnt_type[j] == mujoco.mjtJoint.mjJNT_FREE for j in range(m.njnt))
+    # The frame of the numbers: the root body's for a floating base, the world's for a fixed one.
+    R, p = (d.xmat[r].reshape(3, 3), d.xpos[r]) if floating else (np.eye(3), np.zeros(3))
     T = {int(mujoco.mjtJoint.mjJNT_HINGE): "hinge", int(mujoco.mjtJoint.mjJNT_SLIDE): "slide",
          int(mujoco.mjtJoint.mjJNT_BALL): "ball", int(mujoco.mjtJoint.mjJNT_FREE): "free"}
     joints = []
@@ -96,8 +98,7 @@ def facts(xml: Path) -> dict:
     pts = np.vstack([d.geom_xpos[g] + (m.geom_aabb[g, :3] + signs * m.geom_aabb[g, 3:]) @ d.geom_xmat[g].reshape(3, 3).T
                      for g in range(m.ngeom) if m.geom_bodyid[g] != 0])
     pts = (pts - p) @ R
-    floating = any(m.jnt_type[j] == mujoco.mjtJoint.mjJNT_FREE for j in range(m.njnt))
-    return {"root_body": m.body(r).name, "floating_base": floating, "joints": joints, "actuators": acts,
+    return {"root_body": m.body(r).name, "floating_base": floating, "frame": "root body" if floating else "world", "joints": joints, "actuators": acts,
             "bodies": bodies, "total_mass_g": round(float(m.body_mass.sum()) * 1000, 1),
             "extent_mm": {"min": np.round(pts.min(0) * 1000, 0).tolist(), "max": np.round(pts.max(0) * 1000, 0).tolist()}}
 
@@ -110,10 +111,12 @@ def main():
     a.out.mkdir(parents=True, exist_ok=True)
     for tid, (rel, cls, hide) in REBUILD.items():
         f = facts(a.menagerie / rel)
+        frame = (f"the frame of the root body `{f['root_body']}`" if f["floating_base"]
+                 else "the world frame (the base is fixed)")
         brief = (f"Rebuild this {cls} as a simulation model. Its published numbers are below (JSON): every "
-                 f"joint's name, type, axis and anchor in the frame of the root body `{f['root_body']}` "
-                 "at the zero pose (millimetres), joint ranges (radians), actuators, link masses and the "
-                 "robot's overall extent. Use the same joint names and the same root frame. Shape the "
+                 f"joint's name, type, axis and anchor in {frame} at the zero pose (millimetres), joint "
+                 "ranges (radians), actuators, link masses and the robot's overall extent. Use the same "
+                 "joint names and the same frame. Shape the "
                  "parts yourself: they must be connected (no floating parts), must not overlap each other "
                  "at the zero pose, and must give the listed masses. Add the listed actuators.")
         task = {"id": tid, "kind": "rebuild", "class": cls, "brief": brief, "facts": f,

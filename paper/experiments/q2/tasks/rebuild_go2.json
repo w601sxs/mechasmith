@@ -2,10 +2,11 @@
   "id": "rebuild_go2",
   "kind": "rebuild",
   "class": "quadruped",
-  "brief": "Rebuild this quadruped as a simulation model. Its published numbers are below (JSON): every joint's name, type, axis and anchor in the frame of the root body `base` at the zero pose (millimetres), joint ranges (radians), actuators, link masses and the robot's overall extent. Use the same joint names and the same root frame. Shape the parts yourself: they must be connected (no floating parts), must not overlap each other at the zero pose, and must give the listed masses. Add the listed actuators.",
+  "brief": "Rebuild this quadruped as a simulation model. Its published numbers are below (JSON): every joint's name, type, axis and anchor in the frame of the root body `base` at the zero pose (millimetres), joint ranges (radians), actuators, link masses and the robot's overall extent. Use the same joint names and the same frame. Shape the parts yourself: they must be connected (no floating parts), must not overlap each other at the zero pose, and must give the listed masses. Add the listed actuators.",
   "facts": {
     "root_body": "base",
     "floating_base": true,
+    "frame": "root body",
     "joints": [
       {
         "name": "FL_hip_joint",

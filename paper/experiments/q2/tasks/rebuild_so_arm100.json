@@ -2,10 +2,11 @@
   "id": "rebuild_so_arm100",
   "kind": "rebuild",
   "class": "arm",
-  "brief": "Rebuild this arm as a simulation model. Its published numbers are below (JSON): every joint's name, type, axis and anchor in the frame of the root body `Base` at the zero pose (millimetres), joint ranges (radians), actuators, link masses and the robot's overall extent. Use the same joint names and the same root frame. Shape the parts yourself: they must be connected (no floating parts), must not overlap each other at the zero pose, and must give the listed masses. Add the listed actuators.",
+  "brief": "Rebuild this arm as a simulation model. Its published numbers are below (JSON): every joint's name, type, axis and anchor in the world frame (the base is fixed) at the zero pose (millimetres), joint ranges (radians), actuators, link masses and the robot's overall extent. Use the same joint names and the same frame. Shape the parts yourself: they must be connected (no floating parts), must not overlap each other at the zero pose, and must give the listed masses. Add the listed actuators.",
   "facts": {
     "root_body": "Base",
     "floating_base": false,
+    "frame": "world",
     "joints": [
       {
         "name": "Rotation",

@@ -2,10 +2,11 @@
   "id": "rebuild_robotiq_2f85",
   "kind": "rebuild",
   "class": "gripper",
-  "brief": "Rebuild this gripper as a simulation model. Its published numbers are below (JSON): every joint's name, type, axis and anchor in the frame of the root body `base_mount` at the zero pose (millimetres), joint ranges (radians), actuators, link masses and the robot's overall extent. Use the same joint names and the same root frame. Shape the parts yourself: they must be connected (no floating parts), must not overlap each other at the zero pose, and must give the listed masses. Add the listed actuators.",
+  "brief": "Rebuild this gripper as a simulation model. Its published numbers are below (JSON): every joint's name, type, axis and anchor in the world frame (the base is fixed) at the zero pose (millimetres), joint ranges (radians), actuators, link masses and the robot's overall extent. Use the same joint names and the same frame. Shape the parts yourself: they must be connected (no floating parts), must not overlap each other at the zero pose, and must give the listed masses. Add the listed actuators.",
   "facts": {
     "root_body": "base_mount",
     "floating_base": false,
+    "frame": "world",
     "joints": [
       {
         "name": "right_driver_joint",
@@ -19,7 +20,7 @@
         "anchor_mm": [
           30.6,
           0.0,
-          58.7
+          65.7
         ],
         "range": [
           0.0,
@@ -38,7 +39,7 @@
         "anchor_mm": [
           62.1,
           0.0,
-          54.6
+          61.6
         ],
         "range": [
           -1.57,
@@ -57,7 +58,7 @@
         "anchor_mm": [
           13.2,
           0.0,
-          64.7
+          71.7
         ],
         "range": [
           -0.2967,
@@ -76,7 +77,7 @@
         "anchor_mm": [
           50.2,
           -0.0,
-          108.7
+          115.7
         ],
         "range": [
           -0.8727,
@@ -95,7 +96,7 @@
         "anchor_mm": [
           -30.6,
           0.0,
-          58.7
+          65.7
         ],
         "range": [
           0.0,
@@ -114,7 +115,7 @@
         "anchor_mm": [
           -62.1,
           0.0,
-          54.6
+          61.6
         ],
         "range": [
           -1.57,
@@ -133,7 +134,7 @@
         "anchor_mm": [
           -13.2,
           0.0,
-          64.7
+          71.7
         ],
         "range": [
           -0.2967,
@@ -152,7 +153,7 @@
         "anchor_mm": [
           -50.2,
           -0.0,
-          108.7
+          115.7
         ],
         "range": [
           -0.8727,
@@ -248,12 +249,12 @@
       "min": [
         -76.0,
         -38.0,
-        -7.0
+        -0.0
       ],
       "max": [
         76.0,
         38.0,
-        153.0
+        160.0
       ]
     }
   },
