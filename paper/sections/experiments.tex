@@ -134,7 +134,12 @@ of \citet{le2025articulateanything} against the reference plus axis sign, mass e
 specify tasks' requirements. A rebuild is solved if the model is valid, every reference joint
 succeeds with the right sign, and the mass is within 10\%. Validity is a stricter bar than the
 references themselves meet (\cref{tab:calibrate}), so we also report the joint and mass scores on
-their own. An oracle mode replaces the agent with the known answer to test the pipeline.
+their own. An oracle mode replaces the agent with the known answer to test the pipeline. With
+it, each Menagerie file submitted as the MJCF answer scores full joint success, right signs and
+zero mass error but is not valid (overlaps on the arms and the gripper, loose pieces on Go2 and
+G1), while our \ms designs of the Robotiq, Go2 and G1 are solved. Our SO-101 follows the older
+calibration of the vendor's model, whose zero pose differs from Menagerie's, so it is not an
+answer to that task.
 
 \subsection{Q3: Do authoring faults matter for learned policies?}
 \label{sec:faults}

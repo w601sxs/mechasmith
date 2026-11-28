@@ -244,6 +244,12 @@ def agent(ws: Path, interface: str, feedback: str, brief: str, a) -> dict:
     return log
 
 
+# Our designs that answer a different reference: designs/so101.py follows the SO-ARM100
+# repository's "old calibration" (zero pose: arm stretched out along -y), Menagerie's SO-101 the
+# new one (a different zero pose), so its joints cannot match and it is no oracle for that task.
+NOT_AN_ANSWER = {"rebuild_so101"}
+
+
 def oracle(ws: Path, interface: str, task: dict, menagerie: Path) -> dict:
     """Submit the known answer: the reference MJCF itself, or our mechasmith design of the robot."""
     if interface == "mjcf" and task["kind"] == "rebuild":
@@ -253,7 +259,8 @@ def oracle(ws: Path, interface: str, task: dict, menagerie: Path) -> dict:
             (shutil.copytree if p.is_dir() else shutil.copy)(p, dst)
         shutil.copy(src, ws / "robot.xml")
     elif interface == "mechasmith" and task["kind"] == "rebuild" and \
-            (ROOT / "designs" / f"{task['hide'][0]}.py").exists() and task["id"].endswith(task["hide"][0]):
+            (ROOT / "designs" / f"{task['hide'][0]}.py").exists() and task["id"].endswith(task["hide"][0]) and \
+            task["id"] not in NOT_AN_ANSWER:
         shutil.copy(ROOT / "designs" / f"{task['hide'][0]}.py", ws / "design.py")
         print(tool_run(ws, interface, "basic")[:300])
     else:

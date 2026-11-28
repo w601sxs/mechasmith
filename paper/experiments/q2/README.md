@@ -48,6 +48,18 @@ host: use a throwaway machine or container.
 `--oracle` replaces the model with the known answer (the Menagerie file for `mjcf`, our design
 for `mechasmith`) and checks the pipeline without API calls.
 
+## Oracle check (final checker)
+
+| Task | `mjcf` oracle (the Menagerie file) | `mechasmith` oracle (our design) |
+|---|---|---|
+| SO-101 | joints 1.0, signs right, mass 0 %; not valid (2 overlaps) | none: our design follows the old calibration, a different zero pose |
+| SO-ARM100 | joints 1.0, mass 0 %; not valid (2 overlaps) | none (no design) |
+| Robotiq 2F-85 | joints 1.0, mass 0 %; not valid (6 overlaps) | solved (mass 0.3 %) |
+| Go2 | joints 1.0, mass 0 %; not valid (split body) | solved (mass 1.5 %) |
+| G1 | joints 1.0, mass 0 %; not valid (25 floating, 2 detached, split bodies) | solved |
+
+The references fail validity, not the joint or mass scores: report those separately from `solved`.
+
 ## Not done
 
 - Condition C (the Articraft SDK) is not wired in.
