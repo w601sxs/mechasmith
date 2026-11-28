@@ -88,7 +88,7 @@
     "design": "microduck_jetpack",
     "kind": "biped + fans",
     "loc": 141,
-    "mass_g": 1247.6,
+    "mass_g": 1247.9,
     "ref_mass_g": null,
     "ref_source": "no reference (new design)",
     "mass_err_pct": null,
@@ -98,7 +98,7 @@
     "test": {
       "kind": "hover",
       "pass": true,
-      "mass_g": 1247.56,
+      "mass_g": 1247.86,
       "thrust_to_weight": 1.96,
       "controllable": true,
       "start_tilt_deg": 10.0,
@@ -107,7 +107,7 @@
       "yaw_rate_dps": 0.01,
       "hovers": true
     },
-    "build_s": 67.4
+    "build_s": 50.1
   },
   {
     "design": "go2",

@@ -37,34 +37,76 @@ Extend \code{collect\_results.py} to run it.}
 
 \subsection{Which checks see authoring faults?}
 \label{sec:detect}
-An independent checker (\cref{app:checker}) reads only the exported MJCF and uses
-exact mesh geometry rather than MuJoCo's convex hulls. We inject three kinds of fault into each
-design's exported model: a part moved off its mount, a joint moved with its subtree, and a joint
-axis tilted or flipped, at three severities and several random targets each. We then record
-which checks catch them: MuJoCo compiling the model (all that hand-written MJCF gets), the joint
-metric used for generated articulated objects~\citep{le2025articulateanything}, axis sign, and
-the checker's geometry tests. That joint metric folds the axis angle into $[0,\pi/2]$ and accepts
-50\,mm of axis offset, so by construction it cannot see a flipped joint, and it misses joint
-shifts of a few millimetres that matter for an actuated robot. \ms cannot express any of these
-faults.
+An independent checker (\cref{app:checker}) reads only the exported MJCF and uses exact mesh
+geometry rather than MuJoCo's convex hulls. It shares no code with \ms, and we fixed it before
+the runs below: on our eight designs it raises no flag, and on the six MuJoCo Menagerie
+references it flags only overlaps between jointed bodies and gaps of a few millimetres
+(\cref{tab:calibrate}). We ask two symmetric questions. First, what catches a fault in a raw MJCF
+model? Second, what catches the same kinds of slip made in \ms source?
 
-\begin{table}[t]
-\caption{Share of injected faults each check catches, over seven designs (five random targets
-per design, fault and size; the quadrotor has no joints or non-root parts and is left out).}
+\paragraph{Faults in the model.} We inject three kinds of fault into each design's exported
+model: a part moved off its mount, a joint moved with its subtree, and a joint axis tilted or
+flipped, at three sizes and five random targets each. We record which checks catch them:
+MuJoCo compiling the model (all the feedback hand-written MJCF gets), the joint metric used for
+generated articulated objects~\citep{le2025articulateanything}, axis sign, and the checker's
+geometry tests. That joint metric folds the axis angle into $[0,\pi/2]$ and accepts 50\,mm of
+axis offset, so by construction it cannot see a flipped joint, and it misses joint shifts of a
+few millimetres that matter for an actuated robot.
+
+\begin{table*}[t]
+\caption{Share of faults injected into the exported MJCF that each check catches, over seven
+designs (five random targets per design, fault and size; the quadrotor has no joints or
+non-root parts and is left out).}
 \label{tab:detect}
 \centering\small
 \input{generated/table_detect}
-\end{table}
+\end{table*}
 
-\Cref{tab:detect} has the results. MuJoCo compiled every one of the 315 faulty models, so
-hand-written MJCF gets no signal at all from its compiler. The joint metric caught every
+MuJoCo compiled all 315 faulty models (\cref{tab:detect}). The joint metric caught every
 15\textdegree{} tilt and nothing else: it passed every flipped axis, every 5\textdegree{} tilt
 and every joint moved by up to 10\,mm. The geometry tests caught 60--77\% of moved joints and
-43--54\% of moved parts; the rest moved within clearance or into a part of the same body, where a
-gap or overlap check cannot see them (on \code{g1}, whose bodies hold several touching parts,
-only 3 of 15 moved parts were caught). No single check covers the grid, and the 5\textdegree{}
-tilt escapes all of them, which is the case for faults that are impossible to write rather than
-caught after the fact.
+40--57\% of moved parts. The rest moved within clearance or into a part of the same body, where
+a gap or overlap test cannot see them: on \code{g1}, whose bodies hold several touching parts,
+only 3 of 15 moved parts were caught. Every fault here leaves the model inconsistent (a part
+off its mount, a joint frame off its parts), yet no reference-free check catches all of them.
+
+\paragraph{Slips in \ms source.} \ms cannot express these faults: a part's pose, every joint
+anchor and every axis are derived from connections, never written. A slip in \ms source
+therefore has a different form. We mutate each design's Python at random sites inside its
+functions: a direction vector tilted by 5 or 15\textdegree{} or negated, or one coordinate
+changed by 1, 3 or 10\,mm. Each mutant is built in a fresh process. A mutant counts as
+\emph{rejected} if \ms raises, \emph{flagged by the report} if it builds with a home-pose
+collision, a blocked sweep or a failed stand, hover or arm test, and \emph{unflagged} if it
+builds clean but differs from the original (an axis off by more than 0.5\textdegree, an axis
+line by more than 0.5\,mm, mass by more than 0.5\%, or any part's bounding box by more than
+0.1\,mm). Mutants identical to the original are left out (40 of 231).
+
+\begin{table*}[t]
+\caption{What happens to random edits of \ms source, over eight designs (191 edits that change
+the robot). Rejected, Report and Unflagged partition the edits. Geometry, Joint metric and Axis
+sign show what the independent checker and a reference model would add: every edit the
+geometry tests flag is also flagged by the report.}
+\label{tab:mutate}
+\centering\small
+\input{generated/table_mutate}
+\end{table*}
+
+\Cref{tab:mutate} shows the shift. Flipping a direction usually makes the robot impossible to
+assemble, and \ms rejects 72\% of flips at build time. Tilts are rejected or flagged by the
+report about half the time. A changed number almost always builds clean: 85--91\% of them change
+the robot and raise no flag. None of these slips leave a model inconsistent: all 11 mutants the
+independent geometry tests flagged were already flagged by \ms's own report. What remains is a
+consistent robot that is not the intended one, such as a link 3\,mm longer or an axis tilted
+5\textdegree. No reference-free check can catch that; it needs a reference model or a written
+specification, which is how Q2 scores agents. \ms thus turns consistency faults, which a model
+can be checked for on its own, into intent faults, which only a specification can expose.
+
+Building the checker also exposed two defects in our own designs: the Go2 hip arm stopped
+26\,mm short of the motor ring, and the Microduck knee bearing seat left a disc inside the
+bearing touching nothing of its own part. Both were one \code{Component} made of solids that do
+not touch, which \code{attach} now rejects. That rule then found a third, which the checker had
+passed: in each jet pack duct the inner wall touched only the fan's stator vanes, not its own
+part.
 
 \subsection{Q2: Coding agents designing robots}
 \label{sec:agents}
