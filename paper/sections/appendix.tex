@@ -33,10 +33,26 @@ distance between the two axis lines, and a joint succeeds if both are under 0.25
 50\,mm. We add the axis sign, which that metric folds away. Fixed-base models are compared in
 the world frame and floating-base models in their root body's frame, at the zero pose.
 
-\paragraph{Calibration.} \planned{Table from \code{paper/generated/calibrate.json}: flags on the six
-Menagerie references and our eight designs, and how the connection flags on the references fall as
-the touch tolerance grows. The references' overlaps are real mesh intersections (19--194\,mm$^3$,
-at hinges).}
+\paragraph{Calibration.} \Cref{tab:calibrate} runs the checker on the six MuJoCo Menagerie
+models~\citep{zakka2022menagerie} of our reference robots, which we did not write, and on our
+eight designs. All eight designs are valid; five of the six references are not. The flags are
+real properties of the published meshes, which we inspected one by one. The overlaps are
+intersections of up to 194\,mm$^3$ between neighbouring links, at hinges. G1's floating parts
+hang from gaps of 0.1--1.1\,mm in its arm chain (raising the touch tolerance to 1.5\,mm clears
+them) and from small pieces 2--8\,mm from the rest of their body: a 1\,cm$^3$ piece at each
+ankle and two pieces on the waist, which a tolerance high enough to accept them would also accept
+millimetre faults; Go2's split body is the same kind of piece. These models are made for looks
+and contact, not for checking, so their flags measure how strict the checker is rather than
+errors that matter in simulation; the overlaps would matter only to a self-collision check.
+
+\begin{table}[h]
+\caption{The checker on third-party reference models (MuJoCo Menagerie) and on our designs.
+Floating counts parts with a piece not connected to the root; Split counts split bodies. The last
+column is floating, detached and split together at a 2\,mm touch tolerance.}
+\label{tab:calibrate}
+\centering\small
+\input{generated/table_calibrate}
+\end{table}
 
 \paragraph{What it does not see.} Contact counts as connection whatever its area: a part that
 touches its neighbour at one tangent point passes. An earlier, mesh-level version of the checker
