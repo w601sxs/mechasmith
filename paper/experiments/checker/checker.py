@@ -8,13 +8,10 @@ mechasmith are judged by identical code. Output is one JSON object:
 
   loads              the model compiles
   mass_kg            total mass
-  floating_parts     geoms not connected to the root body (see "Connected" below)
+  floating_parts     geoms with a piece not connected to the root body (see "Connected" below)
   detached_bodies    bodies not connected to their parent body
-  split_parts        geoms whose mesh is in several disconnected pieces (a part drawn apart from
-                     itself, which the connection tests above cannot see inside one geom). Cavity
-                     walls inside a hollow part are not pieces; pieces that one hinge axis of the
-                     body passes through are pinned together (the pin rule below; --no-pin-split
-                     turns this off)
+  split_parts        geoms whose mesh is in several pieces (information, not a fault by itself)
+  split_bodies       bodies whose pieces do not hold together inside the body (see below)
   overlaps           pairs of geoms in different bodies whose intersection exceeds --overlap mm^3
   joints             with --reference: per joint (matched by name, or --map), the axis error and
                      axis-line distance as defined by Le et al. (Articulate-Anything, ICLR 2025):
@@ -27,10 +24,22 @@ mechasmith are judged by identical code. Output is one JSON object:
                      over 70% of the start). Position actuators track the pose; torque actuators
                      need --pd KP,KD.
 
-Connected: two geoms are connected if their surfaces are within --touch mm (same body, or a body
-and its parent), or if they belong to a body and its parent and the axis of a hinge joint between
-those bodies passes within --pin mm of both (a pin through a fork or a bored hole, which models
-leave out). The pin rule is the one mechasmith's own `hinge` enforces; any model gets it.
+Pieces: a mesh is split into its pieces more than --touch mm apart (cavity walls inside a hollow
+part are not pieces), and each piece counts as a part: one mesh file may hold several separate
+parts (four motor mounts), and a part drawn apart from itself is several pieces of which some
+float.
+
+Connected: two pieces are connected if their surfaces are within --touch mm (same body, or a body
+and its parent), or if they belong to a body and its parent (or the same body) and the axis of a
+hinge joint between those bodies passes within --pin mm of both (a pin through a fork or a bored
+hole, which models leave out). The pin rule is the one mechasmith's own `hinge` enforces; any
+model gets it.
+
+Split bodies: a body is rigid, so its pieces must hold together inside it: touching, or on one
+hinge axis that passes through them. A piece that reaches the rest of its body only through
+another body (it rests against a part across a joint) is loose.
+
+valid = loads, and no floating part, detached body, split body or overlap.
 
 Shapes: when a model has visual geoms (contype = conaffinity = 0), those are the parts; otherwise
 all geoms are. Meshes are used as triangle meshes, not MuJoCo's convex hulls, so nested or
@@ -180,7 +189,10 @@ def _line_distance(mesh: trimesh.Trimesh, anchor, axis, half_length=0.2, step=0.
 
 
 def geometry_checks(m: mujoco.MjModel, d: mujoco.MjData, touch_mm: float, overlap_mm3: float,
-                    pin_mm: float = 3.0, pin_split: bool = True) -> dict:
+                    pin_mm: float = 3.0) -> dict:
+    """Connection and overlap tests. The unit of connection is a *piece*: a mesh in several
+    disconnected pieces (one file holding four motor mounts, or a part drawn apart from itself) is
+    as many parts, and every piece must be connected to the root on its own."""
     geoms = _part_geoms(m)
     meshes = {g: _geom_mesh(m, d, g) for g in geoms}
     geoms = [g for g in geoms if meshes[g] is not None]
@@ -190,81 +202,111 @@ def geometry_checks(m: mujoco.MjModel, d: mujoco.MjData, touch_mm: float, overla
     bname = lambda b: m.body(b).name or f"body{b}"
     tol = touch_mm / 1000.0
 
-    # Touching pairs among geoms of the same body or of a body and its parent.
-    touching, overlaps = set(), []
+    # Overlaps: whole geoms of different bodies.
+    overlaps = []
     for g, h in itertools.combinations(geoms, 2):
-        bg, bh = body[g], body[h]
-        near = _aabb_gap(meshes[g], meshes[h]) <= tol
-        if not near:
-            continue
-        if bg != bh:   # overlap between parts of different bodies
+        if body[g] != body[h] and _aabb_gap(meshes[g], meshes[h]) <= tol:
             v = _overlap_mm3(meshes[g], meshes[h])
             if v > overlap_mm3:
-                overlaps.append({"a": name(g), "b": name(h), "bodies": [bname(bg), bname(bh)], "overlap_mm3": round(v, 1)})
-        if (bg == bh or parent(bg) == bh or parent(bh) == bg) and _distance(meshes[g], meshes[h]) <= tol:
-            touching.add((g, h))
+                overlaps.append({"a": name(g), "b": name(h), "bodies": [bname(body[g]), bname(body[h])],
+                                 "overlap_mm3": round(v, 1)})
 
-    # Pins: a hinge between a body and its parent connects them if its axis passes through both.
-    pinned = set()
+    # Pieces, and touching pairs among pieces of the same body or of a body and its parent.
+    nodes = []                                    # (geom, piece mesh)
+    for g in geoms:
+        ps = _pieces(meshes[g], tol) if m.geom_type[g] == mujoco.mjtGeom.mjGEOM_MESH else [meshes[g]]
+        nodes += [(g, p) for p in (ps or [meshes[g]])]
+    nb = [body[g] for g, _ in nodes]
+    touching = set()
+    for i, k in itertools.combinations(range(len(nodes)), 2):
+        if nodes[i][0] == nodes[k][0]:
+            continue                              # pieces of one mesh are apart by construction
+        if not (nb[i] == nb[k] or parent(nb[i]) == nb[k] or parent(nb[k]) == nb[i]):
+            continue
+        a, b = nodes[i][1], nodes[k][1]
+        if _aabb_gap(a, b) <= tol and _distance(a, b) <= tol:
+            touching.add((i, k))
+
+    # Pins: a hinge connects every piece of its body and of the parent body that its axis passes
+    # through (within pin_mm): a pin through a fork or a bored hole, which models leave out.
+    pins = 0
     for j in range(m.njnt):
         if m.jnt_type[j] != mujoco.mjtJoint.mjJNT_HINGE:
             continue
         b = int(m.jnt_bodyid[j])
-        mine = [g for g in geoms if body[g] == b]
-        theirs = [g for g in geoms if body[g] == parent(b)]
-        near = lambda gs: [g for g in gs if _line_distance(meshes[g], d.xanchor[j], d.xaxis[j]) <= pin_mm / 1000.0]
-        a_side, b_side = near(mine), near(theirs)
+        near = lambda bb: [i for i in range(len(nodes)) if nb[i] == bb and
+                           _line_distance(nodes[i][1], d.xanchor[j], d.xaxis[j]) <= pin_mm / 1000.0]
+        a_side, b_side = near(b), near(parent(b))
         if a_side and b_side:
-            pinned.add((min(a_side[0], b_side[0]), max(a_side[0], b_side[0])))
-    touching |= pinned
+            pins += 1
+            on = a_side + b_side
+            touching |= {(min(on[0], i), max(on[0], i)) for i in on[1:]}
+        elif len(a_side) > 1 or len(b_side) > 1:   # one pin through two pieces of one body
+            for side in (a_side, b_side):
+                touching |= {(min(side[0], i), max(side[0], i)) for i in side[1:]}
 
-    # Connectivity from the root body's geoms.
+    # Split bodies: a body is rigid, so its pieces must hold together inside it (touching, or on a
+    # pin through them); a piece joined to the rest of its body only through another body (resting
+    # against a part across a joint) is loose.
+    split_bodies = []
+    for b in sorted(set(nb)):
+        mine = [i for i in range(len(nodes)) if nb[i] == b]
+        if len(mine) < 2:
+            continue
+        inside = defaultdict(set)
+        for i, k in touching:
+            if nb[i] == b and nb[k] == b:
+                inside[i].add(k)
+                inside[k].add(i)
+        groups, done = [], set()
+        for i in mine:
+            if i in done:
+                continue
+            grp, stack = {i}, [i]
+            while stack:
+                for k in inside[stack.pop()]:
+                    if k not in grp:
+                        grp.add(k)
+                        stack.append(k)
+            done |= grp
+            groups.append(grp)
+        if len(groups) > 1:
+            groups.sort(key=lambda g_: -sum(abs(float(nodes[i][1].volume)) for i in g_))
+            loose = sorted({name(nodes[i][0]) for g_ in groups[1:] for i in g_})
+            split_bodies.append({"body": bname(b), "groups": len(groups), "loose": loose})
+
+    # Connectivity from the root body's pieces.
     adj = defaultdict(set)
-    for g, h in touching:
-        adj[g].add(h)
-        adj[h].add(g)
-    roots = [g for g in geoms if parent(body[g]) == 0]
+    for i, k in touching:
+        adj[i].add(k)
+        adj[k].add(i)
+    roots = [i for i in range(len(nodes)) if parent(nb[i]) == 0]
     seen, stack = set(roots), list(roots)
     while stack:
-        for h in adj[stack.pop()]:
-            if h not in seen:
-                seen.add(h)
-                stack.append(h)
-    floating = [{"geom": name(g), "body": bname(body[g])} for g in geoms if g not in seen]
+        for k in adj[stack.pop()]:
+            if k not in seen:
+                seen.add(k)
+                stack.append(k)
+    lost = defaultdict(int)
+    for i in range(len(nodes)):
+        if i not in seen:
+            lost[nodes[i][0]] += 1
+    count = defaultdict(int)
+    for g, _ in nodes:
+        count[g] += 1
+    floating = [{"geom": name(g), "body": bname(body[g]), "pieces": lost[g], "of": count[g]} for g in geoms if lost[g]]
 
     detached = []
     for b in sorted(set(body.values())):
         if parent(b) == 0:
             continue
-        mine = [g for g in geoms if body[g] == b]
-        theirs = [g for g in geoms if body[g] == parent(b)]
-        if theirs and not any((min(g, h), max(g, h)) in touching for g in mine for h in theirs):
+        mine = [i for i in range(len(nodes)) if nb[i] == b]
+        theirs = [i for i in range(len(nodes)) if nb[i] == parent(b)]
+        if theirs and not any((min(i, k), max(i, k)) in touching for i in mine for k in theirs):
             detached.append(bname(b))
-    # Split parts: a mesh in pieces. Pieces that one hinge axis of this body (its own joint or a
-    # child's) passes through, within pin_mm, are pinned together, as between bodies above: a pair
-    # of side plates joined only by the joint pins is one part.
-    split = []
-    for g in geoms:
-        if m.geom_type[g] != mujoco.mjtGeom.mjGEOM_MESH:
-            continue
-        pieces = _pieces(meshes[g], tol)
-        if len(pieces) < 2:
-            continue
-        b = body[g]
-        axes = [j for j in range(m.njnt) if m.jnt_type[j] == mujoco.mjtJoint.mjJNT_HINGE
-                and (m.jnt_bodyid[j] == b or m.body_parentid[m.jnt_bodyid[j]] == b)]
-        k = len(pieces)
-        if pin_split and axes:
-            parent_ = list(range(k))
-            find = lambda i: i if parent_[i] == i else find(parent_[i])
-            for j in axes:
-                hit = [i for i in range(k) if _line_distance(pieces[i], d.xanchor[j], d.xaxis[j]) <= pin_mm / 1000.0]
-                for i in hit[1:]:
-                    parent_[find(i)] = find(hit[0])
-            k = len({find(i) for i in range(len(pieces))})
-        if k > 1:
-            split.append({"geom": name(g), "pieces": k})
-    return {"parts": len(geoms), "pins": len(pinned), "split_parts": split, "floating_parts": floating, "detached_bodies": detached,
+    split = [{"geom": name(g), "pieces": count[g]} for g in geoms if count[g] > 1]   # information only
+    return {"parts": len(geoms), "pieces": len(nodes), "pins": pins, "split_parts": split,
+            "split_bodies": split_bodies, "floating_parts": floating, "detached_bodies": detached,
             "overlaps": sorted(overlaps, key=lambda o: -o["overlap_mm3"])}
 
 
@@ -370,8 +412,7 @@ def stand_test(xml: str, pd: tuple[float, float] | None, seconds: float = 3.0) -
 # ---------------------------------------------------------------- main
 
 def check(xml: str, reference: str | None = None, mapping: dict | None = None, touch_mm: float = 0.2,
-          overlap_mm3: float = 1.0, stand: bool = False, pd=None, pin_mm: float = 3.0,
-          pin_split: bool = True) -> dict:
+          overlap_mm3: float = 1.0, stand: bool = False, pd=None, pin_mm: float = 3.0) -> dict:
     out = {"model": xml}
     try:
         m = mujoco.MjModel.from_xml_path(xml)
@@ -381,7 +422,7 @@ def check(xml: str, reference: str | None = None, mapping: dict | None = None, t
     mujoco.mj_forward(m, d)
     out["loads"] = True
     out["mass_kg"] = round(float(m.body_subtreemass[0]), 4)
-    out.update(geometry_checks(m, d, touch_mm, overlap_mm3, pin_mm, pin_split))
+    out.update(geometry_checks(m, d, touch_mm, overlap_mm3, pin_mm))
     if reference:
         mr = mujoco.MjModel.from_xml_path(reference)
         dr = mujoco.MjData(mr)
@@ -391,7 +432,7 @@ def check(xml: str, reference: str | None = None, mapping: dict | None = None, t
     if stand:
         out["stand"] = stand_test(xml, pd)
     out["valid"] = (out["loads"] and not out["floating_parts"] and not out["detached_bodies"]
-                    and not out["overlaps"] and not out["split_parts"])
+                    and not out["split_bodies"] and not out["overlaps"])
     return out
 
 
@@ -403,15 +444,12 @@ def main():
     ap.add_argument("--touch", type=float, default=0.2, help="mm within which two parts count as touching")
     ap.add_argument("--overlap", type=float, default=1.0, help="mm^3 of intersection that counts as an overlap")
     ap.add_argument("--pin", type=float, default=3.0, help="mm within which a hinge axis must pass through both parts")
-    ap.add_argument("--no-pin-split", action="store_true",
-                    help="count a mesh's pieces as split even when one hinge axis pins them together")
     ap.add_argument("--stand", action="store_true")
     ap.add_argument("--pd", help="KP,KD for torque actuators in the stand test")
     a = ap.parse_args()
     mapping = dict(x.split("=", 1) for x in a.map)
     pd = tuple(float(v) for v in a.pd.split(",")) if a.pd else None
-    print(json.dumps(check(a.xml, a.reference, mapping, a.touch, a.overlap, a.stand, pd, a.pin,
-                           not a.no_pin_split), indent=2))
+    print(json.dumps(check(a.xml, a.reference, mapping, a.touch, a.overlap, a.stand, pd, a.pin), indent=2))
 
 
 if __name__ == "__main__":

@@ -2,7 +2,7 @@
 
     python calibrate.py --menagerie path/to/mujoco_menagerie [--out ../../generated/calibrate.json]
 
-Runs the checker, with and without the pin rule for split parts, on the reference models from
+Runs the checker on the reference models from
 MuJoCo Menagerie (written by hand from vendor CAD, none by us) and on our exported designs, and
 writes one row per model with every flag it raises. A flag on a reference model is either a
 false positive of the checker or a real defect of the reference; the rows list them so they can
@@ -29,10 +29,9 @@ OURS = ["duck_leg", "so101", "robotiq_2f85", "crazyflie2", "microduck", "microdu
 def row(source: str, name: str, xml: Path) -> dict:
     t = time.time()
     r = check(str(xml))
-    r0 = check(str(xml), pin_split=False)
-    return {"source": source, "model": name, "valid": r["valid"], "valid_without_pin_split": r0["valid"],
-            "parts": r["parts"], "floating": r["floating_parts"], "detached": r["detached_bodies"],
-            "overlaps": r["overlaps"], "split": r["split_parts"], "split_without_pin_rule": r0["split_parts"],
+    return {"source": source, "model": name, "valid": r["valid"], "parts": r["parts"], "pieces": r["pieces"],
+            "pins": r["pins"], "floating": r["floating_parts"], "detached": r["detached_bodies"],
+            "split_bodies": r["split_bodies"], "overlaps": r["overlaps"], "split_parts": r["split_parts"],
             "seconds": round(time.time() - t, 1)}
 
 
