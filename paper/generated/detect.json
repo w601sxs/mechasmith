@@ -7,8 +7,8 @@
       "compile": 0.0,
       "joint": 0.0,
       "sign": 0.0,
-      "geometry": 0.42857142857142855,
-      "any": 0.42857142857142855
+      "geometry": 0.4,
+      "any": 0.4
     },
     {
       "fault": "part_offset",
@@ -27,8 +27,8 @@
       "compile": 0.0,
       "joint": 0.0,
       "sign": 0.0,
-      "geometry": 0.5428571428571428,
-      "any": 0.5428571428571428
+      "geometry": 0.5714285714285714,
+      "any": 0.5714285714285714
     },
     {
       "fault": "anchor_shift",
@@ -1010,7 +1010,7 @@
       "compile": false,
       "joint": false,
       "sign": false,
-      "geometry": true
+      "geometry": false
     },
     {
       "design": "so101",
@@ -1443,456 +1443,6 @@
       "geometry": false
     },
     {
-      "design": "g1",
-      "fault": "part_offset",
-      "severity": 1,
-      "target": "right_shoulder_roll_structure_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "part_offset",
-      "severity": 1,
-      "target": "left_wrist_pitch_structure_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "part_offset",
-      "severity": 1,
-      "target": "left_shoulder_pitch_motor_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "part_offset",
-      "severity": 1,
-      "target": "left_shoulder_pitch_structure_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "part_offset",
-      "severity": 1,
-      "target": "right_wrist_yaw_motor_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "part_offset",
-      "severity": 3,
-      "target": "right_shoulder_roll_structure_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "part_offset",
-      "severity": 3,
-      "target": "left_wrist_pitch_structure_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "part_offset",
-      "severity": 3,
-      "target": "left_shoulder_pitch_motor_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "part_offset",
-      "severity": 3,
-      "target": "left_shoulder_pitch_structure_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "part_offset",
-      "severity": 3,
-      "target": "right_wrist_yaw_motor_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "part_offset",
-      "severity": 10,
-      "target": "right_shoulder_roll_structure_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "part_offset",
-      "severity": 10,
-      "target": "left_wrist_pitch_structure_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "part_offset",
-      "severity": 10,
-      "target": "left_shoulder_pitch_motor_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "part_offset",
-      "severity": 10,
-      "target": "left_shoulder_pitch_structure_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "part_offset",
-      "severity": 10,
-      "target": "right_wrist_yaw_motor_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "anchor_shift",
-      "severity": 1,
-      "target": "right_shoulder_pitch_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "anchor_shift",
-      "severity": 1,
-      "target": "left_wrist_roll_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "anchor_shift",
-      "severity": 1,
-      "target": "waist_roll_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "anchor_shift",
-      "severity": 1,
-      "target": "torso_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "anchor_shift",
-      "severity": 1,
-      "target": "right_wrist_pitch_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "anchor_shift",
-      "severity": 3,
-      "target": "right_shoulder_pitch_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "anchor_shift",
-      "severity": 3,
-      "target": "left_wrist_roll_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "anchor_shift",
-      "severity": 3,
-      "target": "waist_roll_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "anchor_shift",
-      "severity": 3,
-      "target": "torso_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "anchor_shift",
-      "severity": 3,
-      "target": "right_wrist_pitch_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "anchor_shift",
-      "severity": 10,
-      "target": "right_shoulder_pitch_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "anchor_shift",
-      "severity": 10,
-      "target": "left_wrist_roll_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "anchor_shift",
-      "severity": 10,
-      "target": "waist_roll_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "anchor_shift",
-      "severity": 10,
-      "target": "torso_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "anchor_shift",
-      "severity": 10,
-      "target": "right_wrist_pitch_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "g1",
-      "fault": "axis_tilt",
-      "severity": 5,
-      "target": "right_shoulder_pitch_joint",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "axis_tilt",
-      "severity": 5,
-      "target": "left_wrist_roll_joint",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "axis_tilt",
-      "severity": 5,
-      "target": "waist_roll_joint",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "axis_tilt",
-      "severity": 5,
-      "target": "waist_pitch_joint",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "axis_tilt",
-      "severity": 5,
-      "target": "right_wrist_pitch_joint",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "axis_tilt",
-      "severity": 15,
-      "target": "right_shoulder_pitch_joint",
-      "compile": false,
-      "joint": true,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "axis_tilt",
-      "severity": 15,
-      "target": "left_wrist_roll_joint",
-      "compile": false,
-      "joint": true,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "axis_tilt",
-      "severity": 15,
-      "target": "waist_roll_joint",
-      "compile": false,
-      "joint": true,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "axis_tilt",
-      "severity": 15,
-      "target": "waist_pitch_joint",
-      "compile": false,
-      "joint": true,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "axis_tilt",
-      "severity": 15,
-      "target": "right_wrist_pitch_joint",
-      "compile": false,
-      "joint": true,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "axis_tilt",
-      "severity": 180,
-      "target": "right_shoulder_pitch_joint",
-      "compile": false,
-      "joint": false,
-      "sign": true,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "axis_tilt",
-      "severity": 180,
-      "target": "left_wrist_roll_joint",
-      "compile": false,
-      "joint": false,
-      "sign": true,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "axis_tilt",
-      "severity": 180,
-      "target": "waist_roll_joint",
-      "compile": false,
-      "joint": false,
-      "sign": true,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "axis_tilt",
-      "severity": 180,
-      "target": "waist_pitch_joint",
-      "compile": false,
-      "joint": false,
-      "sign": true,
-      "geometry": false
-    },
-    {
-      "design": "g1",
-      "fault": "axis_tilt",
-      "severity": 180,
-      "target": "right_wrist_pitch_joint",
-      "compile": false,
-      "joint": false,
-      "sign": true,
-      "geometry": false
-    },
-    {
       "design": "go2",
       "fault": "part_offset",
       "severity": 1,
@@ -2343,6 +1893,906 @@
       "geometry": false
     },
     {
+      "design": "g1",
+      "fault": "part_offset",
+      "severity": 1,
+      "target": "right_shoulder_roll_structure_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "part_offset",
+      "severity": 1,
+      "target": "left_wrist_pitch_structure_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "part_offset",
+      "severity": 1,
+      "target": "left_shoulder_pitch_motor_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "part_offset",
+      "severity": 1,
+      "target": "left_shoulder_pitch_structure_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "part_offset",
+      "severity": 1,
+      "target": "right_wrist_yaw_motor_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "part_offset",
+      "severity": 3,
+      "target": "right_shoulder_roll_structure_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "part_offset",
+      "severity": 3,
+      "target": "left_wrist_pitch_structure_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "part_offset",
+      "severity": 3,
+      "target": "left_shoulder_pitch_motor_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "part_offset",
+      "severity": 3,
+      "target": "left_shoulder_pitch_structure_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "part_offset",
+      "severity": 3,
+      "target": "right_wrist_yaw_motor_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "part_offset",
+      "severity": 10,
+      "target": "right_shoulder_roll_structure_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "part_offset",
+      "severity": 10,
+      "target": "left_wrist_pitch_structure_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "part_offset",
+      "severity": 10,
+      "target": "left_shoulder_pitch_motor_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "part_offset",
+      "severity": 10,
+      "target": "left_shoulder_pitch_structure_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "part_offset",
+      "severity": 10,
+      "target": "right_wrist_yaw_motor_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "anchor_shift",
+      "severity": 1,
+      "target": "right_shoulder_pitch_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "anchor_shift",
+      "severity": 1,
+      "target": "left_wrist_roll_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "anchor_shift",
+      "severity": 1,
+      "target": "waist_roll_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "anchor_shift",
+      "severity": 1,
+      "target": "torso_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "anchor_shift",
+      "severity": 1,
+      "target": "right_wrist_pitch_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "anchor_shift",
+      "severity": 3,
+      "target": "right_shoulder_pitch_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "anchor_shift",
+      "severity": 3,
+      "target": "left_wrist_roll_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "anchor_shift",
+      "severity": 3,
+      "target": "waist_roll_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "anchor_shift",
+      "severity": 3,
+      "target": "torso_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "anchor_shift",
+      "severity": 3,
+      "target": "right_wrist_pitch_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "anchor_shift",
+      "severity": 10,
+      "target": "right_shoulder_pitch_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "anchor_shift",
+      "severity": 10,
+      "target": "left_wrist_roll_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "anchor_shift",
+      "severity": 10,
+      "target": "waist_roll_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "anchor_shift",
+      "severity": 10,
+      "target": "torso_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "anchor_shift",
+      "severity": 10,
+      "target": "right_wrist_pitch_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "g1",
+      "fault": "axis_tilt",
+      "severity": 5,
+      "target": "right_shoulder_pitch_joint",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "axis_tilt",
+      "severity": 5,
+      "target": "left_wrist_roll_joint",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "axis_tilt",
+      "severity": 5,
+      "target": "waist_roll_joint",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "axis_tilt",
+      "severity": 5,
+      "target": "waist_pitch_joint",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "axis_tilt",
+      "severity": 5,
+      "target": "right_wrist_pitch_joint",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "axis_tilt",
+      "severity": 15,
+      "target": "right_shoulder_pitch_joint",
+      "compile": false,
+      "joint": true,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "axis_tilt",
+      "severity": 15,
+      "target": "left_wrist_roll_joint",
+      "compile": false,
+      "joint": true,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "axis_tilt",
+      "severity": 15,
+      "target": "waist_roll_joint",
+      "compile": false,
+      "joint": true,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "axis_tilt",
+      "severity": 15,
+      "target": "waist_pitch_joint",
+      "compile": false,
+      "joint": true,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "axis_tilt",
+      "severity": 15,
+      "target": "right_wrist_pitch_joint",
+      "compile": false,
+      "joint": true,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "axis_tilt",
+      "severity": 180,
+      "target": "right_shoulder_pitch_joint",
+      "compile": false,
+      "joint": false,
+      "sign": true,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "axis_tilt",
+      "severity": 180,
+      "target": "left_wrist_roll_joint",
+      "compile": false,
+      "joint": false,
+      "sign": true,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "axis_tilt",
+      "severity": 180,
+      "target": "waist_roll_joint",
+      "compile": false,
+      "joint": false,
+      "sign": true,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "axis_tilt",
+      "severity": 180,
+      "target": "waist_pitch_joint",
+      "compile": false,
+      "joint": false,
+      "sign": true,
+      "geometry": false
+    },
+    {
+      "design": "g1",
+      "fault": "axis_tilt",
+      "severity": 180,
+      "target": "right_wrist_pitch_joint",
+      "compile": false,
+      "joint": false,
+      "sign": true,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "part_offset",
+      "severity": 1,
+      "target": "head_electronics_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "part_offset",
+      "severity": 1,
+      "target": "head_roll_case_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "part_offset",
+      "severity": 1,
+      "target": "neck_pitch_case_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "part_offset",
+      "severity": 1,
+      "target": "head_pitch_case_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "part_offset",
+      "severity": 1,
+      "target": "right_hip_roll_bracket_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "part_offset",
+      "severity": 3,
+      "target": "head_electronics_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "part_offset",
+      "severity": 3,
+      "target": "head_roll_case_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "part_offset",
+      "severity": 3,
+      "target": "neck_pitch_case_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "part_offset",
+      "severity": 3,
+      "target": "head_pitch_case_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "part_offset",
+      "severity": 3,
+      "target": "right_hip_roll_bracket_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "part_offset",
+      "severity": 10,
+      "target": "head_electronics_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "part_offset",
+      "severity": 10,
+      "target": "head_roll_case_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "part_offset",
+      "severity": 10,
+      "target": "neck_pitch_case_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "part_offset",
+      "severity": 10,
+      "target": "head_pitch_case_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "part_offset",
+      "severity": 10,
+      "target": "right_hip_roll_bracket_visual",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "anchor_shift",
+      "severity": 1,
+      "target": "head_yaw_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "anchor_shift",
+      "severity": 1,
+      "target": "head_pitch_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "anchor_shift",
+      "severity": 1,
+      "target": "left_knee_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "anchor_shift",
+      "severity": 1,
+      "target": "left_ankle_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "anchor_shift",
+      "severity": 1,
+      "target": "head",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "anchor_shift",
+      "severity": 3,
+      "target": "head_yaw_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "anchor_shift",
+      "severity": 3,
+      "target": "head_pitch_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "anchor_shift",
+      "severity": 3,
+      "target": "left_knee_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "anchor_shift",
+      "severity": 3,
+      "target": "left_ankle_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "anchor_shift",
+      "severity": 3,
+      "target": "head",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "anchor_shift",
+      "severity": 10,
+      "target": "head_yaw_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "anchor_shift",
+      "severity": 10,
+      "target": "head_pitch_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "anchor_shift",
+      "severity": 10,
+      "target": "left_knee_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "anchor_shift",
+      "severity": 10,
+      "target": "left_ankle_link",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "anchor_shift",
+      "severity": 10,
+      "target": "head",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": true
+    },
+    {
+      "design": "microduck",
+      "fault": "axis_tilt",
+      "severity": 5,
+      "target": "head_yaw",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "axis_tilt",
+      "severity": 5,
+      "target": "head_pitch",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "axis_tilt",
+      "severity": 5,
+      "target": "left_knee",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "axis_tilt",
+      "severity": 5,
+      "target": "left_ankle",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "axis_tilt",
+      "severity": 5,
+      "target": "head_roll",
+      "compile": false,
+      "joint": false,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "axis_tilt",
+      "severity": 15,
+      "target": "head_yaw",
+      "compile": false,
+      "joint": true,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "axis_tilt",
+      "severity": 15,
+      "target": "head_pitch",
+      "compile": false,
+      "joint": true,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "axis_tilt",
+      "severity": 15,
+      "target": "left_knee",
+      "compile": false,
+      "joint": true,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "axis_tilt",
+      "severity": 15,
+      "target": "left_ankle",
+      "compile": false,
+      "joint": true,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "axis_tilt",
+      "severity": 15,
+      "target": "head_roll",
+      "compile": false,
+      "joint": true,
+      "sign": false,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "axis_tilt",
+      "severity": 180,
+      "target": "head_yaw",
+      "compile": false,
+      "joint": false,
+      "sign": true,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "axis_tilt",
+      "severity": 180,
+      "target": "head_pitch",
+      "compile": false,
+      "joint": false,
+      "sign": true,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "axis_tilt",
+      "severity": 180,
+      "target": "left_knee",
+      "compile": false,
+      "joint": false,
+      "sign": true,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "axis_tilt",
+      "severity": 180,
+      "target": "left_ankle",
+      "compile": false,
+      "joint": false,
+      "sign": true,
+      "geometry": false
+    },
+    {
+      "design": "microduck",
+      "fault": "axis_tilt",
+      "severity": 180,
+      "target": "head_roll",
+      "compile": false,
+      "joint": false,
+      "sign": true,
+      "geometry": false
+    },
+    {
       "design": "microduck_jetpack",
       "fault": "part_offset",
       "severity": 1,
@@ -2390,7 +2840,7 @@
       "compile": false,
       "joint": false,
       "sign": false,
-      "geometry": true
+      "geometry": false
     },
     {
       "design": "microduck_jetpack",
@@ -2440,7 +2890,7 @@
       "compile": false,
       "joint": false,
       "sign": false,
-      "geometry": true
+      "geometry": false
     },
     {
       "design": "microduck_jetpack",
@@ -2787,456 +3237,6 @@
       "fault": "axis_tilt",
       "severity": 180,
       "target": "jet_right_tilt",
-      "compile": false,
-      "joint": false,
-      "sign": true,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "part_offset",
-      "severity": 1,
-      "target": "head_electronics_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "part_offset",
-      "severity": 1,
-      "target": "head_roll_case_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "part_offset",
-      "severity": 1,
-      "target": "neck_pitch_case_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "microduck",
-      "fault": "part_offset",
-      "severity": 1,
-      "target": "neck_plate_left_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "part_offset",
-      "severity": 1,
-      "target": "right_hip_roll_horn_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "microduck",
-      "fault": "part_offset",
-      "severity": 3,
-      "target": "head_electronics_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "part_offset",
-      "severity": 3,
-      "target": "head_roll_case_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "part_offset",
-      "severity": 3,
-      "target": "neck_pitch_case_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "microduck",
-      "fault": "part_offset",
-      "severity": 3,
-      "target": "neck_plate_left_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "part_offset",
-      "severity": 3,
-      "target": "right_hip_roll_horn_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "microduck",
-      "fault": "part_offset",
-      "severity": 10,
-      "target": "head_electronics_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "part_offset",
-      "severity": 10,
-      "target": "head_roll_case_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "part_offset",
-      "severity": 10,
-      "target": "neck_pitch_case_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "microduck",
-      "fault": "part_offset",
-      "severity": 10,
-      "target": "neck_plate_left_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "part_offset",
-      "severity": 10,
-      "target": "right_hip_roll_horn_visual",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "microduck",
-      "fault": "anchor_shift",
-      "severity": 1,
-      "target": "head_yaw_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "anchor_shift",
-      "severity": 1,
-      "target": "head_pitch_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "microduck",
-      "fault": "anchor_shift",
-      "severity": 1,
-      "target": "left_knee_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "anchor_shift",
-      "severity": 1,
-      "target": "left_ankle_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "microduck",
-      "fault": "anchor_shift",
-      "severity": 1,
-      "target": "head",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "anchor_shift",
-      "severity": 3,
-      "target": "head_yaw_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "anchor_shift",
-      "severity": 3,
-      "target": "head_pitch_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "microduck",
-      "fault": "anchor_shift",
-      "severity": 3,
-      "target": "left_knee_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "anchor_shift",
-      "severity": 3,
-      "target": "left_ankle_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "microduck",
-      "fault": "anchor_shift",
-      "severity": 3,
-      "target": "head",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "anchor_shift",
-      "severity": 10,
-      "target": "head_yaw_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "anchor_shift",
-      "severity": 10,
-      "target": "head_pitch_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "microduck",
-      "fault": "anchor_shift",
-      "severity": 10,
-      "target": "left_knee_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "microduck",
-      "fault": "anchor_shift",
-      "severity": 10,
-      "target": "left_ankle_link",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "microduck",
-      "fault": "anchor_shift",
-      "severity": 10,
-      "target": "head",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": true
-    },
-    {
-      "design": "microduck",
-      "fault": "axis_tilt",
-      "severity": 5,
-      "target": "head_yaw",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "axis_tilt",
-      "severity": 5,
-      "target": "head_pitch",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "axis_tilt",
-      "severity": 5,
-      "target": "left_knee",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "axis_tilt",
-      "severity": 5,
-      "target": "left_ankle",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "axis_tilt",
-      "severity": 5,
-      "target": "head_roll",
-      "compile": false,
-      "joint": false,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "axis_tilt",
-      "severity": 15,
-      "target": "head_yaw",
-      "compile": false,
-      "joint": true,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "axis_tilt",
-      "severity": 15,
-      "target": "head_pitch",
-      "compile": false,
-      "joint": true,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "axis_tilt",
-      "severity": 15,
-      "target": "left_knee",
-      "compile": false,
-      "joint": true,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "axis_tilt",
-      "severity": 15,
-      "target": "left_ankle",
-      "compile": false,
-      "joint": true,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "axis_tilt",
-      "severity": 15,
-      "target": "head_roll",
-      "compile": false,
-      "joint": true,
-      "sign": false,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "axis_tilt",
-      "severity": 180,
-      "target": "head_yaw",
-      "compile": false,
-      "joint": false,
-      "sign": true,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "axis_tilt",
-      "severity": 180,
-      "target": "head_pitch",
-      "compile": false,
-      "joint": false,
-      "sign": true,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "axis_tilt",
-      "severity": 180,
-      "target": "left_knee",
-      "compile": false,
-      "joint": false,
-      "sign": true,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "axis_tilt",
-      "severity": 180,
-      "target": "left_ankle",
-      "compile": false,
-      "joint": false,
-      "sign": true,
-      "geometry": false
-    },
-    {
-      "design": "microduck",
-      "fault": "axis_tilt",
-      "severity": 180,
-      "target": "head_roll",
       "compile": false,
       "joint": false,
       "sign": true,
