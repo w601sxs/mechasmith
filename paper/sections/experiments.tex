@@ -68,28 +68,31 @@ caught after the fact.
 
 \subsection{Q2: Coding agents designing robots}
 \label{sec:agents}
-\planned{Not run yet. Design below; see \code{paper/README.md} for the protocol.}
+\planned{Harness built and checked with the oracle; no agent runs yet (they need API access).
+Results table and per-condition analysis go here.}
 
-\paragraph{Tasks.} (i) \emph{Rebuild}: given a reference's published numbers (joint table,
-masses, dimensions) but not its model file, produce a model. (ii) \emph{Specify}: given a
-natural-language brief (e.g.\ a 4-DoF arm reaching 300\,mm holding 100\,g), produce a design that
-passes the class test. (iii) \emph{Repair}: given a design with injected faults (shifted
-connector, flipped axis, oversized parent blocking a joint), fix it.
+\paragraph{Tasks.} Seven tasks (\code{paper/experiments/q2}). Five \emph{rebuild} tasks give a
+reference's published numbers, read from its Menagerie model: joint names, types, axes, anchors
+and ranges, actuators, link masses and overall extent, but not its file or meshes (SO-101,
+SO-ARM100, Robotiq 2F-85, Go2, G1). Two \emph{specify} tasks have no public answer: a 4-DoF arm
+with reach and mass limits, and a 5-DoF leg with named joint axes and a foot site.
 
-\paragraph{Conditions.} The same agent model, prompt scaffold and budget with: (A) raw MJCF/URDF
-with MuJoCo available; (A+) the same, plus the independent checker as a tool, which separates the
-value of feedback from that of the representation; (B) CadQuery/build123d with free placement,
-render feedback in the style of CADCodeVerify~\citep{alrashedy2025cadcodeverify} and an MJCF
-exporter, i.e.\ text-to-CAD extended to assemblies; (C) the Articraft SDK and
-harness~\citep{zhou2026articraft}, with its URDF converted to MJCF and actuators added from the task
-specification; (D) \ms; and ablations of (D) without the contact check, the sweep, the class test
-and parameter ranges.
+\paragraph{Conditions.} One model, prompt scaffold, tool set and budget (60 turns), with three
+interfaces crossed with feedback: the agent writes raw MJCF, code-CAD (build123d parts and a
+hand-written MJCF), or a \ms design; and it gets either a \code{run} tool that says whether the
+deliverable builds and loads, or that plus the independent checker as a tool, or (for \ms) \ms's
+own report. Comparing interfaces at equal feedback separates the value of construction by
+connection from that of the checks. Examples of the robot being rebuilt are withheld, and
+submissions that name them are flagged. The Articraft SDK~\citep{zhou2026articraft} is a planned
+fourth interface.
 
-\paragraph{Metrics.} An independent checker that reads only the exported MJCF scores every
-condition: loads, connected (no floating bodies), collisions at home, joint-axis and origin error
-to the reference using the definitions of \citet{le2025articulateanything} (axis angle in
-$[0,\pi/2]$, distance between axis lines; success below 0.25\,rad and 50\,mm), mass error,
-class-test pass rate, and iterations and tokens to the first valid model.
+\paragraph{Metrics.} The independent checker (\cref{app:checker}) scores the MJCF every run ends
+with: valid (loads; no floating part, detached body, split body or overlap), the joint metric
+of \citet{le2025articulateanything} against the reference plus axis sign, mass error, and the
+specify tasks' requirements. A rebuild is solved if the model is valid, every reference joint
+succeeds with the right sign, and the mass is within 10\%. Validity is a stricter bar than the
+references themselves meet (\cref{tab:calibrate}), so we also report the joint and mass scores on
+their own. An oracle mode replaces the agent with the known answer to test the pipeline.
 
 \subsection{Q3: Do authoring faults matter for learned policies?}
 \label{sec:faults}
