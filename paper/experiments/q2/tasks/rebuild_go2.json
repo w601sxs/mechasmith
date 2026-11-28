@@ -1,0 +1,398 @@
+{
+  "id": "rebuild_go2",
+  "kind": "rebuild",
+  "class": "quadruped",
+  "brief": "Rebuild this quadruped as a simulation model. Its published numbers are below (JSON): every joint's name, type, axis and anchor in the frame of the root body `base` at the zero pose (millimetres), joint ranges (radians), actuators, link masses and the robot's overall extent. Use the same joint names and the same root frame. Shape the parts yourself: they must be connected (no floating parts), must not overlap each other at the zero pose, and must give the listed masses. Add the listed actuators.",
+  "facts": {
+    "root_body": "base",
+    "floating_base": true,
+    "joints": [
+      {
+        "name": "FL_hip_joint",
+        "type": "hinge",
+        "body": "FL_hip",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          193.4,
+          46.5,
+          0.0
+        ],
+        "range": [
+          -1.0472,
+          1.0472
+        ]
+      },
+      {
+        "name": "FL_thigh_joint",
+        "type": "hinge",
+        "body": "FL_thigh",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          193.4,
+          142.0,
+          0.0
+        ],
+        "range": [
+          -1.5708,
+          3.4907
+        ]
+      },
+      {
+        "name": "FL_calf_joint",
+        "type": "hinge",
+        "body": "FL_calf",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          193.4,
+          142.0,
+          -213.0
+        ],
+        "range": [
+          -2.7227,
+          -0.8378
+        ]
+      },
+      {
+        "name": "FR_hip_joint",
+        "type": "hinge",
+        "body": "FR_hip",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          193.4,
+          -46.5,
+          0.0
+        ],
+        "range": [
+          -1.0472,
+          1.0472
+        ]
+      },
+      {
+        "name": "FR_thigh_joint",
+        "type": "hinge",
+        "body": "FR_thigh",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          193.4,
+          -142.0,
+          0.0
+        ],
+        "range": [
+          -1.5708,
+          3.4907
+        ]
+      },
+      {
+        "name": "FR_calf_joint",
+        "type": "hinge",
+        "body": "FR_calf",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          193.4,
+          -142.0,
+          -213.0
+        ],
+        "range": [
+          -2.7227,
+          -0.8378
+        ]
+      },
+      {
+        "name": "RL_hip_joint",
+        "type": "hinge",
+        "body": "RL_hip",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          -193.4,
+          46.5,
+          0.0
+        ],
+        "range": [
+          -1.0472,
+          1.0472
+        ]
+      },
+      {
+        "name": "RL_thigh_joint",
+        "type": "hinge",
+        "body": "RL_thigh",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          -193.4,
+          142.0,
+          0.0
+        ],
+        "range": [
+          -0.5236,
+          4.5379
+        ]
+      },
+      {
+        "name": "RL_calf_joint",
+        "type": "hinge",
+        "body": "RL_calf",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          -193.4,
+          142.0,
+          -213.0
+        ],
+        "range": [
+          -2.7227,
+          -0.8378
+        ]
+      },
+      {
+        "name": "RR_hip_joint",
+        "type": "hinge",
+        "body": "RR_hip",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          -193.4,
+          -46.5,
+          0.0
+        ],
+        "range": [
+          -1.0472,
+          1.0472
+        ]
+      },
+      {
+        "name": "RR_thigh_joint",
+        "type": "hinge",
+        "body": "RR_thigh",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          -193.4,
+          -142.0,
+          0.0
+        ],
+        "range": [
+          -0.5236,
+          4.5379
+        ]
+      },
+      {
+        "name": "RR_calf_joint",
+        "type": "hinge",
+        "body": "RR_calf",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          -193.4,
+          -142.0,
+          -213.0
+        ],
+        "range": [
+          -2.7227,
+          -0.8378
+        ]
+      }
+    ],
+    "actuators": [
+      {
+        "joint": "FL_hip_joint",
+        "kind": "motor",
+        "kp": 1.0,
+        "force_limit": null
+      },
+      {
+        "joint": "FL_thigh_joint",
+        "kind": "motor",
+        "kp": 1.0,
+        "force_limit": null
+      },
+      {
+        "joint": "FL_calf_joint",
+        "kind": "motor",
+        "kp": 1.0,
+        "force_limit": null
+      },
+      {
+        "joint": "FR_hip_joint",
+        "kind": "motor",
+        "kp": 1.0,
+        "force_limit": null
+      },
+      {
+        "joint": "FR_thigh_joint",
+        "kind": "motor",
+        "kp": 1.0,
+        "force_limit": null
+      },
+      {
+        "joint": "FR_calf_joint",
+        "kind": "motor",
+        "kp": 1.0,
+        "force_limit": null
+      },
+      {
+        "joint": "RL_hip_joint",
+        "kind": "motor",
+        "kp": 1.0,
+        "force_limit": null
+      },
+      {
+        "joint": "RL_thigh_joint",
+        "kind": "motor",
+        "kp": 1.0,
+        "force_limit": null
+      },
+      {
+        "joint": "RL_calf_joint",
+        "kind": "motor",
+        "kp": 1.0,
+        "force_limit": null
+      },
+      {
+        "joint": "RR_hip_joint",
+        "kind": "motor",
+        "kp": 1.0,
+        "force_limit": null
+      },
+      {
+        "joint": "RR_thigh_joint",
+        "kind": "motor",
+        "kp": 1.0,
+        "force_limit": null
+      },
+      {
+        "joint": "RR_calf_joint",
+        "kind": "motor",
+        "kp": 1.0,
+        "force_limit": null
+      }
+    ],
+    "bodies": [
+      {
+        "name": "base",
+        "parent": "world",
+        "mass_g": 6921.0
+      },
+      {
+        "name": "FL_hip",
+        "parent": "base",
+        "mass_g": 678.0
+      },
+      {
+        "name": "FL_thigh",
+        "parent": "FL_hip",
+        "mass_g": 1152.0
+      },
+      {
+        "name": "FL_calf",
+        "parent": "FL_thigh",
+        "mass_g": 241.4
+      },
+      {
+        "name": "FR_hip",
+        "parent": "base",
+        "mass_g": 678.0
+      },
+      {
+        "name": "FR_thigh",
+        "parent": "FR_hip",
+        "mass_g": 1152.0
+      },
+      {
+        "name": "FR_calf",
+        "parent": "FR_thigh",
+        "mass_g": 241.4
+      },
+      {
+        "name": "RL_hip",
+        "parent": "base",
+        "mass_g": 678.0
+      },
+      {
+        "name": "RL_thigh",
+        "parent": "RL_hip",
+        "mass_g": 1152.0
+      },
+      {
+        "name": "RL_calf",
+        "parent": "RL_thigh",
+        "mass_g": 241.4
+      },
+      {
+        "name": "RR_hip",
+        "parent": "base",
+        "mass_g": 678.0
+      },
+      {
+        "name": "RR_thigh",
+        "parent": "RR_hip",
+        "mass_g": 1152.0
+      },
+      {
+        "name": "RR_calf",
+        "parent": "RR_thigh",
+        "mass_g": 241.4
+      }
+    ],
+    "total_mass_g": 15206.4,
+    "extent_mm": {
+      "min": [
+        -282.0,
+        -192.0,
+        -456.0
+      ],
+      "max": [
+        342.0,
+        192.0,
+        96.0
+      ]
+    }
+  },
+  "reference": "unitree_go2/go2.xml",
+  "hide": [
+    "go2"
+  ]
+}

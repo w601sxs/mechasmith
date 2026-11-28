@@ -1,0 +1,241 @@
+{
+  "id": "rebuild_so101",
+  "kind": "rebuild",
+  "class": "arm",
+  "brief": "Rebuild this arm as a simulation model. Its published numbers are below (JSON): every joint's name, type, axis and anchor in the frame of the root body `base` at the zero pose (millimetres), joint ranges (radians), actuators, link masses and the robot's overall extent. Use the same joint names and the same root frame. Shape the parts yourself: they must be connected (no floating parts), must not overlap each other at the zero pose, and must give the listed masses. Add the listed actuators.",
+  "facts": {
+    "root_body": "base",
+    "floating_base": false,
+    "joints": [
+      {
+        "name": "shoulder_pan",
+        "type": "hinge",
+        "body": "shoulder",
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "anchor_mm": [
+          38.8,
+          0.0,
+          62.4
+        ],
+        "range": [
+          -1.9199,
+          1.9199
+        ]
+      },
+      {
+        "name": "shoulder_lift",
+        "type": "hinge",
+        "body": "upper_arm",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          69.2,
+          -18.3,
+          116.6
+        ],
+        "range": [
+          -1.7453,
+          1.7453
+        ]
+      },
+      {
+        "name": "elbow_flex",
+        "type": "hinge",
+        "body": "lower_arm",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          97.2,
+          -18.3,
+          229.2
+        ],
+        "range": [
+          -1.69,
+          1.69
+        ]
+      },
+      {
+        "name": "wrist_flex",
+        "type": "hinge",
+        "body": "wrist",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          232.1,
+          -18.3,
+          234.4
+        ],
+        "range": [
+          -1.6581,
+          1.6581
+        ]
+      },
+      {
+        "name": "wrist_roll",
+        "type": "hinge",
+        "body": "gripper",
+        "axis": [
+          -1.0,
+          -0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          293.2,
+          -0.2,
+          234.4
+        ],
+        "range": [
+          -2.7438,
+          2.8412
+        ]
+      },
+      {
+        "name": "gripper",
+        "type": "hinge",
+        "body": "moving_jaw_so101_v1",
+        "axis": [
+          0.0,
+          -0.9988,
+          -0.0487
+        ],
+        "anchor_mm": [
+          316.6,
+          17.6,
+          255.5
+        ],
+        "range": [
+          -0.1745,
+          1.7453
+        ]
+      }
+    ],
+    "actuators": [
+      {
+        "joint": "shoulder_pan",
+        "kind": "position",
+        "kp": 998.22,
+        "force_limit": [
+          -2.94,
+          2.94
+        ]
+      },
+      {
+        "joint": "shoulder_lift",
+        "kind": "position",
+        "kp": 998.22,
+        "force_limit": [
+          -2.94,
+          2.94
+        ]
+      },
+      {
+        "joint": "elbow_flex",
+        "kind": "position",
+        "kp": 998.22,
+        "force_limit": [
+          -2.94,
+          2.94
+        ]
+      },
+      {
+        "joint": "wrist_flex",
+        "kind": "position",
+        "kp": 998.22,
+        "force_limit": [
+          -2.94,
+          2.94
+        ]
+      },
+      {
+        "joint": "wrist_roll",
+        "kind": "position",
+        "kp": 998.22,
+        "force_limit": [
+          -2.94,
+          2.94
+        ]
+      },
+      {
+        "joint": "gripper",
+        "kind": "position",
+        "kp": 998.22,
+        "force_limit": [
+          -2.94,
+          2.94
+        ]
+      }
+    ],
+    "bodies": [
+      {
+        "name": "base",
+        "parent": "world",
+        "mass_g": 147.0
+      },
+      {
+        "name": "shoulder",
+        "parent": "base",
+        "mass_g": 100.0
+      },
+      {
+        "name": "upper_arm",
+        "parent": "shoulder",
+        "mass_g": 103.0
+      },
+      {
+        "name": "lower_arm",
+        "parent": "upper_arm",
+        "mass_g": 104.0
+      },
+      {
+        "name": "wrist",
+        "parent": "lower_arm",
+        "mass_g": 79.0
+      },
+      {
+        "name": "gripper",
+        "parent": "wrist",
+        "mass_g": 87.0
+      },
+      {
+        "name": "camera_mount",
+        "parent": "gripper",
+        "mass_g": 13.4
+      },
+      {
+        "name": "moving_jaw_so101_v1",
+        "parent": "gripper",
+        "mass_g": 12.0
+      }
+    ],
+    "total_mass_g": 645.4,
+    "extent_mm": {
+      "min": [
+        -56.0,
+        -56.0,
+        -44.0
+      ],
+      "max": [
+        401.0,
+        83.0,
+        269.0
+      ]
+    }
+  },
+  "reference": "robotstudio_so101/so101.xml",
+  "hide": [
+    "so101"
+  ]
+}

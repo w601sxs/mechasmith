@@ -1,0 +1,236 @@
+{
+  "id": "rebuild_so_arm100",
+  "kind": "rebuild",
+  "class": "arm",
+  "brief": "Rebuild this arm as a simulation model. Its published numbers are below (JSON): every joint's name, type, axis and anchor in the frame of the root body `Base` at the zero pose (millimetres), joint ranges (radians), actuators, link masses and the robot's overall extent. Use the same joint names and the same root frame. Shape the parts yourself: they must be connected (no floating parts), must not overlap each other at the zero pose, and must give the listed masses. Add the listed actuators.",
+  "facts": {
+    "root_body": "Base",
+    "floating_base": false,
+    "joints": [
+      {
+        "name": "Rotation",
+        "type": "hinge",
+        "body": "Rotation_Pitch",
+        "axis": [
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "anchor_mm": [
+          0.0,
+          -45.2,
+          16.5
+        ],
+        "range": [
+          -1.92,
+          1.92
+        ]
+      },
+      {
+        "name": "Pitch",
+        "type": "hinge",
+        "body": "Upper_Arm",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          0.0,
+          -75.8,
+          119.0
+        ],
+        "range": [
+          -3.32,
+          0.174
+        ]
+      },
+      {
+        "name": "Elbow",
+        "type": "hinge",
+        "body": "Lower_Arm",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          0.0,
+          -188.4,
+          91.0
+        ],
+        "range": [
+          -0.174,
+          3.14
+        ]
+      },
+      {
+        "name": "Wrist_Pitch",
+        "type": "hinge",
+        "body": "Wrist_Pitch_Roll",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          0.0,
+          -323.3,
+          96.2
+        ],
+        "range": [
+          -1.66,
+          1.66
+        ]
+      },
+      {
+        "name": "Wrist_Roll",
+        "type": "hinge",
+        "body": "Fixed_Jaw",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          0.0,
+          -383.4,
+          96.2
+        ],
+        "range": [
+          -2.79,
+          2.79
+        ]
+      },
+      {
+        "name": "Jaw",
+        "type": "hinge",
+        "body": "Moving_Jaw",
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "anchor_mm": [
+          -0.0,
+          -407.8,
+          116.4
+        ],
+        "range": [
+          -0.174,
+          1.75
+        ]
+      }
+    ],
+    "actuators": [
+      {
+        "joint": "Rotation",
+        "kind": "position",
+        "kp": 50.0,
+        "force_limit": [
+          -3.5,
+          3.5
+        ]
+      },
+      {
+        "joint": "Pitch",
+        "kind": "position",
+        "kp": 50.0,
+        "force_limit": [
+          -3.5,
+          3.5
+        ]
+      },
+      {
+        "joint": "Elbow",
+        "kind": "position",
+        "kp": 50.0,
+        "force_limit": [
+          -3.5,
+          3.5
+        ]
+      },
+      {
+        "joint": "Wrist_Pitch",
+        "kind": "position",
+        "kp": 50.0,
+        "force_limit": [
+          -3.5,
+          3.5
+        ]
+      },
+      {
+        "joint": "Wrist_Roll",
+        "kind": "position",
+        "kp": 50.0,
+        "force_limit": [
+          -3.5,
+          3.5
+        ]
+      },
+      {
+        "joint": "Jaw",
+        "kind": "position",
+        "kp": 50.0,
+        "force_limit": [
+          -3.5,
+          3.5
+        ]
+      }
+    ],
+    "bodies": [
+      {
+        "name": "Base",
+        "parent": "world",
+        "mass_g": 562.5
+      },
+      {
+        "name": "Rotation_Pitch",
+        "parent": "Base",
+        "mass_g": 119.2
+      },
+      {
+        "name": "Upper_Arm",
+        "parent": "Rotation_Pitch",
+        "mass_g": 162.4
+      },
+      {
+        "name": "Lower_Arm",
+        "parent": "Upper_Arm",
+        "mass_g": 148.0
+      },
+      {
+        "name": "Wrist_Pitch_Roll",
+        "parent": "Lower_Arm",
+        "mass_g": 66.1
+      },
+      {
+        "name": "Fixed_Jaw",
+        "parent": "Wrist_Pitch_Roll",
+        "mass_g": 93.0
+      },
+      {
+        "name": "Moving_Jaw",
+        "parent": "Fixed_Jaw",
+        "mass_g": 20.2
+      }
+    ],
+    "total_mass_g": 1171.4,
+    "extent_mm": {
+      "min": [
+        -68.0,
+        -493.0,
+        -42.0
+      ],
+      "max": [
+        56.0,
+        62.0,
+        133.0
+      ]
+    }
+  },
+  "reference": "trs_so_arm100/so_arm100.xml",
+  "hide": [
+    "so101"
+  ]
+}

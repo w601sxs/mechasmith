@@ -1,0 +1,42 @@
+{
+  "id": "specify_leg",
+  "kind": "specify",
+  "brief": "Design one 5-DoF leg for a small biped, hanging from a fixed block that stands in for the trunk, built from hobby servos of 34 x 20 x 26 mm (18 g, 0.6 N*m stall). Joints, named exactly: `hip_yaw` (axis +z), `hip_roll` (axis +x), `hip_pitch`, `knee` and `ankle` (all three axis +y), with x forward, y left and z up. At the zero pose the leg is straight and the hip-pitch, knee and ankle axes lie in one vertical plane. End the leg in a flat sole about 70 x 35 mm with a site named `foot` at its centre, which must be the lowest point of the robot. No two parts may overlap at the zero pose, and every part must be connected to the one it hangs from.",
+  "requires": {
+    "axes": {
+      "hip_yaw": [
+        0,
+        0,
+        1
+      ],
+      "hip_roll": [
+        1,
+        0,
+        0
+      ],
+      "hip_pitch": [
+        0,
+        1,
+        0
+      ],
+      "knee": [
+        0,
+        1,
+        0
+      ],
+      "ankle": [
+        0,
+        1,
+        0
+      ]
+    },
+    "fixed_base": true,
+    "foot_site": "foot",
+    "max_mass_g": 400
+  },
+  "hide": [
+    "duck_leg",
+    "microduck",
+    "microduck_jetpack"
+  ]
+}

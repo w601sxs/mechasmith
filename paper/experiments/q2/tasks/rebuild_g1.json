@@ -1,0 +1,995 @@
+{
+  "id": "rebuild_g1",
+  "kind": "rebuild",
+  "class": "humanoid",
+  "brief": "Rebuild this humanoid as a simulation model. Its published numbers are below (JSON): every joint's name, type, axis and anchor in the frame of the root body `pelvis` at the zero pose (millimetres), joint ranges (radians), actuators, link masses and the robot's overall extent. Use the same joint names and the same root frame. Shape the parts yourself: they must be connected (no floating parts), must not overlap each other at the zero pose, and must give the listed masses. Add the listed actuators.",
+  "facts": {
+    "root_body": "pelvis",
+    "floating_base": true,
+    "joints": [
+      {
+        "name": "left_hip_pitch_joint",
+        "type": "hinge",
+        "body": "left_hip_pitch_link",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          0.0,
+          64.5,
+          -102.7
+        ],
+        "range": [
+          -2.5307,
+          2.8798
+        ]
+      },
+      {
+        "name": "left_hip_roll_joint",
+        "type": "hinge",
+        "body": "left_hip_roll_link",
+        "axis": [
+          0.9847,
+          0.0,
+          0.174
+        ],
+        "anchor_mm": [
+          0.0,
+          116.5,
+          -133.2
+        ],
+        "range": [
+          -0.5236,
+          2.9671
+        ]
+      },
+      {
+        "name": "left_hip_yaw_joint",
+        "type": "hinge",
+        "body": "left_hip_yaw_link",
+        "axis": [
+          -0.174,
+          0.0,
+          0.9847
+        ],
+        "anchor_mm": [
+          46.2,
+          116.5,
+          -251.0
+        ],
+        "range": [
+          -2.7576,
+          2.7576
+        ]
+      },
+      {
+        "name": "left_knee_joint",
+        "type": "hinge",
+        "body": "left_knee_link",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          -0.0,
+          118.6,
+          -439.3
+        ],
+        "range": [
+          -0.0873,
+          2.8798
+        ]
+      },
+      {
+        "name": "left_ankle_pitch_joint",
+        "type": "hinge",
+        "body": "left_ankle_pitch_link",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          -0.0,
+          118.5,
+          -739.3
+        ],
+        "range": [
+          -0.8727,
+          0.5236
+        ]
+      },
+      {
+        "name": "left_ankle_roll_joint",
+        "type": "hinge",
+        "body": "left_ankle_roll_link",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          -0.0,
+          118.5,
+          -756.9
+        ],
+        "range": [
+          -0.2618,
+          0.2618
+        ]
+      },
+      {
+        "name": "right_hip_pitch_joint",
+        "type": "hinge",
+        "body": "right_hip_pitch_link",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          0.0,
+          -64.5,
+          -102.7
+        ],
+        "range": [
+          -2.5307,
+          2.8798
+        ]
+      },
+      {
+        "name": "right_hip_roll_joint",
+        "type": "hinge",
+        "body": "right_hip_roll_link",
+        "axis": [
+          0.9847,
+          0.0,
+          0.174
+        ],
+        "anchor_mm": [
+          0.0,
+          -116.5,
+          -133.2
+        ],
+        "range": [
+          -2.9671,
+          0.5236
+        ]
+      },
+      {
+        "name": "right_hip_yaw_joint",
+        "type": "hinge",
+        "body": "right_hip_yaw_link",
+        "axis": [
+          -0.174,
+          0.0,
+          0.9847
+        ],
+        "anchor_mm": [
+          46.2,
+          -116.5,
+          -251.0
+        ],
+        "range": [
+          -2.7576,
+          2.7576
+        ]
+      },
+      {
+        "name": "right_knee_joint",
+        "type": "hinge",
+        "body": "right_knee_link",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          -0.0,
+          -118.6,
+          -439.3
+        ],
+        "range": [
+          -0.0873,
+          2.8798
+        ]
+      },
+      {
+        "name": "right_ankle_pitch_joint",
+        "type": "hinge",
+        "body": "right_ankle_pitch_link",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          -0.0,
+          -118.5,
+          -739.3
+        ],
+        "range": [
+          -0.8727,
+          0.5236
+        ]
+      },
+      {
+        "name": "right_ankle_roll_joint",
+        "type": "hinge",
+        "body": "right_ankle_roll_link",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          -0.0,
+          -118.5,
+          -756.9
+        ],
+        "range": [
+          -0.2618,
+          0.2618
+        ]
+      },
+      {
+        "name": "waist_yaw_joint",
+        "type": "hinge",
+        "body": "waist_yaw_link",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "anchor_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "range": [
+          -2.618,
+          2.618
+        ]
+      },
+      {
+        "name": "waist_roll_joint",
+        "type": "hinge",
+        "body": "waist_roll_link",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          -4.0,
+          0.0,
+          44.0
+        ],
+        "range": [
+          -0.52,
+          0.52
+        ]
+      },
+      {
+        "name": "waist_pitch_joint",
+        "type": "hinge",
+        "body": "torso_link",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          -4.0,
+          0.0,
+          44.0
+        ],
+        "range": [
+          -0.52,
+          0.52
+        ]
+      },
+      {
+        "name": "left_shoulder_pitch_joint",
+        "type": "hinge",
+        "body": "left_shoulder_pitch_link",
+        "axis": [
+          0.0002,
+          0.9612,
+          0.2757
+        ],
+        "anchor_mm": [
+          -0.0,
+          100.2,
+          291.8
+        ],
+        "range": [
+          -3.0892,
+          2.6704
+        ]
+      },
+      {
+        "name": "left_shoulder_roll_joint",
+        "type": "hinge",
+        "body": "left_shoulder_roll_link",
+        "axis": [
+          1.0,
+          -0.0002,
+          -0.0001
+        ],
+        "anchor_mm": [
+          0.0,
+          140.6,
+          289.0
+        ],
+        "range": [
+          -1.5882,
+          2.2515
+        ]
+      },
+      {
+        "name": "left_shoulder_yaw_joint",
+        "type": "hinge",
+        "body": "left_shoulder_yaw_link",
+        "axis": [
+          0.0001,
+          -0.0001,
+          1.0
+        ],
+        "anchor_mm": [
+          -0.0,
+          146.8,
+          185.8
+        ],
+        "range": [
+          -2.618,
+          2.618
+        ]
+      },
+      {
+        "name": "left_elbow_joint",
+        "type": "hinge",
+        "body": "left_elbow_link",
+        "axis": [
+          0.0002,
+          1.0,
+          0.0001
+        ],
+        "anchor_mm": [
+          15.8,
+          146.8,
+          105.2
+        ],
+        "range": [
+          -1.0472,
+          2.0944
+        ]
+      },
+      {
+        "name": "left_wrist_roll_joint",
+        "type": "hinge",
+        "body": "left_wrist_roll_link",
+        "axis": [
+          1.0,
+          -0.0002,
+          -0.0001
+        ],
+        "anchor_mm": [
+          115.8,
+          148.7,
+          95.2
+        ],
+        "range": [
+          -1.9722,
+          1.9722
+        ]
+      },
+      {
+        "name": "left_wrist_pitch_joint",
+        "type": "hinge",
+        "body": "left_wrist_pitch_link",
+        "axis": [
+          0.0002,
+          1.0,
+          0.0001
+        ],
+        "anchor_mm": [
+          153.8,
+          148.7,
+          95.2
+        ],
+        "range": [
+          -1.6144,
+          1.6144
+        ]
+      },
+      {
+        "name": "left_wrist_yaw_joint",
+        "type": "hinge",
+        "body": "left_wrist_yaw_link",
+        "axis": [
+          0.0001,
+          -0.0001,
+          1.0
+        ],
+        "anchor_mm": [
+          199.8,
+          148.7,
+          95.2
+        ],
+        "range": [
+          -1.6144,
+          1.6144
+        ]
+      },
+      {
+        "name": "right_shoulder_pitch_joint",
+        "type": "hinge",
+        "body": "right_shoulder_pitch_link",
+        "axis": [
+          -0.0002,
+          0.9612,
+          -0.2757
+        ],
+        "anchor_mm": [
+          -0.0,
+          -100.2,
+          291.8
+        ],
+        "range": [
+          -3.0892,
+          2.6704
+        ]
+      },
+      {
+        "name": "right_shoulder_roll_joint",
+        "type": "hinge",
+        "body": "right_shoulder_roll_link",
+        "axis": [
+          1.0,
+          0.0002,
+          -0.0001
+        ],
+        "anchor_mm": [
+          0.0,
+          -140.6,
+          289.0
+        ],
+        "range": [
+          -2.2515,
+          1.5882
+        ]
+      },
+      {
+        "name": "right_shoulder_yaw_joint",
+        "type": "hinge",
+        "body": "right_shoulder_yaw_link",
+        "axis": [
+          0.0001,
+          0.0001,
+          1.0
+        ],
+        "anchor_mm": [
+          -0.0,
+          -146.8,
+          185.8
+        ],
+        "range": [
+          -2.618,
+          2.618
+        ]
+      },
+      {
+        "name": "right_elbow_joint",
+        "type": "hinge",
+        "body": "right_elbow_link",
+        "axis": [
+          -0.0002,
+          1.0,
+          -0.0001
+        ],
+        "anchor_mm": [
+          15.8,
+          -146.8,
+          105.2
+        ],
+        "range": [
+          -1.0472,
+          2.0944
+        ]
+      },
+      {
+        "name": "right_wrist_roll_joint",
+        "type": "hinge",
+        "body": "right_wrist_roll_link",
+        "axis": [
+          1.0,
+          0.0002,
+          -0.0001
+        ],
+        "anchor_mm": [
+          115.8,
+          -148.7,
+          95.2
+        ],
+        "range": [
+          -1.9722,
+          1.9722
+        ]
+      },
+      {
+        "name": "right_wrist_pitch_joint",
+        "type": "hinge",
+        "body": "right_wrist_pitch_link",
+        "axis": [
+          -0.0002,
+          1.0,
+          -0.0001
+        ],
+        "anchor_mm": [
+          153.8,
+          -148.7,
+          95.2
+        ],
+        "range": [
+          -1.6144,
+          1.6144
+        ]
+      },
+      {
+        "name": "right_wrist_yaw_joint",
+        "type": "hinge",
+        "body": "right_wrist_yaw_link",
+        "axis": [
+          0.0001,
+          0.0001,
+          1.0
+        ],
+        "anchor_mm": [
+          199.8,
+          -148.7,
+          95.2
+        ],
+        "range": [
+          -1.6144,
+          1.6144
+        ]
+      }
+    ],
+    "actuators": [
+      {
+        "joint": "left_hip_pitch_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -88.0,
+          88.0
+        ]
+      },
+      {
+        "joint": "left_hip_roll_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -139.0,
+          139.0
+        ]
+      },
+      {
+        "joint": "left_hip_yaw_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -88.0,
+          88.0
+        ]
+      },
+      {
+        "joint": "left_knee_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -139.0,
+          139.0
+        ]
+      },
+      {
+        "joint": "left_ankle_pitch_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -50.0,
+          50.0
+        ]
+      },
+      {
+        "joint": "left_ankle_roll_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -50.0,
+          50.0
+        ]
+      },
+      {
+        "joint": "right_hip_pitch_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -88.0,
+          88.0
+        ]
+      },
+      {
+        "joint": "right_hip_roll_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -139.0,
+          139.0
+        ]
+      },
+      {
+        "joint": "right_hip_yaw_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -88.0,
+          88.0
+        ]
+      },
+      {
+        "joint": "right_knee_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -139.0,
+          139.0
+        ]
+      },
+      {
+        "joint": "right_ankle_pitch_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -50.0,
+          50.0
+        ]
+      },
+      {
+        "joint": "right_ankle_roll_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -50.0,
+          50.0
+        ]
+      },
+      {
+        "joint": "waist_yaw_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -88.0,
+          88.0
+        ]
+      },
+      {
+        "joint": "waist_roll_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -50.0,
+          50.0
+        ]
+      },
+      {
+        "joint": "waist_pitch_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -50.0,
+          50.0
+        ]
+      },
+      {
+        "joint": "left_shoulder_pitch_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -25.0,
+          25.0
+        ]
+      },
+      {
+        "joint": "left_shoulder_roll_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -25.0,
+          25.0
+        ]
+      },
+      {
+        "joint": "left_shoulder_yaw_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -25.0,
+          25.0
+        ]
+      },
+      {
+        "joint": "left_elbow_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -25.0,
+          25.0
+        ]
+      },
+      {
+        "joint": "left_wrist_roll_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -25.0,
+          25.0
+        ]
+      },
+      {
+        "joint": "left_wrist_pitch_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -5.0,
+          5.0
+        ]
+      },
+      {
+        "joint": "left_wrist_yaw_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -5.0,
+          5.0
+        ]
+      },
+      {
+        "joint": "right_shoulder_pitch_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -25.0,
+          25.0
+        ]
+      },
+      {
+        "joint": "right_shoulder_roll_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -25.0,
+          25.0
+        ]
+      },
+      {
+        "joint": "right_shoulder_yaw_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -25.0,
+          25.0
+        ]
+      },
+      {
+        "joint": "right_elbow_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -25.0,
+          25.0
+        ]
+      },
+      {
+        "joint": "right_wrist_roll_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -25.0,
+          25.0
+        ]
+      },
+      {
+        "joint": "right_wrist_pitch_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -5.0,
+          5.0
+        ]
+      },
+      {
+        "joint": "right_wrist_yaw_joint",
+        "kind": "position",
+        "kp": 500.0,
+        "force_limit": [
+          -5.0,
+          5.0
+        ]
+      }
+    ],
+    "bodies": [
+      {
+        "name": "pelvis",
+        "parent": "world",
+        "mass_g": 3813.0
+      },
+      {
+        "name": "left_hip_pitch_link",
+        "parent": "pelvis",
+        "mass_g": 1350.0
+      },
+      {
+        "name": "left_hip_roll_link",
+        "parent": "left_hip_pitch_link",
+        "mass_g": 1520.0
+      },
+      {
+        "name": "left_hip_yaw_link",
+        "parent": "left_hip_roll_link",
+        "mass_g": 1702.0
+      },
+      {
+        "name": "left_knee_link",
+        "parent": "left_hip_yaw_link",
+        "mass_g": 1932.0
+      },
+      {
+        "name": "left_ankle_pitch_link",
+        "parent": "left_knee_link",
+        "mass_g": 74.0
+      },
+      {
+        "name": "left_ankle_roll_link",
+        "parent": "left_ankle_pitch_link",
+        "mass_g": 608.0
+      },
+      {
+        "name": "right_hip_pitch_link",
+        "parent": "pelvis",
+        "mass_g": 1350.0
+      },
+      {
+        "name": "right_hip_roll_link",
+        "parent": "right_hip_pitch_link",
+        "mass_g": 1520.0
+      },
+      {
+        "name": "right_hip_yaw_link",
+        "parent": "right_hip_roll_link",
+        "mass_g": 1702.0
+      },
+      {
+        "name": "right_knee_link",
+        "parent": "right_hip_yaw_link",
+        "mass_g": 1932.0
+      },
+      {
+        "name": "right_ankle_pitch_link",
+        "parent": "right_knee_link",
+        "mass_g": 74.0
+      },
+      {
+        "name": "right_ankle_roll_link",
+        "parent": "right_ankle_pitch_link",
+        "mass_g": 608.0
+      },
+      {
+        "name": "waist_yaw_link",
+        "parent": "pelvis",
+        "mass_g": 214.0
+      },
+      {
+        "name": "waist_roll_link",
+        "parent": "waist_yaw_link",
+        "mass_g": 86.0
+      },
+      {
+        "name": "torso_link",
+        "parent": "waist_roll_link",
+        "mass_g": 7818.0
+      },
+      {
+        "name": "left_shoulder_pitch_link",
+        "parent": "torso_link",
+        "mass_g": 718.0
+      },
+      {
+        "name": "left_shoulder_roll_link",
+        "parent": "left_shoulder_pitch_link",
+        "mass_g": 643.0
+      },
+      {
+        "name": "left_shoulder_yaw_link",
+        "parent": "left_shoulder_roll_link",
+        "mass_g": 734.0
+      },
+      {
+        "name": "left_elbow_link",
+        "parent": "left_shoulder_yaw_link",
+        "mass_g": 600.0
+      },
+      {
+        "name": "left_wrist_roll_link",
+        "parent": "left_elbow_link",
+        "mass_g": 85.4
+      },
+      {
+        "name": "left_wrist_pitch_link",
+        "parent": "left_wrist_roll_link",
+        "mass_g": 484.0
+      },
+      {
+        "name": "left_wrist_yaw_link",
+        "parent": "left_wrist_pitch_link",
+        "mass_g": 254.6
+      },
+      {
+        "name": "right_shoulder_pitch_link",
+        "parent": "torso_link",
+        "mass_g": 718.0
+      },
+      {
+        "name": "right_shoulder_roll_link",
+        "parent": "right_shoulder_pitch_link",
+        "mass_g": 643.0
+      },
+      {
+        "name": "right_shoulder_yaw_link",
+        "parent": "right_shoulder_roll_link",
+        "mass_g": 734.0
+      },
+      {
+        "name": "right_elbow_link",
+        "parent": "right_shoulder_yaw_link",
+        "mass_g": 600.0
+      },
+      {
+        "name": "right_wrist_roll_link",
+        "parent": "right_elbow_link",
+        "mass_g": 85.4
+      },
+      {
+        "name": "right_wrist_pitch_link",
+        "parent": "right_wrist_roll_link",
+        "mass_g": 484.0
+      },
+      {
+        "name": "right_wrist_yaw_link",
+        "parent": "right_wrist_pitch_link",
+        "mass_g": 254.6
+      }
+    ],
+    "total_mass_g": 33341.1,
+    "extent_mm": {
+      "min": [
+        -80.0,
+        -220.0,
+        -809.0
+      ],
+      "max": [
+        384.0,
+        220.0,
+        534.0
+      ]
+    }
+  },
+  "reference": "unitree_g1/g1.xml",
+  "hide": [
+    "g1"
+  ]
+}

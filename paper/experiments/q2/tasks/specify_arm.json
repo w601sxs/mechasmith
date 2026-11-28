@@ -1,0 +1,15 @@
+{
+  "id": "specify_arm",
+  "kind": "specify",
+  "brief": "Design a 4-DoF desktop arm on a fixed base, built from hobby servos of 34 x 20 x 26 mm (output shaft on a 20 x 26 face, 18 g, 0.6 N*m stall). Joints, in order from the base: base yaw, shoulder pitch, elbow pitch, wrist pitch, each a hinge with position control and a range of at least +-1.5 rad. Put a site named `tool` at the fingertip. The tool must reach at least 300 mm from the base yaw axis, and the whole arm must weigh under 600 g. No two parts may overlap at the zero pose, and every part must be connected to the one it hangs from.",
+  "requires": {
+    "hinges": 4,
+    "fixed_base": true,
+    "tool_site": "tool",
+    "reach_mm": 300,
+    "max_mass_g": 600
+  },
+  "hide": [
+    "so101"
+  ]
+}
