@@ -347,6 +347,7 @@ def main():
     ap.add_argument("--redo-died", type=Path, help="re-run the rows of this file whose worker died")
     ap.add_argument("--workdir", type=Path, default=Path(tempfile.gettempdir()))
     a = ap.parse_args()
+    a.workdir.mkdir(parents=True, exist_ok=True)
     if a.redo_died:
         rows = json.loads(a.redo_died.read_text())["rows"]
         died = [r for r in rows if str(r.get("error", "")).startswith("worker died")]
