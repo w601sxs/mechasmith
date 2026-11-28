@@ -9,8 +9,8 @@ inject the fault at `--per` randomly chosen targets (seeded) and record whether 
   joint     the Articulate-Anything joint metric against the correct model fails on some joint
             (axis error >= 0.25 rad or axis-line distance >= 50 mm)
   sign      a joint's axis points the opposite way from the correct model's (a check that metric lacks)
-  geometry  the checker's geometry: a floating part, a detached body or an overlap appears
-            that the correct model does not have
+  geometry  the checker's geometry: a floating part, a detached body, a split body or an
+            overlap appears that the correct model does not have
 mechasmith cannot express these faults (parts are placed only by connection and joint frames are
 derived), which is the comparison the paper draws; this script measures the alternatives.
 
@@ -79,6 +79,12 @@ def inject(xml: Path, kind: str, target: str, s: float, rng) -> mujoco.MjSpec:
     return spec
 
 
+def _flags(r: dict) -> tuple[set, set, set, set]:
+    """The checker's faults as sets, so a fault's new flags are the difference from the original's."""
+    return ({f["geom"] for f in r["floating_parts"]}, set(r["detached_bodies"]),
+            {(o["a"], o["b"]) for o in r["overlaps"]}, {b["body"] for b in r["split_bodies"]})
+
+
 def run(design: str, per: int, seed: int = 0) -> list[dict]:
     xml = ROOT / "build" / design / "robot.xml"
     m0 = mujoco.MjModel.from_xml_path(str(xml))
@@ -86,8 +92,7 @@ def run(design: str, per: int, seed: int = 0) -> list[dict]:
     mujoco.mj_forward(m0, d0)
     ref_lines = joint_lines(m0, d0)
     base = check(str(xml))
-    base_flags = ({f["geom"] for f in base["floating_parts"]}, set(base["detached_bodies"]),
-                  {(o["a"], o["b"]) for o in base["overlaps"]})
+    base_flags = _flags(base)
     rows = []
     for kind, severities in GRID.items():
         pool = targets(m0, kind)
@@ -114,9 +119,7 @@ def run(design: str, per: int, seed: int = 0) -> list[dict]:
                     fh.write(spec.to_xml())
                     fh.flush()
                     r = check(fh.name)
-                flags = ({f["geom"] for f in r["floating_parts"]}, set(r["detached_bodies"]),
-                         {(o["a"], o["b"]) for o in r["overlaps"]})
-                row["geometry"] = any(new - old for new, old in zip(flags, base_flags))
+                row["geometry"] = any(new - old for new, old in zip(_flags(r), base_flags))
                 rows.append(row)
                 print(json.dumps(row), flush=True)
     return rows

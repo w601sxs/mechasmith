@@ -19,7 +19,7 @@ recorded as:
                no-op, so it is no fault and is left out of the rates
   report       mechasmith's report flags something the original did not have: a home collision,
                a joint whose usable range shrank, or the class test (stand, hover, arm) failing
-  geometry     the independent checker flags a floating part, detached body or overlap
+  geometry     the independent checker flags a floating part, detached body, split body or overlap
   joint, sign  the Articulate-Anything joint metric, and axis sign, against the original build
   differs      the model differs from the original: any joint axis by > 0.5 deg, any axis line by
                > 0.5 mm, the total mass by > 0.5 %, or any part's bounding box by > 0.1 mm.
@@ -232,9 +232,9 @@ def _report_flags(rep: dict, base: dict) -> list[str]:
     return out
 
 
-def _flags(chk: dict) -> tuple[set, set, set]:
+def _flags(chk: dict) -> tuple[set, set, set, set]:
     return ({f["geom"] for f in chk["floating_parts"]}, set(chk["detached_bodies"]),
-            {(o["a"], o["b"]) for o in chk["overlaps"]})
+            {(o["a"], o["b"]) for o in chk["overlaps"]}, {b["body"] for b in chk["split_bodies"]})
 
 
 def compare(res: dict, base: dict) -> dict:
