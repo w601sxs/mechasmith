@@ -51,6 +51,16 @@ bash paper/experiments/q3/run_q3_job.sh 0 95
 python paper/experiments/q3/aggregate.py
 ```
 
+On Scale Train (Scale VPN plus the `scale-train-gpu-job` skill), `scale_train.sh` ships this
+directory and `examples/rl_microduck` as the job's code and posts each result back:
+
+```bash
+bash paper/experiments/q3/scale_train.sh smoke --dry-run    # then without --dry-run
+bash paper/experiments/q3/scale_train.sh grid --dry-run     # 12 jobs x 1 H100, 8 runs each, team egp
+bash paper/experiments/q3/scale_train.sh collect <JOB_ID> ...   # -> q3/results/*.json
+python paper/experiments/q3/aggregate.py
+```
+
 Cost: about 27 min per run at 3e8 steps on one H100 for the correct duck, so about 43 GPU-hours
 for the grid (faulty models may train slower or faster; unmeasured).
 

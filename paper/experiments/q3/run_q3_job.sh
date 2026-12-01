@@ -16,4 +16,9 @@ $PY -m pip install -q "jax[cuda12]==0.7.2" "brax==0.14.2" "mujoco==3.17.0" "mujo
 $PY -c "import jax; print(jax.devices())"
 for i in $(seq "$FIRST" "$LAST"); do
   $PY run_q3.py --index "$i" --steps "$STEPS"
+  # On Scale Train the pod is discarded at the end: post each result back to the Train API.
+  if [ -n "${SCALETRAIN_JOB_ID:-}" ] && [ -f /tmp/code/train_report.py ]; then
+    RUN=$($PY run_q3.py --list | awk -v i="$i" '$1 == i {print $2}')
+    python3 /tmp/code/train_report.py "q3:$RUN" "$(cat "results/$RUN.json")" || true
+  fi
 done
