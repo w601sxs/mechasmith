@@ -1,0 +1,106 @@
+{
+  "run": "foot_offset-left_sole_collision-3-s1-dr",
+  "fault": {
+    "kind": "foot_offset",
+    "target": "left_sole_collision",
+    "severity": 3
+  },
+  "seed": 1,
+  "dr": true,
+  "steps": 300000000,
+  "train_minutes": 27.7,
+  "on_train_model": {
+    "policy": "/tmp/code/paper/experiments/q3/policies/foot_offset-left_sole_collision-3-s1-dr.pkl",
+    "xml": "/tmp/code/paper/experiments/q3/models/foot_offset-left_sole_collision-3.xml",
+    "episodes": 64,
+    "seconds": 10.0,
+    "commands": {
+      "slow": {
+        "command": [
+          0.15,
+          0.0,
+          0.0
+        ],
+        "fall_rate": 0.0,
+        "survived_s": 10.000000953674316,
+        "speed_err": 0.006665454399260599,
+        "turn_err": 0.044218583927524376
+      },
+      "fast": {
+        "command": [
+          0.3,
+          0.0,
+          0.0
+        ],
+        "fall_rate": 0.0,
+        "survived_s": 10.000000953674316,
+        "speed_err": 0.016010600627800457,
+        "turn_err": 0.08437530665400846
+      },
+      "turn": {
+        "command": [
+          0.1,
+          0.0,
+          0.6
+        ],
+        "fall_rate": 0.0,
+        "survived_s": 10.000000953674316,
+        "speed_err": 0.004676947324182293,
+        "turn_err": 0.07172513565364681
+      }
+    },
+    "summary": {
+      "fall_rate": 0.0,
+      "survived_s": 10.000000953674316,
+      "speed_err": 0.00911766745041445,
+      "turn_err": 0.06677300874505988
+    }
+  },
+  "on_correct_model": {
+    "policy": "/tmp/code/paper/experiments/q3/policies/foot_offset-left_sole_collision-3-s1-dr.pkl",
+    "xml": "/tmp/code/examples/rl_microduck/duck_mjx.xml",
+    "episodes": 64,
+    "seconds": 10.0,
+    "commands": {
+      "slow": {
+        "command": [
+          0.15,
+          0.0,
+          0.0
+        ],
+        "fall_rate": 0.0,
+        "survived_s": 10.000000953674316,
+        "speed_err": 0.008133579703130738,
+        "turn_err": 0.04579409684092525
+      },
+      "fast": {
+        "command": [
+          0.3,
+          0.0,
+          0.0
+        ],
+        "fall_rate": 0.0,
+        "survived_s": 10.000000953674316,
+        "speed_err": 0.01683578529680504,
+        "turn_err": 0.09010037408274366
+      },
+      "turn": {
+        "command": [
+          0.1,
+          0.0,
+          0.6
+        ],
+        "fall_rate": 0.0,
+        "survived_s": 10.000000953674316,
+        "speed_err": 0.004982825194307089,
+        "turn_err": 0.07544110725732872
+      }
+    },
+    "summary": {
+      "fall_rate": 0.0,
+      "survived_s": 10.000000953674316,
+      "speed_err": 0.009984063398080957,
+      "turn_err": 0.07044519272699921
+    }
+  }
+}

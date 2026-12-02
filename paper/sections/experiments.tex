@@ -143,17 +143,64 @@ answer to that task.
 
 \subsection{Q3: Do authoring faults matter for learned policies?}
 \label{sec:faults}
-\planned{Not run yet.} Starting from correct models (\code{go2}, \code{microduck}), we inject the
-faults \ms rules out by construction: a part shifted off its mount, a joint axis flipped or tilted,
-links interpenetrating at home, and mass or inertia off by a factor, each at three severities. We
-train the same PPO setup~\citep{rudin2021legged,schulman2017ppo} on each faulty model and evaluate
-the policy on the correct one, alongside a policy trained with domain
-randomisation~\citep{peng2018dynrand} on the faulty model, to test whether randomisation hides
-discrete faults. Prior robustness studies perturb parameters smoothly~\citep{exarchos2021kinematic,campanaro2024erfi};
-these are the discrete faults found in real model files~\citep{tola2024urdf}. Links overlapping each other
-are not among them: training models for GPU simulation usually collide the robot only with the
-floor, so such overlaps are invisible during training and only a geometric check
-(\cref{sec:detect}) finds them.
+We test whether the faults \ms rules out by construction change the policy that a standard
+training pipeline produces, using the \code{microduck} MJX training model as the correct
+reference. Five kinds of fault are injected on one side only, as an authoring slip would be, each
+at three severities (\cref{tab:faults}): the left knee axis tilted by 5 or 15\textdegree{} or
+flipped (180\textdegree), the left knee joint moved along its link by 3, 10 or 20\,mm with its
+subtree, the head's centre of mass moved by 5, 15 or 30\,mm (a part mounted off its mount), the
+trunk's mass and inertia scaled by 0.75, 1.25 or 1.5 (a missing or duplicated part), and the left
+foot's contact geometry moved off the foot by 3, 10 or 20\,mm. On each of the 15 faulty models and
+on the correct one we train the PPO setup of \cref{sec:rl}~\citep{freeman2021brax,schulman2017ppo}
+for $3\times10^8$ steps with three seeds, once as is and once with domain
+randomization~\citep{peng2018dynrand} (DR: every body's mass scaled by $U(0.8,1.2)$, its centre of
+mass moved by up to 5\,mm per axis, floor friction in $U(0.6,1.4)$), which gives 96 runs of
+27.5\,min each on one H100. Each policy is then evaluated on the model it was trained on and on
+the correct model, over 64 episodes of 10\,s for each of three commands (0.15\,m/s and 0.30\,m/s
+forward, and 0.10\,m/s while turning at 0.6\,rad/s) with no pushes, and we report the fall rate
+and the mean forward-speed error. Prior robustness studies perturb parameters
+smoothly~\citep{exarchos2021kinematic,campanaro2024erfi}, whereas these are the discrete faults
+found in real model files~\citep{tola2024urdf}.
+
+\begin{table*}[t]
+\caption{Policies trained on a faulty \code{microduck} model, evaluated on that model (trained)
+and on the correct one (correct). Means over three seeds of the fall rate and the forward-speed
+error, over 64 episodes of 10\,s for each of three velocity commands; DR is domain randomization
+of masses, centres of mass and friction during training.}
+\label{tab:faults}
+\centering\small
+\input{generated/table_q3}
+\end{table*}
+
+No fault is visible during training. Every one of the 96 policies walks without falling on the
+model it was trained on, with a forward-speed error of at most 0.02\,m/s (\cref{tab:faults}), so
+the training curves and the usual evaluation on the training model are indistinguishable from
+those of a correct model. On the correct model, however, four kinds of fault produce policies that
+fall. The flipped knee axis makes every policy fall in every episode (fall rate 1.00, with or
+without DR), moving the foot contact by 20\,mm does the same (1.00) and by 10\,mm makes 63\% of
+episodes fall (0.63 with DR), and moving the knee joint by 20\,mm makes 65\% fall ($\pm$8\,pp
+across seeds; 33\% with DR). The forward-speed error grows with the fall rate, from 0.01\,m/s for
+the correct model to 0.17\,m/s for the flipped axis. These are the faults the joint metric of
+\cref{sec:detect} passes by construction: it accepts every flipped axis and every joint moved by
+up to 10\,mm, and a 10\,mm knee shift already makes 15\% of episodes fall on the correct model
+($\pm$15\,pp across seeds). The outcome also depends strongly on the seed near the threshold: for
+the 10\,mm knee shift, one seed's policy falls in 89\% of the slow-walking episodes and another's
+in none.
+
+The remaining faults are absorbed by the policy. Tilting the knee axis by 5 or 15\textdegree,
+scaling the trunk's mass and inertia by 0.75 to 1.5, moving the head's centre of mass by up to
+15\,mm and moving the knee by 3\,mm leave the fall rate at zero and the mean speed error at
+most 0.02\,m/s, even without DR. Domain randomization removes the falls caused by moving the head's
+centre of mass by 30\,mm (0.32 without DR, 0.00 with it) and by moving the foot contact by 3\,mm
+(0.11 vs.\ 0.00), and it reduces those caused by moving the knee joint (0.65 to 0.33 at 20\,mm), but it has no effect on the
+flipped axis or on a foot contact moved by 10\,mm or more. This suggests that randomizing masses,
+centres of mass and friction protects against faults that resemble those perturbations, while a
+wrong axis sign or a misplaced contact changes the kinematics in a way no sampled parameter
+covers, so randomization does not hide them and does not repair them either. Links overlapping
+each other are not among the injected faults: training models for GPU simulation usually collide
+the robot only with the floor, so such overlaps have no effect during training and only a
+geometric check (\cref{sec:detect}) finds them. The study covers one robot and one training setup,
+and we expect the thresholds, though not the ordering of the faults, to depend on both.
 
 \subsection{Q4: Training on generated models}
 \label{sec:rl}

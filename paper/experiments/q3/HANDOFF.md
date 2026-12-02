@@ -40,3 +40,10 @@ Branch: `claude/inspiring-bohr-ro9y0d`. The cloud session could not reach
 - Q2 agent runs need model access (smig, mentioned by the user; setup unknown to the cloud
   session). Harness: `paper/experiments/q2/` (see its README; `run.py` uses the Anthropic
   Messages API, so point it at smig's endpoint). Pilot 3 tasks x 3 conditions first.
+
+## Status (2026-12-02): done
+
+All 96 runs are in `results/` and `paper/generated/table_q3.tex`; sec:faults is written. The
+low-priority grid jobs were preempted repeatedly (each restart reruns the job's whole slice) and
+four failed mid-run; the 20 missing runs and the last four were rerun as six `--priority high`
+jobs. For a rerun, use `high` (or `normal`), not `low`.

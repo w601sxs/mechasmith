@@ -1,0 +1,738 @@
+[
+  {
+    "model": "clean",
+    "target": "",
+    "severity": 0.0,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.00987577969564481,
+      0.00044752006296676437
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.00987230139182011,
+      0.0004484231104072416
+    ]
+  },
+  {
+    "model": "anchor_shift",
+    "target": "left_knee_link",
+    "severity": 3,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.011306100052843805,
+      0.0013941899462565446
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.019553202673675187,
+      0.003541743417879115
+    ]
+  },
+  {
+    "model": "anchor_shift",
+    "target": "left_knee_link",
+    "severity": 10,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.009523432684074977,
+      0.00023182766398078953
+    ],
+    "on_correct_model_fall_rate": [
+      0.15104166666666666,
+      0.15220457496044226
+    ],
+    "on_correct_model_speed_err": [
+      0.06727453826326088,
+      0.015300012751399113
+    ]
+  },
+  {
+    "model": "anchor_shift",
+    "target": "left_knee_link",
+    "severity": 20,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.008645314295779178,
+      0.000545780506931928
+    ],
+    "on_correct_model_fall_rate": [
+      0.6475694444444443,
+      0.0756354892735832
+    ],
+    "on_correct_model_speed_err": [
+      0.11489632944895051,
+      0.004263691246127187
+    ]
+  },
+  {
+    "model": "axis_tilt",
+    "target": "left_knee",
+    "severity": 5,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.0099400405910161,
+      0.00021658956610108837
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.010426792635219624,
+      0.0007015192702421295
+    ]
+  },
+  {
+    "model": "axis_tilt",
+    "target": "left_knee",
+    "severity": 15,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.009943369644304463,
+      0.0002503550464809807
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.01189617575697058,
+      0.0007032406775480554
+    ]
+  },
+  {
+    "model": "axis_tilt",
+    "target": "left_knee",
+    "severity": 180,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.009709207986134642,
+      0.000859301445860512
+    ],
+    "on_correct_model_fall_rate": [
+      1.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.16728250213578758,
+      0.014342515725670088
+    ]
+  },
+  {
+    "model": "com_shift",
+    "target": "head",
+    "severity": 5,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.010533113619738209,
+      0.0007014475475964065
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.011138843418931933,
+      0.0005137992555591271
+    ]
+  },
+  {
+    "model": "com_shift",
+    "target": "head",
+    "severity": 15,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.008854697425885424,
+      0.0007318175974690904
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.01495571973422837,
+      0.002821535688666215
+    ]
+  },
+  {
+    "model": "com_shift",
+    "target": "head",
+    "severity": 30,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.008694054730497426,
+      0.0006315869850064647
+    ],
+    "on_correct_model_fall_rate": [
+      0.3229166666666667,
+      0.259512318625761
+    ],
+    "on_correct_model_speed_err": [
+      0.0699794576281459,
+      0.03815951849431359
+    ]
+  },
+  {
+    "model": "foot_offset",
+    "target": "left_sole_collision",
+    "severity": 3,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.009376503168296343,
+      0.00048189079010036297
+    ],
+    "on_correct_model_fall_rate": [
+      0.1111111111111111,
+      0.15713484026367722
+    ],
+    "on_correct_model_speed_err": [
+      0.018429333966791146,
+      0.008772690687674988
+    ]
+  },
+  {
+    "model": "foot_offset",
+    "target": "left_sole_collision",
+    "severity": 10,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.00967208907250171,
+      0.0005426409834366631
+    ],
+    "on_correct_model_fall_rate": [
+      0.6319444444444444,
+      0.049104637582399115
+    ],
+    "on_correct_model_speed_err": [
+      0.06930211282151842,
+      0.006288903187033764
+    ]
+  },
+  {
+    "model": "foot_offset",
+    "target": "left_sole_collision",
+    "severity": 20,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.010247278673455155,
+      0.0009282108922526483
+    ],
+    "on_correct_model_fall_rate": [
+      1.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.11130231159044233,
+      0.014614978969801691
+    ]
+  },
+  {
+    "model": "mass_scale",
+    "target": "trunk",
+    "severity": 0.75,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.009681114669228255,
+      0.0004294186598310661
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.01105278955142569,
+      0.0004108037596137859
+    ]
+  },
+  {
+    "model": "mass_scale",
+    "target": "trunk",
+    "severity": 1.25,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.009405205216512695,
+      2.0997105471537255e-05
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.010876687135916335,
+      0.0006035238583845293
+    ]
+  },
+  {
+    "model": "mass_scale",
+    "target": "trunk",
+    "severity": 1.5,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.010620639088864734,
+      0.0015454088984589527
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.012562670377363255,
+      0.0006394154864008954
+    ]
+  },
+  {
+    "model": "clean",
+    "target": "",
+    "severity": 0.0,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.011296907481610717,
+      0.0017939006295043954
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.01129468059109095,
+      0.0017942550319246648
+    ]
+  },
+  {
+    "model": "anchor_shift",
+    "target": "left_knee_link",
+    "severity": 3,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.01086735743450702,
+      0.00014012392761998552
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.013798243254344854,
+      0.00015224801011725012
+    ]
+  },
+  {
+    "model": "anchor_shift",
+    "target": "left_knee_link",
+    "severity": 10,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.010163309927417789,
+      0.0009377758605537907
+    ],
+    "on_correct_model_fall_rate": [
+      0.03993055555555555,
+      0.05283029185660742
+    ],
+    "on_correct_model_speed_err": [
+      0.044502459107772945,
+      0.014285467075186582
+    ]
+  },
+  {
+    "model": "anchor_shift",
+    "target": "left_knee_link",
+    "severity": 20,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.009201818590794159,
+      0.000766918161104282
+    ],
+    "on_correct_model_fall_rate": [
+      0.33159722222222227,
+      0.22135246459040597
+    ],
+    "on_correct_model_speed_err": [
+      0.09580775146024863,
+      0.01245146386399637
+    ]
+  },
+  {
+    "model": "axis_tilt",
+    "target": "left_knee",
+    "severity": 5,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.01060489587454689,
+      0.00012727954747325195
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.010914109711625618,
+      0.00010865088429037176
+    ]
+  },
+  {
+    "model": "axis_tilt",
+    "target": "left_knee",
+    "severity": 15,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.011009112197275302,
+      0.002398471079928697
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.012748753186792125,
+      0.0023096390429600895
+    ]
+  },
+  {
+    "model": "axis_tilt",
+    "target": "left_knee",
+    "severity": 180,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.010274078578322465,
+      0.00037827118946474767
+    ],
+    "on_correct_model_fall_rate": [
+      1.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.1551110440518653,
+      0.012658473116387695
+    ]
+  },
+  {
+    "model": "com_shift",
+    "target": "head",
+    "severity": 5,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.0106741769506779,
+      0.00011323089614000691
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.010511754435745611,
+      0.00015833189202630823
+    ]
+  },
+  {
+    "model": "com_shift",
+    "target": "head",
+    "severity": 15,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.009679880805726798,
+      0.0008876026496924176
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.011196402815098904,
+      0.0010755161354571738
+    ]
+  },
+  {
+    "model": "com_shift",
+    "target": "head",
+    "severity": 30,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.011093984190150489,
+      0.001047780445136184
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.014822015870446003,
+      0.0008676405364819194
+    ]
+  },
+  {
+    "model": "foot_offset",
+    "target": "left_sole_collision",
+    "severity": 3,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.009654380838380647,
+      0.0005826897919907086
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.011239517598194651,
+      0.0013716664031420906
+    ]
+  },
+  {
+    "model": "foot_offset",
+    "target": "left_sole_collision",
+    "severity": 10,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.010354920319404567,
+      0.000558275314502301
+    ],
+    "on_correct_model_fall_rate": [
+      0.6319444444444443,
+      0.038586997866133434
+    ],
+    "on_correct_model_speed_err": [
+      0.06633544469258057,
+      0.0025941830985548903
+    ]
+  },
+  {
+    "model": "foot_offset",
+    "target": "left_sole_collision",
+    "severity": 20,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.012219619846769286,
+      0.002163618906128742
+    ],
+    "on_correct_model_fall_rate": [
+      1.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.1200537523662734,
+      0.017396155419104106
+    ]
+  },
+  {
+    "model": "mass_scale",
+    "target": "trunk",
+    "severity": 0.75,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.009751345860967767,
+      0.0005592628418715315
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.0102586715255202,
+      0.00038582849819682093
+    ]
+  },
+  {
+    "model": "mass_scale",
+    "target": "trunk",
+    "severity": 1.25,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.010115123984556343,
+      0.0005252584129456366
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.010570008931394419,
+      0.0007300957312643709
+    ]
+  },
+  {
+    "model": "mass_scale",
+    "target": "trunk",
+    "severity": 1.5,
+    "dr": true,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.012545893498993252,
+      0.002990677988929648
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.012995488665832805,
+      0.0023789247067089216
+    ]
+  }
+]

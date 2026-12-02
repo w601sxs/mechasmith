@@ -49,6 +49,7 @@ Our contributions are:
 \item \planned{A benchmark of Rebuild, Specify and Repair tasks for actuated robots, scored by an
   independent checker, comparing agents writing MJCF/URDF, code CAD, the Articraft SDK and \ms,
   with ablations of each verifier (\cref{sec:agents}).}
-\item \planned{A fault-injection study showing which authoring errors silently corrupt policies
-  trained on the model (\cref{sec:faults}).}
+\item A fault-injection study on 96 training runs showing that a flipped joint axis, a moved
+  joint and a misplaced foot contact produce policies that walk on the faulty model and fall on the
+  correct one, and that domain randomization does not hide them (\cref{sec:faults}).
 \end{itemize}
