@@ -1,0 +1,40 @@
+{
+  "task": "rebuild_so_arm100",
+  "condition": "mjcf/basic",
+  "seed": 0,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "oracle": false,
+  "wall_s": 127.6,
+  "leak": false,
+  "turns": 4,
+  "input_tokens": 35439,
+  "output_tokens": 12416,
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "stop": "end_turn",
+  "tool_calls": {
+    "list_files": 1,
+    "read_file": 2,
+    "write_file": 1,
+    "run": 1
+  },
+  "score": {
+    "task": "rebuild_so_arm100",
+    "loads": true,
+    "valid": false,
+    "mass_g": 1171.4,
+    "floating": 3,
+    "detached": 1,
+    "overlaps": 0,
+    "split": 0,
+    "joint_success": 1.0,
+    "joints_missing": 0,
+    "sign_ok": true,
+    "axis_err_deg": 0.0,
+    "line_err_mm": 0.01,
+    "mass_err": 0.0,
+    "solved": false
+  }
+}

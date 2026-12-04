@@ -1,0 +1,41 @@
+{
+  "task": "specify_arm",
+  "condition": "mechasmith/report",
+  "seed": 1,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "oracle": false,
+  "wall_s": 380.2,
+  "leak": false,
+  "turns": 18,
+  "input_tokens": 668746,
+  "output_tokens": 33826,
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "stop": "end_turn",
+  "tool_calls": {
+    "list_files": 1,
+    "read_file": 8,
+    "write_file": 10,
+    "run": 9
+  },
+  "score": {
+    "task": "specify_arm",
+    "loads": true,
+    "valid": true,
+    "mass_g": 231.0,
+    "floating": 0,
+    "detached": 0,
+    "overlaps": 0,
+    "split": 0,
+    "reach_mm": 349.5,
+    "requirements": {
+      "fixed_base": true,
+      "mass": true,
+      "hinges": true,
+      "reach": true
+    },
+    "solved": true
+  }
+}

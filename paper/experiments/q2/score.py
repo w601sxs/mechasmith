@@ -111,6 +111,7 @@ def score(xml: Path, task: dict, menagerie: Path | None) -> dict:
         low = min(float((d.geom_xpos[g] + (m.geom_aabb[g, :3] + signs * m.geom_aabb[g, 3:])
                          @ d.geom_xmat[g].reshape(3, 3).T)[:, 2].min()) for g in range(m.ngeom) if m.geom_bodyid[g] != 0)
         ok["foot_lowest"] = s is not None and d.site_xpos[s][2] <= low + 1e-3
+    ok = {k: bool(v) for k, v in ok.items()}       # numpy bools are not JSON serializable
     out["requirements"] = ok
     out["solved"] = bool(out["valid"] and all(ok.values()))
     return out

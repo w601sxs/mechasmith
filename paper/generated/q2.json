@@ -1,0 +1,311 @@
+{
+ "cells": {
+  "rebuild_so101": {
+   "mjcf/basic": [
+    0,
+    3
+   ],
+   "mjcf/checker": [
+    3,
+    3
+   ],
+   "codecad/basic": [
+    0,
+    3
+   ],
+   "codecad/checker": [
+    3,
+    3
+   ],
+   "mechasmith/basic": [
+    3,
+    3
+   ],
+   "mechasmith/checker": [
+    3,
+    3
+   ],
+   "mechasmith/report": [
+    3,
+    3
+   ]
+  },
+  "rebuild_so_arm100": {
+   "mjcf/basic": [
+    1,
+    3
+   ],
+   "mjcf/checker": [
+    3,
+    3
+   ],
+   "codecad/basic": [
+    2,
+    3
+   ],
+   "codecad/checker": [
+    3,
+    3
+   ],
+   "mechasmith/basic": [
+    3,
+    3
+   ],
+   "mechasmith/checker": [
+    3,
+    3
+   ],
+   "mechasmith/report": [
+    3,
+    3
+   ]
+  },
+  "rebuild_robotiq_2f85": {
+   "mjcf/basic": [
+    1,
+    3
+   ],
+   "mjcf/checker": [
+    3,
+    3
+   ],
+   "codecad/basic": [
+    2,
+    3
+   ],
+   "codecad/checker": [
+    3,
+    3
+   ],
+   "mechasmith/basic": [
+    3,
+    3
+   ],
+   "mechasmith/checker": [
+    3,
+    3
+   ],
+   "mechasmith/report": [
+    3,
+    3
+   ]
+  },
+  "rebuild_go2": {
+   "mjcf/basic": [
+    1,
+    3
+   ],
+   "mjcf/checker": [
+    3,
+    3
+   ],
+   "codecad/basic": [
+    3,
+    3
+   ],
+   "codecad/checker": [
+    3,
+    3
+   ],
+   "mechasmith/basic": [
+    3,
+    3
+   ],
+   "mechasmith/checker": [
+    3,
+    3
+   ],
+   "mechasmith/report": [
+    3,
+    3
+   ]
+  },
+  "rebuild_g1": {
+   "mjcf/basic": [
+    2,
+    3
+   ],
+   "mjcf/checker": [
+    3,
+    3
+   ],
+   "codecad/basic": [
+    1,
+    3
+   ],
+   "codecad/checker": [
+    3,
+    3
+   ],
+   "mechasmith/basic": [
+    3,
+    3
+   ],
+   "mechasmith/checker": [
+    3,
+    3
+   ],
+   "mechasmith/report": [
+    3,
+    3
+   ]
+  },
+  "specify_arm": {
+   "mjcf/basic": [
+    3,
+    3
+   ],
+   "mjcf/checker": [
+    3,
+    3
+   ],
+   "codecad/basic": [
+    2,
+    3
+   ],
+   "codecad/checker": [
+    3,
+    3
+   ],
+   "mechasmith/basic": [
+    3,
+    3
+   ],
+   "mechasmith/checker": [
+    3,
+    3
+   ],
+   "mechasmith/report": [
+    3,
+    3
+   ]
+  },
+  "specify_leg": {
+   "mjcf/basic": [
+    2,
+    3
+   ],
+   "mjcf/checker": [
+    3,
+    3
+   ],
+   "codecad/basic": [
+    2,
+    3
+   ],
+   "codecad/checker": [
+    2,
+    3
+   ],
+   "mechasmith/basic": [
+    2,
+    3
+   ],
+   "mechasmith/checker": [
+    1,
+    3
+   ],
+   "mechasmith/report": [
+    1,
+    3
+   ]
+  }
+ },
+ "conditions": {
+  "mjcf/basic": {
+   "runs": 21,
+   "solved": 10,
+   "valid": 10,
+   "turns": 5.095238095238095,
+   "input_mtok": 0.06836595238095239,
+   "output_ktok": 15.316666666666666,
+   "cut_off": 4,
+   "served_by": [
+    "claude-opus-5-5"
+   ]
+  },
+  "mjcf/checker": {
+   "runs": 21,
+   "solved": 21,
+   "valid": 21,
+   "turns": 5.857142857142857,
+   "input_mtok": 0.09754190476190476,
+   "output_ktok": 14.311238095238096,
+   "cut_off": 3,
+   "served_by": [
+    "claude-opus-5-5"
+   ]
+  },
+  "codecad/basic": {
+   "runs": 21,
+   "solved": 12,
+   "valid": 13,
+   "turns": 5.761904761904762,
+   "input_mtok": 0.06443857142857143,
+   "output_ktok": 16.134,
+   "cut_off": 6,
+   "served_by": [
+    "claude-opus-5-5"
+   ]
+  },
+  "codecad/checker": {
+   "runs": 21,
+   "solved": 20,
+   "valid": 21,
+   "turns": 7.428571428571429,
+   "input_mtok": 0.11530138095238095,
+   "output_ktok": 13.853857142857143,
+   "cut_off": 1,
+   "served_by": [
+    "claude-opus-5-5"
+   ]
+  },
+  "mechasmith/basic": {
+   "runs": 21,
+   "solved": 20,
+   "valid": 21,
+   "turns": 18.476190476190474,
+   "input_mtok": 0.8355937142857143,
+   "output_ktok": 28.67533333333333,
+   "cut_off": 7,
+   "served_by": [
+    "claude-opus-5-5"
+   ]
+  },
+  "mechasmith/checker": {
+   "runs": 21,
+   "solved": 19,
+   "valid": 21,
+   "turns": 15.666666666666666,
+   "input_mtok": 0.6414444761904762,
+   "output_ktok": 24.94685714285714,
+   "cut_off": 8,
+   "served_by": [
+    "claude-opus-5-5"
+   ]
+  },
+  "mechasmith/report": {
+   "runs": 21,
+   "solved": 19,
+   "valid": 21,
+   "turns": 14.476190476190476,
+   "input_mtok": 0.6358164285714285,
+   "output_ktok": 29.031142857142857,
+   "cut_off": 7,
+   "served_by": [
+    "claude-opus-5-5"
+   ]
+  }
+ },
+ "fisher_p": {
+  "mjcf/checker vs mjcf/basic": 0.0001647989452867502,
+  "codecad/basic vs mjcf/basic": 0.7578617967687006,
+  "codecad/checker vs mjcf/basic": 0.0013928168924235013,
+  "mechasmith/basic vs mjcf/basic": 0.0013928168924235013,
+  "mechasmith/checker vs mjcf/basic": 0.0063048886809705055,
+  "mechasmith/report vs mjcf/basic": 0.0063048886809705055,
+  "mechasmith/checker vs mjcf/checker": 0.4878048780487804,
+  "mechasmith/basic vs codecad/basic": 0.00886917960088692,
+  "mechasmith/basic vs mjcf/checker": 1.0
+ }
+}

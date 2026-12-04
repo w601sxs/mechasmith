@@ -1,0 +1,46 @@
+{
+  "task": "specify_leg",
+  "condition": "mechasmith/report",
+  "seed": 1,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "oracle": false,
+  "wall_s": 497.7,
+  "leak": false,
+  "turns": 21,
+  "input_tokens": 835970,
+  "output_tokens": 43619,
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "stop": "done",
+  "tool_calls": {
+    "list_files": 2,
+    "read_file": 14,
+    "write_file": 10,
+    "run": 8,
+    "done": 1
+  },
+  "cut_off": 1,
+  "score": {
+    "task": "specify_leg",
+    "loads": true,
+    "valid": true,
+    "mass_g": 205.5,
+    "floating": 0,
+    "detached": 0,
+    "overlaps": 0,
+    "split": 0,
+    "requirements": {
+      "fixed_base": true,
+      "axis_hip_yaw": true,
+      "axis_hip_roll": true,
+      "axis_hip_pitch": true,
+      "axis_knee": true,
+      "axis_ankle": true,
+      "foot_lowest": false
+    },
+    "solved": false
+  },
+  "rescored": "specify_leg: unstated 400 g mass limit removed"
+}

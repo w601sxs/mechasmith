@@ -110,9 +110,6 @@ part.
 
 \subsection{Q2: Coding agents designing robots}
 \label{sec:agents}
-\planned{Harness built and checked with the oracle; no agent runs yet (they need API access).
-Results table and per-condition analysis go here.}
-
 \paragraph{Tasks.} Seven tasks (\code{paper/experiments/q2}). Five \emph{rebuild} tasks give a
 reference's published numbers, read from its Menagerie model: joint names, types, axes, anchors
 and ranges, actuators, link masses and overall extent, but not its file or meshes (SO-101,
@@ -140,6 +137,59 @@ zero mass error but is not valid (overlaps on the arms and the gripper, loose pi
 G1), while our \ms designs of the Robotiq, Go2 and G1 are solved. Our SO-101 follows the older
 calibration of the vendor's model, whose zero pose differs from Menagerie's, so it is not an
 answer to that task.
+
+\paragraph{Setup.} Every run uses Claude Opus 5.5 (\code{claude-opus-5-5}, effort \code{high}) with
+a budget of 60 turns and 16{,}000 output tokens per turn, and each of the 7 conditions is run three
+times on each of the 7 tasks, which gives 147 runs. A turn that reaches the output limit is
+discarded (a truncated reply cannot be returned to the model) and the agent is told so, and the
+run continues within the same turn budget; \code{read\_file} returns a file in parts of 20{,}000
+characters. Both rules were added after a pilot in which both \ms runs on G1 used a whole turn
+deliberating before writing the 29-joint design and ended with no deliverable, and they apply
+identically to every condition. The leak scan flagged 26 runs, all in the code-CAD and \ms
+conditions; on inspection every flag came from a body name that the brief itself lists (the
+SO-101's \code{moving\_jaw\_so101\_v1}) or from the agent naming its model after the robot it
+recognized, and no run copied a withheld example.
+
+\begin{table*}[t]
+\caption{Agent study: runs solved out of three per task and condition, and per condition the runs
+solved and valid out of 21, mean turns and mean tokens per run. \code{basic}: a \code{run} tool that
+reports whether the deliverable builds and loads; \code{checker}: that plus the independent
+checker as a tool; \code{report}: \ms's own build report. Claude Opus 5.5, 60 turns.}
+\label{tab:agents}
+\centering\small
+\input{generated/table_q2}
+\end{table*}
+
+\paragraph{Results.} With only the \code{basic} feedback that a model builds and loads, agents
+writing \ms solve 20 of 21 runs (vs.\ 10 of 21 writing MJCF and 12 of 21 writing code CAD;
+Fisher's exact test $p = 0.0014$ and $p = 0.0089$), and every one of the 21 \ms models is valid
+(vs.\ 10 and 13) (\cref{tab:agents}). The raw interfaces fail almost entirely on validity rather
+than on the joint or mass scores: 18 of the 19 invalid MJCF and code-CAD models have floating or
+detached parts (up to 41 floating geometries on one G1), which loading the model in MuJoCo does
+not reveal, and the SO-101 is not solved in any of its six \code{basic} runs in either raw
+interface. Giving the agent the independent checker as a tool closes this gap: MJCF reaches 21 of
+21 and code CAD 20 of 21, statistically indistinguishable from \ms with the same tool (19 of 21,
+$p = 0.49$) and from \ms with \code{basic} feedback ($p = 1.0$). \ms's own report does not improve
+over \code{basic} (19 vs.\ 20 of 21). Every remaining \ms failure, and the one code-CAD failure
+with the checker, is on the 5-DoF leg, where the agent placed the \code{foot} site at the middle of
+the sole's thickness, 1.5--15.7\,mm above its lowest point, rather than on its underside. The \ms
+runs are, however, markedly more expensive: they take 14.5--18.5 turns and 0.64--0.84\,M input
+tokens on average (vs.\ 5.1--7.4 turns and 0.06--0.12\,M for the raw interfaces), most of which
+goes to reading the library's documentation and examples.
+
+\paragraph{Interpretation.} These results indicate that construction by connection supplies, at
+authoring time, the validity that the raw interfaces obtain only from an external checker: an
+agent writing \ms needs no tool that inspects the finished model for floating parts, because a
+design with one does not build. We do not, however, find that \ms improves on a raw interface
+when the agent is given a checker, and the rebuild tasks are close to saturated under that
+condition, since their briefs list every joint anchor, axis and link mass, which a model of
+primitive shapes with explicit masses can reproduce exactly. The study has further limitations:
+it uses one model, three seeds per cell and seven tasks; the rebuilt robots are public, and the
+agent's recognition of them suggests that it may recall their published models; and the cost
+difference reflects a library the model has not seen during training, which shorter
+documentation or prior exposure could reduce. Harder tasks, in particular briefs that give
+requirements rather than anchors and masses, and repair tasks on faulty models are needed to
+measure whether the interface changes the quality of designs that a checker cannot specify.
 
 \subsection{Q3: Do authoring faults matter for learned policies?}
 \label{sec:faults}

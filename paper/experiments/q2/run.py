@@ -46,6 +46,10 @@ CONDITIONS = ["mjcf/basic", "mjcf/checker", "codecad/basic", "codecad/checker",
 EXAMPLE_DESIGNS = ["duck_leg", "so101", "robotiq_2f85", "crazyflie2", "microduck", "go2", "g1"]
 TIMEOUT = 900
 OUT_CHARS = 6000
+READ_CHARS = 20000
+
+CUT_OFF = ("(Your previous reply hit the 16000-token output limit and was discarded, including its "
+           "thinking. Deliberate less before you write files.)")
 
 SYSTEM = """You are a robotics engineer building a simulation model of a robot. You work in a
 directory with the tools write_file, read_file, list_files, run{check} and done. {how}
@@ -99,6 +103,16 @@ def _inside(ws: Path, path: str) -> Path:
 
 def _tail(s: str) -> str:
     return s if len(s) <= OUT_CHARS else "...\n" + s[-OUT_CHARS:]
+
+
+def _read(s: str, offset: int) -> str:
+    """One part of a file: tool output is tailed, but files are read in full, part by part."""
+    part = s[offset:offset + READ_CHARS]
+    end = offset + len(part)
+    if offset == 0 and end >= len(s):
+        return part
+    more = f"next part: offset={end}" if end < len(s) else "end of file"
+    return f"[characters {offset}-{end} of {len(s)}; {more}]\n{part}"
 
 
 def deliverable(ws: Path, interface: str) -> Path:
@@ -159,9 +173,10 @@ def tools_for(feedback: str) -> list[dict]:
         {"name": "write_file", "description": "Write a text file in the working directory (replaces it).",
          "input_schema": {"type": "object", "properties": {"path": {"type": "string"}, "content": {"type": "string"}},
                           "required": ["path", "content"], "additionalProperties": False}, "strict": True},
-        {"name": "read_file", "description": "Read a text file in the working directory.",
-         "input_schema": {"type": "object", "properties": {"path": {"type": "string"}}, "required": ["path"],
-                          "additionalProperties": False}, "strict": True},
+        {"name": "read_file", "description": f"Read a text file in the working directory, {READ_CHARS} characters "
+                                              "at a time from `offset` (default 0); says where the next part starts.",
+         "input_schema": {"type": "object", "properties": {"path": {"type": "string"}, "offset": {"type": "integer"}},
+                          "required": ["path"], "additionalProperties": False}, "strict": True},
         {"name": "list_files", "description": "List the files in the working directory.",
          "input_schema": {"type": "object", "properties": {}, "additionalProperties": False}, "strict": True},
         {"name": "run", "description": "Build the deliverable and load it with MuJoCo; returns errors or a summary.",
@@ -184,7 +199,7 @@ def execute(ws: Path, interface: str, feedback: str, name: str, args: dict) -> t
             p.write_text(args["content"])
             return f"wrote {args['path']} ({len(args['content'])} chars)", False
         if name == "read_file":
-            return _tail(_inside(ws, args["path"]).read_text()), False
+            return _read(_inside(ws, args["path"]).read_text(), int(args.get("offset") or 0)), False
         if name == "list_files":
             return "\n".join(str(p.relative_to(ws)) for p in sorted(ws.rglob("*"))
                              if p.is_file() and "meshes" not in p.parts and "out" not in p.parts[:1]), False
@@ -220,8 +235,17 @@ def agent(ws: Path, interface: str, feedback: str, brief: str, a) -> dict:
         with transcript.open("a") as fh:
             fh.write(json.dumps({"turn": log["turns"], "stop": r.stop_reason,
                                  "content": [b.to_dict() for b in r.content]}) + "\n")
+        if r.stop_reason == "max_tokens":
+            # A cut-off turn is dropped (a truncated thinking or tool_use block cannot be sent back)
+            # and the agent is told so; the run goes on within the turn budget.
+            log["cut_off"] = log.get("cut_off", 0) + 1
+            last = messages[-1]
+            if isinstance(last["content"], str):
+                last["content"] = [{"type": "text", "text": last["content"]}]
+            last["content"] = last["content"] + [{"type": "text", "text": CUT_OFF}]
+            continue
         messages.append({"role": "assistant", "content": r.content})
-        if r.stop_reason in ("refusal", "max_tokens", "end_turn"):
+        if r.stop_reason in ("refusal", "end_turn"):
             log["stop"] = r.stop_reason
             break
         results, finished = [], False

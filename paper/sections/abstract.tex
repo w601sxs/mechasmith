@@ -15,6 +15,8 @@ gripper, a quadrotor, a biped, a quadruped and a 29-DoF humanoid were rebuilt fr
 references in 62--244 lines each, with every joint axis within 0.8\,mm of the reference's and
 total mass within 6.2\% where the reference's mass is independent, and the resulting models train
 locomotion policies directly.
-\planned{one sentence with the headline number of the agent study (\cref{sec:agents}):
-success rate of agents using \ms against agents writing MJCF/URDF or free-placement code CAD.}
+In a study of 147 runs of a coding agent on seven rebuild and specification tasks, agents writing
+\ms produce a valid model that meets the task in 20 of 21 runs with only build-and-load feedback
+(vs.\ 10 of 21 writing MJCF and 12 of 21 writing code CAD), a gap that the raw interfaces close
+only when given an independent checker as a tool.
 \end{abstract}

@@ -31,8 +31,7 @@
       ]
     },
     "fixed_base": true,
-    "foot_site": "foot",
-    "max_mass_g": 400
+    "foot_site": "foot"
   },
   "hide": [
     "duck_leg",

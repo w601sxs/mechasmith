@@ -46,9 +46,10 @@ Our contributions are:
   closed kinematic loops, thrust-vectoring rotors and torque-controlled legged platforms, each
   matching its reference's joint axes, and models that train walking policies without further
   editing (\cref{sec:fidelity,sec:rl}).
-\item \planned{A benchmark of Rebuild, Specify and Repair tasks for actuated robots, scored by an
-  independent checker, comparing agents writing MJCF/URDF, code CAD, the Articraft SDK and \ms,
-  with ablations of each verifier (\cref{sec:agents}).}
+\item A study of 147 coding-agent runs on seven rebuild and specification tasks, scored by an
+  independent checker, in which agents writing \ms produce valid models that meet the task in 20
+  of 21 runs with only build feedback (vs.\ 10 and 12 of 21 for MJCF and code CAD), and in which
+  the raw interfaces close the gap only when given that checker as a tool (\cref{sec:agents}).
 \item A fault-injection study on 96 training runs showing that a flipped joint axis, a moved
   joint and a misplaced foot contact produce policies that walk on the faulty model and fall on the
   correct one, and that domain randomization does not hide them (\cref{sec:faults}).

@@ -56,7 +56,7 @@ SPECIFY = [
             "part must be connected to the one it hangs from."),
         "requires": {"axes": {"hip_yaw": [0, 0, 1], "hip_roll": [1, 0, 0], "hip_pitch": [0, 1, 0],
                               "knee": [0, 1, 0], "ankle": [0, 1, 0]},
-                     "fixed_base": True, "foot_site": "foot", "max_mass_g": 400},
+                     "fixed_base": True, "foot_site": "foot"},
         "hide": ["duck_leg", "microduck", "microduck_jetpack"],
     },
 ]

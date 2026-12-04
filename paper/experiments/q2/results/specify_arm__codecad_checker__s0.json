@@ -1,0 +1,43 @@
+{
+  "task": "specify_arm",
+  "condition": "codecad/checker",
+  "seed": 0,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "oracle": false,
+  "wall_s": 96.6,
+  "leak": false,
+  "turns": 5,
+  "input_tokens": 27018,
+  "output_tokens": 8417,
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "stop": "done",
+  "tool_calls": {
+    "list_files": 1,
+    "read_file": 2,
+    "write_file": 1,
+    "run": 1,
+    "check": 1,
+    "done": 1
+  },
+  "score": {
+    "task": "specify_arm",
+    "loads": true,
+    "valid": true,
+    "mass_g": 152.5,
+    "floating": 0,
+    "detached": 0,
+    "overlaps": 0,
+    "split": 0,
+    "reach_mm": 322.3,
+    "requirements": {
+      "fixed_base": true,
+      "mass": true,
+      "hinges": true,
+      "reach": true
+    },
+    "solved": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "task": "specify_leg",
+  "condition": "codecad/checker",
+  "seed": 1,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "oracle": false,
+  "wall_s": 114.2,
+  "leak": false,
+  "turns": 5,
+  "input_tokens": 30964,
+  "output_tokens": 10137,
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "stop": "done",
+  "tool_calls": {
+    "list_files": 1,
+    "read_file": 2,
+    "write_file": 1,
+    "run": 1,
+    "check": 1,
+    "done": 1
+  },
+  "score": {
+    "task": "specify_leg",
+    "loads": true,
+    "valid": true,
+    "mass_g": 620.9,
+    "floating": 0,
+    "detached": 0,
+    "overlaps": 0,
+    "split": 0,
+    "requirements": {
+      "fixed_base": true,
+      "axis_hip_yaw": true,
+      "axis_hip_roll": true,
+      "axis_hip_pitch": true,
+      "axis_knee": true,
+      "axis_ankle": true,
+      "foot_lowest": true
+    },
+    "solved": true
+  },
+  "rescored": "specify_leg: unstated 400 g mass limit removed"
+}

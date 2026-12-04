@@ -8,7 +8,7 @@ One model, one task, one interface per run; everything else is held fixed.
 | Feedback | `basic` (builds and loads, or the error), `checker` (+ the independent checker as a tool), `report` (mechasmith's own report; mechasmith only) |
 | Conditions | 7: `mjcf/basic`, `mjcf/checker`, `codecad/basic`, `codecad/checker`, `mechasmith/basic`, `mechasmith/checker`, `mechasmith/report` |
 | Tools | `write_file`, `read_file`, `list_files`, `run`, (`check`), `done`: identical across conditions |
-| Budget | 60 turns, 16k output tokens per turn, effort `high` |
+| Budget | 60 turns, 16k output tokens per turn, effort `high`; a turn cut off at the limit is dropped, the agent is told, and the run goes on; `read_file` pages files 20k characters at a time |
 | Scoring | `score.py`, on the MJCF each run ends with, with `checker.py` only (nothing from mechasmith) |
 
 The factorial separates the two things a mechasmith win could come from: the interface
@@ -60,7 +60,26 @@ for `mechasmith`) and checks the pipeline without API calls.
 
 The references fail validity, not the joint or mass scores: report those separately from `solved`.
 
+## Results (2026-12-03)
+
+147 runs, `claude-opus-5-5` effort `high` through Scale's smig gateway (Anthropic endpoint
+`https://smig-prod.ml-serving-internal.scale.com/anthropic`). Per-run results are in `results/`
+(workspaces in the untracked `runs_grid/`); `aggregate.py` writes `paper/generated/q2.json` and
+`table_q2.tex`.
+
+| | mjcf/basic | mjcf/checker | codecad/basic | codecad/checker | mechasmith/basic | mechasmith/checker | mechasmith/report |
+|---|---|---|---|---|---|---|---|
+| solved / 21 | 10 | 21 | 12 | 20 | 20 | 19 | 19 |
+| valid / 21 | 10 | 21 | 13 | 21 | 21 | 21 | 21 |
+| mean input tokens (M) | 0.07 | 0.10 | 0.06 | 0.12 | 0.84 | 0.64 | 0.64 |
+
+- `specify_leg` no longer scores a 400 g mass limit: the brief never stated it. Its 21 runs were
+  rescored from their workspaces (`rescored` in result.json).
+- The leak scan flags robot names (the SO-101 brief lists `moving_jaw_so101_v1`; agents name their
+  model after the robot). All 26 flags in the grid are of that kind.
+- Pilot runs (old harness, before the cut-off and paging rules) are in the untracked `runs/`.
+
 ## Not done
 
 - Condition C (the Articraft SDK) is not wired in.
-- No API runs yet: this harness has only been run with `--oracle`.
+- Repair tasks.

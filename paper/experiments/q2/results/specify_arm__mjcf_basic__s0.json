@@ -1,0 +1,42 @@
+{
+  "task": "specify_arm",
+  "condition": "mjcf/basic",
+  "seed": 0,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "oracle": false,
+  "wall_s": 73.0,
+  "leak": false,
+  "turns": 5,
+  "input_tokens": 33431,
+  "output_tokens": 7627,
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "stop": "done",
+  "tool_calls": {
+    "list_files": 1,
+    "read_file": 2,
+    "write_file": 2,
+    "run": 2,
+    "done": 1
+  },
+  "score": {
+    "task": "specify_arm",
+    "loads": true,
+    "valid": true,
+    "mass_g": 213.0,
+    "floating": 0,
+    "detached": 0,
+    "overlaps": 0,
+    "split": 0,
+    "reach_mm": 335.3,
+    "requirements": {
+      "fixed_base": true,
+      "mass": true,
+      "hinges": true,
+      "reach": true
+    },
+    "solved": true
+  }
+}

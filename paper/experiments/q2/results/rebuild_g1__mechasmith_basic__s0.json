@@ -1,0 +1,41 @@
+{
+  "task": "rebuild_g1",
+  "condition": "mechasmith/basic",
+  "seed": 0,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "oracle": false,
+  "wall_s": 476.9,
+  "leak": false,
+  "turns": 19,
+  "input_tokens": 934090,
+  "output_tokens": 38298,
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "stop": "end_turn",
+  "tool_calls": {
+    "list_files": 2,
+    "read_file": 9,
+    "write_file": 10,
+    "run": 10
+  },
+  "cut_off": 1,
+  "score": {
+    "task": "rebuild_g1",
+    "loads": true,
+    "valid": true,
+    "mass_g": 33341.3,
+    "floating": 0,
+    "detached": 0,
+    "overlaps": 0,
+    "split": 0,
+    "joint_success": 1.0,
+    "joints_missing": 0,
+    "sign_ok": true,
+    "axis_err_deg": 0.0,
+    "line_err_mm": 0.03,
+    "mass_err": 0.0,
+    "solved": true
+  }
+}
