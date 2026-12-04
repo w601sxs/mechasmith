@@ -1,0 +1,36 @@
+{
+ "no DR": {
+  "seeds": 3,
+  "final_reward_mean": 145.2,
+  "final_reward_sd": 4.7,
+  "final_episode_length_mean": 999.4,
+  "steps_to_90pct_mstep": [
+   128.77824,
+   150.24128,
+   171.70432
+  ],
+  "train_minutes": [
+   26.94,
+   26.81,
+   26.55
+  ],
+  "eval_sps_mean": 16224
+ },
+ "DR": {
+  "seeds": 3,
+  "final_reward_mean": 139.2,
+  "final_reward_sd": 5.1,
+  "final_episode_length_mean": 994.9,
+  "steps_to_90pct_mstep": [
+   171.70432,
+   150.24128,
+   150.24128
+  ],
+  "train_minutes": [
+   27.2,
+   27.19,
+   26.94
+  ],
+  "eval_sps_mean": 16091
+ }
+}

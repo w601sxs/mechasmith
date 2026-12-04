@@ -1,0 +1,127 @@
+{
+ "run": "mass_scale-trunk-0.75-s2-dr",
+ "job": "job_dc7eibsb358g08dcss60",
+ "train_minutes": 27.4,
+ "points": [
+  {
+   "step": 0,
+   "minutes": 1.61,
+   "eval/episode_reward": 1.8645,
+   "eval/avg_episode_length": 39.4141,
+   "eval/episode_reward/tracking_lin_vel": 53.5894,
+   "eval/sps": 2667.4443
+  },
+  {
+   "step": 21463040,
+   "minutes": 4.85,
+   "eval/episode_reward": 94.9949,
+   "eval/avg_episode_length": 909.6016,
+   "eval/episode_reward/tracking_lin_vel": 2571.3076,
+   "eval/sps": 2658.6002
+  },
+  {
+   "step": 42926080,
+   "minutes": 6.68,
+   "eval/episode_reward": 100.1268,
+   "eval/avg_episode_length": 931.4688,
+   "eval/episode_reward/tracking_lin_vel": 2690.1287,
+   "eval/sps": 15812.9316
+  },
+  {
+   "step": 64389120,
+   "minutes": 8.48,
+   "eval/episode_reward": 105.4425,
+   "eval/avg_episode_length": 954.5625,
+   "eval/episode_reward/tracking_lin_vel": 2829.9695,
+   "eval/sps": 15908.4817
+  },
+  {
+   "step": 85852160,
+   "minutes": 10.29,
+   "eval/episode_reward": 106.7876,
+   "eval/avg_episode_length": 942.7812,
+   "eval/episode_reward/tracking_lin_vel": 2868.1895,
+   "eval/sps": 15923.6733
+  },
+  {
+   "step": 107315200,
+   "minutes": 12.04,
+   "eval/episode_reward": 117.8126,
+   "eval/avg_episode_length": 973.8672,
+   "eval/episode_reward/tracking_lin_vel": 3201.571,
+   "eval/sps": 15875.424
+  },
+  {
+   "step": 128778240,
+   "minutes": 13.8,
+   "eval/episode_reward": 127.2852,
+   "eval/avg_episode_length": 967.6641,
+   "eval/episode_reward/tracking_lin_vel": 3442.437,
+   "eval/sps": 15893.327
+  },
+  {
+   "step": 150241280,
+   "minutes": 15.51,
+   "eval/episode_reward": 137.2472,
+   "eval/avg_episode_length": 994.5078,
+   "eval/episode_reward/tracking_lin_vel": 3678.7168,
+   "eval/sps": 15859.3923
+  },
+  {
+   "step": 171704320,
+   "minutes": 17.21,
+   "eval/episode_reward": 138.174,
+   "eval/avg_episode_length": 991.9141,
+   "eval/episode_reward/tracking_lin_vel": 3675.3953,
+   "eval/sps": 15880.1658
+  },
+  {
+   "step": 193167360,
+   "minutes": 18.95,
+   "eval/episode_reward": 140.2249,
+   "eval/avg_episode_length": 993.6094,
+   "eval/episode_reward/tracking_lin_vel": 3703.6331,
+   "eval/sps": 15809.8531
+  },
+  {
+   "step": 214630400,
+   "minutes": 20.64,
+   "eval/episode_reward": 140.9478,
+   "eval/avg_episode_length": 992.7031,
+   "eval/episode_reward/tracking_lin_vel": 3732.7134,
+   "eval/sps": 15933.8786
+  },
+  {
+   "step": 236093440,
+   "minutes": 22.35,
+   "eval/episode_reward": 142.7175,
+   "eval/avg_episode_length": 1000.0,
+   "eval/episode_reward/tracking_lin_vel": 3748.4111,
+   "eval/sps": 15820.8748
+  },
+  {
+   "step": 257556480,
+   "minutes": 24.04,
+   "eval/episode_reward": 143.8638,
+   "eval/avg_episode_length": 1000.0,
+   "eval/episode_reward/tracking_lin_vel": 3756.373,
+   "eval/sps": 15827.5525
+  },
+  {
+   "step": 279019520,
+   "minutes": 25.71,
+   "eval/episode_reward": 143.9113,
+   "eval/avg_episode_length": 1000.0,
+   "eval/episode_reward/tracking_lin_vel": 3754.5435,
+   "eval/sps": 15857.4685
+  },
+  {
+   "step": 300482560,
+   "minutes": 27.38,
+   "eval/episode_reward": 144.2217,
+   "eval/avg_episode_length": 1000.0,
+   "eval/episode_reward/tracking_lin_vel": 3754.6663,
+   "eval/sps": 15898.3564
+  }
+ ]
+}

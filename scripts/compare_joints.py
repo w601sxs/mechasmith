@@ -5,7 +5,8 @@ usage: python scripts/compare_joints.py <reference.xml> build/<design> [--site o
 Joints are matched by name. Placement is compared as axis LINES (an anchor can sit
 anywhere along its axis): the distance from our axis line to the reference anchor, the
 angle between the axes, and whether the sign agrees. Both models are taken at their
-zero pose in their own world frame, so author designs in the reference's frame.
+zero pose. Fixed bases are compared in their world frames (author designs in the reference's
+frame); floating bases are first aligned by the translation that best fits the axis lines.
 """
 import argparse
 import json
@@ -32,9 +33,24 @@ def load(path):
 
 rm, rd = load(a.reference)
 om, od = load(a.build / "scene.xml")
-# Floating robots sit at different heights in the two files: compare them root to root.
+# A floating robot's world position is arbitrary, and its root frame may sit at a different point
+# of the trunk in the two files, so for floating bases the models are aligned by the one translation
+# that best fits our axis lines to the reference anchors (least squares over the matched joints).
+# Fixed bases are compared in the world frame as they are.
 free = lambda m: m.njnt > 0 and m.jnt_type[0] == mujoco.mjtJoint.mjJNT_FREE
-shift = (rd.xpos[1] - od.xpos[1]) if free(rm) and free(om) else np.zeros(3)
+shift = np.zeros(3)
+if free(rm) and free(om):
+    A, b = np.zeros((3, 3)), np.zeros(3)
+    for i in range(rm.njnt):
+        name = rm.joint(i).name
+        if rm.jnt_type[i] == mujoco.mjtJoint.mjJNT_FREE or name not in [om.joint(k).name for k in range(om.njnt)]:
+            continue
+        j = om.joint(name).id
+        P = np.eye(3) - np.outer(od.xaxis[j], od.xaxis[j])
+        A += P
+        b += P @ (rd.xanchor[i] - od.xanchor[j])
+    shift = np.linalg.lstsq(A, b, rcond=None)[0]
+    print(f"floating base: aligned by {np.round(shift * 1000, 1).tolist()} mm")
 rows = []
 print(f"{'joint':16s} {'axis-line mm':>12s} {'angle deg':>9s} {'sign':>5s} {'range ours':>17s} {'range ref':>17s}")
 for i in range(rm.njnt):
@@ -91,4 +107,4 @@ for pair in a.body:
 kinds = lambda m: sorted(str(mujoco.mjtSensor(m.sensor_type[i])).split(".")[-1] for i in range(m.nsensor))
 if rm.nsensor:
     print(f"sensors ours {kinds(om)}\n        ref  {kinds(rm)}")
-(a.build / "compare_reference.json").write_text(json.dumps({"joints": rows, "mass_g": [mo, mr]}, indent=2))
+(a.build / "compare_reference.json").write_text(json.dumps({"joints": rows, "mass_g": [mo, mr], "shift_mm": (shift * 1000).round(2).tolist()}, indent=2))

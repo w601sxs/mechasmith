@@ -1,7 +1,61 @@
 \section{Per-robot iteration records}
 \label{app:iterations}
-\planned{Condense \code{docs/iterations/\{robotiq\_2f85,crazyflie2,go2,g1\}.md}: round-1
-failure table, library change it drove, round-2 result.}
+Four of the designs were built in two rounds: a first version written with the library as it
+stood, a list of what was wrong with it, the library changes that list called for, and a second
+version written with them. \Cref{tab:iterations} condenses the records in
+\code{docs/iterations/}, which also keep each first-round design file.
+
+\begin{table*}[t]
+\caption{Two-round rebuilds. Round 1 uses the library as it stood before the robot; round 2 the
+library after the listed changes. Figures are from the build reports and
+\code{scripts/compare\_joints.py} against the MuJoCo Menagerie model.}
+\label{tab:iterations}
+\centering\small
+\begin{tabular}{p{0.10\linewidth}p{0.28\linewidth}p{0.27\linewidth}p{0.24\linewidth}}
+\toprule
+Robot & Round 1 & Library change & Round 2 \\
+\midrule
+Robotiq 2F-85 & No closed loops and no unactuated pins: each finger an open chain with a fake
+servo at the driver pivot, one actuator per finger; at 0.8\,rad the pad sits 17.7\,mm further in and
+24.2\,mm lower than the reference's, tilted 45.8\textdegree{} (vs.\ 1.4\textdegree); 754\,g
+vs.\ 1053\,g. &
+\code{hinge} (passive pins; a pin between connected parts closes a loop as an equality
+constraint); \code{couple} (one joint follows another); joint springs; pose solving for models
+with loops. &
+The real five-bar linkage; pad within 1.1\,mm and 0.4\textdegree{} of the reference through the
+stroke; 8 axes coincident; 1056\,g. \\
+\addlinespace
+Crazyflie 2.1 & No way to produce thrust or export sensors; the stand test crashed on a robot
+without joint actuators; 29.1\,g vs.\ 27.0\,g. &
+\code{rotor} (thrust and reaction torque per rotor); \code{imu}; a hover keyframe from the
+rotor allocation; a hover test with a controllability check and closed-loop recovery. &
+27.08\,g; thrust-to-weight 2.26; levels from a 10\textdegree{} tilt to 0.01\textdegree; the
+reference's three sensors. \\
+\addlinespace
+Go2 & Mirrored hip axes flipped (Unitree keeps both sides' axes); hand-drawn motors made the legs
+33\% heavy; 28 overlaps at home; position servos only. &
+\code{MotorSpec} and \code{motor} from a datasheet (armature from rotor inertia and gear ratio);
+torque control; a mirror convention that keeps axes; fitted primitive collisions; contact
+sensors; keyframes. &
+12 axes coincident; 14.85\,kg vs.\ 15.21\,kg; no overlaps at home; stands on its PD gains. \\
+\addlinespace
+G1 & Per-joint mirror conventions not expressible (right shoulder pitch 32\textdegree{} off);
+32 overlaps at home where axes cross; masses copied by hand onto drawn parts. &
+\code{chain} (limbs from a joint table, clear by construction); per-link mass budgets; a mirror
+that keeps each axis closest to the original; damping ratio and sensor noise. &
+29 axes coincident; no overlaps at home; stands with 0.0\textdegree{} pitch (the reference:
+$-0.1$\textdegree). \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Every change was made in the library rather than in the design, so the later designs use it
+directly: \code{motor} and torque control from the Go2 are used by the G1, \code{hinge} from the
+gripper drives the Go2's knee, and the mirror convention generalized in the G1 round
+replaced the one introduced for the Go2. The records also list what remains open for each robot;
+the most consequential are that a URDF cannot carry the gripper's loops, that the Crazyflie's
+thrust is linear in its control with no motor dynamics, and that the Go2's torso roll inertia is
+43\% below the reference's because its internal layout is not modelled.
 
 \section{The independent checker}
 \label{app:checker}
@@ -62,7 +116,54 @@ do not all touch, and the design is fixed. A contact-area rule would close this 
 
 \section{Agent study protocol}
 \label{app:protocol}
-\planned{Prompts, tool access, budgets, fault-injection procedure, checker implementation.}
+\paragraph{Agent study (Q2).} Each run starts in a fresh working directory holding
+\code{BRIEF.md} and \code{examples/}, which for the \ms condition holds the bundled designs and,
+under \code{docs/}, the API reference and \code{AGENTS.md}; for the MJCF condition it holds the
+same designs' exported MJCF files, and for code CAD one two-link build123d script that exports
+meshes and writes an MJCF. The examples of the robot being rebuilt are removed in every
+condition. The system prompt is the same apart from one sentence naming the deliverable
+(\code{robot.xml}, a \code{build.py} that writes it, or \code{design.py}):
+\begin{quote}\small
+You are a robotics engineer building a simulation model of a robot. You work in a directory with
+the tools write\_file, read\_file, list\_files, run and done. [deliverable] Read the examples in
+examples/ before you start. When the model meets the brief as well as you can make it, call done.
+\end{quote}
+The first user message is the brief. A rebuild brief asks for the robot under its joint names and
+in the frame of its root body and appends the reference's facts as JSON; the specify briefs are
+prose, for example the leg: ``Design one 5-DoF leg for a small biped, hanging from a fixed block
+that stands in for the trunk, built from hobby servos of 34 x 20 x 26\,mm (18\,g, 0.6\,N\,m
+stall). Joints, named exactly: \code{hip\_yaw} (axis +z), \code{hip\_roll} (axis +x),
+\code{hip\_pitch}, \code{knee} and \code{ankle} (all three axis +y) \ldots{} End the leg in a flat
+sole about 70 x 35\,mm with a site named \code{foot} at its centre, which must be the lowest point
+of the robot.'' The tools are \code{write\_file}, \code{read\_file} (20{,}000 characters per
+call, with an offset), \code{list\_files}, \code{run} (build the deliverable and load it in
+MuJoCo, returning the error or a summary of bodies, joints and mass), \code{done}, and in the
+\code{checker} conditions \code{check}, which runs the checker of \cref{app:checker} on the
+exported MJCF and returns its findings; in the \code{report} condition \code{run} returns \ms's
+JSON report. Tool output is cut to its last part beyond a fixed length. A run ends when the agent
+calls \code{done} or stops calling tools, or after 60 turns; the final \code{build.py} or
+\code{design.py} is then built once more, and \code{score.py} scores the MJCF the working
+directory holds, counting a run that leaves none as not valid. Agent code runs on the host machine, outside the scored model.
+
+\paragraph{Fault injection (Q3).} A fault edits the correct MJX training model through MuJoCo's
+\code{MjSpec} and recompiles it (\code{paper/experiments/q3/faults.py}): an axis tilt rotates the
+joint axis about a fixed perpendicular (180\textdegree{} negates it), an anchor shift moves the
+child body and its subtree along the link, a centre-of-mass shift moves the body's inertial frame
+forward, a mass scale multiplies mass and inertia, and a foot offset moves the sole's collision
+geometry forward. Each faulty model trains the PPO configuration of \cref{sec:rl} (four hidden
+layers of 128 units, discount 0.97, learning rate $3\times10^{-4}$, 8192 environments,
+$3\times10^8$ steps, 1000-step episodes with a random push of up to 0.05\,m/s every 150 steps) for seeds 0--2, once without
+and once with domain randomization (per environment: every body's mass scaled by
+$\mathcal{U}(0.8,1.2)$, its centre of mass moved by up to 5\,mm per axis, floor friction in
+$\mathcal{U}(0.6,1.4)$). Each policy is evaluated, on the faulty model and on the correct one, in
+64 episodes of 10\,s for each of three held commands (0.15\,m/s forward, 0.30\,m/s forward, and
+0.10\,m/s while turning at 0.6\,rad/s), starting from the home pose with small joint noise and no
+pushes, and reported as fall rate and the mean absolute error of forward speed and turn rate. The
+96 runs were made on one H100 each through a batch scheduler; jobs preempted before finishing were
+rerun from the start.
+
+\paragraph{Checker.} The checker that scores Q2 and the detection study is described in
+\cref{app:checker}.
 
 \section{Reproducibility}
 All numbers in \cref{tab:designs} are produced by \code{paper/scripts/collect\_results.py

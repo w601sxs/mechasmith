@@ -19,21 +19,32 @@ the build reports.
   \centering
   \caption{The bundled designs, from their build reports. LoC: non-blank, non-comment lines of the
   design file. $\Delta m$: total mass against the reference model (omitted where there is no
-  independent reference; the G1's link masses are taken from its reference as budgets). Coll.:
+  independent reference; the G1's link masses are taken from its reference as budgets). Ref.\
+  lines: non-blank lines of the reference MJCF (robot files only). Axis line: largest distance
+  between a joint's axis line and the reference's, at the zero pose. Coll.:
   overlapping part pairs at home. Full range: joints whose sweep reaches both declared limits;
   the limits found are physical self-contacts (gripper pads meeting at closure, left and right
   feet meeting at full abduction, the SO-101 elbow stopping at 2.36\,rad as the reference's
   does). Test: the class test of \cref{sec:report}; Microduck's reference model also fails the
   actuator-only stand test at its real mass.}
   \label{tab:designs}
+  \small\setlength{\tabcolsep}{4pt}
   \input{generated/table_designs}
 \end{table*}
 
-\planned{Joint-axis agreement per design from \code{scripts/compare\_joints.py} against each
-reference (max distance between axis lines in mm, max angle in degrees) as two extra columns;
-README reports $\le$0.2\,mm for SO-101, $\le$0.8\,mm for Microduck, coincident for the others.
-Extend \code{collect\_results.py} to run it.}
-\planned{Authoring effort: lines of the reference MJCF/URDF vs.\ lines of the design file.}
+Every joint of the six rebuilt designs lies on its reference's axis: the largest distance between
+an axis line and the reference's is 0.7\,mm (Microduck's head roll), the axis angles agree to
+within 0.05\textdegree{} and no axis has its sign flipped (\cref{tab:designs}, from
+\code{scripts/compare\_joints.py}). Fixed bases are compared in the world frame as exported;
+floating bases are first aligned by the single translation that best fits the axis lines, because
+the two files place the root frame at different points of the trunk (15\,mm apart for Microduck,
+3\,mm for Go2 and G1) and a root frame is a convention rather than a property of the robot. The
+remaining differences are in mass, which agrees to within 6.2\% for the five designs with an
+independent reference (\cref{sec:discussion} discusses the parts that are not modelled). The design files are also shorter
+than the references they reproduce: 62--244 lines against 124--331 lines of reference MJCF,
+although the comparison favours the references, since a reference MJCF lists the joints, inertials
+and mesh names but leaves the geometry to separately exported CAD meshes, while a design file
+also produces every part's shape.
 
 \subsection{Which checks see authoring faults?}
 \label{sec:detect}
@@ -145,7 +156,8 @@ discarded (a truncated reply cannot be returned to the model) and the agent is t
 run continues within the same turn budget; \code{read\_file} returns a file in parts of 20{,}000
 characters. Both rules were added after a pilot in which both \ms runs on G1 used a whole turn
 deliberating before writing the 29-joint design and ended with no deliverable, and they apply
-identically to every condition. The leak scan flagged 26 runs, all in the code-CAD and \ms
+identically to every condition (\cref{app:protocol} gives the prompt, tools and workspace).
+The leak scan flagged 26 runs, all in the code-CAD and \ms
 conditions; on inspection every flag came from a body name that the brief itself lists (the
 SO-101's \code{moving\_jaw\_so101\_v1}) or from the agent naming its model after the robot it
 recognized, and no run copied a withheld example.
@@ -255,7 +267,25 @@ and we expect the thresholds, though not the ordering of the faults, to depend o
 \subsection{Q4: Training on generated models}
 \label{sec:rl}
 The MJX export of \code{microduck} trains with Brax PPO~\citep{freeman2021brax,schulman2017ppo}
-to track 0.3\,m/s velocity commands with an even gait after $3\times10^8$ environment steps
-(about 25 minutes on one GPU), and a single policy for \code{microduck\_jetpack} walks, hops,
-flies and lands. Both use the build outputs unedited.
-\planned{Report learning curves and the hardware used; state seeds and variance.}
+to track velocity commands of up to 0.3\,m/s with an even gait, using the build output unedited.
+\Cref{fig:curves} shows the six training runs on the correct model that serve as the reference
+condition of \cref{sec:faults}: three seeds without and three with domain randomization, each
+$3\times10^8$ environment steps with 8192 parallel environments on one NVIDIA H100 (27\,min per
+run, all six within 0.7\,min of each other). Mean episode length exceeds 950 of the 1000 possible steps by $1.7\times10^8$
+steps in every run, and the final evaluation reward is $145.2\pm4.7$ without DR and $139.2\pm5.1$
+with it (mean $\pm$ s.d.\ over seeds); every one of the six policies tracks the slow, fast and
+turning commands on the correct model without a fall (\cref{tab:faults}). A single policy for
+\code{microduck\_jetpack}, trained on its MJX export in the same way, walks, hops, flies and
+lands. It was developed over eight reward iterations, the later ones of up to $1.5\times10^9$ steps
+(about 2.5--3\,h on one H100, one seed per iteration), so we report it as a demonstration that the
+export supports a harder, multi-modal task rather than as a measured result; its per-skill
+scorecard over three start states is in \code{examples/rl\_jetpack/README.md}.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{q4_curves.pdf}
+  \caption{Training \code{microduck} on its unedited MJX export: evaluation reward and episode
+  length (limit 1000) against environment steps, mean over three seeds with the range shaded,
+  with and without domain randomization.}
+  \label{fig:curves}
+\end{figure}

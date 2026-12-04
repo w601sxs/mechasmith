@@ -18,7 +18,15 @@
       "reach_mm": 439.0,
       "holds": true
     },
-    "build_s": 14.4
+    "build_s": 3.5,
+    "reference": {
+      "ref_file": "refs:SO-ARM100/Simulation/SO101/so101_old_calib.xml",
+      "ref_lines": 124,
+      "matched_joints": 6,
+      "axis_line_mm_max": 0.2,
+      "angle_deg_max": 0.0,
+      "sign_flips": 0
+    }
   },
   {
     "design": "robotiq_2f85",
@@ -32,7 +40,15 @@
     "swept_joints": 1,
     "full_range_joints": 0,
     "test": null,
-    "build_s": 4.9
+    "build_s": 1.4,
+    "reference": {
+      "ref_file": "menagerie:robotiq_2f85/2f85.xml",
+      "ref_lines": 177,
+      "matched_joints": 8,
+      "axis_line_mm_max": 0.0,
+      "angle_deg_max": 0.0,
+      "sign_flips": 0
+    }
   },
   {
     "design": "crazyflie2",
@@ -57,7 +73,12 @@
       "yaw_rate_dps": -0.0,
       "hovers": true
     },
-    "build_s": 1.7
+    "build_s": 0.4,
+    "reference": {
+      "ref_file": "menagerie:bitcraze_crazyflie_2/cf2.xml",
+      "ref_lines": 125,
+      "matched_joints": 0
+    }
   },
   {
     "design": "microduck",
@@ -82,7 +103,15 @@
       "pd_stiffness_ratio": 0.38,
       "note": "servo stiffness alone cannot hold this pose upright (ratio < 1): it leans until the feet stop it; an active balance controller (e.g. an RL policy) is required"
     },
-    "build_s": 91.3
+    "build_s": 20.8,
+    "reference": {
+      "ref_file": "refs:microduck_rl_8dfc08f/src/mjlab_microduck/robot/microduck/scene.xml",
+      "ref_lines": 311,
+      "matched_joints": 14,
+      "axis_line_mm_max": 0.7,
+      "angle_deg_max": 0.0,
+      "sign_flips": 0
+    }
   },
   {
     "design": "microduck_jetpack",
@@ -107,7 +136,8 @@
       "yaw_rate_dps": 0.01,
       "hovers": true
     },
-    "build_s": 50.1
+    "build_s": 23.6,
+    "reference": {}
   },
   {
     "design": "go2",
@@ -132,7 +162,15 @@
       "pd_stiffness_ratio": 1.69,
       "note": "servo stiffness alone can hold this pose upright"
     },
-    "build_s": 8.2
+    "build_s": 1.6,
+    "reference": {
+      "ref_file": "menagerie:unitree_go2/go2.xml",
+      "ref_lines": 212,
+      "matched_joints": 12,
+      "axis_line_mm_max": 0.0,
+      "angle_deg_max": 0.0,
+      "sign_flips": 0
+    }
   },
   {
     "design": "g1",
@@ -157,7 +195,15 @@
       "pd_stiffness_ratio": 1.46,
       "note": "servo stiffness alone can hold this pose upright"
     },
-    "build_s": 59.0
+    "build_s": 18.0,
+    "reference": {
+      "ref_file": "menagerie:unitree_g1/g1.xml",
+      "ref_lines": 331,
+      "matched_joints": 29,
+      "axis_line_mm_max": 0.1,
+      "angle_deg_max": 0.0,
+      "sign_flips": 0
+    }
   },
   {
     "design": "duck_leg",
@@ -171,6 +217,7 @@
     "swept_joints": 5,
     "full_range_joints": 5,
     "test": null,
-    "build_s": 4.0
+    "build_s": 0.8,
+    "reference": {}
   }
 ]

@@ -34,9 +34,29 @@ Parts are placed only by connection, root outward:
 \end{itemize}
 Because placement is computed and contact is checked at each call, the robot is a connected graph
 of touching parts by construction. Re-connecting an already placed part must agree with its pose,
-which catches over-constrained mistakes.
-\note{Add a formal statement: invariant (every part reachable from the root through checked
-contacts) and the proof sketch by induction over calls.}
+which catches over-constrained mistakes. Stated precisely, let an assembly after $k$ successful
+calls be the graph $G_k=(V_k,E_k)$ whose vertices are the registered parts and whose edges are the
+contacts the calls established (a face-to-face seat for \code{fasten}, a measured contact of at
+most the touch tolerance for \code{attach}, the case--output pair of an actuator for
+\code{joint}, and a pin axis passing through both parts for \code{hinge}).
+
+\paragraph{Invariant.} For every $k$, every part in $V_k$ is reachable from the root in $G_k$, and
+every edge of $E_k$ joins two parts whose geometry satisfies that edge's contact condition at the
+home pose. \code{robot()} builds the kinematic tree from $G_k$ alone, so a part outside $V_k$ is
+never exported.
+
+The proof is by induction over calls. $G_0$ holds only the root, which the \code{Assembly}
+constructor places. Each connection call first requires one of its parts to be in $V_k$ (otherwise
+it raises \code{AttachmentError} before changing anything), then places the other part relative
+to it, or checks that the other part's existing pose agrees with the new connection, and checks
+the contact condition; it adds the part and the edge only if every check passes. A successful call
+therefore adds at most one vertex, joined by a checked edge to a vertex already reachable from the
+root, and a failed call leaves $G_k$ unchanged. Higher-level constructors (\code{link},
+\code{chain}, \code{rotor}) are compositions of these calls and inherit the invariant. As a
+consequence, a model with a floating part or with a body detached from its parent cannot be
+expressed, whereas a raw MJCF file admits both without complaint. Interference between parts that are \emph{not}
+connected is a separate property, which the build report checks (\cref{sec:report}) rather than
+the construction ruling it out.
 
 \subsection{Derivation}
 \label{sec:derive}
@@ -60,5 +80,44 @@ A build writes MJCF, URDF, an MJX variant with primitive collisions, renders and
   full reach with a payload.
 \end{itemize}
 Every parameter override is validated against its declared range before building.
-\note{Figure 2: one design snippet, the AttachmentError it raises when a number is wrong, and the
-report fragment after the fix. Source: README example.}
+\Cref{fig:loop} shows both kinds of feedback on the smallest bundled design: an error at the
+call that places a part wrongly, and a report entry for a part that is placed correctly but is too
+small for its joint's range.
+
+\begin{figure}[t]
+\centering
+\begin{minipage}{\linewidth}
+\scriptsize
+\textbf{(a)} The last two parts of \code{designs/duck\_leg.py}:
+\begin{verbatim}
+ab = u_bracket(XL330, "left_ankle_bracket", p.foot_reach,
+               toward="short_end", color=ACCENT)
+asm.fasten(ankle.horn.c("face"), ab.c("horn"))
+fl, fw, ft = p.foot_size
+x, y, z = ab.at("base") + (p.foot_forward, 0, 0)
+sole = asm.attach(ab, Component.world("left_sole",
+    box((x - fl/2, y - fw/2, z - ft), (x + fl/2, y + fw/2, z)),
+    TPU, ACCENT, collision=True))
+\end{verbatim}
+\textbf{(b)} With \code{(p.foot\_forward, 0, -2)} in the fifth line, the build stops at
+\code{attach}:
+\begin{verbatim}
+AttachmentError: left_sole does not touch left_ankle_bracket:
+the gap is 2.00 mm
+\end{verbatim}
+\textbf{(c)} With \code{--set roll\_reach=14} (declared range 14--40), the build succeeds and the
+report names what limits the hip roll; at the default of 16 the usable range is the declared one:
+\begin{verbatim}
+"left_hip_roll": {"declared": [-0.384, 0.384],
+  "usable": [-0.384, 0.352],
+  "blocked": {"upper": {"at_rad": 0.384, "first_hit": {
+    "a": "left_hip_roll_case", "b": "left_hip_roll_bracket",
+    "overlap_mm3": 11.1}}}}
+\end{verbatim}
+\end{minipage}
+\caption{Feedback from \ms on one design. A part that does not touch the part it is connected to
+is an error at the line that connects it (b); a part that is placed correctly but collides within
+its joint's declared range is reported with the colliding pair (c). Outputs are copied from real
+builds.}
+\label{fig:loop}
+\end{figure}
