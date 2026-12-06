@@ -1,0 +1,123 @@
+{
+ "category": "radial_arm_with_sliding_carriage",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_radial_arm_with_sliding_carriage_4b78f75176e5485aaed61e9060a55ddb",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 85.3067,
+  "parts": 28,
+  "pieces": 28,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "bottom_flange",
+    "b": "bottom_roller_0",
+    "bodies": [
+     "swing_beam",
+     "carriage"
+    ],
+    "overlap_mm3": 10887.4,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "bottom_flange",
+    "b": "bottom_roller_1",
+    "bodies": [
+     "swing_beam",
+     "carriage"
+    ],
+    "overlap_mm3": 10887.4,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "top_flange",
+    "b": "top_roller_0",
+    "bodies": [
+     "swing_beam",
+     "carriage"
+    ],
+    "overlap_mm3": 10887.2,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "top_flange",
+    "b": "top_roller_1",
+    "bodies": [
+     "swing_beam",
+     "carriage"
+    ],
+    "overlap_mm3": 10887.2,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 85.307,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "column_to_beam": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.25,
+    2.25
+   ],
+   "usable": [
+    -2.25,
+    2.25
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "beam_to_carriage": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.86
+   ],
+   "usable": [
+    0.0,
+    0.86
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

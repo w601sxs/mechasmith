@@ -1,0 +1,122 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.4",
+ "rating": 3,
+ "record": "rec_drone_b53c1044a976465e85ddcbdb45586620",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 35.4727,
+  "parts": 35,
+  "pieces": 35,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 0,
+  "mass_kg": 35.473,
+  "joints": 5,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "body_to_front_left_nacelle": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.5708
+   ],
+   "usable": [
+    0.0,
+    1.5708
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_front_right_nacelle": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.5708
+   ],
+   "usable": [
+    0.0,
+    1.5708
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_rear_left_rotor": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_rear_right_rotor": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_rudder_fin": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.45,
+    0.45
+   ],
+   "usable": [
+    -0.45,
+    0.45
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

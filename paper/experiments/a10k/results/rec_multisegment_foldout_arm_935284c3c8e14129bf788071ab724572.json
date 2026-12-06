@@ -1,0 +1,294 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 4,
+ "record": "rec_multisegment_foldout_arm_935284c3c8e14129bf788071ab724572",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=5\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 4 overlaps across 4 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 6.3236,
+  "parts": 51,
+  "pieces": 51,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "base_pin",
+    "b": "start_barrel",
+    "bodies": [
+     "base_plate",
+     "inner_link_0"
+    ],
+    "overlap_mm3": 2976.0,
+    "min_extent_mm": 10.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "end_pin",
+    "b": "start_barrel",
+    "bodies": [
+     "inner_link_0",
+     "inner_link_1"
+    ],
+    "overlap_mm3": 2976.0,
+    "min_extent_mm": 10.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "end_pin",
+    "b": "start_barrel",
+    "bodies": [
+     "inner_link_1",
+     "outer_link_0"
+    ],
+    "overlap_mm3": 2976.0,
+    "min_extent_mm": 10.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "end_pin",
+    "b": "start_barrel",
+    "bodies": [
+     "outer_link_0",
+     "outer_link_1"
+    ],
+    "overlap_mm3": 2976.0,
+    "min_extent_mm": 10.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "end_barrel_0",
+    "b": "start_barrel",
+    "bodies": [
+     "outer_link_0",
+     "outer_link_1"
+    ],
+    "overlap_mm3": 2819.4,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "end_barrel_1",
+    "b": "start_barrel",
+    "bodies": [
+     "outer_link_0",
+     "outer_link_1"
+    ],
+    "overlap_mm3": 2819.4,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "end_barrel_0",
+    "b": "start_web",
+    "bodies": [
+     "outer_link_0",
+     "outer_link_1"
+    ],
+    "overlap_mm3": 602.5,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "end_web_0",
+    "b": "start_barrel",
+    "bodies": [
+     "outer_link_0",
+     "outer_link_1"
+    ],
+    "overlap_mm3": 602.5,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "end_barrel_1",
+    "b": "start_web",
+    "bodies": [
+     "outer_link_0",
+     "outer_link_1"
+    ],
+    "overlap_mm3": 602.5,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "end_web_1",
+    "b": "start_barrel",
+    "bodies": [
+     "outer_link_0",
+     "outer_link_1"
+    ],
+    "overlap_mm3": 602.5,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 0,
+  "mass_kg": 6.324,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "base_plate",
+    "inner_link_0",
+    "base_pin",
+    "start_barrel"
+   ],
+   [
+    "inner_link_0",
+    "inner_link_1",
+    "end_pin",
+    "start_barrel"
+   ],
+   [
+    "inner_link_1",
+    "outer_link_0",
+    "end_pin",
+    "start_barrel"
+   ],
+   [
+    "outer_link_0",
+    "outer_link_1",
+    "end_pin",
+    "start_barrel"
+   ],
+   [
+    "base_plate",
+    "inner_link_0",
+    "base_pin",
+    "start_barrel"
+   ],
+   [
+    "inner_link_0",
+    "inner_link_1",
+    "end_pin",
+    "start_barrel"
+   ],
+   [
+    "inner_link_1",
+    "outer_link_0",
+    "end_pin",
+    "start_barrel"
+   ],
+   [
+    "outer_link_0",
+    "outer_link_1",
+    "end_pin",
+    "start_barrel"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "base_pivot": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    -1.35,
+    0.1125
+   ],
+   "usable_fraction": 0.542,
+   "usable_fraction_lenient": 0.542,
+   "blocked_by": [
+    "ground_plate"
+   ],
+   "blocked_by_lenient": [
+    "ground_plate"
+   ]
+  },
+  "elbow_pivot_0": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    -0.675,
+    0.675
+   ],
+   "usable_fraction": 0.5,
+   "usable_fraction_lenient": 0.583,
+   "blocked_by": [
+    "end_crosshead"
+   ],
+   "blocked_by_lenient": [
+    "end_crosshead"
+   ]
+  },
+  "elbow_pivot_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    -0.9,
+    0.9
+   ],
+   "usable_fraction": 0.667,
+   "usable_fraction_lenient": 0.75,
+   "blocked_by": [
+    "end_crosshead"
+   ],
+   "blocked_by_lenient": [
+    "end_crosshead"
+   ]
+  },
+  "wrist_pivot": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    -0.9,
+    0.9
+   ],
+   "usable_fraction": 0.667,
+   "usable_fraction_lenient": 0.75,
+   "blocked_by": [
+    "end_crosshead",
+    "end_web_0",
+    "end_web_1"
+   ],
+   "blocked_by_lenient": [
+    "end_crosshead"
+   ]
+  }
+ }
+}

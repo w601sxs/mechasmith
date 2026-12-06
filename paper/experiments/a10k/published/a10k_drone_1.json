@@ -1,0 +1,57 @@
+{
+ "task": "a10k_drone_1",
+ "condition": "published",
+ "generator": "gpt-5.5-2026-04-23",
+ "score": {
+  "task": "a10k_drone_1",
+  "loads": true,
+  "valid": false,
+  "mass_g": 574.2,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 6,
+  "split": 0,
+  "counts": {
+   "revolute": 1,
+   "spinning": 4,
+   "prismatic": 0
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "propeller_axle_0": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "propeller_axle_1": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "propeller_axle_2": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "propeller_axle_3": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "camera_hinge": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   }
+  },
+  "reaches_limits": true,
+  "reaches_limits_lenient": true,
+  "valid_lenient": true,
+  "solved": false,
+  "solved_lenient": true
+ }
+}

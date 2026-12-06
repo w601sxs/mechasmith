@@ -1,0 +1,192 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_908939bd7223424fb5aa055f9132ead0",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 7.4,
+  "feedback": " be a real issue and should be investigated.\n  warn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\n  part='link1' connected=1/2 disconnected=[link1_shell__component_002:Mesh]\n  part='link2' connected=1/2 disconnected=[link2_shell__component_002:Mesh]\n  part='link3' connected=1/2 disconnected=[link3_shell__component_002:Mesh]\n  part='link4' connected=1/2 disconnected=[link4_shell__component_002:Mesh]\n</warnings>\n\n<notes>\nNotes (informational):\n- NOTE [allowed_overlap] Overlap findings were allowed by justification.\n  Overlaps detected but allowed by justification: 1 overlaps across 1 part pair(s).\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('base_plate', 'link1'): Link1's central hinge eye intentionally nests inside the base bracket around the shared pin axis.\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nwarn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\npart='link1' connected=1/2 disconnected=[link1_shell__component_002:Mesh]\npart='link2' connected=1/2 disconnected=[link2_shell__component_002:Mesh]\npart='link3' connected=1/2 disconnected=[link3_shell__component_002:Mesh]\npart='link4' connected=1/2 disconnected=[link4_shell__component_002:Mesh]\nOverlaps detected but allowed by justification: 1 overlaps across 1 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 2.11,
+  "parts": 5,
+  "pieces": 9,
+  "pins": 0,
+  "split_parts": [
+   {
+    "geom": "link1_shell",
+    "pieces": 2
+   },
+   {
+    "geom": "link2_shell",
+    "pieces": 2
+   },
+   {
+    "geom": "link3_shell",
+    "pieces": 2
+   },
+   {
+    "geom": "link4_shell",
+    "pieces": 2
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "link1",
+    "groups": 2,
+    "loose": [
+     "link1_shell"
+    ]
+   },
+   {
+    "body": "link2",
+    "groups": 2,
+    "loose": [
+     "link2_shell"
+    ]
+   },
+   {
+    "body": "link3",
+    "groups": 2,
+    "loose": [
+     "link3_shell"
+    ]
+   },
+   {
+    "body": "link4",
+    "groups": 2,
+    "loose": [
+     "link4_shell"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "link1_shell",
+    "body": "link1",
+    "pieces": 1,
+    "of": 2
+   },
+   {
+    "geom": "link2_shell",
+    "body": "link2",
+    "pieces": 2,
+    "of": 2
+   },
+   {
+    "geom": "link3_shell",
+    "body": "link3",
+    "pieces": 2,
+    "of": 2
+   },
+   {
+    "geom": "link4_shell",
+    "body": "link4",
+    "pieces": 2,
+    "of": 2
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 5,
+  "mass_kg": 2.11,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "base_plate",
+    "link1",
+    null,
+    null
+   ],
+   [
+    "base_plate",
+    "link1",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_link1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    0.82
+   ],
+   "usable": [
+    0.0,
+    0.82
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "link1_to_link2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.05,
+    0.18
+   ],
+   "usable": [
+    -2.05,
+    0.18
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "link2_to_link3": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.18,
+    2.05
+   ],
+   "usable": [
+    -0.18,
+    1.7083
+   ],
+   "usable_fraction": 0.847,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "link2_shell"
+   ],
+   "blocked_by_lenient": []
+  },
+  "link3_to_link4": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.65,
+    0.22
+   ],
+   "usable": [
+    -1.65,
+    0.22
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "category": "radial_arm_with_sliding_carriage",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_radial_arm_with_sliding_carriage_80646ef1838d429781fce88907f654bf",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=2\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 1 overlaps across 1 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 98.164,
+  "parts": 16,
+  "pieces": 16,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "spindle",
+    "b": "hub_sleeve",
+    "bodies": [
+     "post",
+     "arm"
+    ],
+    "overlap_mm3": 221223.8,
+    "min_extent_mm": 110.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 98.164,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "arm",
+    "post",
+    "hub_sleeve",
+    "spindle"
+   ],
+   [
+    "arm",
+    "post",
+    "hub_sleeve",
+    "spindle"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "post_to_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "arm_to_carriage": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.7
+   ],
+   "usable": [
+    0.0,
+    0.7
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

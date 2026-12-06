@@ -1,0 +1,74 @@
+{
+ "category": "radial_arm_with_sliding_carriage",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_radial_arm_with_sliding_carriage_0803179dade34153b3dcd2b713e33898",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 4.9,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 22.5718,
+  "parts": 5,
+  "pieces": 5,
+  "pins": 1,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 22.572,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "column_to_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.4,
+    2.4
+   ],
+   "usable": [
+    -2.4,
+    2.4
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "arm_to_carriage": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    -0.06,
+    0.28
+   ],
+   "usable": [
+    -0.06,
+    0.28
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "category": "serial_elbow_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_serial_elbow_arm_0de9cf16e96d4ffe9dbd796147c4d3c7",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 2.1748,
+  "parts": 4,
+  "pieces": 4,
+  "pins": 2,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 2.175,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.2,
+    1.2
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.5,
+   "blocked_by": [
+    "bracket_shell"
+   ],
+   "blocked_by_lenient": [
+    "bracket_shell"
+   ]
+  },
+  "elbow_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.7
+   ],
+   "usable": [
+    0.0,
+    1.5583
+   ],
+   "usable_fraction": 0.917,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "upper_arm_shell"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

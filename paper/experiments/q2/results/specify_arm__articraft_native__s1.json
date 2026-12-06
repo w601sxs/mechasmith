@@ -1,0 +1,41 @@
+{
+  "task": "specify_arm",
+  "condition": "articraft/native",
+  "seed": 1,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "oracle": false,
+  "wall_s": 187.2,
+  "leak": false,
+  "turns": 8,
+  "input_tokens": 205540,
+  "output_tokens": 19626,
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "stop": "end_turn",
+  "tool_calls": {
+    "read_file": 11,
+    "list_files": 1,
+    "write_file": 1,
+    "run": 1
+  },
+  "score": {
+    "task": "specify_arm",
+    "loads": true,
+    "valid": true,
+    "mass_g": 286.0,
+    "floating": 0,
+    "detached": 0,
+    "overlaps": 0,
+    "split": 0,
+    "reach_mm": 318.4,
+    "requirements": {
+      "fixed_base": true,
+      "mass": true,
+      "hinges": true,
+      "reach": true
+    },
+    "solved": true
+  }
+}

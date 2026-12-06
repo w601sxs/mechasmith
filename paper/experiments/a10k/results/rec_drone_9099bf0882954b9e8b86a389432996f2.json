@@ -1,0 +1,640 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 4,
+ "record": "rec_drone_9099bf0882954b9e8b86a389432996f2",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 6.6,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=19\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 18 overlaps across 9 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 8.2708,
+  "parts": 51,
+  "pieces": 51,
+  "pins": 9,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "front_left_arm_socket",
+    "b": "root_barrel",
+    "bodies": [
+     "body",
+     "front_left_arm"
+    ],
+    "overlap_mm3": 30449.2,
+    "min_extent_mm": 30.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "front_right_arm_socket",
+    "b": "root_barrel",
+    "bodies": [
+     "body",
+     "front_right_arm"
+    ],
+    "overlap_mm3": 30449.2,
+    "min_extent_mm": 30.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "rear_left_arm_socket",
+    "b": "root_barrel",
+    "bodies": [
+     "body",
+     "rear_left_arm"
+    ],
+    "overlap_mm3": 30449.2,
+    "min_extent_mm": 30.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "rear_right_arm_socket",
+    "b": "root_barrel",
+    "bodies": [
+     "body",
+     "rear_right_arm"
+    ],
+    "overlap_mm3": 30449.2,
+    "min_extent_mm": 30.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "motor_pod",
+    "b": "rotor_shaft",
+    "bodies": [
+     "front_left_arm",
+     "front_left_rotor"
+    ],
+    "overlap_mm3": 3496.0,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "motor_pod",
+    "b": "rotor_shaft",
+    "bodies": [
+     "front_right_arm",
+     "front_right_rotor"
+    ],
+    "overlap_mm3": 3496.0,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "motor_pod",
+    "b": "rotor_shaft",
+    "bodies": [
+     "rear_left_arm",
+     "rear_left_rotor"
+    ],
+    "overlap_mm3": 3496.0,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "motor_pod",
+    "b": "rotor_shaft",
+    "bodies": [
+     "rear_right_arm",
+     "rear_right_rotor"
+    ],
+    "overlap_mm3": 3496.0,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "front_left_arm_socket",
+    "b": "carbon_arm",
+    "bodies": [
+     "body",
+     "front_left_arm"
+    ],
+    "overlap_mm3": 3104.8,
+    "min_extent_mm": 22.34,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "front_right_arm_socket",
+    "b": "carbon_arm",
+    "bodies": [
+     "body",
+     "front_right_arm"
+    ],
+    "overlap_mm3": 3104.8,
+    "min_extent_mm": 22.34,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "rear_left_arm_socket",
+    "b": "carbon_arm",
+    "bodies": [
+     "body",
+     "rear_left_arm"
+    ],
+    "overlap_mm3": 3104.8,
+    "min_extent_mm": 22.34,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "rear_right_arm_socket",
+    "b": "carbon_arm",
+    "bodies": [
+     "body",
+     "rear_right_arm"
+    ],
+    "overlap_mm3": 3104.8,
+    "min_extent_mm": 22.34,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "camera_yoke_0",
+    "b": "tilt_axle",
+    "bodies": [
+     "body",
+     "camera"
+    ],
+    "overlap_mm3": 2004.9,
+    "min_extent_mm": 10.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "camera_yoke_1",
+    "b": "tilt_axle",
+    "bodies": [
+     "body",
+     "camera"
+    ],
+    "overlap_mm3": 2004.9,
+    "min_extent_mm": 10.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap",
+    "b": "rotor_shaft",
+    "bodies": [
+     "front_left_arm",
+     "front_left_rotor"
+    ],
+    "overlap_mm3": 1804.4,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap",
+    "b": "rotor_shaft",
+    "bodies": [
+     "front_right_arm",
+     "front_right_rotor"
+    ],
+    "overlap_mm3": 1804.4,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap",
+    "b": "rotor_shaft",
+    "bodies": [
+     "rear_left_arm",
+     "rear_left_rotor"
+    ],
+    "overlap_mm3": 1804.4,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap",
+    "b": "rotor_shaft",
+    "bodies": [
+     "rear_right_arm",
+     "rear_right_rotor"
+    ],
+    "overlap_mm3": 1804.4,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 10,
+  "links_with_inertial": 0,
+  "mass_kg": 8.271,
+  "joints": 9,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "body",
+    "front_left_arm",
+    "front_left_arm_socket",
+    "root_barrel"
+   ],
+   [
+    "body",
+    "front_left_arm",
+    "front_left_arm_socket",
+    "carbon_arm"
+   ],
+   [
+    "front_left_arm",
+    "front_left_rotor",
+    "motor_pod",
+    "rotor_shaft"
+   ],
+   [
+    "front_left_arm",
+    "front_left_rotor",
+    "motor_cap",
+    "rotor_shaft"
+   ],
+   [
+    "body",
+    "front_right_arm",
+    "front_right_arm_socket",
+    "root_barrel"
+   ],
+   [
+    "body",
+    "front_right_arm",
+    "front_right_arm_socket",
+    "carbon_arm"
+   ],
+   [
+    "front_right_arm",
+    "front_right_rotor",
+    "motor_pod",
+    "rotor_shaft"
+   ],
+   [
+    "front_right_arm",
+    "front_right_rotor",
+    "motor_cap",
+    "rotor_shaft"
+   ],
+   [
+    "body",
+    "rear_left_arm",
+    "rear_left_arm_socket",
+    "root_barrel"
+   ],
+   [
+    "body",
+    "rear_left_arm",
+    "rear_left_arm_socket",
+    "carbon_arm"
+   ],
+   [
+    "rear_left_arm",
+    "rear_left_rotor",
+    "motor_pod",
+    "rotor_shaft"
+   ],
+   [
+    "rear_left_arm",
+    "rear_left_rotor",
+    "motor_cap",
+    "rotor_shaft"
+   ],
+   [
+    "body",
+    "rear_right_arm",
+    "rear_right_arm_socket",
+    "root_barrel"
+   ],
+   [
+    "body",
+    "rear_right_arm",
+    "rear_right_arm_socket",
+    "carbon_arm"
+   ],
+   [
+    "rear_right_arm",
+    "rear_right_rotor",
+    "motor_pod",
+    "rotor_shaft"
+   ],
+   [
+    "rear_right_arm",
+    "rear_right_rotor",
+    "motor_cap",
+    "rotor_shaft"
+   ],
+   [
+    "body",
+    "camera",
+    "camera_yoke_0",
+    "tilt_axle"
+   ],
+   [
+    "body",
+    "camera",
+    "camera_yoke_1",
+    "tilt_axle"
+   ],
+   [
+    "body",
+    "front_left_arm",
+    "front_left_arm_socket",
+    "root_barrel"
+   ],
+   [
+    "body",
+    "front_left_arm",
+    "front_left_arm_socket",
+    "carbon_arm"
+   ],
+   [
+    "front_left_arm",
+    "front_left_rotor",
+    "motor_pod",
+    "rotor_shaft"
+   ],
+   [
+    "front_left_arm",
+    "front_left_rotor",
+    "motor_cap",
+    "rotor_shaft"
+   ],
+   [
+    "body",
+    "front_right_arm",
+    "front_right_arm_socket",
+    "root_barrel"
+   ],
+   [
+    "body",
+    "front_right_arm",
+    "front_right_arm_socket",
+    "carbon_arm"
+   ],
+   [
+    "front_right_arm",
+    "front_right_rotor",
+    "motor_pod",
+    "rotor_shaft"
+   ],
+   [
+    "front_right_arm",
+    "front_right_rotor",
+    "motor_cap",
+    "rotor_shaft"
+   ],
+   [
+    "body",
+    "rear_left_arm",
+    "rear_left_arm_socket",
+    "root_barrel"
+   ],
+   [
+    "body",
+    "rear_left_arm",
+    "rear_left_arm_socket",
+    "carbon_arm"
+   ],
+   [
+    "rear_left_arm",
+    "rear_left_rotor",
+    "motor_pod",
+    "rotor_shaft"
+   ],
+   [
+    "rear_left_arm",
+    "rear_left_rotor",
+    "motor_cap",
+    "rotor_shaft"
+   ],
+   [
+    "body",
+    "rear_right_arm",
+    "rear_right_arm_socket",
+    "root_barrel"
+   ],
+   [
+    "body",
+    "rear_right_arm",
+    "rear_right_arm_socket",
+    "carbon_arm"
+   ],
+   [
+    "rear_right_arm",
+    "rear_right_rotor",
+    "motor_pod",
+    "rotor_shaft"
+   ],
+   [
+    "rear_right_arm",
+    "rear_right_rotor",
+    "motor_cap",
+    "rotor_shaft"
+   ],
+   [
+    "body",
+    "camera",
+    "camera_yoke_0",
+    "tilt_axle"
+   ],
+   [
+    "body",
+    "camera",
+    "camera_yoke_1",
+    "tilt_axle"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "body_to_front_left_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.55,
+    1.55
+   ],
+   "usable": [
+    -1.4208,
+    1.2917
+   ],
+   "usable_fraction": 0.875,
+   "usable_fraction_lenient": 0.958,
+   "blocked_by": [
+    "front_glass",
+    "front_left_arm_hinge_block",
+    "lens_barrel"
+   ],
+   "blocked_by_lenient": [
+    "front_left_arm_hinge_block"
+   ]
+  },
+  "front_left_arm_to_rotor": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_front_right_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.55,
+    1.55
+   ],
+   "usable": [
+    -1.2917,
+    1.4208
+   ],
+   "usable_fraction": 0.875,
+   "usable_fraction_lenient": 0.958,
+   "blocked_by": [
+    "front_glass",
+    "front_right_arm_hinge_block",
+    "lens_barrel"
+   ],
+   "blocked_by_lenient": [
+    "front_right_arm_hinge_block"
+   ]
+  },
+  "front_right_arm_to_rotor": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_rear_left_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.55,
+    1.55
+   ],
+   "usable": [
+    -1.2917,
+    1.55
+   ],
+   "usable_fraction": 0.917,
+   "usable_fraction_lenient": 0.958,
+   "blocked_by": [
+    "rear_left_arm_hinge_block"
+   ],
+   "blocked_by_lenient": [
+    "rear_left_arm_hinge_block"
+   ]
+  },
+  "rear_left_arm_to_rotor": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_rear_right_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.55,
+    1.55
+   ],
+   "usable": [
+    -1.55,
+    1.2917
+   ],
+   "usable_fraction": 0.917,
+   "usable_fraction_lenient": 0.958,
+   "blocked_by": [
+    "rear_right_arm_hinge_block"
+   ],
+   "blocked_by_lenient": [
+    "rear_right_arm_hinge_block"
+   ]
+  },
+  "rear_right_arm_to_rotor": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_camera": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.65,
+    0.45
+   ],
+   "usable": [
+    -0.65,
+    0.45
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

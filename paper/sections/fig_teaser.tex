@@ -1,0 +1,15 @@
+% Teaser (page 1). Made by scripts/fig_agents.py from the Q2 runs rebuild_g1 mjcf/basic seed 0 and
+% rebuild_g1 mechasmith/basic seed 0.
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{teaser.pdf}
+  \caption{Two agent runs on the same task, rebuilding the Unitree G1 humanoid from its published
+  joint table, with only build-and-load feedback. (a) The model written in raw MJCF loads in MuJoCo
+  without error, and its joints and its 33.3\,kg mass match the reference; the independent
+  checker nonetheless finds 41 of its 43 parts floating (red) and 20 bodies detached from their
+  parents, separated by gaps of about 1--3\,mm (inset: the waist). (b) The model written in \ms
+  has the same joints and mass and no floating or detached part, because each part enters the
+  design through a checked connection; a gap like those in (a) stops the build with the error
+  shown.}
+  \label{fig:teaser}
+\end{figure}

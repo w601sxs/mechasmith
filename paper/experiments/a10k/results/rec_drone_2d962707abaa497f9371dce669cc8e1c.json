@@ -1,0 +1,224 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 4,
+ "record": "rec_drone_2d962707abaa497f9371dce669cc8e1c",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=5\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 4 overlaps across 4 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 39.9725,
+  "parts": 84,
+  "pieces": 84,
+  "pins": 5,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "front_bearing",
+    "b": "shaft",
+    "bodies": [
+     "frame",
+     "front_propeller"
+    ],
+    "overlap_mm3": 1578.8,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "rear_bearing",
+    "b": "shaft",
+    "bodies": [
+     "frame",
+     "rear_propeller"
+    ],
+    "overlap_mm3": 1578.8,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "port_bearing",
+    "b": "shaft",
+    "bodies": [
+     "frame",
+     "port_propeller"
+    ],
+    "overlap_mm3": 1578.8,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "starboard_bearing",
+    "b": "shaft",
+    "bodies": [
+     "frame",
+     "starboard_propeller"
+    ],
+    "overlap_mm3": 1578.8,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 0,
+  "mass_kg": 39.972,
+  "joints": 5,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "frame",
+    "front_propeller",
+    "front_bearing",
+    "shaft"
+   ],
+   [
+    "frame",
+    "rear_propeller",
+    "rear_bearing",
+    "shaft"
+   ],
+   [
+    "frame",
+    "port_propeller",
+    "port_bearing",
+    "shaft"
+   ],
+   [
+    "frame",
+    "starboard_propeller",
+    "starboard_bearing",
+    "shaft"
+   ],
+   [
+    "frame",
+    "front_propeller",
+    "front_bearing",
+    "shaft"
+   ],
+   [
+    "frame",
+    "rear_propeller",
+    "rear_bearing",
+    "shaft"
+   ],
+   [
+    "frame",
+    "port_propeller",
+    "port_bearing",
+    "shaft"
+   ],
+   [
+    "frame",
+    "starboard_propeller",
+    "starboard_bearing",
+    "shaft"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "frame_to_front_propeller": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "frame_to_rear_propeller": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "frame_to_port_propeller": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "frame_to_starboard_propeller": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "frame_to_camera_pod": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.45,
+    0.75
+   ],
+   "usable": [
+    -0.225,
+    0.75
+   ],
+   "usable_fraction": 0.812,
+   "usable_fraction_lenient": 0.906,
+   "blocked_by": [
+    "camera_base"
+   ],
+   "blocked_by_lenient": [
+    "camera_base"
+   ]
+  }
+ }
+}

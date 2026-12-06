@@ -1,0 +1,114 @@
+{
+ "category": "serial_elbow_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_serial_elbow_arm_0e53a3aa3c854f968d75f09d5daffd6d",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 1,
+  "warnings": 1,
+  "exported_without_checks": true,
+  "seconds": 5.8,
+  "feedback": "connected geometry islands detected:\n  part='upper_link' connected=1/5 disconnected=[upper_link_shell__component_002:Mesh, upper_link_shell__component_003:Mesh, upper_link_shell__component_004:Mesh, upper_link_shell__component_005:Mesh]\n  part='tool_carrier' connected=1/2 disconnected=[tool_carrier_shell__component_002:Mesh]\n</warnings>\n\n<response_rules>\nSuggested next steps:\n- Make the next edit a small repair to the named compile defect; do not add new visual detail until that defect is gone.\n- Treat the compiler-owned floating/disconnected part finding as primary evidence before tuning authored exact checks.\n- If the support path is not obvious, consider using `probe_model` with `find_floating_parts(...)`, `nearest_neighbors(...)`, or `mount_report(...)` before another geometry edit.\n- If any disconnected or overlapping finding appears intentional, declare or correct explicit allowances for every intentional case. Scope each allowance to the exact reported part or element pair, include a concrete reason, and pair it with an exact proof check such as `expect_overlap`, `expect_contact`, or `expect_within`. Otherwise, use the finding to guide the underlying support path, mount, geometry, or pose fix.\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 11.65,
+  "parts": 3,
+  "pieces": 8,
+  "pins": 0,
+  "split_parts": [
+   {
+    "geom": "upper_link_shell",
+    "pieces": 5
+   },
+   {
+    "geom": "tool_carrier_shell",
+    "pieces": 2
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "upper_link",
+    "groups": 5,
+    "loose": [
+     "upper_link_shell"
+    ]
+   },
+   {
+    "body": "tool_carrier",
+    "groups": 2,
+    "loose": [
+     "tool_carrier_shell"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "upper_link_shell",
+    "body": "upper_link",
+    "pieces": 5,
+    "of": 5
+   },
+   {
+    "geom": "tool_carrier_shell",
+    "body": "tool_carrier",
+    "pieces": 2,
+    "of": 2
+   }
+  ],
+  "detached_bodies": [
+   "upper_link",
+   "tool_carrier"
+  ],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 3,
+  "mass_kg": 11.65,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.7,
+    0.6
+   ],
+   "usable": [
+    -0.7,
+    0.6
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.05,
+    1.0
+   ],
+   "usable": [
+    -1.05,
+    1.0
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

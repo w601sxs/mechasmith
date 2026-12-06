@@ -1,0 +1,30 @@
+{
+ "id": "a10k_shoulderelbowwrist_arm_4",
+ "kind": "prompt",
+ "brief": "A shoulder-elbow-wrist arm. A grounded pedestal carries an upper arm, a forearm, and a short wrist link ending at a tool flange, with the wrist support visibly smaller than the shoulder and elbow supports. The shoulder and elbow are revolute joints about parallel horizontal axes, and the wrist is a third revolute joint near the tool flange.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   3
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Three revolute joints (shoulder, elbow, wrist) on a grounded pedestal; no sliding or freely spinning parts.",
+ "a10k": {
+  "record": "rec_shoulderelbowwrist_arm_136ddee4d34048f5bfd25c86d8b63aa6",
+  "category": "shoulderelbowwrist_arm",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 4
+ },
+ "hide": []
+}

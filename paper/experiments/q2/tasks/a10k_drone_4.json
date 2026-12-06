@@ -1,0 +1,30 @@
+{
+ "id": "a10k_drone_4",
+ "kind": "prompt",
+ "brief": "A fixed-arm racing quadrotor with an X-frame body, four diagonal arms, and a two-blade propeller on each arm tip on a revolute axle above the motor pod.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   0,
+   0
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   4,
+   4
+  ]
+ },
+ "facts": {
+  "floating_base": true
+ },
+ "extraction_note": "Four propeller axles counted as spinning joints even though called 'revolute', since propellers turn without limit; arms are fixed, so no hinges.",
+ "a10k": {
+  "record": "rec_drone_80fe2589f0654c48beb775a662d4b194",
+  "category": "drone",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

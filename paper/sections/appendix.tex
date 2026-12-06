@@ -119,10 +119,12 @@ do not all touch, and the design is fixed. A contact-area rule would close this 
 \paragraph{Agent study (Q2).} Each run starts in a fresh working directory holding
 \code{BRIEF.md} and \code{examples/}, which for the \ms condition holds the bundled designs and,
 under \code{docs/}, the API reference and \code{AGENTS.md}; for the MJCF condition it holds the
-same designs' exported MJCF files, and for code CAD one two-link build123d script that exports
-meshes and writes an MJCF. The examples of the robot being rebuilt are removed in every
+same designs' exported MJCF files, for code CAD one two-link build123d script that exports
+meshes and writes an MJCF, and for Articraft its own SDK reference, designer rules and examples
+(commit \code{959f145} of its public repository), compiled by Articraft's compiler in its own
+environment. The examples of the robot being rebuilt are removed in every
 condition. The system prompt is the same apart from one sentence naming the deliverable
-(\code{robot.xml}, a \code{build.py} that writes it, or \code{design.py}):
+(\code{robot.xml}, a \code{build.py} that writes it, \code{design.py}, or \code{model.py}):
 \begin{quote}\small
 You are a robotics engineer building a simulation model of a robot. You work in a directory with
 the tools write\_file, read\_file, list\_files, run and done. [deliverable] Read the examples in
@@ -164,6 +166,38 @@ rerun from the start.
 
 \paragraph{Checker.} The checker that scores Q2 and the detection study is described in
 \cref{app:checker}.
+
+\section{Audit of the Articraft-10K robot records}
+\label{app:a10k}
+Articraft-10K holds 10{,}787 generated assets in 244 categories; 428 records in nine categories are
+robots (271 arms in six categories, 48 twin-slide grippers, 51 legs, 58 drones), generated mostly by
+GPT-5.4 (232) and GPT-5.5 (179). We compile each record's final program with Articraft's own
+compiler and checks (404 pass; 24 call a test helper that the current SDK has removed and are
+exported without checks and left out), convert the URDF to MJCF, and run the independent checker
+(\cref{app:checker}) at rest and a sweep of every joint over its declared range (12 steps a side,
+the others at rest; continuous joints over $\pm\pi$), recording the range each joint has before a
+part it moves newly intersects a part it does not. The \emph{strict} reading uses the checker's
+thresholds; the \emph{lenient} one uses Articraft's (an overlap counts only above 500\,mm$^3$
+\emph{and} 5\,mm deep) and excuses every overlap and isolated part the program declares allowed
+(\code{allow\_overlap}, \code{allow\_isolated\_part}).
+
+\begin{table}[h]
+\caption{Robot records of Articraft-10K that pass Articraft's own checks, audited with the
+independent checker and a joint sweep (\code{paper/experiments/a10k}).}
+\label{tab:a10k_audit}
+\centering\small
+\input{generated/table_a10k_audit}
+\end{table}
+
+The records are clean at rest by Articraft's own standard (93\% valid under the lenient reading),
+but 47\% have a joint that drives a part into another before its declared limit, and 20\% lose
+more than half of a joint's range this way (\cref{tab:a10k_audit}); Articraft's checks run at the
+rest pose only. By kind, 114 of 271 arms, 40 of 48 grippers, 16 of 51 legs and 28 of 58 drones are
+sound under the lenient reading. We rendered randomly chosen blocked joints at the first colliding
+step: an elbow made of two links butted end to end with the hinge at the seam, a link flush on its
+bracket, and a helicopter tail-rotor blade passing through its own mount are real defects, and
+declared bolt-through-plate overlaps are correctly excused. Only 37\% of records give every link
+an inertial.
 
 \section{Reproducibility}
 All numbers in \cref{tab:designs} are produced by \code{paper/scripts/collect\_results.py

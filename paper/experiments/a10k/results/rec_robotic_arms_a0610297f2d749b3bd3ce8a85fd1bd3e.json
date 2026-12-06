@@ -1,0 +1,116 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_robotic_arms_a0610297f2d749b3bd3ce8a85fd1bd3e",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=2\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 1 overlaps across 1 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 55.8155,
+  "parts": 28,
+  "pieces": 28,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "elbow_pin",
+    "b": "elbow_lug",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 85257.6,
+    "min_extent_mm": 36.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 55.815,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "upper_arm",
+    "forearm",
+    "elbow_pin",
+    "elbow_lug"
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    "elbow_pin",
+    "elbow_lug"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_yaw": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.8,
+    2.8
+   ],
+   "usable": [
+    -2.8,
+    2.8
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.25,
+    1.55
+   ],
+   "usable": [
+    -1.25,
+    1.55
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_roll": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

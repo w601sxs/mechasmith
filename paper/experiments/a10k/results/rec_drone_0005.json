@@ -1,0 +1,211 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_drone_0005",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 2.1,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=1 notes=0\nPrimary issue: compile passed with warnings.\n</summary>\n\n<warnings>\nWarnings (non-blocking):\n- WARNING [deprecated_test_api] Deprecated AABB-based test helper used; switch to exact visual checks.\n  DEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n</warnings>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nDEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 9.26,
+  "parts": 68,
+  "pieces": 68,
+  "pins": 6,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "motor_cap",
+    "b": "shaft",
+    "bodies": [
+     "arm_0",
+     "propeller_0"
+    ],
+    "overlap_mm3": 451.1,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap",
+    "b": "shaft",
+    "bodies": [
+     "arm_1",
+     "propeller_1"
+    ],
+    "overlap_mm3": 451.1,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap",
+    "b": "shaft",
+    "bodies": [
+     "arm_2",
+     "propeller_2"
+    ],
+    "overlap_mm3": 451.1,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap",
+    "b": "shaft",
+    "bodies": [
+     "arm_3",
+     "propeller_3"
+    ],
+    "overlap_mm3": 451.1,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap",
+    "b": "shaft",
+    "bodies": [
+     "arm_4",
+     "propeller_4"
+    ],
+    "overlap_mm3": 451.1,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap",
+    "b": "shaft",
+    "bodies": [
+     "arm_5",
+     "propeller_5"
+    ],
+    "overlap_mm3": 451.1,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 14,
+  "links_with_inertial": 14,
+  "mass_kg": 9.26,
+  "joints": 6,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "arm_to_propeller_0": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "arm_to_propeller_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "arm_to_propeller_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "arm_to_propeller_3": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "arm_to_propeller_4": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "arm_to_propeller_5": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

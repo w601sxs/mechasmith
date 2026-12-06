@@ -1,0 +1,118 @@
+{
+ "category": "radial_arm_with_sliding_carriage",
+ "kind": "arm",
+ "generator": "gemini-3.1-pro-preview",
+ "rating": 5,
+ "record": "rec_radial_arm_with_sliding_carriage_c60006c040e7453a97a68fc7e9db7111",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=3\nCompile passed cleanly.\n</summary>\n</compile_signals>\nIsolated parts detected but allowed by justification: 2 part(s) ['carriage', 'head_plate'].\n- pose_index=0 at pose (arm_to_carriage=0, base_to_arm=0, carriage_to_head=0), floating group ['carriage', 'head_plate'] is disconnected from the grounded body rooted at 'base'; nearest_grounded_part='arm'; approx_gap=0.002m; backend=fcl\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 8.9515,
+  "parts": 10,
+  "pieces": 10,
+  "pins": 1,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [
+   {
+    "geom": "carriage_top",
+    "body": "carriage",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "carriage_bottom",
+    "body": "carriage",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "carriage_front",
+    "body": "carriage",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "carriage_back",
+    "body": "carriage",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "head_plate_body",
+    "body": "head_plate",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "head_spindle",
+    "body": "head_plate",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [
+   "carriage"
+  ],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 8.951,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": [
+   "carriage",
+   "head_plate",
+   "carriage",
+   "head_plate"
+  ]
+ },
+ "sweep": {
+  "base_to_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.57,
+    1.57
+   ],
+   "usable": [
+    -1.57,
+    1.57
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "arm_to_carriage": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.3
+   ],
+   "usable": [
+    0.0,
+    0.3
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

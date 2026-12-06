@@ -1,0 +1,74 @@
+{
+ "category": "opposed_twinslide_gripper",
+ "kind": "gripper",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 4,
+ "record": "rec_opposed_twinslide_gripper_88af81ee4bd34f6c9b833fc51251b900",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 26.6878,
+  "parts": 35,
+  "pieces": 35,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 26.688,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "housing_to_carriage_0": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.02
+   ],
+   "usable": [
+    0.0,
+    0.02
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "housing_to_carriage_1": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.02
+   ],
+   "usable": [
+    0.0,
+    0.02
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

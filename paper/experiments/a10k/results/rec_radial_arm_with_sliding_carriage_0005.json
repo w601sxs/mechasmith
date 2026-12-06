@@ -1,0 +1,74 @@
+{
+ "category": "radial_arm_with_sliding_carriage",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_radial_arm_with_sliding_carriage_0005",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 4.8,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=1 notes=0\nPrimary issue: compile passed with warnings.\n</summary>\n\n<warnings>\nWarnings (non-blocking):\n- WARNING [deprecated_test_api] Deprecated AABB-based test helper used; switch to exact visual checks.\n  DEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n</warnings>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nDEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 21.6,
+  "parts": 9,
+  "pieces": 9,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 6,
+  "mass_kg": 21.6,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "post_to_turret": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.9199,
+    1.9199
+   ],
+   "usable": [
+    -1.9199,
+    1.9199
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "beam_to_carriage": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.14
+   ],
+   "usable": [
+    0.0,
+    0.14
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

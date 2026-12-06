@@ -1,0 +1,123 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_drone_afebbc8f1ea2481e88c031ceb17dd518",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.5,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 0.544,
+  "parts": 31,
+  "pieces": 35,
+  "pins": 4,
+  "split_parts": [
+   {
+    "geom": "propeller_assembly",
+    "pieces": 2
+   },
+   {
+    "geom": "geom22",
+    "pieces": 2
+   },
+   {
+    "geom": "geom26",
+    "pieces": 2
+   },
+   {
+    "geom": "geom30",
+    "pieces": 2
+   }
+  ],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 9,
+  "links_with_inertial": 9,
+  "mass_kg": 0.544,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "front_left_prop_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "front_right_prop_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rear_left_prop_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rear_right_prop_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

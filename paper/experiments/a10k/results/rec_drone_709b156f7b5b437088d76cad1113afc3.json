@@ -1,0 +1,287 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "claude-opus-4-7",
+ "rating": 4,
+ "record": "rec_drone_709b156f7b5b437088d76cad1113afc3",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.7,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 0.5748,
+  "parts": 38,
+  "pieces": 38,
+  "pins": 9,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "front_left_hinge_post",
+    "b": "front_left_arm_knuckle",
+    "bodies": [
+     "body",
+     "front_left_arm"
+    ],
+    "overlap_mm3": 414.3,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "front_right_hinge_post",
+    "b": "front_right_arm_knuckle",
+    "bodies": [
+     "body",
+     "front_right_arm"
+    ],
+    "overlap_mm3": 414.3,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rear_left_hinge_post",
+    "b": "rear_left_arm_knuckle",
+    "bodies": [
+     "body",
+     "rear_left_arm"
+    ],
+    "overlap_mm3": 414.3,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rear_right_hinge_post",
+    "b": "rear_right_arm_knuckle",
+    "bodies": [
+     "body",
+     "rear_right_arm"
+    ],
+    "overlap_mm3": 414.3,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "front_left_arm_motor_pod",
+    "b": "front_left_rotor_disc",
+    "bodies": [
+     "front_left_arm",
+     "front_left_rotor"
+    ],
+    "overlap_mm3": 1.9,
+    "min_extent_mm": 0.49,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "front_right_arm_motor_pod",
+    "b": "front_right_rotor_disc",
+    "bodies": [
+     "front_right_arm",
+     "front_right_rotor"
+    ],
+    "overlap_mm3": 1.9,
+    "min_extent_mm": 0.49,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rear_left_arm_motor_pod",
+    "b": "rear_left_rotor_disc",
+    "bodies": [
+     "rear_left_arm",
+     "rear_left_rotor"
+    ],
+    "overlap_mm3": 1.9,
+    "min_extent_mm": 0.49,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rear_right_arm_motor_pod",
+    "b": "rear_right_rotor_disc",
+    "bodies": [
+     "rear_right_arm",
+     "rear_right_rotor"
+    ],
+    "overlap_mm3": 1.9,
+    "min_extent_mm": 0.49,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 10,
+  "links_with_inertial": 0,
+  "mass_kg": 0.575,
+  "joints": 9,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "front_left_arm_fold": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.5708
+   ],
+   "usable": [
+    0.0,
+    1.5708
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "front_left_rotor_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "front_right_arm_fold": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.5708
+   ],
+   "usable": [
+    0.0,
+    1.5708
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "front_right_rotor_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rear_left_arm_fold": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.5708
+   ],
+   "usable": [
+    0.0,
+    1.5708
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rear_left_rotor_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rear_right_arm_fold": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.5708
+   ],
+   "usable": [
+    0.0,
+    1.5708
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rear_right_rotor_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "camera_tilt": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.5236,
+    1.428
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.573,
+   "blocked_by": [
+    "camera_yoke"
+   ],
+   "blocked_by_lenient": [
+    "camera_yoke"
+   ]
+  }
+ }
+}

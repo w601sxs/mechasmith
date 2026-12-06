@@ -1,0 +1,129 @@
+{
+ "category": "serial_elbow_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_serial_elbow_arm_83bc3023f7e04d758386c465243d9679",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 2.2267,
+  "parts": 17,
+  "pieces": 17,
+  "pins": 2,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "bridge_block",
+    "b": "shoulder_boss",
+    "bodies": [
+     "frame",
+     "upper_link"
+    ],
+    "overlap_mm3": 3050.4,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "bridge_block",
+    "b": "beam_main",
+    "bodies": [
+     "frame",
+     "upper_link"
+    ],
+    "overlap_mm3": 450.0,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "left_backer",
+    "b": "shoulder_boss",
+    "bodies": [
+     "frame",
+     "upper_link"
+    ],
+    "overlap_mm3": 240.8,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "right_backer",
+    "b": "shoulder_boss",
+    "bodies": [
+     "frame",
+     "upper_link"
+    ],
+    "overlap_mm3": 240.8,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 2.227,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.85,
+    1.2
+   ],
+   "usable": [
+    -0.85,
+    1.2
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.2
+   ],
+   "usable": [
+    0.0,
+    1.8333
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "beam_nose",
+    "yoke_web"
+   ],
+   "blocked_by_lenient": [
+    "beam_nose",
+    "yoke_web"
+   ]
+  }
+ }
+}

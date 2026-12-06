@@ -1,0 +1,30 @@
+{
+ "id": "a10k_robotic_arms_1",
+ "kind": "prompt",
+ "brief": "A realistic, highly detailed Robotic Arms in a rugged utility variant, with a stable base, shoulder-elbow-wrist link chain, visible actuator housings, and clearly separated joint collars. Add thicker sections, reinforced joints, exposed fasteners, and durable painted or molded material cues suited to heavy use. serial joints should stay explicit, well spaced, and tied to rigid links with visible axis locations. Keep the object practical, serviceable, and mechanically legible.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   7
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   1
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Shoulder-elbow-wrist serial arm on a fixed base: optional base yaw, shoulder pitch, elbow, 1-3 wrist axes; optional continuous wrist roll; no gripper specified.",
+ "a10k": {
+  "record": "rec_robotic_arms_d73c7c704cbd457cb305f237089b7883",
+  "category": "robotic_arms",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

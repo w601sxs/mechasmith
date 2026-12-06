@@ -1,0 +1,3426 @@
+[
+{
+"id": "rec_robotic_leg_247a3dcf8c5e40119924b579ef6e4849",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_247a3dcf8c5e40119924b579ef6e4849/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_247a3dcf8c5e40119924b579ef6e4849/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_2ec18c0660054204a33737c514348d3f",
+"cat": "robotic_leg",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_2ec18c0660054204a33737c514348d3f/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_2ec18c0660054204a33737c514348d3f/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_632f1c2159644bdebbc62341423fd754",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_632f1c2159644bdebbc62341423fd754/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_632f1c2159644bdebbc62341423fd754/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_478aa122662d4b30b7125b7215d77d4b",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_478aa122662d4b30b7125b7215d77d4b/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_478aa122662d4b30b7125b7215d77d4b/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_9d176d921adf4aafb3e3f085c7f12113",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_9d176d921adf4aafb3e3f085c7f12113/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_9d176d921adf4aafb3e3f085c7f12113/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_ac0b66fc865844e48b8db897f7b58b62",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_ac0b66fc865844e48b8db897f7b58b62/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_ac0b66fc865844e48b8db897f7b58b62/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_33253e5ef6ba4bdb9a1ff5e6eb34923f",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_33253e5ef6ba4bdb9a1ff5e6eb34923f/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_33253e5ef6ba4bdb9a1ff5e6eb34923f/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_2f921340c21d4934a874bd302d5c0c53",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_2f921340c21d4934a874bd302d5c0c53/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_2f921340c21d4934a874bd302d5c0c53/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_0771864e8b62493a85b786fbfae11222",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_0771864e8b62493a85b786fbfae11222/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_0771864e8b62493a85b786fbfae11222/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_37803f82fe0b40c2bbdcd8616ab2f1eb",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_37803f82fe0b40c2bbdcd8616ab2f1eb/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_37803f82fe0b40c2bbdcd8616ab2f1eb/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_b6bbf205c7f74c52bb57eb76a63e8bd7",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_b6bbf205c7f74c52bb57eb76a63e8bd7/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_b6bbf205c7f74c52bb57eb76a63e8bd7/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_22664768f47842089f994d0b19305bd6",
+"cat": "robotic_arms",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_22664768f47842089f994d0b19305bd6/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_22664768f47842089f994d0b19305bd6/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_60e3c9a8cf16495abae8182134c4037f",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_60e3c9a8cf16495abae8182134c4037f/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_60e3c9a8cf16495abae8182134c4037f/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_14adb581dc3d47f1b58339d6b31d80a6",
+"cat": "cantilever_articulated_arm",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_14adb581dc3d47f1b58339d6b31d80a6/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_14adb581dc3d47f1b58339d6b31d80a6/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_abcea259eeb942b7a770a1806315de9c",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_abcea259eeb942b7a770a1806315de9c/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_abcea259eeb942b7a770a1806315de9c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_a-compact-fold-out-support-arm-with-four-short-s_20260328_165100_801243_392e4251",
+"cat": "multisegment_foldout_arm",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_a-compact-fold-out-support-arm-with-four-short-s_20260328_165100_801243_392e4251/revisions/rev_000001/model.py",
+"prompt": "records/rec_a-compact-fold-out-support-arm-with-four-short-s_20260328_165100_801243_392e4251/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_d1c1108c9a9b41c99120051e761222a1",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_d1c1108c9a9b41c99120051e761222a1/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_d1c1108c9a9b41c99120051e761222a1/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_210f0d207f9f495e8a9367501505f14c",
+"cat": "robotic_arms",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_210f0d207f9f495e8a9367501505f14c/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_210f0d207f9f495e8a9367501505f14c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_e3473cf01e124edaa9bb654d3f01e589",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_e3473cf01e124edaa9bb654d3f01e589/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_e3473cf01e124edaa9bb654d3f01e589/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_b132f603590647ef95c9c2cf1ae5876a",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_b132f603590647ef95c9c2cf1ae5876a/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_b132f603590647ef95c9c2cf1ae5876a/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_c2badbad4b5d453ba6c653a7136a0309",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_c2badbad4b5d453ba6c653a7136a0309/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_c2badbad4b5d453ba6c653a7136a0309/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_c7c351d5727442689b51b42cf7052d6e",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_c7c351d5727442689b51b42cf7052d6e/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_c7c351d5727442689b51b42cf7052d6e/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_365720946d9c437c8a75a2488d5718d2",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_365720946d9c437c8a75a2488d5718d2/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_365720946d9c437c8a75a2488d5718d2/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_654da5272cbb46d8988849d0013d90e2",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_654da5272cbb46d8988849d0013d90e2/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_654da5272cbb46d8988849d0013d90e2/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_1f39af4b4be042edb4ff05afafa9a875",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_1f39af4b4be042edb4ff05afafa9a875/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_1f39af4b4be042edb4ff05afafa9a875/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_70b19d256462412296f5b8201890cd8c",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_70b19d256462412296f5b8201890cd8c/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_70b19d256462412296f5b8201890cd8c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_d8fe2cec9b11472f93adf4b83a927b66",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_d8fe2cec9b11472f93adf4b83a927b66/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_d8fe2cec9b11472f93adf4b83a927b66/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_c955efc5a41b4f97a185fddf032f9af6",
+"cat": "robotic_arms",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_c955efc5a41b4f97a185fddf032f9af6/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_c955efc5a41b4f97a185fddf032f9af6/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_57be6785f21b4e80819cda856bc03d9a",
+"cat": "serial_elbow_arm",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_57be6785f21b4e80819cda856bc03d9a/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_57be6785f21b4e80819cda856bc03d9a/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_0005",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_0005/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_0005/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_9099bf0882954b9e8b86a389432996f2",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_9099bf0882954b9e8b86a389432996f2/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_9099bf0882954b9e8b86a389432996f2/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_8cb961358b764be4afe385010fef4ce7",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_8cb961358b764be4afe385010fef4ce7/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_8cb961358b764be4afe385010fef4ce7/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_a1291afd24df4c6496d3c10ab24f6f47",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_a1291afd24df4c6496d3c10ab24f6f47/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_a1291afd24df4c6496d3c10ab24f6f47/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_f8b96aaa64394cd7bdfbe13ead8ddac7",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_f8b96aaa64394cd7bdfbe13ead8ddac7/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_f8b96aaa64394cd7bdfbe13ead8ddac7/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_f8aff920c44945b48d2c43cf5b838c6b",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_f8aff920c44945b48d2c43cf5b838c6b/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_f8aff920c44945b48d2c43cf5b838c6b/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_4d5f9d982a294c9893bd1e61263dbcff",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_4d5f9d982a294c9893bd1e61263dbcff/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_4d5f9d982a294c9893bd1e61263dbcff/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_5c16f44244a945d7a5bd4cdc7836f70c",
+"cat": "robotic_leg",
+"rating": 3,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_5c16f44244a945d7a5bd4cdc7836f70c/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_5c16f44244a945d7a5bd4cdc7836f70c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_57b0ea8fa47247f49427b787231b0e09",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_57b0ea8fa47247f49427b787231b0e09/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_57b0ea8fa47247f49427b787231b0e09/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_38d63311cd9c40729d482165738a2240",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gemini-3.1-pro-preview",
+"model_py": "records/rec_robotic_leg_38d63311cd9c40729d482165738a2240/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_38d63311cd9c40729d482165738a2240/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_757a6ea654a84e8eb6b78da532f73ce0",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_757a6ea654a84e8eb6b78da532f73ce0/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_757a6ea654a84e8eb6b78da532f73ce0/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_cc3a3315bd60415682e21034d63beb90",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_cc3a3315bd60415682e21034d63beb90/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_cc3a3315bd60415682e21034d63beb90/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_0001",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_0001/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_0001/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_5e1d855301e447c6bad9a61468a7a730",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_5e1d855301e447c6bad9a61468a7a730/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_5e1d855301e447c6bad9a61468a7a730/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_4ae0d61630354d279fa240118d7617cd",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_4ae0d61630354d279fa240118d7617cd/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_4ae0d61630354d279fa240118d7617cd/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_09d59d4a891f481ebb42783b797555aa",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gemini-3.1-pro-preview",
+"model_py": "records/rec_multisegment_foldout_arm_09d59d4a891f481ebb42783b797555aa/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_09d59d4a891f481ebb42783b797555aa/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_9aa5eefcfb3a4e7db3075bf19afef461",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_9aa5eefcfb3a4e7db3075bf19afef461/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_9aa5eefcfb3a4e7db3075bf19afef461/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_0003",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_0003/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_0003/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_2eb9d549e48f4466b93519038621cf44",
+"cat": "robotic_leg",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_2eb9d549e48f4466b93519038621cf44/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_2eb9d549e48f4466b93519038621cf44/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_c38010c773464573b66062600dffee98",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_c38010c773464573b66062600dffee98/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_c38010c773464573b66062600dffee98/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_0c99ac188d8746fbb453e13c48b0b0be",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_0c99ac188d8746fbb453e13c48b0b0be/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_0c99ac188d8746fbb453e13c48b0b0be/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_0004",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_0004/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_0004/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_d81faea446c244d1961f8fe053ce048e",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_d81faea446c244d1961f8fe053ce048e/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_d81faea446c244d1961f8fe053ce048e/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_2fda465c8fa24bd79052a17771e312a5",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_2fda465c8fa24bd79052a17771e312a5/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_2fda465c8fa24bd79052a17771e312a5/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_df68cd1eec4f4897b7a1cf2141a1635c",
+"cat": "opposed_twinslide_gripper",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_df68cd1eec4f4897b7a1cf2141a1635c/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_df68cd1eec4f4897b7a1cf2141a1635c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_a4c2b4ea98ad4746ab802ae0b45e4666",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_a4c2b4ea98ad4746ab802ae0b45e4666/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_a4c2b4ea98ad4746ab802ae0b45e4666/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_125806fdcd14400daf3eeb7f549e73c3",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_125806fdcd14400daf3eeb7f549e73c3/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_125806fdcd14400daf3eeb7f549e73c3/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_4f66d800f12c4535aacbb6cce6168291",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_4f66d800f12c4535aacbb6cce6168291/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_4f66d800f12c4535aacbb6cce6168291/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_b0a6c3ef6cdc477caf5d4d9af1773dbd",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_b0a6c3ef6cdc477caf5d4d9af1773dbd/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_b0a6c3ef6cdc477caf5d4d9af1773dbd/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_e5d81287dde44db1a9e400dc7b2ac9bc",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_e5d81287dde44db1a9e400dc7b2ac9bc/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_e5d81287dde44db1a9e400dc7b2ac9bc/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_d7bc98dc3e0c481f994c530492167d57",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_d7bc98dc3e0c481f994c530492167d57/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_d7bc98dc3e0c481f994c530492167d57/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_0c6af1bed5c6415588ba58c7887e51c3",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_0c6af1bed5c6415588ba58c7887e51c3/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_0c6af1bed5c6415588ba58c7887e51c3/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_c18731671d1a4d428b88e675685c0df6",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_c18731671d1a4d428b88e675685c0df6/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_c18731671d1a4d428b88e675685c0df6/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_0087e8141ef84e66afdaaa50ac09c2e5",
+"cat": "robotic_arms",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_0087e8141ef84e66afdaaa50ac09c2e5/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_0087e8141ef84e66afdaaa50ac09c2e5/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_4b78f75176e5485aaed61e9060a55ddb",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_4b78f75176e5485aaed61e9060a55ddb/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_4b78f75176e5485aaed61e9060a55ddb/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_709b156f7b5b437088d76cad1113afc3",
+"cat": "drone",
+"rating": 4,
+"model": "claude-opus-4-7",
+"model_py": "records/rec_drone_709b156f7b5b437088d76cad1113afc3/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_709b156f7b5b437088d76cad1113afc3/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_3ec224db27ba4315b33cbc85bf962ff4",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_3ec224db27ba4315b33cbc85bf962ff4/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_3ec224db27ba4315b33cbc85bf962ff4/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_709560584c814344ad89e7db26a90555",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_709560584c814344ad89e7db26a90555/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_709560584c814344ad89e7db26a90555/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_297338c8ec0743148210badd59772ed2",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_297338c8ec0743148210badd59772ed2/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_297338c8ec0743148210badd59772ed2/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_d6963c64b755493090f34aaa58bb16f4",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_d6963c64b755493090f34aaa58bb16f4/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_d6963c64b755493090f34aaa58bb16f4/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_1aa15906b87c4af0a489a9033ec64711",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_1aa15906b87c4af0a489a9033ec64711/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_1aa15906b87c4af0a489a9033ec64711/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_80646ef1838d429781fce88907f654bf",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_80646ef1838d429781fce88907f654bf/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_80646ef1838d429781fce88907f654bf/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_bd2102f14a894c1cb540b24fe89785bf",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_bd2102f14a894c1cb540b24fe89785bf/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_bd2102f14a894c1cb540b24fe89785bf/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_2aea8eba3a0b492386f49aa165ae6bc9",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_2aea8eba3a0b492386f49aa165ae6bc9/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_2aea8eba3a0b492386f49aa165ae6bc9/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_2b4ca8d07744455489bdaea75d988452",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_2b4ca8d07744455489bdaea75d988452/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_2b4ca8d07744455489bdaea75d988452/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_50720b9743504bfc82d8b1acb3a351a3",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_50720b9743504bfc82d8b1acb3a351a3/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_50720b9743504bfc82d8b1acb3a351a3/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_2cdd63250d8443b6b4f422ed223dbf14",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_2cdd63250d8443b6b4f422ed223dbf14/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_2cdd63250d8443b6b4f422ed223dbf14/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_aa78cc3cf03f4fd1867f631c451108af",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_aa78cc3cf03f4fd1867f631c451108af/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_aa78cc3cf03f4fd1867f631c451108af/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_4f3301959226441f8ce36003174e5dd0",
+"cat": "opposed_twinslide_gripper",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_4f3301959226441f8ce36003174e5dd0/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_4f3301959226441f8ce36003174e5dd0/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_425f9caa01144007811acf09b49e3060",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_425f9caa01144007811acf09b49e3060/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_425f9caa01144007811acf09b49e3060/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_55a042f95bb4438badc60ca9bea4da75",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_55a042f95bb4438badc60ca9bea4da75/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_55a042f95bb4438badc60ca9bea4da75/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_aa89f360cfd9437a876edb687c252f93",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_aa89f360cfd9437a876edb687c252f93/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_aa89f360cfd9437a876edb687c252f93/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_dc65bb0feef44f7c8a163e49a87528a0",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_dc65bb0feef44f7c8a163e49a87528a0/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_dc65bb0feef44f7c8a163e49a87528a0/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_a8555910d9c044f5a47d6adcbaac71eb",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_a8555910d9c044f5a47d6adcbaac71eb/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_a8555910d9c044f5a47d6adcbaac71eb/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_e2dd0135ff3a4252aa1f9409146e1331",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_e2dd0135ff3a4252aa1f9409146e1331/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_e2dd0135ff3a4252aa1f9409146e1331/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_ebd81963b3f84cc3812696f5988ce8b3",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_ebd81963b3f84cc3812696f5988ce8b3/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_ebd81963b3f84cc3812696f5988ce8b3/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_1612d391262940aeb5c0f8dda9b34671",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_1612d391262940aeb5c0f8dda9b34671/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_1612d391262940aeb5c0f8dda9b34671/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_a8f7462db41a44b19c178abf72a68bf5",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_a8f7462db41a44b19c178abf72a68bf5/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_a8f7462db41a44b19c178abf72a68bf5/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_da8e46698ccd44b39ca4be0beb45e907",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_da8e46698ccd44b39ca4be0beb45e907/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_da8e46698ccd44b39ca4be0beb45e907/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_9ed009fdf0844d298af6ecdbf3748d66",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_9ed009fdf0844d298af6ecdbf3748d66/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_9ed009fdf0844d298af6ecdbf3748d66/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_df87a75956ee4328b9ea697ef12f6f18",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_df87a75956ee4328b9ea697ef12f6f18/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_df87a75956ee4328b9ea697ef12f6f18/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_91495d296db24c1ab14fa1e5c5fd158e",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_91495d296db24c1ab14fa1e5c5fd158e/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_91495d296db24c1ab14fa1e5c5fd158e/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_65391fdceecd4c4cabd00331dbba6837",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_65391fdceecd4c4cabd00331dbba6837/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_65391fdceecd4c4cabd00331dbba6837/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_033009cff45d49b98764c004628c5a04",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_033009cff45d49b98764c004628c5a04/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_033009cff45d49b98764c004628c5a04/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_9c0f6bdecd064a378c820ea8c8aff553",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_9c0f6bdecd064a378c820ea8c8aff553/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_9c0f6bdecd064a378c820ea8c8aff553/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_2f322f9e11574f57ba558f2412fd8f88",
+"cat": "drone",
+"rating": 3,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_2f322f9e11574f57ba558f2412fd8f88/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_2f322f9e11574f57ba558f2412fd8f88/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_64e2a3789d314da5b31c753a30dcc067",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_64e2a3789d314da5b31c753a30dcc067/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_64e2a3789d314da5b31c753a30dcc067/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_3ae3f7254c8147138241aa87eef5272c",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gemini-3.1-pro-preview",
+"model_py": "records/rec_serial_elbow_arm_3ae3f7254c8147138241aa87eef5272c/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_3ae3f7254c8147138241aa87eef5272c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_50fae505269842ff849990e1ec095c0f",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_50fae505269842ff849990e1ec095c0f/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_50fae505269842ff849990e1ec095c0f/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_7f3283bc24a547c8aa9488238d6b470b",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_7f3283bc24a547c8aa9488238d6b470b/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_7f3283bc24a547c8aa9488238d6b470b/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_dd89b36c5ca949ad8d4e341e8149a466",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_dd89b36c5ca949ad8d4e341e8149a466/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_dd89b36c5ca949ad8d4e341e8149a466/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_6e299ffacdeb402fbe773438ab1ac83e",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_6e299ffacdeb402fbe773438ab1ac83e/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_6e299ffacdeb402fbe773438ab1ac83e/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_7c6e804ed6014af5b070b43f591165dd",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_7c6e804ed6014af5b070b43f591165dd/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_7c6e804ed6014af5b070b43f591165dd/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_62f964f87a7f42e38285842e81aa3eed",
+"cat": "robotic_arms",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_62f964f87a7f42e38285842e81aa3eed/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_62f964f87a7f42e38285842e81aa3eed/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_0001",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_0001/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_0001/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_bd6591f6f8f0451a95a8629d9c6fe6a9",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_bd6591f6f8f0451a95a8629d9c6fe6a9/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_bd6591f6f8f0451a95a8629d9c6fe6a9/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_b6c05f66ca4c482eb481f1617afd9943",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_b6c05f66ca4c482eb481f1617afd9943/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_b6c05f66ca4c482eb481f1617afd9943/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_6f0ab275499c4d118553b0376bc35588",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_6f0ab275499c4d118553b0376bc35588/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_6f0ab275499c4d118553b0376bc35588/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_0005",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_0005/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_0005/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_db2dc9961ba14ab1a643f1492a7d7909",
+"cat": "robotic_arms",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_db2dc9961ba14ab1a643f1492a7d7909/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_db2dc9961ba14ab1a643f1492a7d7909/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_f1a392a5f0e84dc8b48df97f94accb85",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_f1a392a5f0e84dc8b48df97f94accb85/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_f1a392a5f0e84dc8b48df97f94accb85/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_6647fbb58f214310a56a1f8ba0b37ac3",
+"cat": "multisegment_foldout_arm",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_6647fbb58f214310a56a1f8ba0b37ac3/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_6647fbb58f214310a56a1f8ba0b37ac3/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_c16dd72f5666449686a0ac5ce2d81ee0",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_c16dd72f5666449686a0ac5ce2d81ee0/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_c16dd72f5666449686a0ac5ce2d81ee0/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_546c7116461c4ddc931d585431ad1753",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_546c7116461c4ddc931d585431ad1753/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_546c7116461c4ddc931d585431ad1753/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_0de9cf16e96d4ffe9dbd796147c4d3c7",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_0de9cf16e96d4ffe9dbd796147c4d3c7/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_0de9cf16e96d4ffe9dbd796147c4d3c7/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_5ae12ee0a7154e21baf462db7f024d39",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_5ae12ee0a7154e21baf462db7f024d39/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_5ae12ee0a7154e21baf462db7f024d39/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_81e97bb1fa034a9bbc665ac0dbd0e598",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_81e97bb1fa034a9bbc665ac0dbd0e598/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_81e97bb1fa034a9bbc665ac0dbd0e598/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_83bc3023f7e04d758386c465243d9679",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_83bc3023f7e04d758386c465243d9679/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_83bc3023f7e04d758386c465243d9679/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_0ae70a30482843f1a18d457e3bc15bb6",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_0ae70a30482843f1a18d457e3bc15bb6/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_0ae70a30482843f1a18d457e3bc15bb6/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_5f57c67a42694cdeab5de1c23a5665bc",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_5f57c67a42694cdeab5de1c23a5665bc/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_5f57c67a42694cdeab5de1c23a5665bc/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_5bb3e15c0c6641f5ac40ab1221f87f02",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_5bb3e15c0c6641f5ac40ab1221f87f02/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_5bb3e15c0c6641f5ac40ab1221f87f02/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_0005",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_0005/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_0005/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_60023ad4a8604e80a21e0e7e8c3341e1",
+"cat": "shoulderelbowwrist_arm",
+"rating": 3,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_60023ad4a8604e80a21e0e7e8c3341e1/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_60023ad4a8604e80a21e0e7e8c3341e1/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_0002",
+"cat": "serial_elbow_arm",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_0002/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_0002/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_34e67535571b4dc9a300ee71cb9f766a",
+"cat": "shoulderelbowwrist_arm",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_34e67535571b4dc9a300ee71cb9f766a/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_34e67535571b4dc9a300ee71cb9f766a/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_0002",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_0002/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_0002/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_0e53a3aa3c854f968d75f09d5daffd6d",
+"cat": "serial_elbow_arm",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_0e53a3aa3c854f968d75f09d5daffd6d/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_0e53a3aa3c854f968d75f09d5daffd6d/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_30a8493e54d34a1090e22009c699efa4",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_30a8493e54d34a1090e22009c699efa4/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_30a8493e54d34a1090e22009c699efa4/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_0df15dad68444ad0b798c1df0b3f4bf5",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_0df15dad68444ad0b798c1df0b3f4bf5/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_0df15dad68444ad0b798c1df0b3f4bf5/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_41a65c68581c4e8a86ba6b456c64c690",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_41a65c68581c4e8a86ba6b456c64c690/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_41a65c68581c4e8a86ba6b456c64c690/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_0003",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_0003/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_0003/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_7952a36727c248dfb727ed05c0a02cb7",
+"cat": "shoulderelbowwrist_arm",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_7952a36727c248dfb727ed05c0a02cb7/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_7952a36727c248dfb727ed05c0a02cb7/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_084f92a75b6f4cc1849c559d2e48950b",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_084f92a75b6f4cc1849c559d2e48950b/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_084f92a75b6f4cc1849c559d2e48950b/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_0004",
+"cat": "robotic_arms",
+"rating": 3,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_0004/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_0004/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_790896d56ba141eeb44ab9b3ae2b103d",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_790896d56ba141eeb44ab9b3ae2b103d/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_790896d56ba141eeb44ab9b3ae2b103d/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_232d080075624b09a6beeac400e87647",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_232d080075624b09a6beeac400e87647/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_232d080075624b09a6beeac400e87647/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_1f62efa207244e3399a82bab7c9a036d",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_1f62efa207244e3399a82bab7c9a036d/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_1f62efa207244e3399a82bab7c9a036d/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_b53c1044a976465e85ddcbdb45586620",
+"cat": "drone",
+"rating": 3,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_b53c1044a976465e85ddcbdb45586620/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_b53c1044a976465e85ddcbdb45586620/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_0003",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_0003/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_0003/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_0004",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_0004/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_0004/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_71b5a004b2554c449fa780b8395639d7",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_71b5a004b2554c449fa780b8395639d7/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_71b5a004b2554c449fa780b8395639d7/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_e5133370159c4bd4a869b8bfd3e00f4b",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_e5133370159c4bd4a869b8bfd3e00f4b/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_e5133370159c4bd4a869b8bfd3e00f4b/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_0003",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_0003/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_0003/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_0004",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_0004/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_0004/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_69f7832e7c394f7baf3915cecd1d68bf",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_69f7832e7c394f7baf3915cecd1d68bf/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_69f7832e7c394f7baf3915cecd1d68bf/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_5889264cec8a4b45931e9ccedb5c4a50",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_5889264cec8a4b45931e9ccedb5c4a50/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_5889264cec8a4b45931e9ccedb5c4a50/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_c1d966494cda4479bc5335bc91390795",
+"cat": "robotic_arms",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_c1d966494cda4479bc5335bc91390795/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_c1d966494cda4479bc5335bc91390795/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_ce90be6ea2004001b0950283629e5cf3",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_ce90be6ea2004001b0950283629e5cf3/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_ce90be6ea2004001b0950283629e5cf3/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_e4d07bdde69c4c00903903be7ec50006",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_e4d07bdde69c4c00903903be7ec50006/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_e4d07bdde69c4c00903903be7ec50006/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_bd469562723a4c63b5116576ab13e449",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_bd469562723a4c63b5116576ab13e449/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_bd469562723a4c63b5116576ab13e449/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_c3c9f30082664fd0a9839e63173a54de",
+"cat": "multisegment_foldout_arm",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_c3c9f30082664fd0a9839e63173a54de/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_c3c9f30082664fd0a9839e63173a54de/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_33905e19a5ec445dabf9d85e497e917f",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_33905e19a5ec445dabf9d85e497e917f/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_33905e19a5ec445dabf9d85e497e917f/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_bc08fb7ff4e147dfba32b7127171b5d1",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_bc08fb7ff4e147dfba32b7127171b5d1/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_bc08fb7ff4e147dfba32b7127171b5d1/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_6b9c764e9c104324970826e88fd26038",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_6b9c764e9c104324970826e88fd26038/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_6b9c764e9c104324970826e88fd26038/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_0006",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_0006/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_0006/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_8e9dfff547364dd5bb7108871d7823ae",
+"cat": "multisegment_foldout_arm",
+"rating": 2,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_8e9dfff547364dd5bb7108871d7823ae/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_8e9dfff547364dd5bb7108871d7823ae/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_6f209d86c4ca453eba044c155c992d61",
+"cat": "shoulderelbowwrist_arm",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_6f209d86c4ca453eba044c155c992d61/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_6f209d86c4ca453eba044c155c992d61/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_0001",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_0001/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_0001/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_bb2c3bcd2e1447eab28adcf9b7a544f2",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_bb2c3bcd2e1447eab28adcf9b7a544f2/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_bb2c3bcd2e1447eab28adcf9b7a544f2/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_5db4d00d3a8d43f78a5bdb273af1704b",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gemini-3.1-pro-preview",
+"model_py": "records/rec_cantilever_articulated_arm_5db4d00d3a8d43f78a5bdb273af1704b/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_5db4d00d3a8d43f78a5bdb273af1704b/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_03d31758d89c4ad5b4d6c82d3cdfc104",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_03d31758d89c4ad5b4d6c82d3cdfc104/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_03d31758d89c4ad5b4d6c82d3cdfc104/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_b6b0e4fcc21d4f8e8a437821a9185f3d",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_b6b0e4fcc21d4f8e8a437821a9185f3d/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_b6b0e4fcc21d4f8e8a437821a9185f3d/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_ba2bda6616c74cc89a68f7d6c4d87caf",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_ba2bda6616c74cc89a68f7d6c4d87caf/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_ba2bda6616c74cc89a68f7d6c4d87caf/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_23bea92c12664643a1e181abaa7b3e21",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_23bea92c12664643a1e181abaa7b3e21/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_23bea92c12664643a1e181abaa7b3e21/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_a-compact-folding-quadcopter-drone-a-central-bod_20260513_180107_410923_3b3cabe8",
+"cat": "drone",
+"rating": 4,
+"model": "claude-opus-4-7",
+"model_py": "records/rec_a-compact-folding-quadcopter-drone-a-central-bod_20260513_180107_410923_3b3cabe8/revisions/rev_000001/model.py",
+"prompt": "records/rec_a-compact-folding-quadcopter-drone-a-central-bod_20260513_180107_410923_3b3cabe8/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_b18c1dc12631449883ee879f85b4d658",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_b18c1dc12631449883ee879f85b4d658/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_b18c1dc12631449883ee879f85b4d658/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_b47996084ed14114b316ffd20fa1d1bd",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_b47996084ed14114b316ffd20fa1d1bd/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_b47996084ed14114b316ffd20fa1d1bd/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_bb09e6755ede414885d3f35cd6f32074",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_bb09e6755ede414885d3f35cd6f32074/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_bb09e6755ede414885d3f35cd6f32074/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_e3bccb9e693e46e093e5f1d08a34bd7b",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_e3bccb9e693e46e093e5f1d08a34bd7b/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_e3bccb9e693e46e093e5f1d08a34bd7b/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_49ea1ddfc4ff480abccd5283671e3e5b",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_49ea1ddfc4ff480abccd5283671e3e5b/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_49ea1ddfc4ff480abccd5283671e3e5b/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_189a0f981f8846e982edadfa262c3967",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_189a0f981f8846e982edadfa262c3967/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_189a0f981f8846e982edadfa262c3967/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_2342361e7b6741beb1e621e7961f3e16",
+"cat": "robotic_leg",
+"rating": 3,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_2342361e7b6741beb1e621e7961f3e16/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_2342361e7b6741beb1e621e7961f3e16/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_2f9339cf07e54cccafa577c5e4159960",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_2f9339cf07e54cccafa577c5e4159960/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_2f9339cf07e54cccafa577c5e4159960/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_b0d6ecf967534c80a9eb25669c911047",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_b0d6ecf967534c80a9eb25669c911047/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_b0d6ecf967534c80a9eb25669c911047/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_26c6aa540ca042789d78350fdd907a52",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_26c6aa540ca042789d78350fdd907a52/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_26c6aa540ca042789d78350fdd907a52/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_17ec6cd93cd24d8fab4dc9daaef5644b",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_17ec6cd93cd24d8fab4dc9daaef5644b/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_17ec6cd93cd24d8fab4dc9daaef5644b/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_103301a53c084c64bb6461cbb9de5b74",
+"cat": "cantilever_articulated_arm",
+"rating": 3,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_103301a53c084c64bb6461cbb9de5b74/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_103301a53c084c64bb6461cbb9de5b74/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_9b9f9a8ec2594f6e901257de9dc38a6c",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_9b9f9a8ec2594f6e901257de9dc38a6c/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_9b9f9a8ec2594f6e901257de9dc38a6c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_ceed7daa91ab450199a65a5bd3d95533",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_ceed7daa91ab450199a65a5bd3d95533/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_ceed7daa91ab450199a65a5bd3d95533/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_d13e0c2a54754a2aa1ac8d23a87dd008",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_d13e0c2a54754a2aa1ac8d23a87dd008/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_d13e0c2a54754a2aa1ac8d23a87dd008/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_4f009aa083f349ec9951b27f6b195413",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_4f009aa083f349ec9951b27f6b195413/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_4f009aa083f349ec9951b27f6b195413/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_896dfa9caf2a4a3ca332276748753c7f",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_896dfa9caf2a4a3ca332276748753c7f/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_896dfa9caf2a4a3ca332276748753c7f/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_e505d0d41faa47f391d96e87d192b5a0",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_e505d0d41faa47f391d96e87d192b5a0/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_e505d0d41faa47f391d96e87d192b5a0/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_e5c5071c82ae4fddb10d10c1345e5510",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gemini-3.1-pro-preview",
+"model_py": "records/rec_opposed_twinslide_gripper_e5c5071c82ae4fddb10d10c1345e5510/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_e5c5071c82ae4fddb10d10c1345e5510/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_0001",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_0001/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_0001/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_6a78b73d29574f53895ef335c67711ac",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_6a78b73d29574f53895ef335c67711ac/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_6a78b73d29574f53895ef335c67711ac/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_ae12e533643848a2971c6ae761e77e2a",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_ae12e533643848a2971c6ae761e77e2a/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_ae12e533643848a2971c6ae761e77e2a/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_0007",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_0007/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_0007/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_07224b78f21146b69817f525eebe9243",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_07224b78f21146b69817f525eebe9243/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_07224b78f21146b69817f525eebe9243/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_4ac21bd4944a49fe8a91dfd19dd465f1",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_4ac21bd4944a49fe8a91dfd19dd465f1/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_4ac21bd4944a49fe8a91dfd19dd465f1/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_0001",
+"cat": "opposed_twinslide_gripper",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_0001/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_0001/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_1a9a73f30b994cc592c3b441c6c4fc55",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_1a9a73f30b994cc592c3b441c6c4fc55/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_1a9a73f30b994cc592c3b441c6c4fc55/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_253b238964e940dbbeba044d0bb10531",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_253b238964e940dbbeba044d0bb10531/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_253b238964e940dbbeba044d0bb10531/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_8388b002d0f043628841a9586a811ce2",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_8388b002d0f043628841a9586a811ce2/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_8388b002d0f043628841a9586a811ce2/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_edcd27bf41e8484184a3a1592e921162",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_edcd27bf41e8484184a3a1592e921162/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_edcd27bf41e8484184a3a1592e921162/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_03e1cb454f134e4a92c3968b9686b8ce",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_03e1cb454f134e4a92c3968b9686b8ce/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_03e1cb454f134e4a92c3968b9686b8ce/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_8c0aabe4e582450582489dd575fea532",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_8c0aabe4e582450582489dd575fea532/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_8c0aabe4e582450582489dd575fea532/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_929d37b2079847eeb64774f8e9da277d",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_929d37b2079847eeb64774f8e9da277d/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_929d37b2079847eeb64774f8e9da277d/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_25310b6d3bc14677a787ab918625686f",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_25310b6d3bc14677a787ab918625686f/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_25310b6d3bc14677a787ab918625686f/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_d3916bd34bcd41b1855859ef941d5a58",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_d3916bd34bcd41b1855859ef941d5a58/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_d3916bd34bcd41b1855859ef941d5a58/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_a82fbb6d0ad947859ec08ec0416bb255",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_a82fbb6d0ad947859ec08ec0416bb255/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_a82fbb6d0ad947859ec08ec0416bb255/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_66d9ec45c5c54ca9b00923f519291a6b",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_66d9ec45c5c54ca9b00923f519291a6b/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_66d9ec45c5c54ca9b00923f519291a6b/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_aeaa87af529d4bf7a240debf292f34a9",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_aeaa87af529d4bf7a240debf292f34a9/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_aeaa87af529d4bf7a240debf292f34a9/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_03eac2c3c56c4eb8b696f08713ff0f23",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_03eac2c3c56c4eb8b696f08713ff0f23/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_03eac2c3c56c4eb8b696f08713ff0f23/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_0001",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_0001/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_0001/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_e6ee47c0212e44b8b81b5c673929cf1e",
+"cat": "robotic_leg",
+"rating": 3,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_e6ee47c0212e44b8b81b5c673929cf1e/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_e6ee47c0212e44b8b81b5c673929cf1e/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_d775725ffb6341219f4c1be740996ce6",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_d775725ffb6341219f4c1be740996ce6/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_d775725ffb6341219f4c1be740996ce6/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_e99ad4a585fc48b28a9b2cd4189ea70d",
+"cat": "robotic_leg",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_e99ad4a585fc48b28a9b2cd4189ea70d/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_e99ad4a585fc48b28a9b2cd4189ea70d/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_create-a-realistic-fully-articulated-6-dof-robot_20260515_013626_467384_e7334473",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_create-a-realistic-fully-articulated-6-dof-robot_20260515_013626_467384_e7334473/revisions/rev_000001/model.py",
+"prompt": "records/rec_create-a-realistic-fully-articulated-6-dof-robot_20260515_013626_467384_e7334473/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_2d962707abaa497f9371dce669cc8e1c",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_2d962707abaa497f9371dce669cc8e1c/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_2d962707abaa497f9371dce669cc8e1c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_fb07f8699908485a8974c05a1295d242",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_fb07f8699908485a8974c05a1295d242/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_fb07f8699908485a8974c05a1295d242/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_0004",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_0004/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_0004/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_5bc8a524280e443f95a80c23759ed389",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_5bc8a524280e443f95a80c23759ed389/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_5bc8a524280e443f95a80c23759ed389/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_98e3877832484d079c2b45fc1a547b2f",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_98e3877832484d079c2b45fc1a547b2f/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_98e3877832484d079c2b45fc1a547b2f/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_a0b2fe6ad7d14f75a1c417b5c11148ca",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_a0b2fe6ad7d14f75a1c417b5c11148ca/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_a0b2fe6ad7d14f75a1c417b5c11148ca/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_f2abb6062a4d420f9dbb50867190c819",
+"cat": "shoulderelbowwrist_arm",
+"rating": 3,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_f2abb6062a4d420f9dbb50867190c819/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_f2abb6062a4d420f9dbb50867190c819/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_0003",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_0003/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_0003/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_ab2cb53a368741a28550623fba505bb0",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_ab2cb53a368741a28550623fba505bb0/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_ab2cb53a368741a28550623fba505bb0/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_ec083e9c210a431d9b48a8902dd5fa50",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_ec083e9c210a431d9b48a8902dd5fa50/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_ec083e9c210a431d9b48a8902dd5fa50/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_80fe2589f0654c48beb775a662d4b194",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_80fe2589f0654c48beb775a662d4b194/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_80fe2589f0654c48beb775a662d4b194/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_b04b60f1f1cb48e1a9bf2fe03b9da825",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_b04b60f1f1cb48e1a9bf2fe03b9da825/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_b04b60f1f1cb48e1a9bf2fe03b9da825/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_908939bd7223424fb5aa055f9132ead0",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_908939bd7223424fb5aa055f9132ead0/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_908939bd7223424fb5aa055f9132ead0/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_1e925f1382324435bf3f4d92f8b41cd0",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_1e925f1382324435bf3f4d92f8b41cd0/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_1e925f1382324435bf3f4d92f8b41cd0/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_1d91959d758946f98c85101cb0baa77d",
+"cat": "opposed_twinslide_gripper",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_1d91959d758946f98c85101cb0baa77d/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_1d91959d758946f98c85101cb0baa77d/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_a93d67284768418bba0417bb2093f75f",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_a93d67284768418bba0417bb2093f75f/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_a93d67284768418bba0417bb2093f75f/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_d63b5729789c44aabf9a413f08cfd1cf",
+"cat": "robotic_leg",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_d63b5729789c44aabf9a413f08cfd1cf/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_d63b5729789c44aabf9a413f08cfd1cf/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_5da5e10092994c8fbed6fbdfe6b56344",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_5da5e10092994c8fbed6fbdfe6b56344/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_5da5e10092994c8fbed6fbdfe6b56344/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_5b162d368a664ce2b7ef05e83e4f2346",
+"cat": "robotic_arms",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_5b162d368a664ce2b7ef05e83e4f2346/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_5b162d368a664ce2b7ef05e83e4f2346/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_305ed45cc9034dd1a178f46c3c3501da",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_305ed45cc9034dd1a178f46c3c3501da/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_305ed45cc9034dd1a178f46c3c3501da/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_5f56be3bbb454f7ea1de7c0a5049db66",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_5f56be3bbb454f7ea1de7c0a5049db66/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_5f56be3bbb454f7ea1de7c0a5049db66/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_e06666a345bf478aabefe5952643b598",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_e06666a345bf478aabefe5952643b598/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_e06666a345bf478aabefe5952643b598/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_bbfd10b896574252a5ee8b44a403c920",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_bbfd10b896574252a5ee8b44a403c920/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_bbfd10b896574252a5ee8b44a403c920/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_caf6a265a7464e8f903fae263d4cc9d4",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_caf6a265a7464e8f903fae263d4cc9d4/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_caf6a265a7464e8f903fae263d4cc9d4/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_7735cb80cfba43c485ba8654e9cc006b",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_7735cb80cfba43c485ba8654e9cc006b/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_7735cb80cfba43c485ba8654e9cc006b/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_67da6420afca4c0598368ec1e58212e8",
+"cat": "drone",
+"rating": 3,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_67da6420afca4c0598368ec1e58212e8/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_67da6420afca4c0598368ec1e58212e8/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_afebbc8f1ea2481e88c031ceb17dd518",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_afebbc8f1ea2481e88c031ceb17dd518/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_afebbc8f1ea2481e88c031ceb17dd518/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_cd49aa35e61440029a539d1fef5f6ef0",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_cd49aa35e61440029a539d1fef5f6ef0/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_cd49aa35e61440029a539d1fef5f6ef0/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_53c8abb4b36641e0b8faf7a74eb608d7",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_53c8abb4b36641e0b8faf7a74eb608d7/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_53c8abb4b36641e0b8faf7a74eb608d7/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_30c38f7f9a3b4153bd5aa3cd9b11e7e1",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_30c38f7f9a3b4153bd5aa3cd9b11e7e1/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_30c38f7f9a3b4153bd5aa3cd9b11e7e1/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_0527334d324041e48c19f721423c353d",
+"cat": "multisegment_foldout_arm",
+"rating": 3,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_0527334d324041e48c19f721423c353d/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_0527334d324041e48c19f721423c353d/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_f8cd73592b414445ab6412ebd2503156",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_f8cd73592b414445ab6412ebd2503156/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_f8cd73592b414445ab6412ebd2503156/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_44d554578bfb491394c296bbb31c2b15",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_44d554578bfb491394c296bbb31c2b15/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_44d554578bfb491394c296bbb31c2b15/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_0abab78377be429ca0ce490dd2af2e18",
+"cat": "multisegment_foldout_arm",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_0abab78377be429ca0ce490dd2af2e18/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_0abab78377be429ca0ce490dd2af2e18/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_4494c7331d5a45beb53856256c2ac2a8",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_4494c7331d5a45beb53856256c2ac2a8/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_4494c7331d5a45beb53856256c2ac2a8/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_5d38dbb8cc3f4fd9980398b5066754f7",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_5d38dbb8cc3f4fd9980398b5066754f7/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_5d38dbb8cc3f4fd9980398b5066754f7/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_0002",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_0002/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_0002/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_af0e65465ebb4c2e90b117d2a1bcdf9c",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_af0e65465ebb4c2e90b117d2a1bcdf9c/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_af0e65465ebb4c2e90b117d2a1bcdf9c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_e39a1d421aab40b3a30be75b3f8abdef",
+"cat": "drone",
+"rating": 4,
+"model": "gemini-3.1-pro-preview",
+"model_py": "records/rec_drone_e39a1d421aab40b3a30be75b3f8abdef/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_e39a1d421aab40b3a30be75b3f8abdef/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_5d53756e5df34ebc8af892cacf3a882d",
+"cat": "robotic_leg",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_5d53756e5df34ebc8af892cacf3a882d/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_5d53756e5df34ebc8af892cacf3a882d/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_94fbfdca68bc49259f80f8582fee0ccd",
+"cat": "robotic_arms",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_94fbfdca68bc49259f80f8582fee0ccd/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_94fbfdca68bc49259f80f8582fee0ccd/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_6e09f629579141019c1480944cd9759c",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gemini-3.1-pro-preview",
+"model_py": "records/rec_shoulderelbowwrist_arm_6e09f629579141019c1480944cd9759c/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_6e09f629579141019c1480944cd9759c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_53eb02010d80465abf4bd189075c6435",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_53eb02010d80465abf4bd189075c6435/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_53eb02010d80465abf4bd189075c6435/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_560a90ad58b747fe8d33dcb0e8d5ff9f",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_560a90ad58b747fe8d33dcb0e8d5ff9f/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_560a90ad58b747fe8d33dcb0e8d5ff9f/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_71edb20835d84166ac018eb56a06ab40",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_71edb20835d84166ac018eb56a06ab40/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_71edb20835d84166ac018eb56a06ab40/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_5216ef235e324eab9706b73cf08beabc",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_5216ef235e324eab9706b73cf08beabc/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_5216ef235e324eab9706b73cf08beabc/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_ec15deb1b1234159ad5a153be205291a",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_ec15deb1b1234159ad5a153be205291a/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_ec15deb1b1234159ad5a153be205291a/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_7efb9eb611804b48a767c61bfcdeac99",
+"cat": "drone",
+"rating": 3,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_7efb9eb611804b48a767c61bfcdeac99/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_7efb9eb611804b48a767c61bfcdeac99/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_79dffc04d4d446c8bdcf47c0dd8c5626",
+"cat": "opposed_twinslide_gripper",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_79dffc04d4d446c8bdcf47c0dd8c5626/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_79dffc04d4d446c8bdcf47c0dd8c5626/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_5346bd6a85894cc7a52561210b4e0d0d",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_5346bd6a85894cc7a52561210b4e0d0d/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_5346bd6a85894cc7a52561210b4e0d0d/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_a884c90412654c03b916db9eda527a0d",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_a884c90412654c03b916db9eda527a0d/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_a884c90412654c03b916db9eda527a0d/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_5075d233df5c4fba83901af965641396",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_5075d233df5c4fba83901af965641396/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_5075d233df5c4fba83901af965641396/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_e9d840ac08a24f53af6557e30c463d49",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_e9d840ac08a24f53af6557e30c463d49/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_e9d840ac08a24f53af6557e30c463d49/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_e66020a994604556ae4625eb7cf5d2b2",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_e66020a994604556ae4625eb7cf5d2b2/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_e66020a994604556ae4625eb7cf5d2b2/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_5a626a8b2b99499c9348e117433866d9",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_5a626a8b2b99499c9348e117433866d9/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_5a626a8b2b99499c9348e117433866d9/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_456cea3ca6b74cfe9d77a06909bb21d2",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_456cea3ca6b74cfe9d77a06909bb21d2/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_456cea3ca6b74cfe9d77a06909bb21d2/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_0803179dade34153b3dcd2b713e33898",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_0803179dade34153b3dcd2b713e33898/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_0803179dade34153b3dcd2b713e33898/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_ddeb9239b61c4468b81132239f646896",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_ddeb9239b61c4468b81132239f646896/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_ddeb9239b61c4468b81132239f646896/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_748b9a8b83ef4425995eab9730ba2f9a",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_748b9a8b83ef4425995eab9730ba2f9a/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_748b9a8b83ef4425995eab9730ba2f9a/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_30f07876877944d0a667f6678c139cef",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_30f07876877944d0a667f6678c139cef/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_30f07876877944d0a667f6678c139cef/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_a48c8e94909f42d3977f58b9f4c01d60",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_a48c8e94909f42d3977f58b9f4c01d60/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_a48c8e94909f42d3977f58b9f4c01d60/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_1d524caa798a4061a933a963cae6ce57",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_1d524caa798a4061a933a963cae6ce57/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_1d524caa798a4061a933a963cae6ce57/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_c0b80854bd2e43a8bc9a9afcecff9759",
+"cat": "serial_elbow_arm",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_c0b80854bd2e43a8bc9a9afcecff9759/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_c0b80854bd2e43a8bc9a9afcecff9759/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_1a6ab54a7da14c50a97f2a8407cda6b4",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_1a6ab54a7da14c50a97f2a8407cda6b4/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_1a6ab54a7da14c50a97f2a8407cda6b4/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_b9a02abdf09c4c4d9a651901856de2ee",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_b9a02abdf09c4c4d9a651901856de2ee/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_b9a02abdf09c4c4d9a651901856de2ee/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_d73c7c704cbd457cb305f237089b7883",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_d73c7c704cbd457cb305f237089b7883/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_d73c7c704cbd457cb305f237089b7883/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_098da8da96264548b77a178b65dc143c",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_098da8da96264548b77a178b65dc143c/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_098da8da96264548b77a178b65dc143c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_174c417651d64b078988f7688414b70a",
+"cat": "robotic_arms",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_174c417651d64b078988f7688414b70a/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_174c417651d64b078988f7688414b70a/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_61e0b7e58f0f43fbb6a0b3ba735a1ad8",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_61e0b7e58f0f43fbb6a0b3ba735a1ad8/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_61e0b7e58f0f43fbb6a0b3ba735a1ad8/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_cd6848e3da5e430ba6eab67a97bde455",
+"cat": "robotic_leg",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_cd6848e3da5e430ba6eab67a97bde455/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_cd6848e3da5e430ba6eab67a97bde455/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_982fd2d661e74041b5ee0f0ac4052010",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_982fd2d661e74041b5ee0f0ac4052010/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_982fd2d661e74041b5ee0f0ac4052010/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_b17f0cd782ea450bb2b8f9cc744fc20d",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_b17f0cd782ea450bb2b8f9cc744fc20d/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_b17f0cd782ea450bb2b8f9cc744fc20d/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_7c009298ae884253944afae31040154b",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_7c009298ae884253944afae31040154b/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_7c009298ae884253944afae31040154b/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_b989059ae38e4e7e874c0f480cb85997",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_b989059ae38e4e7e874c0f480cb85997/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_b989059ae38e4e7e874c0f480cb85997/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_b842f08b882b4724aeb49c691f1b7cb3",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_b842f08b882b4724aeb49c691f1b7cb3/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_b842f08b882b4724aeb49c691f1b7cb3/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_482bb4bc30fc4ab9a905d6a030180276",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_482bb4bc30fc4ab9a905d6a030180276/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_482bb4bc30fc4ab9a905d6a030180276/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_a82a13a82fba4a03a9076d5c59ff0b17",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_a82a13a82fba4a03a9076d5c59ff0b17/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_a82a13a82fba4a03a9076d5c59ff0b17/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_27c499bb001b4ccaa947a5184f176c30",
+"cat": "robotic_leg",
+"rating": 3,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_27c499bb001b4ccaa947a5184f176c30/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_27c499bb001b4ccaa947a5184f176c30/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_a0a0a1d999e44353aab55f06b181db48",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_a0a0a1d999e44353aab55f06b181db48/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_a0a0a1d999e44353aab55f06b181db48/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_010b00e58fc346aaa15598c0cf170a6c",
+"cat": "robotic_arms",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_010b00e58fc346aaa15598c0cf170a6c/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_010b00e58fc346aaa15598c0cf170a6c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_e49225a5c1c74727bb202ddd6d5862e1",
+"cat": "robotic_leg",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_e49225a5c1c74727bb202ddd6d5862e1/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_e49225a5c1c74727bb202ddd6d5862e1/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_4b552dd1333e40b2923f3ba1872ebd69",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_4b552dd1333e40b2923f3ba1872ebd69/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_4b552dd1333e40b2923f3ba1872ebd69/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_d33d7423a8474451a62c8c2f341d473a",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_d33d7423a8474451a62c8c2f341d473a/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_d33d7423a8474451a62c8c2f341d473a/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_047c9d09d0e54055947483c5c5d62db8",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gemini-3.1-pro-preview",
+"model_py": "records/rec_robotic_arms_047c9d09d0e54055947483c5c5d62db8/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_047c9d09d0e54055947483c5c5d62db8/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_5274b640a3ba4652a2032c4d7fa253bc",
+"cat": "cantilever_articulated_arm",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_5274b640a3ba4652a2032c4d7fa253bc/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_5274b640a3ba4652a2032c4d7fa253bc/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_f81849398dc54726a31523708b8078cd",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_f81849398dc54726a31523708b8078cd/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_f81849398dc54726a31523708b8078cd/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_94d4dcfed0cf415a883e648f5b46ef56",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_94d4dcfed0cf415a883e648f5b46ef56/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_94d4dcfed0cf415a883e648f5b46ef56/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_016df9a1eb46417f8998daf044611cb4",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_016df9a1eb46417f8998daf044611cb4/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_016df9a1eb46417f8998daf044611cb4/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_b36f7e3255cd4a7182afe9eb0afbc562",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_b36f7e3255cd4a7182afe9eb0afbc562/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_b36f7e3255cd4a7182afe9eb0afbc562/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_fe925ebac83a477795cea530f0589027",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_fe925ebac83a477795cea530f0589027/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_fe925ebac83a477795cea530f0589027/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_f365559e6649464e92c7cdab53cb40ec",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_f365559e6649464e92c7cdab53cb40ec/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_f365559e6649464e92c7cdab53cb40ec/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_5eedf10263094a429bcb0ebd4bd5aafc",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_5eedf10263094a429bcb0ebd4bd5aafc/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_5eedf10263094a429bcb0ebd4bd5aafc/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_2ecb6da6a2944c6c9003bbc9d7b3227c",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_2ecb6da6a2944c6c9003bbc9d7b3227c/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_2ecb6da6a2944c6c9003bbc9d7b3227c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_a-realistic-model-of-a-robotic-arm-that-is-fully_20260319_025530_865163_179489fc",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_a-realistic-model-of-a-robotic-arm-that-is-fully_20260319_025530_865163_179489fc/revisions/rev_000001/model.py",
+"prompt": "records/rec_a-realistic-model-of-a-robotic-arm-that-is-fully_20260319_025530_865163_179489fc/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_941a7c20e23d44538f8fedaff86506e5",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_941a7c20e23d44538f8fedaff86506e5/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_941a7c20e23d44538f8fedaff86506e5/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_3194f5a76e4a4ba19de5c63998c9c9be",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_3194f5a76e4a4ba19de5c63998c9c9be/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_3194f5a76e4a4ba19de5c63998c9c9be/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_efc82bef7cbd457c9b5d753b156a485f",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_efc82bef7cbd457c9b5d753b156a485f/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_efc82bef7cbd457c9b5d753b156a485f/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_0174b16e06274c78b1d18bd91d271190",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_0174b16e06274c78b1d18bd91d271190/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_0174b16e06274c78b1d18bd91d271190/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_23234c7162134fad9a7485bd7c256c29",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_23234c7162134fad9a7485bd7c256c29/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_23234c7162134fad9a7485bd7c256c29/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_a92a2161f4a14f91bbc68c61a0030cee",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_a92a2161f4a14f91bbc68c61a0030cee/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_a92a2161f4a14f91bbc68c61a0030cee/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_4c55c200087d4b43acd2ca5ec754c666",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_4c55c200087d4b43acd2ca5ec754c666/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_4c55c200087d4b43acd2ca5ec754c666/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_059de63972af4b87aa9dd474fc2569a0",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_059de63972af4b87aa9dd474fc2569a0/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_059de63972af4b87aa9dd474fc2569a0/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_90c74bf5a086403498a11d9a92c24869",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_90c74bf5a086403498a11d9a92c24869/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_90c74bf5a086403498a11d9a92c24869/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_9409ad2deadb4f338bc7453df83a7378",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_9409ad2deadb4f338bc7453df83a7378/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_9409ad2deadb4f338bc7453df83a7378/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_917eeac5e40e4adaacc6dd282c697bfc",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_917eeac5e40e4adaacc6dd282c697bfc/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_917eeac5e40e4adaacc6dd282c697bfc/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_621dba9c925d440f8a477ef5eedb603e",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_621dba9c925d440f8a477ef5eedb603e/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_621dba9c925d440f8a477ef5eedb603e/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_e2a5c112a6404bac8494e6a711d6c590",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_e2a5c112a6404bac8494e6a711d6c590/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_e2a5c112a6404bac8494e6a711d6c590/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_d1cc743a9d09486685b39e6b673b9dd5",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_d1cc743a9d09486685b39e6b673b9dd5/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_d1cc743a9d09486685b39e6b673b9dd5/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_a42e3bdd5c4548efbb0cabdc771852c7",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_a42e3bdd5c4548efbb0cabdc771852c7/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_a42e3bdd5c4548efbb0cabdc771852c7/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_0001",
+"cat": "robotic_leg",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_0001/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_0001/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_0001",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_0001/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_0001/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_0006",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_0006/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_0006/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_eb6888757d21455cb25c8bf38039af08",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_eb6888757d21455cb25c8bf38039af08/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_eb6888757d21455cb25c8bf38039af08/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_1a535fdff36e42e18f0fa70bd3fbe662",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_1a535fdff36e42e18f0fa70bd3fbe662/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_1a535fdff36e42e18f0fa70bd3fbe662/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_a0610297f2d749b3bd3ce8a85fd1bd3e",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_a0610297f2d749b3bd3ce8a85fd1bd3e/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_a0610297f2d749b3bd3ce8a85fd1bd3e/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_93f17f5328c645538abd10f2e4f092df",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_93f17f5328c645538abd10f2e4f092df/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_93f17f5328c645538abd10f2e4f092df/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_0008",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_0008/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_0008/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_b8d59356dcbb4a4d94beea4d7c340f51",
+"cat": "robotic_leg",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_b8d59356dcbb4a4d94beea4d7c340f51/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_b8d59356dcbb4a4d94beea4d7c340f51/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_57b577d5795d418fadb372f9dece1ad0",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_57b577d5795d418fadb372f9dece1ad0/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_57b577d5795d418fadb372f9dece1ad0/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_e8d6a325a29a4ca1866367b52833f964",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_e8d6a325a29a4ca1866367b52833f964/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_e8d6a325a29a4ca1866367b52833f964/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_935284c3c8e14129bf788071ab724572",
+"cat": "multisegment_foldout_arm",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_935284c3c8e14129bf788071ab724572/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_935284c3c8e14129bf788071ab724572/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_b2049242ea014c67a044f4fe6326283d",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_b2049242ea014c67a044f4fe6326283d/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_b2049242ea014c67a044f4fe6326283d/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_0001",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_0001/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_0001/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_5545cd41dec248be8fe6c7f941331b20",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_5545cd41dec248be8fe6c7f941331b20/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_5545cd41dec248be8fe6c7f941331b20/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_878975416a8d41f98db69f43fb3e24bb",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_878975416a8d41f98db69f43fb3e24bb/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_878975416a8d41f98db69f43fb3e24bb/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_6be0d091fe014dee9cc1b1c2debf5f5f",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_6be0d091fe014dee9cc1b1c2debf5f5f/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_6be0d091fe014dee9cc1b1c2debf5f5f/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_0002",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_0002/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_0002/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_9ff7f2676a894797a6fdfa7cf09f98b8",
+"cat": "robotic_arms",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_9ff7f2676a894797a6fdfa7cf09f98b8/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_9ff7f2676a894797a6fdfa7cf09f98b8/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_0006",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_0006/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_0006/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_a67b18db90074083af9f99e100aa4242",
+"cat": "robotic_arms",
+"rating": 3,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_a67b18db90074083af9f99e100aa4242/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_a67b18db90074083af9f99e100aa4242/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_16221926757646e0a4f3318673911433",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_16221926757646e0a4f3318673911433/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_16221926757646e0a4f3318673911433/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_0007",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_0007/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_0007/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_0645c54490154ab2b0291d20e1f9c855",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_0645c54490154ab2b0291d20e1f9c855/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_0645c54490154ab2b0291d20e1f9c855/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_436d66fcea5347379babad577f85deb5",
+"cat": "multisegment_foldout_arm",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_436d66fcea5347379babad577f85deb5/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_436d66fcea5347379babad577f85deb5/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_1e67f8fe2e4f4ec09ea55a07c5fc4be8",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_1e67f8fe2e4f4ec09ea55a07c5fc4be8/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_1e67f8fe2e4f4ec09ea55a07c5fc4be8/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_6f1c8cf20bea4c6480e938681633c9f1",
+"cat": "serial_elbow_arm",
+"rating": 2,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_6f1c8cf20bea4c6480e938681633c9f1/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_6f1c8cf20bea4c6480e938681633c9f1/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_a1b1cacd529447fda9792c502fc5c1e5",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_a1b1cacd529447fda9792c502fc5c1e5/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_a1b1cacd529447fda9792c502fc5c1e5/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_8e39dad9fb0349118b0b89212d140eea",
+"cat": "shoulderelbowwrist_arm",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_8e39dad9fb0349118b0b89212d140eea/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_8e39dad9fb0349118b0b89212d140eea/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_837fca18be3a4363aa9888421d9e8792",
+"cat": "opposed_twinslide_gripper",
+"rating": 4,
+"model": "gemini-3.1-pro-preview",
+"model_py": "records/rec_opposed_twinslide_gripper_837fca18be3a4363aa9888421d9e8792/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_837fca18be3a4363aa9888421d9e8792/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_2000ae3805194e03b1fb7794e5ab770a",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_2000ae3805194e03b1fb7794e5ab770a/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_2000ae3805194e03b1fb7794e5ab770a/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_1f42fc9f7cb64dfd8295f447a4c911a6",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_1f42fc9f7cb64dfd8295f447a4c911a6/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_1f42fc9f7cb64dfd8295f447a4c911a6/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_01214f7d336b457794817a3ce14c6bf5",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_01214f7d336b457794817a3ce14c6bf5/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_01214f7d336b457794817a3ce14c6bf5/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_6b166b55fd0c438fb80b1422f9f92539",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_6b166b55fd0c438fb80b1422f9f92539/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_6b166b55fd0c438fb80b1422f9f92539/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_24c67e93e3fa4c3990061124f78ec3a3",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_24c67e93e3fa4c3990061124f78ec3a3/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_24c67e93e3fa4c3990061124f78ec3a3/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_ed910809e0264758a33fd92c79dc184f",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_ed910809e0264758a33fd92c79dc184f/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_ed910809e0264758a33fd92c79dc184f/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_3841c83833864d36a7f95384646cad21",
+"cat": "drone",
+"rating": 5,
+"model": "gemini-3.1-pro-preview",
+"model_py": "records/rec_drone_3841c83833864d36a7f95384646cad21/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_3841c83833864d36a7f95384646cad21/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_a8f7158c6e4348eba525b22def47c442",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_a8f7158c6e4348eba525b22def47c442/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_a8f7158c6e4348eba525b22def47c442/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_0003",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_0003/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_0003/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_0007",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_0007/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_0007/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_0004",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_0004/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_0004/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_7d9f445e2c9c4257a743ad06d13ac5f8",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_7d9f445e2c9c4257a743ad06d13ac5f8/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_7d9f445e2c9c4257a743ad06d13ac5f8/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_889477f5978f4a08a87bb80c115416f1",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gemini-3.1-pro-preview",
+"model_py": "records/rec_robotic_arms_889477f5978f4a08a87bb80c115416f1/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_889477f5978f4a08a87bb80c115416f1/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_136ddee4d34048f5bfd25c86d8b63aa6",
+"cat": "shoulderelbowwrist_arm",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_136ddee4d34048f5bfd25c86d8b63aa6/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_136ddee4d34048f5bfd25c86d8b63aa6/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_88af81ee4bd34f6c9b833fc51251b900",
+"cat": "opposed_twinslide_gripper",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_opposed_twinslide_gripper_88af81ee4bd34f6c9b833fc51251b900/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_88af81ee4bd34f6c9b833fc51251b900/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_b6f8d1f7bbc449cbaa3e50bc173c3be9",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_b6f8d1f7bbc449cbaa3e50bc173c3be9/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_b6f8d1f7bbc449cbaa3e50bc173c3be9/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_f2583ebb6138456fb59b4d2078d6b708",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_f2583ebb6138456fb59b4d2078d6b708/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_f2583ebb6138456fb59b4d2078d6b708/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_2c103eacce3546f28753d03c88a57187",
+"cat": "robotic_arms",
+"rating": 3,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_2c103eacce3546f28753d03c88a57187/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_2c103eacce3546f28753d03c88a57187/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_f3c5aa592e5e45258283f863fe6d11ae",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_f3c5aa592e5e45258283f863fe6d11ae/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_f3c5aa592e5e45258283f863fe6d11ae/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_33f6437189534eadbebdc3e782193795",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_drone_33f6437189534eadbebdc3e782193795/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_33f6437189534eadbebdc3e782193795/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_7476e636a6534b20bff83e02e535cf0f",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gemini-3.1-pro-preview",
+"model_py": "records/rec_opposed_twinslide_gripper_7476e636a6534b20bff83e02e535cf0f/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_7476e636a6534b20bff83e02e535cf0f/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_8bea498b957b4fffba352649e5025a3c",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_8bea498b957b4fffba352649e5025a3c/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_8bea498b957b4fffba352649e5025a3c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_e621c689145047a7b6ea2a2c548ee91b",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_e621c689145047a7b6ea2a2c548ee91b/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_e621c689145047a7b6ea2a2c548ee91b/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_404cd420b2444db79da04943b14c0592",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_404cd420b2444db79da04943b14c0592/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_404cd420b2444db79da04943b14c0592/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_e7ff8916482042d9a15e2bb63d7e3a6c",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_e7ff8916482042d9a15e2bb63d7e3a6c/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_e7ff8916482042d9a15e2bb63d7e3a6c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_58d7a1149def40ebae094185f45646c3",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_58d7a1149def40ebae094185f45646c3/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_58d7a1149def40ebae094185f45646c3/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_4aef1d6c6b0d4bd0a99ac43d25b8f061",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_leg_4aef1d6c6b0d4bd0a99ac43d25b8f061/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_4aef1d6c6b0d4bd0a99ac43d25b8f061/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_66ea70d9bf5d40b7a0865c4715ac5804",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_66ea70d9bf5d40b7a0865c4715ac5804/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_66ea70d9bf5d40b7a0865c4715ac5804/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_0003",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_0003/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_0003/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_c8111e5b8ef843138835f71ed1538cda",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_c8111e5b8ef843138835f71ed1538cda/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_c8111e5b8ef843138835f71ed1538cda/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_52d3f45ca5fc4cea904cd196dbc59bf5",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_robotic_arms_52d3f45ca5fc4cea904cd196dbc59bf5/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_52d3f45ca5fc4cea904cd196dbc59bf5/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_8ca1113d4af645faaa36edfcd3bd18e2",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_8ca1113d4af645faaa36edfcd3bd18e2/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_8ca1113d4af645faaa36edfcd3bd18e2/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_9e880ecea54246e8b763f211822dfc95",
+"cat": "robotic_leg",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_9e880ecea54246e8b763f211822dfc95/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_9e880ecea54246e8b763f211822dfc95/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_0c46128c7eda409b9d37704d9aea8000",
+"cat": "cantilever_articulated_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_cantilever_articulated_arm_0c46128c7eda409b9d37704d9aea8000/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_0c46128c7eda409b9d37704d9aea8000/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_0004",
+"cat": "opposed_twinslide_gripper",
+"rating": 3,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_0004/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_0004/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_0002",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_0002/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_0002/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_e2fcf3fbbfa0456791af2ac859e5e516",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_e2fcf3fbbfa0456791af2ac859e5e516/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_e2fcf3fbbfa0456791af2ac859e5e516/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_9c49c7e2c3674e318b51cc82a45f8afe",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_9c49c7e2c3674e318b51cc82a45f8afe/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_9c49c7e2c3674e318b51cc82a45f8afe/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_0003",
+"cat": "multisegment_foldout_arm",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_0003/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_0003/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_860513df730249db8979e6133843867e",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_860513df730249db8979e6133843867e/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_860513df730249db8979e6133843867e/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_bbe5b97d0e174108b5b6002ed33475d0",
+"cat": "robotic_arms",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_bbe5b97d0e174108b5b6002ed33475d0/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_bbe5b97d0e174108b5b6002ed33475d0/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_ab808cbd9f134bf588bd55c2e49b673c",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_ab808cbd9f134bf588bd55c2e49b673c/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_ab808cbd9f134bf588bd55c2e49b673c/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_ad1184dcaf024c55bf7ceb4b5de968b1",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_ad1184dcaf024c55bf7ceb4b5de968b1/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_ad1184dcaf024c55bf7ceb4b5de968b1/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_1820bb84a237429987e465cfb8023e3b",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_1820bb84a237429987e465cfb8023e3b/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_1820bb84a237429987e465cfb8023e3b/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_aa9c59596d17461ea0045d56acfd74d6",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_aa9c59596d17461ea0045d56acfd74d6/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_aa9c59596d17461ea0045d56acfd74d6/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_0005",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_0005/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_0005/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_cantilever_articulated_arm_3655cb63ff844186b2078f27ee25074a",
+"cat": "cantilever_articulated_arm",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_cantilever_articulated_arm_3655cb63ff844186b2078f27ee25074a/revisions/rev_000001/model.py",
+"prompt": "records/rec_cantilever_articulated_arm_3655cb63ff844186b2078f27ee25074a/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_dfee8ddd003d4de1b9f8f7eba24f5351",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_dfee8ddd003d4de1b9f8f7eba24f5351/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_dfee8ddd003d4de1b9f8f7eba24f5351/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_0004",
+"cat": "multisegment_foldout_arm",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_0004/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_0004/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_10eccd415e0d4d70b848f0e3fd018fc0",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_shoulderelbowwrist_arm_10eccd415e0d4d70b848f0e3fd018fc0/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_10eccd415e0d4d70b848f0e3fd018fc0/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_45b77726eb2d4079a80e51e975c4189a",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_45b77726eb2d4079a80e51e975c4189a/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_45b77726eb2d4079a80e51e975c4189a/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_e29ba95c174642ac8ea9ad7f084fabba",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_e29ba95c174642ac8ea9ad7f084fabba/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_e29ba95c174642ac8ea9ad7f084fabba/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_8eee8904827a4096a09fbc962c5d1fd9",
+"cat": "multisegment_foldout_arm",
+"rating": 4,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_multisegment_foldout_arm_8eee8904827a4096a09fbc962c5d1fd9/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_8eee8904827a4096a09fbc962c5d1fd9/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_35570a16939f472da7e713e6594eebd9",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gemini-3.1-pro-preview",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_35570a16939f472da7e713e6594eebd9/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_35570a16939f472da7e713e6594eebd9/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_c60006c040e7453a97a68fc7e9db7111",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gemini-3.1-pro-preview",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_c60006c040e7453a97a68fc7e9db7111/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_c60006c040e7453a97a68fc7e9db7111/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_3b357dc06a91416584775ebff321c6ee",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_3b357dc06a91416584775ebff321c6ee/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_3b357dc06a91416584775ebff321c6ee/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_282345b49d894148824609753863a121",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_282345b49d894148824609753863a121/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_282345b49d894148824609753863a121/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_2115729bc062430ab7eae5e26f01f97b",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_2115729bc062430ab7eae5e26f01f97b/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_2115729bc062430ab7eae5e26f01f97b/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_417d4126955a403db2bf3d4a98f728b2",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_417d4126955a403db2bf3d4a98f728b2/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_417d4126955a403db2bf3d4a98f728b2/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_0002",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_0002/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_0002/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_8d22e981631b4620b8b5ccce47e36328",
+"cat": "robotic_arms",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_8d22e981631b4620b8b5ccce47e36328/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_8d22e981631b4620b8b5ccce47e36328/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_f5cea231b11c431b82c88a1881bbc3e2",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_f5cea231b11c431b82c88a1881bbc3e2/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_f5cea231b11c431b82c88a1881bbc3e2/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_11254cc879224ccb8a4ed2d29342a8b0",
+"cat": "robotic_arms",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_11254cc879224ccb8a4ed2d29342a8b0/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_11254cc879224ccb8a4ed2d29342a8b0/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_0f0aeb6a8f8f4143b1bb6ebd174ed612",
+"cat": "shoulderelbowwrist_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_0f0aeb6a8f8f4143b1bb6ebd174ed612/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_0f0aeb6a8f8f4143b1bb6ebd174ed612/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_ad0237214e4840f5a6b333d6c849dc2f",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_serial_elbow_arm_ad0237214e4840f5a6b333d6c849dc2f/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_ad0237214e4840f5a6b333d6c849dc2f/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_59a3bb9e3f33486cba36fdbe75e78d6d",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_59a3bb9e3f33486cba36fdbe75e78d6d/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_59a3bb9e3f33486cba36fdbe75e78d6d/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_958fc14d6dc5464d82adfcbf2530c2b8",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_958fc14d6dc5464d82adfcbf2530c2b8/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_958fc14d6dc5464d82adfcbf2530c2b8/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_opposed_twinslide_gripper_6e7f6af0c7c340dab04cb41d9da7d522",
+"cat": "opposed_twinslide_gripper",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_opposed_twinslide_gripper_6e7f6af0c7c340dab04cb41d9da7d522/revisions/rev_000001/model.py",
+"prompt": "records/rec_opposed_twinslide_gripper_6e7f6af0c7c340dab04cb41d9da7d522/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_radial_arm_with_sliding_carriage_c67c106c7a9144ff895e663e60ebfcc8",
+"cat": "radial_arm_with_sliding_carriage",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_radial_arm_with_sliding_carriage_c67c106c7a9144ff895e663e60ebfcc8/revisions/rev_000001/model.py",
+"prompt": "records/rec_radial_arm_with_sliding_carriage_c67c106c7a9144ff895e663e60ebfcc8/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_arms_3fd56188794244b8a8af716355ea7e6d",
+"cat": "robotic_arms",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_arms_3fd56188794244b8a8af716355ea7e6d/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_arms_3fd56188794244b8a8af716355ea7e6d/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_fa7616b5d2ca4ab399459d06e90184f3",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_fa7616b5d2ca4ab399459d06e90184f3/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_fa7616b5d2ca4ab399459d06e90184f3/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_36d368a27ee840119a12567a4b012883",
+"cat": "shoulderelbowwrist_arm",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_36d368a27ee840119a12567a4b012883/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_36d368a27ee840119a12567a4b012883/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_0004",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_0004/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_0004/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_d180b0d71c9e41199c73fc532f19fbf6",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_d180b0d71c9e41199c73fc532f19fbf6/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_d180b0d71c9e41199c73fc532f19fbf6/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_0003",
+"cat": "drone",
+"rating": 4,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_0003/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_0003/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_f5251bbd807f4aa2965c5fa3c4d8f888",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gemini-3.1-pro-preview",
+"model_py": "records/rec_robotic_leg_f5251bbd807f4aa2965c5fa3c4d8f888/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_f5251bbd807f4aa2965c5fa3c4d8f888/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_shoulderelbowwrist_arm_2ba93d060b7e419689548798b2ff202e",
+"cat": "shoulderelbowwrist_arm",
+"rating": 3,
+"model": "gpt-5.4",
+"model_py": "records/rec_shoulderelbowwrist_arm_2ba93d060b7e419689548798b2ff202e/revisions/rev_000001/model.py",
+"prompt": "records/rec_shoulderelbowwrist_arm_2ba93d060b7e419689548798b2ff202e/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_robotic_leg_e757eded77ff44dcbee1800830f874f9",
+"cat": "robotic_leg",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_robotic_leg_e757eded77ff44dcbee1800830f874f9/revisions/rev_000001/model.py",
+"prompt": "records/rec_robotic_leg_e757eded77ff44dcbee1800830f874f9/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_drone_c412ec996ccb453c8a16d90e5ece0397",
+"cat": "drone",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_drone_c412ec996ccb453c8a16d90e5ece0397/revisions/rev_000001/model.py",
+"prompt": "records/rec_drone_c412ec996ccb453c8a16d90e5ece0397/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_multisegment_foldout_arm_0002",
+"cat": "multisegment_foldout_arm",
+"rating": 5,
+"model": "gpt-5.4",
+"model_py": "records/rec_multisegment_foldout_arm_0002/revisions/rev_000001/model.py",
+"prompt": "records/rec_multisegment_foldout_arm_0002/revisions/rev_000001/prompt.txt"
+},
+{
+"id": "rec_serial_elbow_arm_e42b9cb706884711bd846c89c6090333",
+"cat": "serial_elbow_arm",
+"rating": 5,
+"model": "gpt-5.5-2026-04-23",
+"model_py": "records/rec_serial_elbow_arm_e42b9cb706884711bd846c89c6090333/revisions/rev_000001/model.py",
+"prompt": "records/rec_serial_elbow_arm_e42b9cb706884711bd846c89c6090333/revisions/rev_000001/prompt.txt"
+}
+]

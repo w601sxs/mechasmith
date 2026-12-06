@@ -1,0 +1,42 @@
+{
+  "task": "heldout_arm6",
+  "condition": "mechasmith/checker",
+  "seed": 0,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "oracle": false,
+  "wall_s": 131.1,
+  "leak": false,
+  "turns": 15,
+  "input_tokens": 415886,
+  "output_tokens": 10643,
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "stop": "done",
+  "tool_calls": {
+    "read_file": 10,
+    "list_files": 2,
+    "write_file": 5,
+    "run": 5,
+    "check": 3,
+    "done": 1
+  },
+  "score": {
+    "task": "heldout_arm6",
+    "loads": true,
+    "valid": true,
+    "mass_g": 2980.0,
+    "floating": 0,
+    "detached": 0,
+    "overlaps": 0,
+    "split": 0,
+    "joint_success": 1.0,
+    "joints_missing": 0,
+    "sign_ok": true,
+    "axis_err_deg": 0.0,
+    "line_err_mm": 0.0,
+    "mass_err": 0.0,
+    "solved": true
+  }
+}

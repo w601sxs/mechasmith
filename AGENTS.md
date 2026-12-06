@@ -30,7 +30,7 @@ What to read in the report:
 - **Never import build123d in a design.** Everything a design needs comes from `mechasmith`.
   (What comes back is build123d shapes, if something truly unusual needs them.)
 - **Never position a part by hand.** A part enters the robot only through a connection:
-  `asm.fasten`, `asm.attach`, `asm.joint`, `asm.link`, `asm.hinge`, `asm.chain`. That is what
+  `asm.fasten`, `asm.attach`, `asm.joint`, `asm.link`, `asm.hinge`, `asm.slide`, `asm.chain`. That is what
   guarantees nothing floats. There is one way to build; don't look for a second.
 - **An `AttachmentError` means the geometry is wrong.** Fix the numbers that put the parts apart.
   Don't pad shapes until they touch, and don't route around the check.
@@ -42,7 +42,7 @@ What to read in the report:
 
 ## Conventions
 
-- Millimetres and radians. One world frame at the home pose: x forward, y left, z up.
+- Millimetres and radians (a slide's travel and pose values are in mm). One world frame at the home pose: x forward, y left, z up.
 - `Component.world(...)` parts are drawn in that frame; generated parts (servos, brackets,
   spacers) have their own frames and are placed by their connectors.
 - A connector's frame: z is the outward normal, x the reference direction. `fasten` puts two
@@ -58,6 +58,7 @@ What to read in the report:
 | a small servo biped or legged robot | `microduck` | shells, covers, bearings, mirroring, stand test |
 | a quadruped or humanoid on motors | `go2`, `g1` | `motor(...)` from a datasheet, `asm.chain` from a joint table, torque control, foot sensors |
 | a gripper or other linkage | `robotiq_2f85` | `asm.hinge`, closed loops, `robot.couple` |
+| anything that slides (parallel jaws, a carriage, a linear axis) | `twin_slide_gripper` | `asm.slide`, `linear_actuator`, coupled jaws |
 | anything that flies | `crazyflie2`; `microduck_jetpack` for tilting rotors | `asm.rotor`, `asm.imu`, hover test |
 | one limb to iterate on fast | `duck_leg` | small, builds in about a second |
 

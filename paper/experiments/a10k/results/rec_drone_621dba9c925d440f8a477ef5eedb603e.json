@@ -1,0 +1,195 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_drone_621dba9c925d440f8a477ef5eedb603e",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 0.5742,
+  "parts": 43,
+  "pieces": 43,
+  "pins": 5,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "nose_plate",
+    "b": "plate",
+    "bodies": [
+     "frame",
+     "camera_plate"
+    ],
+    "overlap_mm3": 1600.0,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "cross_plate_2",
+    "b": "plate",
+    "bodies": [
+     "frame",
+     "camera_plate"
+    ],
+    "overlap_mm3": 800.0,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "nose_plate",
+    "b": "camera_body",
+    "bodies": [
+     "frame",
+     "camera_plate"
+    ],
+    "overlap_mm3": 720.0,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "cross_plate_2",
+    "b": "hinge_pin",
+    "bodies": [
+     "frame",
+     "camera_plate"
+    ],
+    "overlap_mm3": 489.1,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "nose_plate",
+    "b": "hinge_pin",
+    "bodies": [
+     "frame",
+     "camera_plate"
+    ],
+    "overlap_mm3": 489.1,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "nose_plate",
+    "b": "lens",
+    "bodies": [
+     "frame",
+     "camera_plate"
+    ],
+    "overlap_mm3": 53.6,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 0,
+  "mass_kg": 0.574,
+  "joints": 5,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "propeller_axle_0": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "propeller_axle_1": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "propeller_axle_2": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "propeller_axle_3": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "camera_hinge": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.45,
+    0.45
+   ],
+   "usable": [
+    -0.45,
+    0.45
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

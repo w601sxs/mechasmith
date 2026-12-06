@@ -49,6 +49,14 @@ MICRODUCK_GRID = [
     *(Fault("foot_offset", "left_sole_collision", s) for s in (3, 10, 20)),
 ]
 
+# The Q3 grid for the Unitree Go2 training model (examples/rl_go2/go2_mjx.xml): the three faults
+# that broke the duck, at their largest severity, on the front-left leg (FL_calf_joint is the knee).
+GO2_GRID = [
+    Fault("axis_tilt", "FL_calf_joint", 180),
+    Fault("anchor_shift", "FL_calf", 20),
+    Fault("foot_offset", "FL_foot_collision", 20),
+]
+
 
 def _unit(v):
     v = np.asarray(v, float)

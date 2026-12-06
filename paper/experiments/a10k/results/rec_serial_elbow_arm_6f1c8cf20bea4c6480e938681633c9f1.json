@@ -1,0 +1,146 @@
+{
+ "category": "serial_elbow_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 2,
+ "record": "rec_serial_elbow_arm_6f1c8cf20bea4c6480e938681633c9f1",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 6.1,
+  "feedback": "(informational):\n- NOTE [allowed_overlap] Overlap findings were allowed by justification.\n  Overlaps detected but allowed by justification: 2 overlaps across 2 part pair(s).\n- NOTE [allowed_overlap] Overlap findings were allowed by justification.\n  Overlaps detected but allowed by justification: 32 overlaps.\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('root_bracket', 'upper_link'), elem_a='shoulder_pin', elem_b='upper_body': Shoulder pin runs through the upper-link bore; tiny residual mesh overlap is acceptable at the revolute bearing.\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('forearm', 'upper_link'), elem_a='elbow_pin', elem_b='forearm_body': Elbow pin runs through the forearm eye; tiny residual mesh overlap is acceptable at the revolute bearing.\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nwarn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\npart='upper_link' connected=3/10 disconnected=[upper_body__component_003:Mesh, upper_body__component_004:Mesh, upper_body__component_005:Mesh, upper_body__component_006:Mesh, upper_body__component_007:Mesh, upper_body__component_008:Mesh, upper_body__component_009:Mesh]\nOverlaps detected but allowed by justification: 2 overlaps across 2 part pair(s).\nOverlaps detected but allowed by justification: 32 overlaps.\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 4.9613,
+  "parts": 5,
+  "pieces": 13,
+  "pins": 0,
+  "split_parts": [
+   {
+    "geom": "upper_body",
+    "pieces": 9
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "upper_link",
+    "groups": 8,
+    "loose": [
+     "upper_body"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "upper_body",
+    "body": "upper_link",
+    "pieces": 8,
+    "of": 9
+   },
+   {
+    "geom": "elbow_pin",
+    "body": "upper_link",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "forearm_body",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "elbow_pin",
+    "b": "forearm_body",
+    "bodies": [
+     "upper_link",
+     "forearm"
+    ],
+    "overlap_mm3": 574.0,
+    "min_extent_mm": 16.99,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 4.961,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "root_bracket",
+    "upper_link",
+    "shoulder_pin",
+    "upper_body"
+   ],
+   [
+    "upper_link",
+    "forearm",
+    "elbow_pin",
+    "forearm_body"
+   ],
+   [
+    "root_bracket",
+    "upper_link",
+    "shoulder_pin",
+    "upper_body"
+   ],
+   [
+    "forearm",
+    "upper_link",
+    "elbow_pin",
+    "forearm_body"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "root_to_upper": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.25,
+    1.05
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "shoulder_pin"
+   ],
+   "blocked_by_lenient": []
+  },
+  "upper_to_forearm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.9,
+    0.3
+   ],
+   "usable": [
+    -1.9,
+    0.3
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -121,20 +121,30 @@ part.
 
 \subsection{Q2: Coding agents designing robots}
 \label{sec:agents}
+\input{sections/fig_q2}
 \paragraph{Tasks.} Seven tasks (\code{paper/experiments/q2}). Five \emph{rebuild} tasks give a
 reference's published numbers, read from its Menagerie model: joint names, types, axes, anchors
 and ranges, actuators, link masses and overall extent, but not its file or meshes (SO-101,
 SO-ARM100, Robotiq 2F-85, Go2, G1). Two \emph{specify} tasks have no public answer: a 4-DoF arm
-with reach and mass limits, and a 5-DoF leg with named joint axes and a foot site.
+with reach and mass limits, and a 5-DoF leg with named joint axes and a foot site. Three
+\emph{held-out} rebuild tasks use robots that exist nowhere public, written for this study as
+primitive-shape MJCF references: an 18-DoF hexapod whose legs leave the body at 35, 90 and
+145\textdegree, so that most of its pitch axes lie off the coordinate axes, a 6-DoF arm on a base
+tilted by 20\textdegree, and a three-finger gripper with fingers 120\textdegree{} apart. Their briefs
+are made in the same way, and since no published model of them exists, recall cannot help.
 
-\paragraph{Conditions.} One model, prompt scaffold, tool set and budget (60 turns), with three
+\paragraph{Conditions.} One model, prompt scaffold, tool set and budget (60 turns), with four
 interfaces crossed with feedback: the agent writes raw MJCF, code-CAD (build123d parts and a
-hand-written MJCF), or a \ms design; and it gets either a \code{run} tool that says whether the
-deliverable builds and loads, or that plus the independent checker as a tool, or (for \ms) \ms's
-own report. Comparing interfaces at equal feedback separates the value of construction by
+hand-written MJCF), a \ms design, or a program against the Articraft SDK~\citep{zhou2026articraft};
+and it gets either a \code{run} tool that says whether the deliverable builds and loads, or that
+plus the independent checker as a tool, or the interface's own checks: \ms's report, or
+Articraft's compile signals (\code{native}), which report floating part groups, disconnected
+pieces and overlaps and run the program's own tests, as Articraft does for its own agent.
+Articraft compiles to URDF without actuators or sites; we convert its output to MJCF, adding a
+free joint where the base floats, a position actuator per hinge, and a site for each empty part
+named after a required one, and the agent is told these rules (\cref{app:protocol}). Comparing interfaces at equal feedback separates the value of construction by
 connection from that of the checks. Examples of the robot being rebuilt are withheld, and
-submissions that name them are flagged. The Articraft SDK~\citep{zhou2026articraft} is a planned
-fourth interface.
+submissions that name them are flagged.
 
 \paragraph{Metrics.} The independent checker (\cref{app:checker}) scores the MJCF every run ends
 with: valid (loads; no floating part, detached body, split body or overlap), the joint metric
@@ -150,15 +160,15 @@ calibration of the vendor's model, whose zero pose differs from Menagerie's, so 
 answer to that task.
 
 \paragraph{Setup.} Every run uses Claude Opus 5.5 (\code{claude-opus-5-5}, effort \code{high}) with
-a budget of 60 turns and 16{,}000 output tokens per turn, and each of the 7 conditions is run three
-times on each of the 7 tasks, which gives 147 runs. A turn that reaches the output limit is
+a budget of 60 turns and 16{,}000 output tokens per turn, and each of the 9 conditions is run three
+times on each of the 10 tasks, which gives 270 runs (the Articraft conditions and the held-out tasks
+were run a day after the rest, with the same harness and model). A turn that reaches the output limit is
 discarded (a truncated reply cannot be returned to the model) and the agent is told so, and the
 run continues within the same turn budget; \code{read\_file} returns a file in parts of 20{,}000
 characters. Both rules were added after a pilot in which both \ms runs on G1 used a whole turn
 deliberating before writing the 29-joint design and ended with no deliverable, and they apply
 identically to every condition (\cref{app:protocol} gives the prompt, tools and workspace).
-The leak scan flagged 26 runs, all in the code-CAD and \ms
-conditions; on inspection every flag came from a body name that the brief itself lists (the
+The leak scan flagged 33 runs, none in the MJCF conditions; on inspection every flag came from a body name that the brief itself lists (the
 SO-101's \code{moving\_jaw\_so101\_v1}) or from the agent naming its model after the robot it
 recognized, and no run copied a withheld example.
 
@@ -166,7 +176,8 @@ recognized, and no run copied a withheld example.
 \caption{Agent study: runs solved out of three per task and condition, and per condition the runs
 solved and valid out of 21, mean turns and mean tokens per run. \code{basic}: a \code{run} tool that
 reports whether the deliverable builds and loads; \code{checker}: that plus the independent
-checker as a tool; \code{report}: \ms's own build report. Claude Opus 5.5, 60 turns.}
+checker as a tool; \code{report}: \ms's own build report; \code{native}: Articraft's own compile
+signals. Claude Opus 5.5, 60 turns.}
 \label{tab:agents}
 \centering\small
 \input{generated/table_q2}
@@ -177,31 +188,100 @@ writing \ms solve 20 of 21 runs (vs.\ 10 of 21 writing MJCF and 12 of 21 writing
 Fisher's exact test $p = 0.0014$ and $p = 0.0089$), and every one of the 21 \ms models is valid
 (vs.\ 10 and 13) (\cref{tab:agents}). The raw interfaces fail almost entirely on validity rather
 than on the joint or mass scores: 18 of the 19 invalid MJCF and code-CAD models have floating or
-detached parts (up to 41 floating geometries on one G1), which loading the model in MuJoCo does
+detached parts (up to 41 floating geometries on one G1; \cref{fig:teaser,fig:q2examples}), which loading the model in MuJoCo does
 not reveal, and the SO-101 is not solved in any of its six \code{basic} runs in either raw
 interface. Giving the agent the independent checker as a tool closes this gap: MJCF reaches 21 of
 21 and code CAD 20 of 21, statistically indistinguishable from \ms with the same tool (19 of 21,
 $p = 0.49$) and from \ms with \code{basic} feedback ($p = 1.0$). \ms's own report does not improve
-over \code{basic} (19 vs.\ 20 of 21). Every remaining \ms failure, and the one code-CAD failure
+over \code{basic} (19 vs.\ 20 of 21). Agents writing against the Articraft SDK do about as well as
+those writing \ms: 18 of 21 with \code{basic} feedback and 20 of 21 with Articraft's own signals
+(against \ms with \code{basic} feedback, $p = 0.61$ and $p = 1.0$; against MJCF with \code{basic}
+feedback, $p = 0.020$ and $p = 0.0014$), at about half \ms's token cost (0.37--0.38\,M input
+tokens per run). Without its checks, Articraft still places every part by explicit coordinates,
+and its three failures there are of the raw interfaces' kind (20 floating parts on one Go2, 4 on
+one SO-ARM100, one overlap on the leg); its one failure with its own signals is an overlap on the
+G1. Part of the advantage over raw MJCF therefore comes from writing the robot as a structured
+program with named parts and joints rather than from construction by connection alone. Every remaining \ms failure, and the one code-CAD failure
 with the checker, is on the 5-DoF leg, where the agent placed the \code{foot} site at the middle of
 the sole's thickness, 1.5--15.7\,mm above its lowest point, rather than on its underside. The \ms
 runs are, however, markedly more expensive: they take 14.5--18.5 turns and 0.64--0.84\,M input
 tokens on average (vs.\ 5.1--7.4 turns and 0.06--0.12\,M for the raw interfaces), most of which
 goes to reading the library's documentation and examples.
 
+\begin{table*}[t]
+\caption{Agent study on the three held-out robots, which have no public model: runs solved out of
+three per task and condition, solved and valid out of 9, mean joint success, turns and input
+tokens. Conditions as in \cref{tab:agents}.}
+\label{tab:heldout}
+\centering\small
+\input{generated/table_q2_heldout}
+\end{table*}
+
+\paragraph{Held-out robots.} Every interface does well on the robots no agent can recall
+(\cref{tab:heldout}): raw MJCF with \code{basic} feedback solves 7 of 9 runs, failing on floating
+parts as before (8 on one arm, 12 on one gripper), and every other condition solves 9 of 9 except
+\ms with its own report (7 of 9). Every run gets every joint right. Recall of public models
+therefore does not explain the rebuild results, but briefs that list every anchor and mass of a
+robot made of simple shapes are too easy to separate the interfaces. The two \ms failures expose an
+edge of the guarantee: in each, the agent drew a part as cylinders that meet only along a line of
+tangency, which the CAD kernel fuses into one solid, so the library accepts it, but which splits
+into pieces once tessellated, and the independent checker finds one piece floating.
+
+\begin{table}[t]
+\caption{Prompts from Articraft-10K: runs solved (valid, has the joints the prompt asks for, and
+every joint reaches its declared limits in a sweep) out of two per prompt, and the dataset's own
+asset for each prompt. Strict: the independent checker; lenient: Articraft's overlap tolerances
+and the overlaps and isolated parts its program declares allowed. \ms's slide runs are after
+\code{slide} was added (before it: 2 of 20).}
+\label{tab:a10k}
+\centering\small
+\resizebox{\columnwidth}{!}{\input{generated/table_a10k_q2}}
+\end{table}
+
+\paragraph{Prompts from Articraft-10K.} To test the interfaces on briefs that state requirements
+rather than anchors and masses, and on Articraft's own ground, we take 45 prompts from the 428
+robot records of Articraft-10K~\citep{zhou2026articraft} (five per robot category, rated 4 or 5),
+extract the revolute, spinning and prismatic joints each asks for once with the same model, and
+append the scoring rule to the prompt. The agent writes \ms with its own report or the Articraft
+SDK with Articraft's own signals, twice per prompt (180 runs; \cref{tab:a10k}). In the first
+grid \ms had no prismatic joint, and it lost on the ten prompts that ask for a slide (twin-slide
+grippers and radial arms with a carriage): 2 of 20 runs against 20 of 20, because the agent
+declared each slide as a hinge, patched the exporter to emit a slide, and left a running
+clearance, so the carriage or finger touched nothing on its parent. We added \code{slide} to the
+library (the moving part must touch its rail at
+home and at both ends of its travel, checked) with one example design, and reran those 20 runs;
+Articraft's own examples already include an opposed twin-slide gripper and several slide stages.
+All 20 now solve, and no design is a copy of the example (at most 39\% textual similarity). With
+that, the two interfaces are indistinguishable: 87 vs.\ 84 of 90 runs strict ($p = 0.50$) and
+88 vs.\ 90 lenient; \ms's three failures are a leg shell that splits once tessellated (two runs),
+as on the held-out robots, and a pedestal whose two pieces meet only through another body. The other 70 \ms runs used the documentation from before
+\code{slide} existed. \ms is cheaper here, the reverse of the rebuild tasks (median 0.12 vs.\
+0.19\,M tokens and 7 vs.\ 8 turns on the prompts without a slide), since the prompts state
+requirements and its build report answers them directly. The dataset's own assets for the same
+prompts, generated by GPT-5.4 and GPT-5.5, solve 17 and 26 of 45, mostly because a joint drives a
+part into another before its limit (16 of 45 under the lenient reading); the same model writing the
+same SDK, told that the sweep is scored, avoids it in every run under the lenient reading (85 of 90
+strict). An audit of all 428 robot records with the same checker and sweep
+(\cref{app:a10k}) finds such a joint in 47\% of those that pass Articraft's own checks.
+
 \paragraph{Interpretation.} These results indicate that construction by connection supplies, at
 authoring time, the validity that the raw interfaces obtain only from an external checker: an
 agent writing \ms needs no tool that inspects the finished model for floating parts, because a
 design with one does not build. We do not, however, find that \ms improves on a raw interface
-when the agent is given a checker, and the rebuild tasks are close to saturated under that
+when the agent is given a checker, or on the Articraft SDK, whose structured program closes most of
+the gap without a connectivity guarantee, and the rebuild tasks are close to saturated under that
 condition, since their briefs list every joint anchor, axis and link mass, which a model of
 primitive shapes with explicit masses can reproduce exactly. The study has further limitations:
-it uses one model, three seeds per cell and seven tasks; the rebuilt robots are public, and the
-agent's recognition of them suggests that it may recall their published models; and the cost
+it uses one model, three seeds per cell and ten tasks; five of the rebuilt robots are public, and
+the agent's recognition of them suggests that it may recall their published models, although the
+held-out robots show that recall is not needed; and the cost
 difference reflects a library the model has not seen during training, which shorter
-documentation or prior exposure could reduce. Harder tasks, in particular briefs that give
-requirements rather than anchors and masses, and repair tasks on faulty models are needed to
-measure whether the interface changes the quality of designs that a checker cannot specify.
+documentation or prior exposure could reduce. On the Articraft-10K prompts, which state
+requirements rather than anchors, the two structured interfaces tie, but only once \ms could
+express the mechanism: a missing joint type is a gap in coverage that the agent works around by
+hand, and the workaround reintroduced the kind of fault the library exists to prevent until the
+library gained the primitive. Repair tasks on faulty models are still needed to measure whether the interface changes
+the quality of designs that a checker cannot specify.
 
 \subsection{Q3: Do authoring faults matter for learned policies?}
 \label{sec:faults}
@@ -261,8 +341,35 @@ wrong axis sign or a misplaced contact changes the kinematics in a way no sample
 covers, so randomization does not hide them and does not repair them either. Links overlapping
 each other are not among the injected faults: training models for GPU simulation usually collide
 the robot only with the floor, so such overlaps have no effect during training and only a
-geometric check (\cref{sec:detect}) finds them. The study covers one robot and one training setup,
-and we expect the thresholds, though not the ordering of the faults, to depend on both.
+geometric check (\cref{sec:detect}) finds them.
+
+\paragraph{A second robot.} To see whether these effects are specific to a 0.7\,kg servo biped, we
+repeat the three most severe faults on \ms's Go2 (\cref{tab:faults_go2}): the front-left knee axis
+flipped, the front-left knee joint moved by 20\,mm and the front-left foot contact moved by
+20\,mm, with three seeds and no DR. The environment follows MuJoCo Playground's Go1 joystick task;
+since the Go2 export drives its motors by torque, a PD loop (Kp 50, Kd 1) runs around the policy's
+joint targets. Each run is $2\times10^8$ steps (24\,min on one H100), and evaluation uses commands
+of 0.5 and 1.0\,m/s forward and 0.3\,m/s while turning at 0.6\,rad/s. As on the Microduck, every
+policy walks on the model it was trained on, with the speed error of the correct model
+(0.09--0.10\,m/s). On the correct Go2 the flipped knee is again the worst fault, but it fails
+differently: none of the policies falls, and none of them moves either. In all three seeds the
+speed error equals the command (0.50, 1.00 and 0.30\,m/s) and the turn error the commanded turn
+rate, so the quadruped stands in place. The foot contact moved by 20\,mm raises the mean speed
+error from 0.10 to 0.18\,m/s, almost entirely from one seed at 1.0\,m/s (0.62\,m/s). The knee
+joint moved by 20\,mm, which made 65\% of Microduck episodes fall, has no measurable effect on
+the 15\,kg quadruped (0.10\,m/s). The flipped axis is thus harmful on both robots, while the
+effect of a misplaced joint or contact depends on the robot's scale. The study covers two robots
+and one training setup, and we expect the thresholds, though not the ordering of the faults, to
+depend on both.
+
+\begin{table}[t]
+\caption{Policies trained on a faulty Go2 model, evaluated as in \cref{tab:faults}: means over three
+seeds and three velocity commands (0.5 and 1.0\,m/s forward, 0.3\,m/s turning at 0.6\,rad/s), no
+domain randomization.}
+\label{tab:faults_go2}
+\centering\small
+\resizebox{\columnwidth}{!}{\input{generated/table_q3_go2}}
+\end{table}
 
 \subsection{Q4: Training on generated models}
 \label{sec:rl}

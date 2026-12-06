@@ -1,0 +1,201 @@
+{
+ "category": "radial_arm_with_sliding_carriage",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_radial_arm_with_sliding_carriage_f5cea231b11c431b82c88a1881bbc3e2",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 6.1,
+  "feedback": "y issue: compile passed with warnings.\n</summary>\n\n<warnings>\nWarnings (non-blocking):\n- WARNING [disconnected_geometry] Exact visual connectivity check found disconnected geometry within a part; this may be a real issue and should be investigated.\n  warn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\n  part='post' connected=1/3 disconnected=[post_body__component_002:Mesh, post_body__component_003:Mesh]\n  part='arm' connected=6/7 disconnected=[arm_body__component_002:Mesh]\n  part='carriage' connected=7/9 disconnected=[carriage_body__component_002:Mesh, carriage_body__component_003:Mesh]\n</warnings>\n\n<notes>\nNotes (informational):\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('arm', 'post'): Arm root uses a nested slewing-bearing style support around the post spindle; the simplified visual envelopes intentionally share bearing-support volume at the hub.\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nwarn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\npart='post' connected=1/3 disconnected=[post_body__component_002:Mesh, post_body__component_003:Mesh]\npart='arm' connected=6/7 disconnected=[arm_body__component_002:Mesh]\npart='carriage' connected=7/9 disconnected=[carriage_body__component_002:Mesh, carriage_body__component_003:Mesh]\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 121.5,
+  "parts": 14,
+  "pieces": 19,
+  "pins": 0,
+  "split_parts": [
+   {
+    "geom": "post_body",
+    "pieces": 3
+   },
+   {
+    "geom": "arm_body",
+    "pieces": 2
+   },
+   {
+    "geom": "carriage_body",
+    "pieces": 3
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "post",
+    "groups": 2,
+    "loose": [
+     "post_body"
+    ]
+   },
+   {
+    "body": "arm",
+    "groups": 2,
+    "loose": [
+     "arm_body"
+    ]
+   },
+   {
+    "body": "carriage",
+    "groups": 3,
+    "loose": [
+     "carriage_body"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "arm_body",
+    "body": "arm",
+    "pieces": 1,
+    "of": 2
+   },
+   {
+    "geom": "left_rail",
+    "body": "arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "right_rail",
+    "body": "arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "cover_strip",
+    "body": "arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "inboard_stop",
+    "body": "arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "outboard_stop",
+    "body": "arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "carriage_body",
+    "body": "carriage",
+    "pieces": 3,
+    "of": 3
+   },
+   {
+    "geom": "left_shoe",
+    "body": "carriage",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "right_shoe",
+    "body": "carriage",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "left_front_wiper",
+    "body": "carriage",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "left_rear_wiper",
+    "body": "carriage",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "right_front_wiper",
+    "body": "carriage",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "right_rear_wiper",
+    "body": "carriage",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 3,
+  "mass_kg": 121.5,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "post",
+    "arm",
+    null,
+    null
+   ],
+   [
+    "arm",
+    "post",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "post_to_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.55,
+    1.55
+   ],
+   "usable": [
+    -1.55,
+    1.55
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "arm_to_carriage": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.46
+   ],
+   "usable": [
+    0.0,
+    0.46
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

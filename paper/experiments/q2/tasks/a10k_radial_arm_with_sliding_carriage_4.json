@@ -1,0 +1,30 @@
+{
+ "id": "a10k_radial_arm_with_sliding_carriage_4",
+ "kind": "prompt",
+ "brief": "A radial arm with sliding carriage. A grounded base column supports a horizontal arm that sweeps in plan, and a compact carriage rides along the arm to a small head plate. The arm rotates about a vertical revolute joint at the column, and the carriage slides on a prismatic joint along the arm.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   1,
+   1
+  ],
+  "prismatic": [
+   1,
+   1
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "1 revolute: the arm sweeping about the vertical axis at the column; 1 prismatic: the carriage sliding along the arm; grounded base, no spinning parts",
+ "a10k": {
+  "record": "rec_radial_arm_with_sliding_carriage_1a6ab54a7da14c50a97f2a8407cda6b4",
+  "category": "radial_arm_with_sliding_carriage",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

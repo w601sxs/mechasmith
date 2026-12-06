@@ -1,0 +1,316 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_robotic_arms_917eeac5e40e4adaacc6dd282c697bfc",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 10.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 35.2657,
+  "parts": 48,
+  "pieces": 48,
+  "pins": 5,
+  "split_parts": [],
+  "split_bodies": [
+   {
+    "body": "shoulder_carousel",
+    "groups": 3,
+    "loose": [
+     "outer_bearing_0",
+     "outer_bearing_1",
+     "yoke_plate_0",
+     "yoke_plate_1"
+    ]
+   },
+   {
+    "body": "upper_arm",
+    "groups": 3,
+    "loose": [
+     "elbow_bearing_0",
+     "elbow_bearing_1",
+     "elbow_rail_0",
+     "elbow_rail_1"
+    ]
+   },
+   {
+    "body": "forearm",
+    "groups": 3,
+    "loose": [
+     "wrist_bearing_0",
+     "wrist_bearing_1",
+     "wrist_rail_0",
+     "wrist_rail_1"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "elbow_rail_0",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_rail_1",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_bearing_0",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_bearing_1",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_cartridge",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_cap_0",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_cap_1",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom28",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom29",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom30",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom31",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_rail_0",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_rail_1",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_bearing_0",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_bearing_1",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "pitch_cartridge",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "pitch_cap_0",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "pitch_cap_1",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "palm_body",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "roll_seal",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "roll_cartridge",
+    "body": "tool_flange",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "mounting_plate",
+    "body": "tool_flange",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "seal_face",
+    "body": "tool_flange",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "fastener_0",
+    "body": "tool_flange",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "fastener_1",
+    "body": "tool_flange",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "fastener_2",
+    "body": "tool_flange",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "fastener_3",
+    "body": "tool_flange",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 0,
+  "mass_kg": 35.266,
+  "joints": 5,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.9,
+    2.9
+   ],
+   "usable": [
+    -2.9,
+    2.9
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.95,
+    1.3
+   ],
+   "usable": [
+    -0.95,
+    1.3
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.05,
+    2.2
+   ],
+   "usable": [
+    -2.05,
+    2.2
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.6,
+    1.6
+   ],
+   "usable": [
+    -1.6,
+    1.6
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_roll": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

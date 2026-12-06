@@ -1,0 +1,255 @@
+{
+ "category": "opposed_twinslide_gripper",
+ "kind": "gripper",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_opposed_twinslide_gripper_189a0f981f8846e982edadfa262c3967",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 18.7029,
+  "parts": 91,
+  "pieces": 91,
+  "pins": 1,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "rail_0",
+    "b": "stop_lug",
+    "bodies": [
+     "body",
+     "jaw_0"
+    ],
+    "overlap_mm3": 1600.0,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rail_0",
+    "b": "stop_lug",
+    "bodies": [
+     "body",
+     "jaw_1"
+    ],
+    "overlap_mm3": 1600.0,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "pinion_bearing",
+    "b": "pinion_bushing",
+    "bodies": [
+     "body",
+     "pinion"
+    ],
+    "overlap_mm3": 939.8,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rail_screw_0_0",
+    "b": "bearing_block_0",
+    "bodies": [
+     "body",
+     "jaw_0"
+    ],
+    "overlap_mm3": 529.4,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rail_screw_0_1",
+    "b": "bearing_block_2",
+    "bodies": [
+     "body",
+     "jaw_0"
+    ],
+    "overlap_mm3": 529.4,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rail_screw_3_0",
+    "b": "bearing_block_1",
+    "bodies": [
+     "body",
+     "jaw_1"
+    ],
+    "overlap_mm3": 529.4,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rail_screw_3_1",
+    "b": "bearing_block_3",
+    "bodies": [
+     "body",
+     "jaw_1"
+    ],
+    "overlap_mm3": 529.4,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "pinion_bearing",
+    "b": "cover_plate",
+    "bodies": [
+     "body",
+     "cover_0"
+    ],
+    "overlap_mm3": 43.2,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "pinion_bearing",
+    "b": "cover_plate",
+    "bodies": [
+     "body",
+     "cover_1"
+    ],
+    "overlap_mm3": 43.2,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rail_screw_0_0",
+    "b": "slide_carriage",
+    "bodies": [
+     "body",
+     "jaw_0"
+    ],
+    "overlap_mm3": 16.9,
+    "min_extent_mm": 1.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rail_screw_0_1",
+    "b": "slide_carriage",
+    "bodies": [
+     "body",
+     "jaw_0"
+    ],
+    "overlap_mm3": 16.9,
+    "min_extent_mm": 1.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rail_screw_3_0",
+    "b": "slide_carriage",
+    "bodies": [
+     "body",
+     "jaw_1"
+    ],
+    "overlap_mm3": 16.9,
+    "min_extent_mm": 1.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rail_screw_3_1",
+    "b": "slide_carriage",
+    "bodies": [
+     "body",
+     "jaw_1"
+    ],
+    "overlap_mm3": 16.9,
+    "min_extent_mm": 1.5,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 0,
+  "mass_kg": 18.703,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "body_to_jaw_0": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.075
+   ],
+   "usable": [
+    0.0,
+    0.0125
+   ],
+   "usable_fraction": 0.167,
+   "usable_fraction_lenient": 0.417,
+   "blocked_by": [
+    "sync_bushing_0"
+   ],
+   "blocked_by_lenient": [
+    "pinion_tooth_6"
+   ]
+  },
+  "body_to_jaw_1": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.075
+   ],
+   "usable": [
+    0.0,
+    0.0125
+   ],
+   "usable_fraction": 0.167,
+   "usable_fraction_lenient": 0.417,
+   "blocked_by": [
+    "sync_bushing_1"
+   ],
+   "blocked_by_lenient": [
+    "pinion_tooth_0"
+   ]
+  },
+  "body_to_pinion": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.4,
+    0.0
+   ],
+   "usable": [
+    -2.4,
+    0.0
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_30a8493e54d34a1090e22009c699efa4",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 0.8106,
+  "parts": 15,
+  "pieces": 19,
+  "pins": 4,
+  "split_parts": [
+   {
+    "geom": "plates",
+    "pieces": 2
+   },
+   {
+    "geom": "geom6",
+    "pieces": 2
+   },
+   {
+    "geom": "geom9",
+    "pieces": 2
+   },
+   {
+    "geom": "geom12",
+    "pieces": 2
+   }
+  ],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 0,
+  "mass_kg": 0.811,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_lower": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.2,
+    1.25
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.583,
+   "blocked_by": [
+    "joint_block"
+   ],
+   "blocked_by_lenient": [
+    "joint_block"
+   ]
+  },
+  "lower_to_mid": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.2,
+    1.25
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.583,
+   "blocked_by": [
+    "joint_block"
+   ],
+   "blocked_by_lenient": [
+    "joint_block"
+   ]
+  },
+  "mid_to_upper": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.2,
+    1.25
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.583,
+   "blocked_by": [
+    "joint_block"
+   ],
+   "blocked_by_lenient": [
+    "joint_block"
+   ]
+  },
+  "upper_to_platform": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.2,
+    1.25
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.583,
+   "blocked_by": [
+    "joint_block"
+   ],
+   "blocked_by_lenient": [
+    "joint_block"
+   ]
+  }
+ }
+}

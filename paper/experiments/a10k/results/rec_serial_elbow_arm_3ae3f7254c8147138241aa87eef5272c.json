@@ -1,0 +1,124 @@
+{
+ "category": "serial_elbow_arm",
+ "kind": "arm",
+ "generator": "gemini-3.1-pro-preview",
+ "rating": 5,
+ "record": "rec_serial_elbow_arm_3ae3f7254c8147138241aa87eef5272c",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=3\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 1 overlaps across 1 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 11.7176,
+  "parts": 9,
+  "pieces": 9,
+  "pins": 2,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "shoulder_shaft",
+    "b": "upper_shoulder_hub",
+    "bodies": [
+     "base",
+     "upper_link"
+    ],
+    "overlap_mm3": 40097.7,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "elbow_shaft",
+    "b": "fore_elbow_hub",
+    "bodies": [
+     "upper_link",
+     "forelink"
+    ],
+    "overlap_mm3": 8458.1,
+    "min_extent_mm": 3.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 11.718,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "base",
+    "upper_link",
+    "shoulder_shaft",
+    "upper_shoulder_hub"
+   ],
+   [
+    "upper_link",
+    "forelink",
+    "elbow_shaft",
+    "fore_elbow_hub"
+   ],
+   [
+    "base",
+    "upper_link",
+    "shoulder_shaft",
+    "upper_shoulder_hub"
+   ],
+   [
+    "forelink",
+    "upper_link",
+    "elbow_shaft",
+    "fore_elbow_hub"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.5,
+    1.5
+   ],
+   "usable": [
+    -1.5,
+    1.5
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.5,
+    2.5
+   ],
+   "usable": [
+    -2.5,
+    2.5
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

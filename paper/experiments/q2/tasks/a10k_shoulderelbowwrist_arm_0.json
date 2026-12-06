@@ -1,0 +1,30 @@
+{
+ "id": "a10k_shoulderelbowwrist_arm_0",
+ "kind": "prompt",
+ "brief": "A bench robot arm with a rotating shoulder pedestal, an upper arm link, a forearm link, and a compact wrist roll cartridge carrying a tool flange. The pedestal should read as a yaw base while the arm links feel like a classic elbow chain. The shoulder is a revolute joint about a vertical axis, the elbow is a revolute joint about a horizontal arm axis, and the wrist is a revolute joint about the forearm axis.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   4
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Revolute joints: shoulder yaw at the pedestal, elbow, and wrist roll. One extra shoulder pitch is allowed, since an elbow chain would normally need it. The arm is bench-mounted.",
+ "a10k": {
+  "record": "rec_shoulderelbowwrist_arm_5a626a8b2b99499c9348e117433866d9",
+  "category": "shoulderelbowwrist_arm",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

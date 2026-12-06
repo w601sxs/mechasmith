@@ -1,0 +1,30 @@
+{
+ "id": "a10k_radial_arm_with_sliding_carriage_0",
+ "kind": "prompt",
+ "brief": "A radial drill-style arm module with a stout vertical column, a horizontal beam swinging around the column, and a carriage saddle traveling along the beam. The beam should feel heavy and cantilevered while the saddle stays compact and guided. The beam revolves about the column on a vertical axis, and the saddle moves prismatically along the beam.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   1,
+   1
+  ],
+  "prismatic": [
+   1,
+   1
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Beam swing about the column counted as one revolute; saddle travel along the beam as one prismatic; no spindle rotation is mentioned.",
+ "a10k": {
+  "record": "rec_radial_arm_with_sliding_carriage_d775725ffb6341219f4c1be740996ce6",
+  "category": "radial_arm_with_sliding_carriage",
+  "generator": "gpt-5.4",
+  "rating": 4
+ },
+ "hide": []
+}

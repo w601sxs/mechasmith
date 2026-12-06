@@ -1,0 +1,132 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_f81849398dc54726a31523708b8078cd",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 6.2,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=2\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 1 overlaps across 1 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 1.5109,
+  "parts": 5,
+  "pieces": 5,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "forearm_shell",
+    "b": "tip_shell",
+    "bodies": [
+     "forearm_link",
+     "tip_link"
+    ],
+    "overlap_mm3": 485.5,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 0,
+  "mass_kg": 1.511,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "base_foot",
+    "rocker",
+    null,
+    null
+   ],
+   [
+    "base_foot",
+    "rocker",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_rocker": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.3,
+    1.2
+   ],
+   "usable": [
+    -0.3,
+    1.2
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rocker_to_elbow": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.95,
+    1.05
+   ],
+   "usable": [
+    -0.95,
+    1.05
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_to_forearm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.0,
+    0.95
+   ],
+   "usable": [
+    -1.0,
+    0.95
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "forearm_to_tip": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.8,
+    0.85
+   ],
+   "usable": [
+    -0.8,
+    0.85
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

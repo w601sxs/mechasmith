@@ -1,0 +1,111 @@
+{
+ "category": "serial_elbow_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_serial_elbow_arm_1a535fdff36e42e18f0fa70bd3fbe662",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 132.3559,
+  "parts": 32,
+  "pieces": 32,
+  "pins": 2,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "cast_pedestal",
+    "b": "shoulder_face_neg",
+    "bodies": [
+     "shoulder_housing",
+     "upper_link"
+    ],
+    "overlap_mm3": 2462.7,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "cast_pedestal",
+    "b": "shoulder_face_pos",
+    "bodies": [
+     "shoulder_housing",
+     "upper_link"
+    ],
+    "overlap_mm3": 2462.6,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "elbow_cheek_neg",
+    "b": "elbow_trunnion",
+    "bodies": [
+     "upper_link",
+     "forearm"
+    ],
+    "overlap_mm3": 1.4,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 132.356,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_revolute": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.05
+   ],
+   "usable": [
+    0.0,
+    1.05
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_revolute": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    0.65
+   ],
+   "usable": [
+    0.0,
+    0.65
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

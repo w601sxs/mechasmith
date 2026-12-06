@@ -1,0 +1,164 @@
+{
+ "category": "robotic_leg",
+ "kind": "leg",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_robotic_leg_e505d0d41faa47f391d96e87d192b5a0",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 25.7,
+  "parts": 63,
+  "pieces": 63,
+  "pins": 1,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "right_hip_trunnion",
+    "b": "hip_pointer_bracket",
+    "bodies": [
+     "hip_carrier",
+     "thigh_module"
+    ],
+    "overlap_mm3": 986.9,
+    "min_extent_mm": 5.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "right_cheek",
+    "b": "hip_pointer_bracket",
+    "bodies": [
+     "hip_carrier",
+     "thigh_module"
+    ],
+    "overlap_mm3": 720.0,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "right_cheek",
+    "b": "hip_pointer",
+    "bodies": [
+     "hip_carrier",
+     "thigh_module"
+    ],
+    "overlap_mm3": 640.0,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "left_ankle_trunnion",
+    "b": "left_ankle_clevis",
+    "bodies": [
+     "shank_module",
+     "foot_module"
+    ],
+    "overlap_mm3": 40.6,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "right_ankle_trunnion",
+    "b": "right_ankle_clevis",
+    "bodies": [
+     "shank_module",
+     "foot_module"
+    ],
+    "overlap_mm3": 40.6,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 25.7,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "hip_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.6109,
+    1.2217
+   ],
+   "usable": [
+    -0.6109,
+    0.7127
+   ],
+   "usable_fraction": 0.722,
+   "usable_fraction_lenient": 0.889,
+   "blocked_by": [
+    "carrier_core"
+   ],
+   "blocked_by_lenient": [
+    "hip_front_datum"
+   ]
+  },
+  "knee_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.3562
+   ],
+   "usable": [
+    0.0,
+    0.1963
+   ],
+   "usable_fraction": 0.083,
+   "usable_fraction_lenient": 0.083,
+   "blocked_by": [
+    "knee_housing"
+   ],
+   "blocked_by_lenient": [
+    "knee_housing"
+   ]
+  },
+  "ankle_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.4363,
+    0.6109
+   ],
+   "usable": [
+    -0.2182,
+    0.56
+   ],
+   "usable_fraction": 0.743,
+   "usable_fraction_lenient": 0.826,
+   "blocked_by": [
+    "ankle_housing",
+    "shank_shell"
+   ],
+   "blocked_by_lenient": [
+    "ankle_housing"
+   ]
+  }
+ }
+}

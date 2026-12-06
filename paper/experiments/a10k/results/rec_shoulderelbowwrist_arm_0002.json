@@ -1,0 +1,176 @@
+{
+ "category": "shoulderelbowwrist_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_shoulderelbowwrist_arm_0002",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 1,
+  "warnings": 4,
+  "exported_without_checks": true,
+  "seconds": 5.6,
+  "feedback": "lowed_overlap] Overlap allowance declared.\n  allow_overlap('forearm', 'upper_arm'): Conservative elbow proxies span the clevis clearance around the centered hub.\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('forearm', 'wrist'): Conservative wrist proxies span the clevis clearance around the centered hub.\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Make the next edit a small repair to the named compile defect; do not add new visual detail until that defect is gone.\n- Treat the compiler-owned floating/disconnected part finding as primary evidence before tuning authored exact checks.\n- If the support path is not obvious, consider using `probe_model` with `find_floating_parts(...)`, `nearest_neighbors(...)`, or `mount_report(...)` before another geometry edit.\n- If any disconnected or overlapping finding appears intentional, declare or correct explicit allowances for every intentional case. Scope each allowance to the exact reported part or element pair, include a concrete reason, and pair it with an exact proof check such as `expect_overlap`, `expect_contact`, or `expect_within`. Otherwise, use the finding to guide the underlying support path, mount, geometry, or pose fix.\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 1.84,
+  "parts": 4,
+  "pieces": 8,
+  "pins": 3,
+  "split_parts": [
+   {
+    "geom": "geom1",
+    "pieces": 3
+   },
+   {
+    "geom": "geom2",
+    "pieces": 3
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "upper_arm",
+    "groups": 3,
+    "loose": [
+     "geom1"
+    ]
+   },
+   {
+    "body": "forearm",
+    "groups": 3,
+    "loose": [
+     "geom2"
+    ]
+   }
+  ],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "geom1",
+    "b": "geom2",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 16341.6,
+    "min_extent_mm": 24.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "geom2",
+    "b": "geom3",
+    "bodies": [
+     "forearm",
+     "wrist"
+    ],
+    "overlap_mm3": 11759.3,
+    "min_extent_mm": 21.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 1.84,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "base",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "upper_arm",
+    "forearm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "wrist",
+    null,
+    null
+   ],
+   [
+    "base",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "wrist",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.2,
+    1.25
+   ],
+   "usable": [
+    -0.2,
+    1.25
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.9
+   ],
+   "usable": [
+    0.0,
+    1.9
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.0,
+    1.0
+   ],
+   "usable": [
+    -1.0,
+    1.0
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

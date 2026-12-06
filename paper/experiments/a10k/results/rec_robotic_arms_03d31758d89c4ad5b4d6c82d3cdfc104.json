@@ -1,0 +1,211 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_robotic_arms_03d31758d89c4ad5b4d6c82d3cdfc104",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 717.4671,
+  "parts": 96,
+  "pieces": 96,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "shoulder_yoke_plate_0",
+    "b": "shoulder_cartridge_cap_0",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 16.0,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_yoke_plate_1",
+    "b": "shoulder_cartridge_cap_1",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 16.0,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "elbow_yoke_plate_0",
+    "b": "elbow_cartridge_cap_0",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 8.4,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "elbow_yoke_plate_1",
+    "b": "elbow_cartridge_cap_1",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 8.4,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "wrist_yoke_plate_0",
+    "b": "wrist_pitch_cap_0",
+    "bodies": [
+     "forearm",
+     "wrist"
+    ],
+    "overlap_mm3": 4.0,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "wrist_yoke_plate_1",
+    "b": "wrist_pitch_cap_1",
+    "bodies": [
+     "forearm",
+     "wrist"
+    ],
+    "overlap_mm3": 4.0,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 0,
+  "mass_kg": 717.467,
+  "joints": 5,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_turret": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "turret_to_upper_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.95,
+    1.15
+   ],
+   "usable": [
+    -0.475,
+    0.0958
+   ],
+   "usable_fraction": 0.272,
+   "usable_fraction_lenient": 0.317,
+   "blocked_by": [
+    "shoulder_yoke_tie",
+    "turret_box"
+   ],
+   "blocked_by_lenient": [
+    "shoulder_yoke_tie",
+    "turret_box"
+   ]
+  },
+  "upper_arm_to_forearm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.25,
+    1.35
+   ],
+   "usable": [
+    -1.25,
+    0.3375
+   ],
+   "usable_fraction": 0.611,
+   "usable_fraction_lenient": 0.611,
+   "blocked_by": [
+    "elbow_yoke_plate_1"
+   ],
+   "blocked_by_lenient": [
+    "elbow_yoke_plate_1"
+   ]
+  },
+  "forearm_to_wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.55,
+    1.55
+   ],
+   "usable": [
+    -1.55,
+    0.3875
+   ],
+   "usable_fraction": 0.625,
+   "usable_fraction_lenient": 0.625,
+   "blocked_by": [
+    "wrist_yoke_bridge"
+   ],
+   "blocked_by_lenient": [
+    "wrist_yoke_bridge"
+   ]
+  },
+  "wrist_to_tool_flange": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -0.5236,
+    0.5236
+   ],
+   "usable_fraction": 0.167,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "roll_bearing_body"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

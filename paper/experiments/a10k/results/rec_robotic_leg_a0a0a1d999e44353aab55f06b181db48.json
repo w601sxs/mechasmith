@@ -1,0 +1,173 @@
+{
+ "category": "robotic_leg",
+ "kind": "leg",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_robotic_leg_a0a0a1d999e44353aab55f06b181db48",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 19.8,
+  "parts": 96,
+  "pieces": 96,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "left_knee_clevis",
+    "b": "knee_barrel",
+    "bodies": [
+     "thigh",
+     "shin"
+    ],
+    "overlap_mm3": 1253.0,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "right_knee_clevis",
+    "b": "knee_barrel",
+    "bodies": [
+     "thigh",
+     "shin"
+    ],
+    "overlap_mm3": 1253.0,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "left_ankle_cradle",
+    "b": "left_ankle_hub_support",
+    "bodies": [
+     "shin",
+     "foot"
+    ],
+    "overlap_mm3": 864.0,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "right_ankle_cradle",
+    "b": "right_ankle_hub_support",
+    "bodies": [
+     "shin",
+     "foot"
+    ],
+    "overlap_mm3": 864.0,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "right_knee_side_web",
+    "b": "knee_barrel",
+    "bodies": [
+     "thigh",
+     "shin"
+    ],
+    "overlap_mm3": 208.7,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "left_knee_side_web",
+    "b": "knee_barrel",
+    "bodies": [
+     "thigh",
+     "shin"
+    ],
+    "overlap_mm3": 208.6,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 19.8,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "hip_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.8,
+    1.1
+   ],
+   "usable": [
+    -0.8,
+    1.1
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "knee_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.15
+   ],
+   "usable": [
+    0.0,
+    1.6125
+   ],
+   "usable_fraction": 0.75,
+   "usable_fraction_lenient": 0.833,
+   "blocked_by": [
+    "rear_service_hatch"
+   ],
+   "blocked_by_lenient": [
+    "rear_service_hatch"
+   ]
+  },
+  "ankle_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    0.45
+   ],
+   "usable": [
+    -0.0458,
+    0.1125
+   ],
+   "usable_fraction": 0.158,
+   "usable_fraction_lenient": 0.529,
+   "blocked_by": [
+    "ankle_front_adapter",
+    "lower_keel"
+   ],
+   "blocked_by_lenient": [
+    "ankle_front_adapter",
+    "lower_keel"
+   ]
+  }
+ }
+}

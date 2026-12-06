@@ -1,0 +1,30 @@
+{
+ "id": "a10k_cantilever_articulated_arm_4",
+ "kind": "prompt",
+ "brief": "A side-mounted cantilever arm. A stiff backplate or post supports two serial links and a compact wrist face, keeping the root support clearly off to one side of the moving chain. Three revolute joints create shoulder, elbow, and wrist motion on supported axes.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   3
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Three revolute joints (shoulder, elbow, wrist) on a side-mounted fixed backplate; no sliders or spinners.",
+ "a10k": {
+  "record": "rec_cantilever_articulated_arm_af0e65465ebb4c2e90b117d2a1bcdf9c",
+  "category": "cantilever_articulated_arm",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

@@ -1,0 +1,127 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_robotic_arms_94fbfdca68bc49259f80f8582fee0ccd",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.2,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 30.2,
+  "parts": 23,
+  "pieces": 23,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "elbow_knuckle_left",
+    "b": "forearm_shell",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 2352.0,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "elbow_knuckle_right",
+    "b": "forearm_shell",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 1968.6,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rear_service_box",
+    "b": "guard_post_1",
+    "bodies": [
+     "base",
+     "guard"
+    ],
+    "overlap_mm3": 1047.0,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 5,
+  "mass_kg": 30.2,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_rotate": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.2,
+    2.2
+   ],
+   "usable": [
+    -2.2,
+    2.2
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.15,
+    1.3
+   ],
+   "usable": [
+    -1.15,
+    1.3
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_roll": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.0,
+    3.0
+   ],
+   "usable": [
+    -3.0,
+    3.0
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_790896d56ba141eeb44ab9b3ae2b103d",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 3.5166,
+  "parts": 39,
+  "pieces": 39,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 0,
+  "mass_kg": 3.517,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_pivot": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.083,
+   "blocked_by": [
+    "clevis_cheek_0",
+    "clevis_cheek_1"
+   ],
+   "blocked_by_lenient": [
+    "clevis_cheek_0",
+    "clevis_cheek_1"
+   ]
+  },
+  "fold_joint_0": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.618,
+    0.08
+   ],
+   "usable": [
+    -2.618,
+    0.08
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "fold_joint_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.08,
+    2.618
+   ],
+   "usable": [
+    -0.08,
+    2.1817
+   ],
+   "usable_fraction": 0.838,
+   "usable_fraction_lenient": 0.838,
+   "blocked_by": [
+    "base_pin_cap_0",
+    "clevis_cheek_0",
+    "clevis_cheek_1",
+    "proximal_web"
+   ],
+   "blocked_by_lenient": [
+    "clevis_cheek_0"
+   ]
+  },
+  "fold_joint_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.618,
+    0.08
+   ],
+   "usable": [
+    -2.618,
+    0.08
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

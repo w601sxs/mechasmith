@@ -1,0 +1,262 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_multisegment_foldout_arm_6647fbb58f214310a56a1f8ba0b37ac3",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 6.0,
+  "feedback": "ap('link_long_base', 'link_short_mid'): Adjacent long-to-short link pair intentionally nests at the revolute clevis joint.\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('link_long_tip', 'link_short_mid'): Adjacent short-to-long link pair intentionally nests at the revolute clevis joint.\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('link_long_tip', 'tray_bracket'): Tray wrist uses a nested ear-and-lug bracket around the final hinge axis.\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nwarn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\npart='link_long_base' connected=5/9 disconnected=[link_long_base_shell__component_001:Mesh, link_long_base_shell__component_002:Mesh, link_long_base_shell__component_004:Mesh, link_long_base_shell__component_005:Mesh]\npart='link_short_mid' connected=6/9 disconnected=[link_short_mid_shell__component_001:Mesh, link_short_mid_shell__component_002:Mesh, link_short_mid_shell__component_005:Mesh]\npart='link_long_tip' connected=6/9 disconnected=[link_long_tip_shell__component_001:Mesh, link_long_tip_shell__component_002:Mesh, link_long_tip_shell__component_005:Mesh]\npart='tray_bracket' connected=9/10 disconnected=[tray_bracket_shell__component_010:Mesh]\nOverlaps detected but allowed by justification: 5 overlaps across 2 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 4.8048,
+  "parts": 5,
+  "pieces": 36,
+  "pins": 0,
+  "split_parts": [
+   {
+    "geom": "foot_shell",
+    "pieces": 6
+   },
+   {
+    "geom": "link_long_base_shell",
+    "pieces": 8
+   },
+   {
+    "geom": "link_short_mid_shell",
+    "pieces": 8
+   },
+   {
+    "geom": "link_long_tip_shell",
+    "pieces": 8
+   },
+   {
+    "geom": "tray_bracket_shell",
+    "pieces": 6
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "foot",
+    "groups": 4,
+    "loose": [
+     "foot_shell"
+    ]
+   },
+   {
+    "body": "link_long_base",
+    "groups": 7,
+    "loose": [
+     "link_long_base_shell"
+    ]
+   },
+   {
+    "body": "link_short_mid",
+    "groups": 7,
+    "loose": [
+     "link_short_mid_shell"
+    ]
+   },
+   {
+    "body": "link_long_tip",
+    "groups": 7,
+    "loose": [
+     "link_long_tip_shell"
+    ]
+   },
+   {
+    "body": "tray_bracket",
+    "groups": 6,
+    "loose": [
+     "tray_bracket_shell"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "link_long_base_shell",
+    "body": "link_long_base",
+    "pieces": 6,
+    "of": 8
+   },
+   {
+    "geom": "link_short_mid_shell",
+    "body": "link_short_mid",
+    "pieces": 8,
+    "of": 8
+   },
+   {
+    "geom": "link_long_tip_shell",
+    "body": "link_long_tip",
+    "pieces": 8,
+    "of": 8
+   },
+   {
+    "geom": "tray_bracket_shell",
+    "body": "tray_bracket",
+    "pieces": 6,
+    "of": 6
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "foot_shell",
+    "b": "link_long_base_shell",
+    "bodies": [
+     "foot",
+     "link_long_base"
+    ],
+    "overlap_mm3": 2313.9,
+    "min_extent_mm": 40.79,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "link_long_tip_shell",
+    "b": "tray_bracket_shell",
+    "bodies": [
+     "link_long_tip",
+     "tray_bracket"
+    ],
+    "overlap_mm3": 87.3,
+    "min_extent_mm": 12.39,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 0,
+  "mass_kg": 4.805,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "foot",
+    "link_long_base",
+    null,
+    null
+   ],
+   [
+    "link_long_base",
+    "link_short_mid",
+    null,
+    null
+   ],
+   [
+    "link_short_mid",
+    "link_long_tip",
+    null,
+    null
+   ],
+   [
+    "link_long_tip",
+    "tray_bracket",
+    null,
+    null
+   ],
+   [
+    "foot",
+    "link_long_base",
+    null,
+    null
+   ],
+   [
+    "link_long_base",
+    "link_short_mid",
+    null,
+    null
+   ],
+   [
+    "link_long_tip",
+    "link_short_mid",
+    null,
+    null
+   ],
+   [
+    "link_long_tip",
+    "tray_bracket",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "foot_to_link_long_base": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.15,
+    1.1
+   ],
+   "usable": [
+    -1.15,
+    1.1
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "link_long_base_to_link_short_mid": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.3
+   ],
+   "usable": [
+    -1.35,
+    1.3
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "link_short_mid_to_link_long_tip": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.45,
+    1.4
+   ],
+   "usable": [
+    -1.45,
+    1.4
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "link_long_tip_to_tray_bracket": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.05,
+    0.9
+   ],
+   "usable": [
+    -1.05,
+    0.9
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

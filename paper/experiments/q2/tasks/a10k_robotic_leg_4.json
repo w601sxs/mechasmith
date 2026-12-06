@@ -1,0 +1,30 @@
+{
+ "id": "a10k_robotic_leg_4",
+ "kind": "prompt",
+ "brief": "Design Robotic leg as a field-service workhorse. Build it around a hip-knee-ankle chain with load-bearing limb shells and actuator bays. Prioritize chunky hardware, replaceable wear parts, clear maintenance access, and robust tolerances for repeated use. Show leg articulation as true serial kinematics with plausible range limits. Every part must be connected by real brackets, shafts, hinges, rails, collars, weldments, or housings; absolutely no floating geometry. No floating parts.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   5
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Hip-knee-ankle serial chain: at least one revolute each at hip, knee and ankle (3); allowing a second hip axis (abduction) and a second ankle axis (roll) gives up to 5; leg is mounted, not free-flying.",
+ "a10k": {
+  "record": "rec_robotic_leg_e757eded77ff44dcbee1800830f874f9",
+  "category": "robotic_leg",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

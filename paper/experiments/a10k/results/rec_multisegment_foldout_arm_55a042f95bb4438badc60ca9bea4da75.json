@@ -1,0 +1,210 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_55a042f95bb4438badc60ca9bea4da75",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=5\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 4 overlaps across 4 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 11.9955,
+  "parts": 55,
+  "pieces": 55,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "root_pin",
+    "b": "proximal_eye",
+    "bodies": [
+     "bridge_support",
+     "link_0"
+    ],
+    "overlap_mm3": 3441.2,
+    "min_extent_mm": 13.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "distal_pin",
+    "b": "proximal_eye",
+    "bodies": [
+     "link_0",
+     "link_1"
+    ],
+    "overlap_mm3": 2213.0,
+    "min_extent_mm": 11.6,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "distal_pin",
+    "b": "proximal_eye",
+    "bodies": [
+     "link_1",
+     "link_2"
+    ],
+    "overlap_mm3": 1440.0,
+    "min_extent_mm": 10.4,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "distal_pin",
+    "b": "proximal_eye",
+    "bodies": [
+     "link_2",
+     "platform_bracket"
+    ],
+    "overlap_mm3": 824.7,
+    "min_extent_mm": 9.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 0,
+  "mass_kg": 11.995,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "bridge_support",
+    "link_0",
+    "root_pin",
+    "proximal_eye"
+   ],
+   [
+    "link_0",
+    "link_1",
+    "distal_pin",
+    "proximal_eye"
+   ],
+   [
+    "link_1",
+    "link_2",
+    "distal_pin",
+    "proximal_eye"
+   ],
+   [
+    "link_2",
+    "platform_bracket",
+    "distal_pin",
+    "proximal_eye"
+   ],
+   [
+    "bridge_support",
+    "link_0",
+    "root_pin",
+    "proximal_eye"
+   ],
+   [
+    "link_0",
+    "link_1",
+    "distal_pin",
+    "proximal_eye"
+   ],
+   [
+    "link_1",
+    "link_2",
+    "distal_pin",
+    "proximal_eye"
+   ],
+   [
+    "link_2",
+    "platform_bracket",
+    "distal_pin",
+    "proximal_eye"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "bridge_to_link_0": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.35,
+    1.75
+   ],
+   "usable": [
+    -0.35,
+    1.3125
+   ],
+   "usable_fraction": 0.792,
+   "usable_fraction_lenient": 0.861,
+   "blocked_by": [
+    "bridge_beam"
+   ],
+   "blocked_by_lenient": [
+    "bridge_beam"
+   ]
+  },
+  "link_0_to_link_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.25,
+    2.25
+   ],
+   "usable": [
+    -2.0625,
+    2.0625
+   ],
+   "usable_fraction": 0.917,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "fork_bridge"
+   ],
+   "blocked_by_lenient": []
+  },
+  "link_1_to_link_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.3,
+    2.3
+   ],
+   "usable": [
+    -2.3,
+    2.3
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "link_2_to_platform": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.8,
+    1.8
+   ],
+   "usable": [
+    -1.8,
+    1.8
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

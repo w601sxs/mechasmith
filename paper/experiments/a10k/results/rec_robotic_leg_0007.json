@@ -1,0 +1,121 @@
+{
+ "category": "robotic_leg",
+ "kind": "leg",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_robotic_leg_0007",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 7.6,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=1 notes=0\nPrimary issue: compile passed with warnings.\n</summary>\n\n<warnings>\nWarnings (non-blocking):\n- WARNING [deprecated_test_api] Deprecated AABB-based test helper used; switch to exact visual checks.\n  DEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n</warnings>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nDEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 15.0,
+  "parts": 42,
+  "pieces": 42,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "hip_right_cheek",
+    "b": "thigh_shell",
+    "bodies": [
+     "hip_frame",
+     "thigh"
+    ],
+    "overlap_mm3": 3661.8,
+    "min_extent_mm": 2.04,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "hip_left_cheek",
+    "b": "thigh_shell",
+    "bodies": [
+     "hip_frame",
+     "thigh"
+    ],
+    "overlap_mm3": 3135.4,
+    "min_extent_mm": 1.92,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 15.0,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "hip_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    1.05
+   ],
+   "usable": [
+    -0.55,
+    1.05
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "knee_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.25
+   ],
+   "usable": [
+    0.0,
+    1.5
+   ],
+   "usable_fraction": 0.667,
+   "usable_fraction_lenient": 0.75,
+   "blocked_by": [
+    "knee_left_web",
+    "knee_right_web"
+   ],
+   "blocked_by_lenient": [
+    "knee_left_web",
+    "knee_right_web"
+   ]
+  },
+  "ankle_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.65,
+    0.55
+   ],
+   "usable": [
+    -0.65,
+    0.55
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

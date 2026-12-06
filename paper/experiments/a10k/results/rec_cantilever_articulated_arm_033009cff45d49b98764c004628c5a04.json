@@ -1,0 +1,117 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_033009cff45d49b98764c004628c5a04",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 2.6,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 35.4,
+  "parts": 29,
+  "pieces": 29,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "upper_hinge_nose",
+    "b": "fore_lug",
+    "bodies": [
+     "upper_link",
+     "forelink"
+    ],
+    "overlap_mm3": 700.0,
+    "min_extent_mm": 0.5,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 35.4,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "root_to_upper": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.1,
+    1.2
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.083,
+   "blocked_by": [
+    "root_hinge_block"
+   ],
+   "blocked_by_lenient": [
+    "root_hinge_block"
+   ]
+  },
+  "upper_to_fore": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.8,
+    1.35
+   ],
+   "usable": [
+    -1.05,
+    1.0125
+   ],
+   "usable_fraction": 0.655,
+   "usable_fraction_lenient": 0.857,
+   "blocked_by": [
+    "upper_left_fork",
+    "upper_right_fork"
+   ],
+   "blocked_by_lenient": [
+    "upper_left_fork",
+    "upper_right_fork"
+   ]
+  },
+  "fore_to_plate": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.083,
+   "blocked_by": [
+    "fore_hinge_nose"
+   ],
+   "blocked_by_lenient": [
+    "fore_hinge_nose"
+   ]
+  }
+ }
+}

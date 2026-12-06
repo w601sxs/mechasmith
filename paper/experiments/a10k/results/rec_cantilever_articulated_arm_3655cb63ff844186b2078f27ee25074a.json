@@ -1,0 +1,163 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_cantilever_articulated_arm_3655cb63ff844186b2078f27ee25074a",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 7.1,
+  "feedback": "' connected=1/9 disconnected=[first_link_shell__component_002:Mesh, first_link_shell__component_003:Mesh, first_link_shell__component_004:Mesh, first_link_shell__component_005:Mesh, first_link_shell__component_006:Mesh, first_link_shell__component_007:Mesh, first_link_shell__component_008:Mesh, first_link_shell__component_009:Mesh]\n  part='forearm' connected=1/4 disconnected=[forearm_shell__component_002:Mesh, forearm_shell__component_003:Mesh, forearm_shell__component_004:Mesh]\n  part='end_plate' connected=1/3 disconnected=[end_plate_shell__component_002:Mesh, end_plate_shell__component_003:Mesh]\n</warnings>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nwarn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\npart='first_link' connected=1/9 disconnected=[first_link_shell__component_002:Mesh, first_link_shell__component_003:Mesh, first_link_shell__component_004:Mesh, first_link_shell__component_005:Mesh, first_link_shell__component_006:Mesh, first_link_shell__component_007:Mesh, first_link_shell__component_008:Mesh, first_link_shell__component_009:Mesh]\npart='forearm' connected=1/4 disconnected=[forearm_shell__component_002:Mesh, forearm_shell__component_003:Mesh, forearm_shell__component_004:Mesh]\npart='end_plate' connected=1/3 disconnected=[end_plate_shell__component_002:Mesh, end_plate_shell__component_003:Mesh]\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 35.0,
+  "parts": 4,
+  "pieces": 17,
+  "pins": 3,
+  "split_parts": [
+   {
+    "geom": "first_link_shell",
+    "pieces": 9
+   },
+   {
+    "geom": "forearm_shell",
+    "pieces": 4
+   },
+   {
+    "geom": "end_plate_shell",
+    "pieces": 3
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "first_link",
+    "groups": 9,
+    "loose": [
+     "first_link_shell"
+    ]
+   },
+   {
+    "body": "forearm",
+    "groups": 4,
+    "loose": [
+     "forearm_shell"
+    ]
+   },
+   {
+    "body": "end_plate",
+    "groups": 3,
+    "loose": [
+     "end_plate_shell"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "first_link_shell",
+    "body": "first_link",
+    "pieces": 8,
+    "of": 9
+   },
+   {
+    "geom": "forearm_shell",
+    "body": "forearm",
+    "pieces": 4,
+    "of": 4
+   },
+   {
+    "geom": "end_plate_shell",
+    "body": "end_plate",
+    "pieces": 3,
+    "of": 3
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "wall_mount_shell",
+    "b": "first_link_shell",
+    "bodies": [
+     "wall_mount",
+     "first_link"
+    ],
+    "overlap_mm3": 94.7,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 35.0,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.3,
+    0.32
+   ],
+   "usable": [
+    -0.3,
+    0.32
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.7,
+    0.05
+   ],
+   "usable": [
+    0.0,
+    0.05
+   ],
+   "usable_fraction": 0.067,
+   "usable_fraction_lenient": 0.922,
+   "blocked_by": [
+    "first_link_shell"
+   ],
+   "blocked_by_lenient": [
+    "first_link_shell"
+   ]
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.4,
+    0.35
+   ],
+   "usable": [
+    -0.0667,
+    0.0875
+   ],
+   "usable_fraction": 0.206,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "forearm_shell"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_robotic_arms_93f17f5328c645538abd10f2e4f092df",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.2,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=5\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 4 overlaps across 3 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 6.63,
+  "parts": 39,
+  "pieces": 39,
+  "pins": 5,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "turret_body",
+    "b": "shoulder_hub",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 11277.5,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "rear_spine",
+    "b": "shoulder_hub",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 6575.0,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "wrist_web",
+    "b": "wrist_pitch_hub",
+    "bodies": [
+     "forearm",
+     "wrist_housing"
+    ],
+    "overlap_mm3": 1676.5,
+    "min_extent_mm": 6.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "elbow_web",
+    "b": "elbow_hub",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 1423.1,
+    "min_extent_mm": 5.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "roll_cartridge",
+    "b": "rear_roll_drum",
+    "bodies": [
+     "wrist_housing",
+     "tool_head"
+    ],
+    "overlap_mm3": 1015.0,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "elbow_bridge",
+    "b": "elbow_root_block",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 720.0,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "wrist_bridge",
+    "b": "wrist_shell",
+    "bodies": [
+     "forearm",
+     "wrist_housing"
+    ],
+    "overlap_mm3": 360.0,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "wrist_bridge",
+    "b": "wrist_pitch_hub",
+    "bodies": [
+     "forearm",
+     "wrist_housing"
+    ],
+    "overlap_mm3": 141.7,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 6,
+  "mass_kg": 6.63,
+  "joints": 5,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "turret",
+    "upper_arm",
+    "turret_body",
+    "shoulder_hub"
+   ],
+   [
+    "turret",
+    "upper_arm",
+    "rear_spine",
+    "shoulder_hub"
+   ],
+   [
+    "upper_arm",
+    "forearm",
+    "elbow_web",
+    "elbow_hub"
+   ],
+   [
+    "forearm",
+    "wrist_housing",
+    "wrist_web",
+    "wrist_pitch_hub"
+   ],
+   [
+    "turret",
+    "upper_arm",
+    "turret_body",
+    "shoulder_hub"
+   ],
+   [
+    "turret",
+    "upper_arm",
+    "rear_spine",
+    "shoulder_hub"
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    "elbow_web",
+    "elbow_hub"
+   ],
+   [
+    "forearm",
+    "wrist_housing",
+    "wrist_web",
+    "wrist_pitch_hub"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "base_yaw": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.9,
+    2.9
+   ],
+   "usable": [
+    -2.9,
+    2.9
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.0472,
+    1.4835
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.279,
+   "blocked_by": [
+    "shoulder_bridge",
+    "turret_body"
+   ],
+   "blocked_by_lenient": [
+    "shoulder_bridge",
+    "turret_body"
+   ]
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.3562,
+    2.3562
+   ],
+   "usable": [
+    -1.7671,
+    0.1963
+   ],
+   "usable_fraction": 0.417,
+   "usable_fraction_lenient": 0.458,
+   "blocked_by": [
+    "elbow_web",
+    "footprint_plate"
+   ],
+   "blocked_by_lenient": [
+    "elbow_web",
+    "footprint_plate"
+   ]
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.0071,
+    2.0071
+   ],
+   "usable": [
+    -0.669,
+    0.1673
+   ],
+   "usable_fraction": 0.208,
+   "usable_fraction_lenient": 0.542,
+   "blocked_by": [
+    "wrist_web"
+   ],
+   "blocked_by_lenient": [
+    "wrist_web"
+   ]
+  },
+  "wrist_roll": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

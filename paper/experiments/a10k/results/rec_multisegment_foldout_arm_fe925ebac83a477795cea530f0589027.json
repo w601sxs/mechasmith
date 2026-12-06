@@ -1,0 +1,138 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_fe925ebac83a477795cea530f0589027",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 14.0,
+  "parts": 41,
+  "pieces": 41,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "pedestal",
+    "b": "root_lug",
+    "bodies": [
+     "base",
+     "link1"
+    ],
+    "overlap_mm3": 2400.0,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 5,
+  "mass_kg": 14.0,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_link1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.45,
+    1.2
+   ],
+   "usable": [
+    -0.2625,
+    0.4
+   ],
+   "usable_fraction": 0.402,
+   "usable_fraction_lenient": 0.576,
+   "blocked_by": [
+    "left_cheek",
+    "right_cheek",
+    "upper_pad"
+   ],
+   "blocked_by_lenient": [
+    "left_cheek",
+    "right_cheek"
+   ]
+  },
+  "link1_to_link2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.55,
+    0.7
+   ],
+   "usable": [
+    -0.1292,
+    0.175
+   ],
+   "usable_fraction": 0.135,
+   "usable_fraction_lenient": 0.354,
+   "blocked_by": [
+    "main_beam"
+   ],
+   "blocked_by_lenient": [
+    "main_beam"
+   ]
+  },
+  "link2_to_link3": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.4,
+    0.75
+   ],
+   "usable": [
+    -0.1167,
+    0.1875
+   ],
+   "usable_fraction": 0.141,
+   "usable_fraction_lenient": 0.421,
+   "blocked_by": [
+    "main_beam"
+   ],
+   "blocked_by_lenient": [
+    "main_beam"
+   ]
+  },
+  "link3_to_platform": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.8,
+    0.85
+   ],
+   "usable": [
+    -0.2,
+    0.2125
+   ],
+   "usable_fraction": 0.25,
+   "usable_fraction_lenient": 0.667,
+   "blocked_by": [
+    "main_beam"
+   ],
+   "blocked_by_lenient": [
+    "main_beam"
+   ]
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "category": "serial_elbow_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_serial_elbow_arm_91495d296db24c1ab14fa1e5c5fd158e",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 4.5,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 10.7,
+  "parts": 28,
+  "pieces": 28,
+  "pins": 2,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 3,
+  "mass_kg": 10.7,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_hinge": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.35,
+    1.25
+   ],
+   "usable": [
+    -0.175,
+    1.25
+   ],
+   "usable_fraction": 0.891,
+   "usable_fraction_lenient": 0.927,
+   "blocked_by": [
+    "yoke_bridge"
+   ],
+   "blocked_by_lenient": [
+    "yoke_bridge"
+   ]
+  },
+  "elbow_hinge": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.85,
+    1.35
+   ],
+   "usable": [
+    -0.85,
+    1.35
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

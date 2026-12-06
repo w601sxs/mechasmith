@@ -1,0 +1,30 @@
+{
+ "id": "a10k_serial_elbow_arm_0",
+ "kind": "prompt",
+ "brief": "A trunnion-root elbow arm. A grounded pedestal supports an upper link, a forearm, and a plain end plate, with the shoulder hub visibly larger than the elbow hub. The shoulder and elbow are serial revolute joints about parallel supported axes.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   2,
+   2
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Two revolute joints: shoulder (pedestal to upper link) and elbow (upper link to forearm); the end plate is fixed and the pedestal is grounded.",
+ "a10k": {
+  "record": "rec_serial_elbow_arm_478aa122662d4b30b7125b7215d77d4b",
+  "category": "serial_elbow_arm",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

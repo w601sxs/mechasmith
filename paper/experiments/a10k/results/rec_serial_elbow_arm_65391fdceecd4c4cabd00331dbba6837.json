@@ -1,0 +1,116 @@
+{
+ "category": "serial_elbow_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_serial_elbow_arm_65391fdceecd4c4cabd00331dbba6837",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.5,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 78.5265,
+  "parts": 19,
+  "pieces": 19,
+  "pins": 2,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "vertical_web",
+    "b": "root_hub",
+    "bodies": [
+     "root_bracket",
+     "first_link"
+    ],
+    "overlap_mm3": 10893.1,
+    "min_extent_mm": 0.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "vertical_web",
+    "b": "arched_cheek_low",
+    "bodies": [
+     "root_bracket",
+     "first_link"
+    ],
+    "overlap_mm3": 2116.4,
+    "min_extent_mm": 0.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "mounting_block",
+    "b": "root_hub",
+    "bodies": [
+     "root_bracket",
+     "first_link"
+    ],
+    "overlap_mm3": 5.4,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 78.526,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "root_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.75,
+    0.95
+   ],
+   "usable": [
+    -0.1875,
+    0.1583
+   ],
+   "usable_fraction": 0.203,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "root_bearing"
+   ],
+   "blocked_by_lenient": []
+  },
+  "elbow_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.15,
+    1.1
+   ],
+   "usable": [
+    -1.15,
+    0.0
+   ],
+   "usable_fraction": 0.511,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "elbow_lug_high",
+    "elbow_lug_low"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

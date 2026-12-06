@@ -1,0 +1,101 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 4,
+ "record": "rec_cantilever_articulated_arm_14adb581dc3d47f1b58339d6b31d80a6",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 17.5558,
+  "parts": 33,
+  "pieces": 33,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 17.556,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.85,
+    1.05
+   ],
+   "usable": [
+    -0.2125,
+    1.05
+   ],
+   "usable_fraction": 0.664,
+   "usable_fraction_lenient": 0.664,
+   "blocked_by": [
+    "top_beam"
+   ],
+   "blocked_by_lenient": [
+    "top_beam"
+   ]
+  },
+  "elbow": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.8,
+    1.45
+   ],
+   "usable": [
+    -0.9,
+    1.45
+   ],
+   "usable_fraction": 0.723,
+   "usable_fraction_lenient": 0.723,
+   "blocked_by": [
+    "top_beam"
+   ],
+   "blocked_by_lenient": [
+    "top_beam"
+   ]
+  },
+  "wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.7,
+    1.7
+   ],
+   "usable": [
+    -1.7,
+    1.5583
+   ],
+   "usable_fraction": 0.958,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "forearm_side_rail_0",
+    "forearm_side_rail_1"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 4,
+ "record": "rec_drone_aa78cc3cf03f4fd1867f631c451108af",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 4.6,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 1.3437,
+  "parts": 40,
+  "pieces": 40,
+  "pins": 8,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 9,
+  "links_with_inertial": 0,
+  "mass_kg": 1.344,
+  "joints": 8,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "body_to_front_left_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.5416
+   ],
+   "usable": [
+    0.0,
+    2.118
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 0.833,
+   "blocked_by": [
+    "arm_beam",
+    "top_inlay"
+   ],
+   "blocked_by_lenient": [
+    "arm_beam"
+   ]
+  },
+  "front_left_propeller_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_front_right_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.5416,
+    0.0
+   ],
+   "usable": [
+    -2.118,
+    0.0
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 0.833,
+   "blocked_by": [
+    "arm_beam",
+    "top_inlay"
+   ],
+   "blocked_by_lenient": [
+    "arm_beam"
+   ]
+  },
+  "front_right_propeller_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_rear_left_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.5416,
+    0.0
+   ],
+   "usable": [
+    -2.3298,
+    0.0
+   ],
+   "usable_fraction": 0.917,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "hinge_collar",
+    "upper_hinge_lug_p_f"
+   ],
+   "blocked_by_lenient": [
+    "hinge_collar",
+    "upper_hinge_lug_p_f"
+   ]
+  },
+  "rear_left_propeller_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_rear_right_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.5416
+   ],
+   "usable": [
+    0.0,
+    2.3298
+   ],
+   "usable_fraction": 0.917,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "hinge_collar",
+    "upper_hinge_lug_n_f"
+   ],
+   "blocked_by_lenient": [
+    "hinge_collar",
+    "upper_hinge_lug_n_f"
+   ]
+  },
+  "rear_right_propeller_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

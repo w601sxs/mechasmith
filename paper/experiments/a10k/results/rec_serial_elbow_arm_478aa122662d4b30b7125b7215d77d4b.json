@@ -1,0 +1,82 @@
+{
+ "category": "serial_elbow_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_serial_elbow_arm_478aa122662d4b30b7125b7215d77d4b",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 6.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 54.422,
+  "parts": 10,
+  "pieces": 10,
+  "pins": 2,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 54.422,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "pedestal_to_upper_link": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.75,
+    1.25
+   ],
+   "usable": [
+    -0.125,
+    1.25
+   ],
+   "usable_fraction": 0.688,
+   "usable_fraction_lenient": 0.719,
+   "blocked_by": [
+    "pedestal_body"
+   ],
+   "blocked_by_lenient": [
+    "pedestal_body"
+   ]
+  },
+  "upper_link_to_forearm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.65,
+    1.85
+   ],
+   "usable": [
+    -0.9625,
+    0.925
+   ],
+   "usable_fraction": 0.539,
+   "usable_fraction_lenient": 0.912,
+   "blocked_by": [
+    "upper_body"
+   ],
+   "blocked_by_lenient": [
+    "upper_body"
+   ]
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "a10k_robotic_leg_2",
+ "kind": "prompt",
+ "brief": "A realistic humanoid robotic leg with a compact hip mount, sculpted upper and lower leg housings, visible knee and ankle joint covers, and a believable electromechanical appearance. The major leg joints articulate naturally, and the assembly should feel like a real robotic subassembly with layered shell geometry, actuator-like massing, refined hard-surface transitions, and no boxy placeholder forms.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   6
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Single humanoid leg on a fixed hip mount: hip pitch (optionally roll and yaw), knee pitch, ankle pitch (optionally roll); no sliding or continuously spinning parts.",
+ "a10k": {
+  "record": "rec_robotic_leg_b17f0cd782ea450bb2b8f9cc744fc20d",
+  "category": "robotic_leg",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

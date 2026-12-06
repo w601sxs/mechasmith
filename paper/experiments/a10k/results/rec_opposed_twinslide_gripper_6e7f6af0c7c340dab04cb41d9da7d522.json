@@ -1,0 +1,99 @@
+{
+ "category": "opposed_twinslide_gripper",
+ "kind": "gripper",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_opposed_twinslide_gripper_6e7f6af0c7c340dab04cb41d9da7d522",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=3\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 2 overlaps across 2 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 2.6,
+  "parts": 5,
+  "pieces": 5,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 3,
+  "mass_kg": 2.6,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "body",
+    "left_carriage",
+    "body_shell",
+    "left_slide_tongue"
+   ],
+   [
+    "body",
+    "right_carriage",
+    "body_shell",
+    "right_slide_tongue"
+   ],
+   [
+    "body",
+    "left_carriage",
+    "body_shell",
+    "left_slide_tongue"
+   ],
+   [
+    "body",
+    "right_carriage",
+    "body_shell",
+    "right_slide_tongue"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "body_to_left_carriage": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.012
+   ],
+   "usable": [
+    0.0,
+    0.012
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_right_carriage": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.012
+   ],
+   "usable": [
+    0.0,
+    0.012
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

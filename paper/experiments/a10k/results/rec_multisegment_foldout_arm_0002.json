@@ -1,0 +1,148 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_0002",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 6,
+  "warnings": 4,
+  "exported_without_checks": true,
+  "seconds": 6.0,
+  "feedback": "clared.\n  allow_overlap('base', 'tool_head'): tool folds close to the base tower in the stowed envelope and can trigger conservative AABB overlap\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('base', 'wrist_link'): stowed wrist link passes close to the base housing; conservative AABB overlap is acceptable\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Make the next edit a small repair to the named compile defect; do not add new visual detail until that defect is gone.\n- Treat the compiler-owned floating/disconnected part finding as primary evidence before tuning authored exact checks.\n- If the support path is not obvious, consider using `probe_model` with `find_floating_parts(...)`, `nearest_neighbors(...)`, or `mount_report(...)` before another geometry edit.\n- If any disconnected or overlapping finding appears intentional, declare or correct explicit allowances for every intentional case. Scope each allowance to the exact reported part or element pair, include a concrete reason, and pair it with an exact proof check such as `expect_overlap`, `expect_contact`, or `expect_within`. Otherwise, use the finding to guide the underlying support path, mount, geometry, or pose fix.\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 3.09,
+  "parts": 5,
+  "pieces": 5,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [
+   {
+    "geom": "geom4",
+    "body": "tool_head",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [
+   "tool_head"
+  ],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 5,
+  "mass_kg": 3.09,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "shoulder_link",
+    "tool_head",
+    null,
+    null
+   ],
+   [
+    "base",
+    "tool_head",
+    null,
+    null
+   ],
+   [
+    "base",
+    "wrist_link",
+    null,
+    null
+   ],
+   [
+    "shoulder_link",
+    "tool_head",
+    null,
+    null
+   ],
+   [
+    "base",
+    "tool_head",
+    null,
+    null
+   ],
+   [
+    "base",
+    "wrist_link",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_hinge": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.3
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.25,
+   "blocked_by": [
+    "geom0"
+   ],
+   "blocked_by_lenient": [
+    "geom0"
+   ]
+  },
+  "elbow_hinge": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.7
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.167,
+   "blocked_by": [
+    "geom1"
+   ],
+   "blocked_by_lenient": [
+    "geom1"
+   ]
+  },
+  "wrist_hinge": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.55
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.167,
+   "blocked_by": [
+    "geom2"
+   ],
+   "blocked_by_lenient": [
+    "geom2"
+   ]
+  }
+ }
+}

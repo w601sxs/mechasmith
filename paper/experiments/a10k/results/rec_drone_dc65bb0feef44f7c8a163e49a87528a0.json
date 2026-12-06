@@ -1,0 +1,186 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 4,
+ "record": "rec_drone_dc65bb0feef44f7c8a163e49a87528a0",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=2\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 1 overlaps across 1 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 166.0092,
+  "parts": 67,
+  "pieces": 67,
+  "pins": 7,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "hinge_pin",
+    "b": "boom_hub",
+    "bodies": [
+     "tank",
+     "boom"
+    ],
+    "overlap_mm3": 32479.1,
+    "min_extent_mm": 32.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 9,
+  "links_with_inertial": 0,
+  "mass_kg": 166.009,
+  "joints": 7,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "tank",
+    "boom",
+    "hinge_pin",
+    "boom_hub"
+   ],
+   [
+    "boom",
+    "tank",
+    "hinge_pin",
+    "boom_hub"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "tank_to_boom": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.5708
+   ],
+   "usable": [
+    0.0,
+    0.3927
+   ],
+   "usable_fraction": 0.25,
+   "usable_fraction_lenient": 0.25,
+   "blocked_by": [
+    "landing_strut_0_1",
+    "landing_strut_1_0"
+   ],
+   "blocked_by_lenient": [
+    "landing_strut_0_1",
+    "landing_strut_1_0"
+   ]
+  },
+  "propeller_0_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "propeller_1_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "propeller_2_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "propeller_3_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "propeller_4_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "propeller_5_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

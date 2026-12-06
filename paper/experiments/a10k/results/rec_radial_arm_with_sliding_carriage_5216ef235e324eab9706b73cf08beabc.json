@@ -1,0 +1,74 @@
+{
+ "category": "radial_arm_with_sliding_carriage",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_radial_arm_with_sliding_carriage_5216ef235e324eab9706b73cf08beabc",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 5.5,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=1 notes=0\nPrimary issue: compile passed with warnings.\n</summary>\n\n<warnings>\nWarnings (non-blocking):\n- WARNING [disconnected_geometry] Exact visual connectivity check found disconnected geometry within a part; this may be a real issue and should be investigated.\n  warn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\n  part='beam_arm' connected=1/2 disconnected=[beam_body__component_002:Mesh]\n  part='saddle' connected=1/2 disconnected=[saddle_body__component_002:Mesh]\n</warnings>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nwarn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\npart='beam_arm' connected=1/2 disconnected=[beam_body__component_002:Mesh]\npart='saddle' connected=1/2 disconnected=[saddle_body__component_002:Mesh]\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 285.1835,
+  "parts": 6,
+  "pieces": 6,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 285.183,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "column_to_beam": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.8,
+    1.8
+   ],
+   "usable": [
+    -1.8,
+    1.8
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "beam_to_saddle": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    -0.07,
+    0.24
+   ],
+   "usable": [
+    -0.07,
+    0.24
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_cc3a3315bd60415682e21034d63beb90",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 109.8,
+  "parts": 35,
+  "pieces": 35,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "elbow_left_web",
+    "b": "elbow_hub",
+    "bodies": [
+     "first_link",
+     "second_link"
+    ],
+    "overlap_mm3": 4234.7,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "elbow_right_web",
+    "b": "elbow_hub",
+    "bodies": [
+     "first_link",
+     "second_link"
+    ],
+    "overlap_mm3": 4234.6,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 109.8,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.75,
+    0.45
+   ],
+   "usable": [
+    -0.75,
+    0.45
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.55,
+    1.2
+   ],
+   "usable": [
+    -1.55,
+    1.2
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1,
+    3.1
+   ],
+   "usable": [
+    -3.1,
+    3.1
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "category": "robotic_leg",
+ "kind": "leg",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_robotic_leg_17ec6cd93cd24d8fab4dc9daaef5644b",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=4\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 3 overlaps across 3 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 126.1524,
+  "parts": 93,
+  "pieces": 93,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "hip_pin",
+    "b": "hip_bearing",
+    "bodies": [
+     "hip_mount",
+     "thigh_link"
+    ],
+    "overlap_mm3": 1395586.1,
+    "min_extent_mm": 90.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "knee_pin",
+    "b": "knee_bearing",
+    "bodies": [
+     "thigh_link",
+     "shin_link"
+    ],
+    "overlap_mm3": 1077624.3,
+    "min_extent_mm": 80.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "ankle_pin",
+    "b": "ankle_bearing",
+    "bodies": [
+     "shin_link",
+     "foot"
+    ],
+    "overlap_mm3": 791677.9,
+    "min_extent_mm": 72.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 126.152,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "hip_mount",
+    "thigh_link",
+    "hip_pin",
+    "hip_bearing"
+   ],
+   [
+    "thigh_link",
+    "shin_link",
+    "knee_pin",
+    "knee_bearing"
+   ],
+   [
+    "shin_link",
+    "foot",
+    "ankle_pin",
+    "ankle_bearing"
+   ],
+   [
+    "hip_mount",
+    "thigh_link",
+    "hip_pin",
+    "hip_bearing"
+   ],
+   [
+    "shin_link",
+    "thigh_link",
+    "knee_pin",
+    "knee_bearing"
+   ],
+   [
+    "foot",
+    "shin_link",
+    "ankle_pin",
+    "ankle_bearing"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "hip_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.65,
+    0.95
+   ],
+   "usable": [
+    -0.0542,
+    0.95
+   ],
+   "usable_fraction": 0.628,
+   "usable_fraction_lenient": 0.661,
+   "blocked_by": [
+    "lower_bridge"
+   ],
+   "blocked_by_lenient": [
+    "lower_bridge"
+   ]
+  },
+  "knee_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.85
+   ],
+   "usable": [
+    0.0,
+    1.6958
+   ],
+   "usable_fraction": 0.917,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "thigh_bay",
+    "thigh_bay_bolt_0_1",
+    "thigh_bay_bolt_1_1",
+    "thigh_bay_flange_0",
+    "thigh_bay_flange_1"
+   ],
+   "blocked_by_lenient": [
+    "thigh_bay",
+    "thigh_bay_flange_0",
+    "thigh_bay_flange_1",
+    "thigh_bay_guard"
+   ]
+  },
+  "ankle_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    0.65
+   ],
+   "usable": [
+    -0.55,
+    0.65
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,0 +1,448 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_drone_23234c7162134fad9a7485bd7c256c29",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.1,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=7\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 1 overlaps across 1 part pair(s).\nOverlaps detected but allowed by justification: 24 overlaps.\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 0.752,
+  "parts": 54,
+  "pieces": 54,
+  "pins": 5,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "camera_bracket",
+    "b": "hinge_tab",
+    "bodies": [
+     "main_frame",
+     "camera_plate"
+    ],
+    "overlap_mm3": 3380.0,
+    "min_extent_mm": 10.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "clamp_fl",
+    "b": "arm_beam",
+    "bodies": [
+     "main_frame",
+     "front_left_arm"
+    ],
+    "overlap_mm3": 1090.0,
+    "min_extent_mm": 5.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "clamp_fr",
+    "b": "arm_beam",
+    "bodies": [
+     "main_frame",
+     "front_right_arm"
+    ],
+    "overlap_mm3": 1090.0,
+    "min_extent_mm": 5.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "clamp_rl",
+    "b": "arm_beam",
+    "bodies": [
+     "main_frame",
+     "rear_left_arm"
+    ],
+    "overlap_mm3": 1090.0,
+    "min_extent_mm": 5.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "clamp_rr",
+    "b": "arm_beam",
+    "bodies": [
+     "main_frame",
+     "rear_right_arm"
+    ],
+    "overlap_mm3": 1090.0,
+    "min_extent_mm": 5.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "front_bridge",
+    "b": "esc_pad",
+    "bodies": [
+     "main_frame",
+     "front_left_arm"
+    ],
+    "overlap_mm3": 222.3,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "front_bridge",
+    "b": "esc_pad",
+    "bodies": [
+     "main_frame",
+     "front_right_arm"
+    ],
+    "overlap_mm3": 222.3,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rear_bridge",
+    "b": "esc_pad",
+    "bodies": [
+     "main_frame",
+     "rear_left_arm"
+    ],
+    "overlap_mm3": 222.3,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "rear_bridge",
+    "b": "esc_pad",
+    "bodies": [
+     "main_frame",
+     "rear_right_arm"
+    ],
+    "overlap_mm3": 222.3,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "lower_left_rail",
+    "b": "esc_pad",
+    "bodies": [
+     "main_frame",
+     "front_left_arm"
+    ],
+    "overlap_mm3": 56.8,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "lower_left_rail",
+    "b": "esc_pad",
+    "bodies": [
+     "main_frame",
+     "rear_left_arm"
+    ],
+    "overlap_mm3": 56.8,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "lower_right_rail",
+    "b": "esc_pad",
+    "bodies": [
+     "main_frame",
+     "front_right_arm"
+    ],
+    "overlap_mm3": 56.8,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "lower_right_rail",
+    "b": "esc_pad",
+    "bodies": [
+     "main_frame",
+     "rear_right_arm"
+    ],
+    "overlap_mm3": 56.8,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "standoff_fl",
+    "b": "arm_beam",
+    "bodies": [
+     "main_frame",
+     "front_left_arm"
+    ],
+    "overlap_mm3": 46.9,
+    "min_extent_mm": 3.44,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "standoff_fr",
+    "b": "arm_beam",
+    "bodies": [
+     "main_frame",
+     "front_right_arm"
+    ],
+    "overlap_mm3": 46.9,
+    "min_extent_mm": 3.44,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "standoff_rl",
+    "b": "arm_beam",
+    "bodies": [
+     "main_frame",
+     "rear_left_arm"
+    ],
+    "overlap_mm3": 46.9,
+    "min_extent_mm": 3.44,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "standoff_rr",
+    "b": "arm_beam",
+    "bodies": [
+     "main_frame",
+     "rear_right_arm"
+    ],
+    "overlap_mm3": 46.9,
+    "min_extent_mm": 3.44,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "clamp_fl",
+    "b": "esc_pad",
+    "bodies": [
+     "main_frame",
+     "front_left_arm"
+    ],
+    "overlap_mm3": 28.3,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "clamp_fr",
+    "b": "esc_pad",
+    "bodies": [
+     "main_frame",
+     "front_right_arm"
+    ],
+    "overlap_mm3": 28.3,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "clamp_rl",
+    "b": "esc_pad",
+    "bodies": [
+     "main_frame",
+     "rear_left_arm"
+    ],
+    "overlap_mm3": 28.3,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "clamp_rr",
+    "b": "esc_pad",
+    "bodies": [
+     "main_frame",
+     "rear_right_arm"
+    ],
+    "overlap_mm3": 28.3,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "camera_bracket",
+    "b": "mount_spine",
+    "bodies": [
+     "main_frame",
+     "camera_plate"
+    ],
+    "overlap_mm3": 10.2,
+    "min_extent_mm": 0.37,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 10,
+  "links_with_inertial": 10,
+  "mass_kg": 0.752,
+  "joints": 5,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "main_frame",
+    "front_left_arm",
+    "clamp_fl",
+    "arm_beam"
+   ],
+   [
+    "main_frame",
+    "front_right_arm",
+    "clamp_fr",
+    "arm_beam"
+   ],
+   [
+    "main_frame",
+    "rear_left_arm",
+    "clamp_rl",
+    "arm_beam"
+   ],
+   [
+    "main_frame",
+    "rear_right_arm",
+    "clamp_rr",
+    "arm_beam"
+   ],
+   [
+    "main_frame",
+    "camera_plate",
+    "camera_bracket",
+    "hinge_tab"
+   ],
+   [
+    "front_left_arm",
+    "main_frame",
+    "clamp_fl",
+    "arm_beam"
+   ],
+   [
+    "front_right_arm",
+    "main_frame",
+    "clamp_fr",
+    "arm_beam"
+   ],
+   [
+    "main_frame",
+    "rear_left_arm",
+    "clamp_rl",
+    "arm_beam"
+   ],
+   [
+    "main_frame",
+    "rear_right_arm",
+    "clamp_rr",
+    "arm_beam"
+   ],
+   [
+    "camera_plate",
+    "main_frame",
+    "camera_bracket",
+    "hinge_tab"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "front_left_prop_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "front_right_prop_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rear_left_prop_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rear_right_prop_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "camera_tilt": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.2094,
+    0.5236
+   ],
+   "usable": [
+    -0.2094,
+    0.5236
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

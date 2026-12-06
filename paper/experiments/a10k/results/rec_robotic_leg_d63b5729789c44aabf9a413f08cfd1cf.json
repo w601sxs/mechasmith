@@ -1,0 +1,95 @@
+{
+ "category": "robotic_leg",
+ "kind": "leg",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_robotic_leg_d63b5729789c44aabf9a413f08cfd1cf",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 26.5,
+  "parts": 27,
+  "pieces": 27,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 26.5,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "hip_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.6981,
+    1.2217
+   ],
+   "usable": [
+    -0.6981,
+    1.1199
+   ],
+   "usable_fraction": 0.947,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "main_shell"
+   ],
+   "blocked_by_lenient": []
+  },
+  "knee_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.0944
+   ],
+   "usable": [
+    0.0,
+    2.0944
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "ankle_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.6109,
+    0.6981
+   ],
+   "usable": [
+    -0.1018,
+    0.0582
+   ],
+   "usable_fraction": 0.122,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "ankle_clevis_left",
+    "ankle_clevis_right"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

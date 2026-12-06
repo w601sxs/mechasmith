@@ -90,7 +90,8 @@ def build(p):
 - **`asm.link(...)`** draws a whole printed link around a servo: cut clear of it over the joint's
   range, with a pocket for the next servo. **`robot.mirror("left_", "right_")`** makes the other side.
 
-There is more for other kinds of robot: hinges and closed loops (grippers, four-bars), motors from
+There is more for other kinds of robot: hinges and closed loops (grippers, four-bars), slides
+(parallel jaws, carriages), motors from
 a datasheet, limbs from a joint table, rotors and IMUs for things that fly, and moulded covers. See
 the [API reference](docs/api.md).
 
@@ -109,6 +110,7 @@ designs ship with the package (`mechasmith build <name>`) and live in [designs/]
 | `go2` | quadruped on motors (Unitree Go2) | all 12 axes on the reference's; 14.85 kg vs 15.21 kg; stands |
 | `g1` | 29-DOF humanoid (Unitree G1) | all 29 axes on the reference's; stands like the reference |
 | `duck_leg` | a single 5-servo leg | full joint ranges with no collisions |
+| `twin_slide_gripper` | two coupled jaws on one rail (not a rebuild) | full 22 mm stroke with no collisions |
 
 Microduck falls in the servo-only stand test, as Pollen's own model does: at the real mass its
 head tips it over without a balance controller.

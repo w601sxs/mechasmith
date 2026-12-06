@@ -1,0 +1,164 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_0001",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 1,
+  "warnings": 3,
+  "exported_without_checks": true,
+  "seconds": 7.4,
+  "feedback": "ion_axis(...) uses legacy AABB-envelope semantics. Use pose-specific exact contact/gap/overlap checks for exact visual-geometry checks.\n</warnings>\n\n<notes>\nNotes (informational):\n- NOTE [allowed_overlap] Overlap findings were allowed by justification.\n  Overlaps detected but allowed by justification: 192 overlaps.\n- NOTE [allowed_overlap] Overlap findings were allowed by justification.\n  Overlaps detected but allowed by justification: 3 overlaps across 3 part pair(s).\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('support', 'upper_arm'): shoulder bearing envelopes overlap conservatively in AABB around the coaxial pivot\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('forearm', 'upper_arm'): elbow hub envelopes overlap conservatively around the revolute pin\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('forearm', 'wrist'): wrist hub envelopes overlap conservatively around the revolute pin\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Failures are blocking and should be investigated before adding more geometry or tests.\n- Classify whether this is a local bug, a wrong representation, or a stale exact-check contract before patching.\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 31.5,
+  "parts": 4,
+  "pieces": 4,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "geom0",
+    "b": "geom1",
+    "bodies": [
+     "support",
+     "upper_arm"
+    ],
+    "overlap_mm3": 646448.7,
+    "min_extent_mm": 80.98,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "geom1",
+    "b": "geom2",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 416713.2,
+    "min_extent_mm": 68.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "geom2",
+    "b": "geom3",
+    "bodies": [
+     "forearm",
+     "wrist"
+    ],
+    "overlap_mm3": 243668.7,
+    "min_extent_mm": 56.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 31.5,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "support",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "upper_arm",
+    "forearm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "wrist",
+    null,
+    null
+   ],
+   [
+    "support",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "wrist",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_swing": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.35,
+    1.35
+   ],
+   "usable": [
+    -0.35,
+    1.35
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_swing": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.1,
+    1.35
+   ],
+   "usable": [
+    -1.1,
+    1.35
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_swing": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.0,
+    1.15
+   ],
+   "usable": [
+    -1.0,
+    1.15
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

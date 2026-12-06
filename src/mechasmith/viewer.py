@@ -47,17 +47,21 @@ def write_viewer(out_dir: Path, poses: dict[str, dict], report: dict | None = No
             # A constrained model: the page drives only the driven joints; the rest follow
             # from tables solved here, and every pose is stored complete.
             d = mujoco.MjData(m)
-            hinges = [m.joint(i).name for i in range(m.njnt) if m.jnt_type[i] == mujoco.mjtJoint.mjJNT_HINGE]
+            hinges = [m.joint(i).name for i in range(m.njnt) if int(m.jnt_type[i]) in (int(mujoco.mjtJoint.mjJNT_HINGE), int(mujoco.mjtJoint.mjJNT_SLIDE))]
             driven = driven_joints(m)
             deps = [n for n in hinges if n not in driven]
-            val = lambda qp, n: float(qp[m.jnt_qposadr[m.joint(n).id]])
+            # poses here are in design units (slides in mm); MuJoCo's qpos has slides in m
+            k = {m.joint(i).name: 1000.0 if m.jnt_type[i] == mujoco.mjtJoint.mjJNT_SLIDE else 1.0
+                 for i in range(m.njnt)}
+            val = lambda qp, n: float(qp[m.jnt_qposadr[m.joint(n).id]]) * k[n]
             for n in driven:
                 lo, hi = m.jnt_range[m.joint(n).id]
                 qs = np.linspace(lo, hi, 25)
                 sols = [solve_pose(m, d, {n: float(q)}) for q in qs]
-                follow[n] = {"q": [round(float(q), 4) for q in qs],
+                follow[n] = {"q": [round(float(q) * k[n], 4) for q in qs],
                              "deps": {k: [round(val(s, k), 4) for s in sols] for k in deps}}
-            poses = {name: {k: round(val(solve_pose(m, d, pose), k), 4) for k in hinges}
+            poses = {name: {jn: round(val(solve_pose(m, d, {a: v / k[a] for a, v in pose.items()}), jn), 4)
+                            for jn in hinges}
                      for name, pose in poses.items()}
     data = {"robot": man["robot"], "bodies": bodies, "poses": poses, "summary": summary, "follow": follow}
     html = TEMPLATE.read_text().replace("__ROBOT_NAME__", man["robot"]).replace(

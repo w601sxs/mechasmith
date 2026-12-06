@@ -1,0 +1,97 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_f8aff920c44945b48d2c43cf5b838c6b",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 24.0282,
+  "parts": 26,
+  "pieces": 26,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 24.028,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.75,
+    1.05
+   ],
+   "usable": [
+    -0.75,
+    0.7875
+   ],
+   "usable_fraction": 0.854,
+   "usable_fraction_lenient": 0.951,
+   "blocked_by": [
+    "shoulder_cheek_far",
+    "shoulder_cheek_near"
+   ],
+   "blocked_by_lenient": [
+    "shoulder_cheek_far",
+    "shoulder_cheek_near",
+    "upper_bridge"
+   ]
+  },
+  "elbow": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    -1.35,
+    1.35
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.8,
+    1.8
+   ],
+   "usable": [
+    -1.8,
+    1.8
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

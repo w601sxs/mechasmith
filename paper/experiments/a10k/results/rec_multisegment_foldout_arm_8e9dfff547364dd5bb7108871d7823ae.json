@@ -1,0 +1,257 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 2,
+ "record": "rec_multisegment_foldout_arm_8e9dfff547364dd5bb7108871d7823ae",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 7.1,
+  "feedback": "rlap] Overlap allowance declared.\n  allow_overlap('stage_2', 'stage_3'): Adjacent folding links use simplified hinge knuckle solids around the second elbow pin; hinge support is checked explicitly.\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('stage_3', 'stage_4'): Adjacent folding links use simplified hinge knuckle solids around the terminal elbow pin; hinge support is checked explicitly.\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nwarn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\npart='base_shoe' connected=1/4 disconnected=[shoe_shell__component_002:Mesh, shoe_shell__component_003:Mesh, shoe_shell__component_004:Mesh]\npart='stage_1' connected=1/5 disconnected=[stage_shell__component_002:Mesh, stage_shell__component_003:Mesh, stage_shell__component_004:Mesh, stage_shell__component_005:Mesh]\npart='stage_2' connected=1/5 disconnected=[stage_shell__component_002:Mesh, stage_shell__component_003:Mesh, stage_shell__component_004:Mesh, stage_shell__component_005:Mesh]\npart='stage_3' connected=1/7 disconnected=[stage_shell__component_002:Mesh, stage_shell__component_003:Mesh, stage_shell__component_004:Mesh, stage_shell__component_005:Mesh, stage_shell__component_006:Mesh, stage_shell__component_007:Mesh]\npart='stage_4' connected=2/3 disconnected=[stage_shell__component_002:Mesh]\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 4.62,
+  "parts": 6,
+  "pieces": 24,
+  "pins": 4,
+  "split_parts": [
+   {
+    "geom": "shoe_shell",
+    "pieces": 4
+   },
+   {
+    "geom": "stage_shell",
+    "pieces": 5
+   },
+   {
+    "geom": "geom2",
+    "pieces": 5
+   },
+   {
+    "geom": "geom3",
+    "pieces": 7
+   },
+   {
+    "geom": "geom4",
+    "pieces": 2
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "base_shoe",
+    "groups": 4,
+    "loose": [
+     "shoe_shell"
+    ]
+   },
+   {
+    "body": "stage_1",
+    "groups": 5,
+    "loose": [
+     "stage_shell"
+    ]
+   },
+   {
+    "body": "stage_2",
+    "groups": 5,
+    "loose": [
+     "geom2"
+    ]
+   },
+   {
+    "body": "stage_3",
+    "groups": 7,
+    "loose": [
+     "geom3"
+    ]
+   },
+   {
+    "body": "stage_4",
+    "groups": 2,
+    "loose": [
+     "geom4"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "stage_shell",
+    "body": "stage_1",
+    "pieces": 4,
+    "of": 5
+   },
+   {
+    "geom": "geom2",
+    "body": "stage_2",
+    "pieces": 5,
+    "of": 5
+   },
+   {
+    "geom": "geom3",
+    "body": "stage_3",
+    "pieces": 7,
+    "of": 7
+   },
+   {
+    "geom": "geom4",
+    "body": "stage_4",
+    "pieces": 2,
+    "of": 2
+   },
+   {
+    "geom": "support_cap",
+    "body": "stage_4",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 5,
+  "mass_kg": 4.62,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "base_shoe",
+    "stage_1",
+    null,
+    null
+   ],
+   [
+    "stage_1",
+    "stage_2",
+    null,
+    null
+   ],
+   [
+    "stage_2",
+    "stage_3",
+    null,
+    null
+   ],
+   [
+    "stage_3",
+    "stage_4",
+    null,
+    null
+   ],
+   [
+    "base_shoe",
+    "stage_1",
+    null,
+    null
+   ],
+   [
+    "stage_1",
+    "stage_2",
+    null,
+    null
+   ],
+   [
+    "stage_2",
+    "stage_3",
+    null,
+    null
+   ],
+   [
+    "stage_3",
+    "stage_4",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_stage_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.18
+   ],
+   "usable": [
+    0.0,
+    0.295
+   ],
+   "usable_fraction": 0.25,
+   "usable_fraction_lenient": 0.333,
+   "blocked_by": [
+    "shoe_shell"
+   ],
+   "blocked_by_lenient": [
+    "shoe_shell"
+   ]
+  },
+  "stage_1_to_stage_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    3.02
+   ],
+   "usable": [
+    0.0,
+    1.51
+   ],
+   "usable_fraction": 0.5,
+   "usable_fraction_lenient": 0.583,
+   "blocked_by": [
+    "shoe_shell"
+   ],
+   "blocked_by_lenient": [
+    "shoe_shell"
+   ]
+  },
+  "stage_2_to_stage_3": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    3.02
+   ],
+   "usable": [
+    0.0,
+    2.265
+   ],
+   "usable_fraction": 0.75,
+   "usable_fraction_lenient": 0.75,
+   "blocked_by": [
+    "shoe_shell"
+   ],
+   "blocked_by_lenient": [
+    "shoe_shell"
+   ]
+  },
+  "stage_3_to_stage_4": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    3.02
+   ],
+   "usable": [
+    0.0,
+    2.5167
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "stage_shell"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

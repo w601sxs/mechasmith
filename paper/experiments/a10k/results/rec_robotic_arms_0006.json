@@ -1,0 +1,106 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_robotic_arms_0006",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 6.6,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=1 notes=0\nPrimary issue: compile passed with warnings.\n</summary>\n\n<warnings>\nWarnings (non-blocking):\n- WARNING [deprecated_test_api] Deprecated AABB-based test helper used; switch to exact visual checks.\n  DEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n</warnings>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nDEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 51.5,
+  "parts": 50,
+  "pieces": 50,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 5,
+  "mass_kg": 51.5,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_yaw": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.8,
+    2.8
+   ],
+   "usable": [
+    -2.8,
+    2.8
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.05,
+    0.3
+   ],
+   "usable": [
+    -1.05,
+    0.3
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.45,
+    0.0
+   ],
+   "usable": [
+    -1.45,
+    0.0
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.2,
+    1.0
+   ],
+   "usable": [
+    -1.2,
+    1.0
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

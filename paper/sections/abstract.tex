@@ -15,8 +15,13 @@ gripper, a quadrotor, a biped, a quadruped and a 29-DoF humanoid were rebuilt fr
 references in 62--244 lines each, with every joint axis within 0.8\,mm of the reference's and
 total mass within 6.2\% where the reference's mass is independent, and the resulting models train
 locomotion policies directly.
-In a study of 147 runs of a coding agent on seven rebuild and specification tasks, agents writing
-\ms produce a valid model that meets the task in 20 of 21 runs with only build-and-load feedback
-(vs.\ 10 of 21 writing MJCF and 12 of 21 writing code CAD), a gap that the raw interfaces close
-only when given an independent checker as a tool.
+In a study of 270 runs of a coding agent on ten rebuild and specification tasks, agents writing
+\ms produce a valid model that meets the task in 20 of 21 runs on the seven main tasks with only
+build-and-load feedback (vs.\ 10 of 21 writing MJCF and 12 of 21 writing code CAD), as often as
+agents writing against the Articraft SDK (18 and 20 of 21); the raw interfaces close the gap only
+when given an independent checker as a tool, and on three held-out robots with no public model
+every interface does well. On 45 robot prompts from Articraft-10K the two structured interfaces
+tie (87 vs.\ 84 of 90 runs) once \ms gained a sliding joint, without which it solved 2 of the 20
+runs that need one, and 47\% of the dataset's own robots have a joint that collides before its
+declared limit.
 \end{abstract}

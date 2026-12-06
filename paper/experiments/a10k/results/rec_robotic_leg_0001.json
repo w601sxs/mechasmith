@@ -1,0 +1,182 @@
+{
+ "category": "robotic_leg",
+ "kind": "leg",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_robotic_leg_0001",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 1,
+  "warnings": 0,
+  "exported_without_checks": true,
+  "seconds": 1.6,
+  "feedback": "<compile_signals>\n<summary>\nstatus=failure failures=1 warnings=0 notes=0\nPrimary issue: TypeError: TestContextModelCheckMixin.fail_if_part_contains_disconnected_geometry_islands() got an unexpected keyword argument 'use'\n</summary>\n\n<failures>\nFailures (blocking):\n- FAILURE [compile_runtime] TypeError: TestContextModelCheckMixin.fail_if_part_contains_disconnected_geometry_islands() got an unexpected keyword argument 'use'\n  TestContextModelCheckMixin.fail_if_part_contains_disconnected_geometry_islands() got an unexpected keyword argument 'use'\n  Location: model.py:384\n  Code:     ctx.fail_if_part_contains_disconnected_geometry_islands(use=\"visual\")\n</failures>\n\n<response_rules>\nSuggested next steps:\n- Fix the compile/runtime error first. Geometry repair is blocked until the script executes cleanly.\n- Read the exception details and location lines before changing unrelated geometry or tests.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 8.9,
+  "parts": 19,
+  "pieces": 19,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "knee_joint_cover_upper",
+    "b": "knee_joint_cover_lower",
+    "bodies": [
+     "thigh",
+     "shin"
+    ],
+    "overlap_mm3": 116708.1,
+    "min_extent_mm": 38.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "ankle_joint_cover_upper",
+    "b": "ankle_joint_cover_lower",
+    "bodies": [
+     "shin",
+     "foot"
+    ],
+    "overlap_mm3": 87340.4,
+    "min_extent_mm": 35.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "ankle_joint_cover_upper",
+    "b": "foot_shell",
+    "bodies": [
+     "shin",
+     "foot"
+    ],
+    "overlap_mm3": 58358.6,
+    "min_extent_mm": 31.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "hip_mount_shell",
+    "b": "hip_joint_cover",
+    "bodies": [
+     "hip_mount",
+     "thigh"
+    ],
+    "overlap_mm3": 54353.5,
+    "min_extent_mm": 18.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "hip_bearing_barrel",
+    "b": "hip_joint_cover",
+    "bodies": [
+     "hip_mount",
+     "thigh"
+    ],
+    "overlap_mm3": 45178.7,
+    "min_extent_mm": 21.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "ankle_joint_cover_upper",
+    "b": "foot_top_cap",
+    "bodies": [
+     "shin",
+     "foot"
+    ],
+    "overlap_mm3": 43347.3,
+    "min_extent_mm": 29.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "shin_tendon_rail",
+    "b": "ankle_joint_cover_lower",
+    "bodies": [
+     "shin",
+     "foot"
+    ],
+    "overlap_mm3": 690.9,
+    "min_extent_mm": 11.17,
+    "allowed": false,
+    "lenient": true
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 8.9,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "hip_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.85,
+    0.95
+   ],
+   "usable": [
+    -0.0708,
+    0.5542
+   ],
+   "usable_fraction": 0.347,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "hip_front_pod",
+    "hip_rear_pod"
+   ],
+   "blocked_by_lenient": []
+  },
+  "knee_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.6
+   ],
+   "usable": [
+    0.0,
+    1.0667
+   ],
+   "usable_fraction": 0.667,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "knee_joint_cover_upper"
+   ],
+   "blocked_by_lenient": []
+  },
+  "ankle_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.6,
+    0.6
+   ],
+   "usable": [
+    -0.15,
+    0.2
+   ],
+   "usable_fraction": 0.292,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "shin_tendon_rail"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

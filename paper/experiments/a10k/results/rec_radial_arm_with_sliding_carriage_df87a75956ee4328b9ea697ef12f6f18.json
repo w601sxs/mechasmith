@@ -1,0 +1,123 @@
+{
+ "category": "radial_arm_with_sliding_carriage",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_radial_arm_with_sliding_carriage_df87a75956ee4328b9ea697ef12f6f18",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.7,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 20.0903,
+  "parts": 36,
+  "pieces": 36,
+  "pins": 1,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "beam_side_0",
+    "b": "guide_roller_0_0",
+    "bodies": [
+     "turret",
+     "carriage"
+    ],
+    "overlap_mm3": 268.8,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "beam_side_0",
+    "b": "guide_roller_0_1",
+    "bodies": [
+     "turret",
+     "carriage"
+    ],
+    "overlap_mm3": 268.8,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "beam_side_1",
+    "b": "guide_roller_1_0",
+    "bodies": [
+     "turret",
+     "carriage"
+    ],
+    "overlap_mm3": 268.8,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "beam_side_1",
+    "b": "guide_roller_1_1",
+    "bodies": [
+     "turret",
+     "carriage"
+    ],
+    "overlap_mm3": 268.8,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 20.09,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "column_to_turret": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.0,
+    2.0
+   ],
+   "usable": [
+    -2.0,
+    2.0
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "turret_to_carriage": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.14
+   ],
+   "usable": [
+    0.0,
+    0.14
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

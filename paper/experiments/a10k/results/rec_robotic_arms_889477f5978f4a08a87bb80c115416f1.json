@@ -1,0 +1,193 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gemini-3.1-pro-preview",
+ "rating": 5,
+ "record": "rec_robotic_arms_889477f5978f4a08a87bb80c115416f1",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.8,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=4\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 3 overlaps across 3 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 13.7086,
+  "parts": 8,
+  "pieces": 8,
+  "pins": 5,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 8,
+  "links_with_inertial": 0,
+  "mass_kg": 13.709,
+  "joints": 7,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "shoulder",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "upper_arm",
+    "forearm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "wrist_pitch",
+    null,
+    null
+   ],
+   [
+    "shoulder",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "wrist_pitch",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.14,
+    3.14
+   ],
+   "usable": [
+    -3.14,
+    3.14
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_to_upper_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.57,
+    1.57
+   ],
+   "usable": [
+    -1.57,
+    1.57
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "upper_arm_to_forearm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.5,
+    2.5
+   ],
+   "usable": [
+    -0.625,
+    0.625
+   ],
+   "usable_fraction": 0.25,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "geom2"
+   ],
+   "blocked_by_lenient": []
+  },
+  "forearm_to_wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.57,
+    1.57
+   ],
+   "usable": [
+    -1.57,
+    1.57
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_pitch_to_gripper_base": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.14,
+    3.14
+   ],
+   "usable": [
+    -3.14,
+    3.14
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "gripper_base_to_left_jaw": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.02
+   ],
+   "usable": [
+    0.0,
+    0.02
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "gripper_base_to_right_jaw": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.02
+   ],
+   "usable": [
+    0.0,
+    0.02
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

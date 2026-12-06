@@ -4,7 +4,8 @@ Everything a design needs is importable from the top level:
 
     from mechasmith import Assembly, Component, servo, XL330, design, param, UP, box, color
 """
-from .assembly import (Assembly, AttachmentError, Component, MotorUnit, ServoUnit, horn_plate, l_bracket, motor, servo,
+from .assembly import (Assembly, AttachmentError, Component, MotorUnit, ServoUnit, horn_plate, l_bracket, linear_actuator,
+                       motor, servo,
                        servo_housing,
                        spacer, u_bracket)
 from .components.motor import GO_M8010_6, MotorSpec
@@ -21,7 +22,7 @@ __all__ = [
     # designs
     "design", "param", "symmetric", "Design", "Param", "Params",
     # assembling parts
-    "Assembly", "Component", "AttachmentError", "servo", "ServoUnit", "motor", "MotorUnit", "MotorSpec", "GO_M8010_6", "XL330", "STS3215", "ServoSpec", "MountFace",
+    "Assembly", "Component", "AttachmentError", "linear_actuator", "servo", "ServoUnit", "motor", "MotorUnit", "MotorSpec", "GO_M8010_6", "XL330", "STS3215", "ServoSpec", "MountFace",
     "u_bracket", "horn_plate", "spacer", "l_bracket", "servo_housing", "Hold", "printed", "swept_link", "bearing", "ChainJoint",
     # geometry
     "UP", "DOWN", "FWD", "BACK", "LEFT", "RIGHT", "box", "diamonds", "tray", "cyl", "rect", "slot", "circle", "polygon", "extrude", "move",

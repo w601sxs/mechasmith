@@ -1,0 +1,209 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_drone_2000ae3805194e03b1fb7794e5ab770a",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.6,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 0.0358,
+  "parts": 45,
+  "pieces": 45,
+  "pins": 5,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "door_hinge_rail",
+    "b": "door_hinge_barrel",
+    "bodies": [
+     "frame",
+     "battery_door"
+    ],
+    "overlap_mm3": 134.2,
+    "min_extent_mm": 2.2,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "center_frame_shell",
+    "b": "door_hinge_barrel",
+    "bodies": [
+     "frame",
+     "battery_door"
+    ],
+    "overlap_mm3": 60.4,
+    "min_extent_mm": 2.38,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "door_latch_catch",
+    "b": "door_latch_tab",
+    "bodies": [
+     "frame",
+     "battery_door"
+    ],
+    "overlap_mm3": 36.0,
+    "min_extent_mm": 0.9,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "door_latch_catch",
+    "b": "door_panel",
+    "bodies": [
+     "frame",
+     "battery_door"
+    ],
+    "overlap_mm3": 14.4,
+    "min_extent_mm": 0.3,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "door_hinge_lug_left",
+    "b": "door_panel",
+    "bodies": [
+     "frame",
+     "battery_door"
+    ],
+    "overlap_mm3": 8.4,
+    "min_extent_mm": 0.8,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "door_hinge_lug_right",
+    "b": "door_panel",
+    "bodies": [
+     "frame",
+     "battery_door"
+    ],
+    "overlap_mm3": 8.4,
+    "min_extent_mm": 0.8,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "center_frame_shell",
+    "b": "door_latch_tab",
+    "bodies": [
+     "frame",
+     "battery_door"
+    ],
+    "overlap_mm3": 2.0,
+    "min_extent_mm": 0.4,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 6,
+  "mass_kg": 0.036,
+  "joints": 5,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "frame_to_battery_door": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.9199
+   ],
+   "usable": [
+    0.0,
+    0.32
+   ],
+   "usable_fraction": 0.167,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "door_hinge_rail"
+   ],
+   "blocked_by_lenient": []
+  },
+  "frame_to_front_left_rotor": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "frame_to_front_right_rotor": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "frame_to_rear_left_rotor": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "frame_to_rear_right_rotor": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "category": "radial_arm_with_sliding_carriage",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_radial_arm_with_sliding_carriage_d7bc98dc3e0c481f994c530492167d57",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 4.7,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 42.8,
+  "parts": 7,
+  "pieces": 7,
+  "pins": 1,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "pedestal_body",
+    "b": "arm_beam",
+    "bodies": [
+     "pedestal",
+     "arm"
+    ],
+    "overlap_mm3": 3595.7,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 3,
+  "mass_kg": 42.8,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "pedestal_to_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.6,
+    2.6
+   ],
+   "usable": [
+    -2.6,
+    2.6
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "arm_to_truck": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.34
+   ],
+   "usable": [
+    0.0,
+    0.34
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

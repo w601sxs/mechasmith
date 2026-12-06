@@ -1,0 +1,129 @@
+{
+ "category": "serial_elbow_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_serial_elbow_arm_64e2a3789d314da5b31c753a30dcc067",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=3\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 2 overlaps across 2 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 37.5402,
+  "parts": 24,
+  "pieces": 24,
+  "pins": 2,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "shoulder_pin",
+    "b": "shoulder_hub",
+    "bodies": [
+     "pedestal",
+     "upper_arm"
+    ],
+    "overlap_mm3": 338825.1,
+    "min_extent_mm": 52.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "elbow_pin",
+    "b": "elbow_hub",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 215430.8,
+    "min_extent_mm": 46.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 37.54,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "pedestal",
+    "upper_arm",
+    "shoulder_pin",
+    "shoulder_hub"
+   ],
+   [
+    "upper_arm",
+    "forearm",
+    "elbow_pin",
+    "elbow_hub"
+   ],
+   [
+    "pedestal",
+    "upper_arm",
+    "shoulder_pin",
+    "shoulder_hub"
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    "elbow_pin",
+    "elbow_hub"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.0944,
+    2.3562
+   ],
+   "usable": [
+    -0.3491,
+    0.3927
+   ],
+   "usable_fraction": 0.167,
+   "usable_fraction_lenient": 0.647,
+   "blocked_by": [
+    "shoulder_cheek_0",
+    "shoulder_cheek_1"
+   ],
+   "blocked_by_lenient": [
+    "yoke_bridge"
+   ]
+  },
+  "elbow": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.0944,
+    2.3562
+   ],
+   "usable": [
+    -2.0944,
+    2.3562
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

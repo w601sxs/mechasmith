@@ -1,0 +1,448 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 4,
+ "record": "rec_drone_2f9339cf07e54cccafa577c5e4159960",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=11\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 10 overlaps across 9 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 3.81,
+  "parts": 78,
+  "pieces": 78,
+  "pins": 9,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "camera_yoke_right",
+    "b": "tilt_barrel",
+    "bodies": [
+     "body",
+     "camera"
+    ],
+    "overlap_mm3": 767.5,
+    "min_extent_mm": 5.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "camera_yoke_left",
+    "b": "tilt_barrel",
+    "bodies": [
+     "body",
+     "camera"
+    ],
+    "overlap_mm3": 767.5,
+    "min_extent_mm": 5.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "front_left_hinge_pin",
+    "b": "center_knuckle",
+    "bodies": [
+     "body",
+     "front_left_arm"
+    ],
+    "overlap_mm3": 761.2,
+    "min_extent_mm": 9.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "front_right_hinge_pin",
+    "b": "center_knuckle",
+    "bodies": [
+     "body",
+     "front_right_arm"
+    ],
+    "overlap_mm3": 761.2,
+    "min_extent_mm": 9.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "rear_left_hinge_pin",
+    "b": "center_knuckle",
+    "bodies": [
+     "body",
+     "rear_left_arm"
+    ],
+    "overlap_mm3": 761.2,
+    "min_extent_mm": 9.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "rear_right_hinge_pin",
+    "b": "center_knuckle",
+    "bodies": [
+     "body",
+     "rear_right_arm"
+    ],
+    "overlap_mm3": 761.2,
+    "min_extent_mm": 9.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap",
+    "b": "drive_shaft",
+    "bodies": [
+     "front_left_arm",
+     "front_left_rotor"
+    ],
+    "overlap_mm3": 401.0,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap",
+    "b": "drive_shaft",
+    "bodies": [
+     "front_right_arm",
+     "front_right_rotor"
+    ],
+    "overlap_mm3": 401.0,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap",
+    "b": "drive_shaft",
+    "bodies": [
+     "rear_left_arm",
+     "rear_left_rotor"
+    ],
+    "overlap_mm3": 401.0,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap",
+    "b": "drive_shaft",
+    "bodies": [
+     "rear_right_arm",
+     "rear_right_rotor"
+    ],
+    "overlap_mm3": 401.0,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 10,
+  "links_with_inertial": 0,
+  "mass_kg": 3.81,
+  "joints": 9,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "body",
+    "camera",
+    "camera_yoke_left",
+    "tilt_barrel"
+   ],
+   [
+    "body",
+    "camera",
+    "camera_yoke_right",
+    "tilt_barrel"
+   ],
+   [
+    "body",
+    "front_left_arm",
+    "front_left_hinge_pin",
+    "center_knuckle"
+   ],
+   [
+    "front_left_rotor",
+    "front_left_arm",
+    "drive_shaft",
+    "motor_cap"
+   ],
+   [
+    "body",
+    "front_right_arm",
+    "front_right_hinge_pin",
+    "center_knuckle"
+   ],
+   [
+    "front_right_rotor",
+    "front_right_arm",
+    "drive_shaft",
+    "motor_cap"
+   ],
+   [
+    "body",
+    "rear_left_arm",
+    "rear_left_hinge_pin",
+    "center_knuckle"
+   ],
+   [
+    "rear_left_rotor",
+    "rear_left_arm",
+    "drive_shaft",
+    "motor_cap"
+   ],
+   [
+    "body",
+    "rear_right_arm",
+    "rear_right_hinge_pin",
+    "center_knuckle"
+   ],
+   [
+    "rear_right_rotor",
+    "rear_right_arm",
+    "drive_shaft",
+    "motor_cap"
+   ],
+   [
+    "body",
+    "camera",
+    "camera_yoke_left",
+    "tilt_barrel"
+   ],
+   [
+    "body",
+    "camera",
+    "camera_yoke_right",
+    "tilt_barrel"
+   ],
+   [
+    "body",
+    "front_left_arm",
+    "front_left_hinge_pin",
+    "center_knuckle"
+   ],
+   [
+    "front_left_arm",
+    "front_left_rotor",
+    "drive_shaft",
+    "motor_cap"
+   ],
+   [
+    "body",
+    "front_right_arm",
+    "front_right_hinge_pin",
+    "center_knuckle"
+   ],
+   [
+    "front_right_arm",
+    "front_right_rotor",
+    "drive_shaft",
+    "motor_cap"
+   ],
+   [
+    "body",
+    "rear_left_arm",
+    "rear_left_hinge_pin",
+    "center_knuckle"
+   ],
+   [
+    "rear_left_arm",
+    "rear_left_rotor",
+    "drive_shaft",
+    "motor_cap"
+   ],
+   [
+    "body",
+    "rear_right_arm",
+    "rear_right_hinge_pin",
+    "center_knuckle"
+   ],
+   [
+    "rear_right_arm",
+    "rear_right_rotor",
+    "drive_shaft",
+    "motor_cap"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "body_to_front_left_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.7,
+    0.18
+   ],
+   "usable": [
+    -1.4167,
+    0.18
+   ],
+   "usable_fraction": 0.849,
+   "usable_fraction_lenient": 0.925,
+   "blocked_by": [
+    "front_left_hinge_pad",
+    "motion_disk"
+   ],
+   "blocked_by_lenient": [
+    "front_left_hinge_pad"
+   ]
+  },
+  "front_left_arm_to_rotor": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_front_right_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.18,
+    1.7
+   ],
+   "usable": [
+    -0.18,
+    1.4167
+   ],
+   "usable_fraction": 0.849,
+   "usable_fraction_lenient": 0.925,
+   "blocked_by": [
+    "front_right_hinge_pad",
+    "motion_disk"
+   ],
+   "blocked_by_lenient": [
+    "front_right_hinge_pad"
+   ]
+  },
+  "front_right_arm_to_rotor": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_rear_left_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.18,
+    1.7
+   ],
+   "usable": [
+    -0.18,
+    1.4167
+   ],
+   "usable_fraction": 0.849,
+   "usable_fraction_lenient": 0.925,
+   "blocked_by": [
+    "motion_disk",
+    "rear_left_hinge_pad"
+   ],
+   "blocked_by_lenient": [
+    "rear_left_hinge_pad"
+   ]
+  },
+  "rear_left_arm_to_rotor": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_rear_right_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.7,
+    0.18
+   ],
+   "usable": [
+    -1.4167,
+    0.18
+   ],
+   "usable_fraction": 0.849,
+   "usable_fraction_lenient": 0.925,
+   "blocked_by": [
+    "motion_disk",
+    "rear_right_hinge_pad"
+   ],
+   "blocked_by_lenient": [
+    "rear_right_hinge_pad"
+   ]
+  },
+  "rear_right_arm_to_rotor": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_camera": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.65,
+    0.45
+   ],
+   "usable": [
+    -0.65,
+    0.45
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

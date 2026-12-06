@@ -1,0 +1,124 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_1aa15906b87c4af0a489a9033ec64711",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 0.6683,
+  "parts": 24,
+  "pieces": 24,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 0,
+  "mass_kg": 0.668,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "spine_to_link_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.65,
+    1.65
+   ],
+   "usable": [
+    -1.5125,
+    1.65
+   ],
+   "usable_fraction": 0.958,
+   "usable_fraction_lenient": 0.958,
+   "blocked_by": [
+    "base_foot",
+    "rear_brace",
+    "spine_column"
+   ],
+   "blocked_by_lenient": [
+    "base_foot",
+    "rear_brace",
+    "spine_column"
+   ]
+  },
+  "link_1_to_link_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.2,
+    2.2
+   ],
+   "usable": [
+    -2.0167,
+    2.0167
+   ],
+   "usable_fraction": 0.917,
+   "usable_fraction_lenient": 0.958,
+   "blocked_by": [
+    "base_foot",
+    "beam",
+    "rear_brace",
+    "spine_column"
+   ],
+   "blocked_by_lenient": [
+    "rear_brace",
+    "spine_column"
+   ]
+  },
+  "link_2_to_link_3": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.2,
+    2.2
+   ],
+   "usable": [
+    -2.0167,
+    2.0167
+   ],
+   "usable_fraction": 0.917,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "beam"
+   ],
+   "blocked_by_lenient": []
+  },
+  "link_3_to_platform_bracket": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.8,
+    1.8
+   ],
+   "usable": [
+    -1.8,
+    1.8
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -31,6 +31,13 @@ How parts get attached:
   between two parts that are already connected closes a loop (four-bars, parallel grippers),
   exported as an MJCF `equality connect`. `robot.couple(follower, leader)` drives two joints from
   one motor. Poses of such mechanisms are solved, so the sweep, renders and viewer move the linkage.
+- `asm.slide(name, rail, part, axis, travel=(lo, hi))` is a prismatic joint: `part` moves along the
+  world direction `axis`, `travel` in mm from where it is drawn (0 = home; poses give slides in mm).
+  The part must touch the rail at home and at both ends of its travel (checked), so draw sliding
+  faces flush, with no running clearance. Passive unless you give an `actuator`:
+  `linear_actuator(force_N, speed_mm_s)` is a position-controlled linear drive. Exported as an MJCF
+  `slide` and a URDF `prismatic` joint; the sweep reports its usable travel in mm (`at_mm`).
+  `twin_slide_gripper` is the example.
 - `asm.rotor(name, part, at, spin=, thrust_max=, torque_ratio=)` adds a motor and propeller (thrust
   plus reaction torque, an MJCF site actuator); `asm.imu(site)` adds gyro, accelerometer and
   orientation sensors. Rotorcraft get a hover keyframe and a hover test instead of the stand test.

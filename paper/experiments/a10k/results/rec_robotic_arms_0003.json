@@ -1,0 +1,412 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_robotic_arms_0003",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 1,
+  "warnings": 0,
+  "exported_without_checks": true,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=failure failures=1 warnings=0 notes=0\nPrimary issue: AttributeError: 'TestContext' object has no attribute 'warn_if_articulation_origin_near_geometry'\n</summary>\n\n<failures>\nFailures (blocking):\n- FAILURE [compile_runtime] AttributeError: 'TestContext' object has no attribute 'warn_if_articulation_origin_near_geometry'\n  'TestContext' object has no attribute 'warn_if_articulation_origin_near_geometry'\n  Location: model.py:583\n  Code:     ctx.warn_if_articulation_origin_near_geometry(tol=0.015)\n</failures>\n\n<response_rules>\nSuggested next steps:\n- Fix the compile/runtime error first. Geometry repair is blocked until the script executes cleanly.\n- Read the exception details and location lines before changing unrelated geometry or tests.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 42.6,
+  "parts": 71,
+  "pieces": 71,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [
+   {
+    "body": "upper_arm",
+    "groups": 2,
+    "loose": [
+     "elbow_bolt_neg_0_0",
+     "elbow_bolt_neg_0_1",
+     "elbow_bolt_neg_1_0",
+     "elbow_bolt_neg_1_1",
+     "elbow_bolt_pos_0_0",
+     "elbow_bolt_pos_0_1",
+     "elbow_bolt_pos_1_0",
+     "elbow_bolt_pos_1_1",
+     "elbow_cheek_neg",
+     "elbow_cheek_pos",
+     "elbow_pin",
+     "elbow_web_neg",
+     "elbow_web_pos"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "elbow_cheek_pos",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_cheek_neg",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_web_pos",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_web_neg",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_pin",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_bolt_pos_0_0",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_bolt_pos_0_1",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_bolt_pos_1_0",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_bolt_pos_1_1",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_bolt_neg_0_0",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_bolt_neg_0_1",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_bolt_neg_1_0",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_bolt_neg_1_1",
+    "body": "upper_arm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_collar",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "forearm_beam",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_reinforcement",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_actuator_housing",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "elbow_actuator_can",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "forearm_rib",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_cheek_pos",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_cheek_neg",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_pin",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_bolt_pos_0_0",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_bolt_pos_0_1",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_bolt_pos_1_0",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_bolt_pos_1_1",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_bolt_neg_0_0",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_bolt_neg_0_1",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_bolt_neg_1_0",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_bolt_neg_1_1",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_collar",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_reinforcement",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_bridge",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_block",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "wrist_cover",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "tool_flange",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "tool_face",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "tool_lug_pos",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "tool_lug_neg",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "flange_bolt_0_0",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "flange_bolt_0_1",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "flange_bolt_1_0",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "flange_bolt_1_1",
+    "body": "wrist",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "shoulder_pin",
+    "b": "shoulder_collar",
+    "bodies": [
+     "base",
+     "upper_arm"
+    ],
+    "overlap_mm3": 109065.6,
+    "min_extent_mm": 32.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "elbow_pin",
+    "b": "elbow_collar",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 88415.3,
+    "min_extent_mm": 28.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "wrist_pin",
+    "b": "wrist_collar",
+    "bodies": [
+     "forearm",
+     "wrist"
+    ],
+    "overlap_mm3": 36388.6,
+    "min_extent_mm": 22.0,
+    "allowed": false,
+    "lenient": true
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 42.6,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    0.9
+   ],
+   "usable": [
+    0.0,
+    0.375
+   ],
+   "usable_fraction": 0.417,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "shoulder_cheek_neg",
+    "shoulder_cheek_pos"
+   ],
+   "blocked_by_lenient": []
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    0.95
+   ],
+   "usable": [
+    0.0,
+    0.3958
+   ],
+   "usable_fraction": 0.417,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "elbow_cheek_neg",
+    "elbow_cheek_pos"
+   ],
+   "blocked_by_lenient": []
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.2
+   ],
+   "usable": [
+    0.0,
+    1.2
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

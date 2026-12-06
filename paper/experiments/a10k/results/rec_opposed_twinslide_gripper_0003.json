@@ -1,0 +1,103 @@
+{
+ "category": "opposed_twinslide_gripper",
+ "kind": "gripper",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_opposed_twinslide_gripper_0003",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 4.9,
+  "feedback": "ody'; nearest_grounded_part='lower_rail'; approx_gap=0.00025m; backend=fcl\n- NOTE [allowed_isolated_part] Isolated-part allowance declared.\n  allow_isolated_part('left_jaw'): Left jaw runs on close-clearance guide rails; mount is proven by rail containment and overlap checks instead of zero-gap broad contact.\n- NOTE [allowed_isolated_part] Isolated-part allowance declared.\n  allow_isolated_part('right_jaw'): Right jaw runs on close-clearance guide rails; mount is proven by rail containment and overlap checks instead of zero-gap broad contact.\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nDEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\nIsolated parts detected but allowed by justification: 2 part(s) ['left_jaw', 'right_jaw'].\n- pose_index=0 at pose (body_to_left_jaw=0, body_to_lower_rail=0, body_to_mount_plate=0, body_to_right_jaw=0, body_to_upper_rail=0), part 'left_jaw' is disconnected from the grounded body rooted at 'body'; nearest_grounded_part='lower_rail'; approx_gap=0.00025m; backend=fcl\n- pose_index=0 at pose (body_to_left_jaw=0, body_to_lower_rail=0, body_to_mount_plate=0, body_to_right_jaw=0, body_to_upper_rail=0), part 'right_jaw' is disconnected from the grounded body rooted at 'body'; nearest_grounded_part='lower_rail'; approx_gap=0.00025m; backend=fcl\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 2.75,
+  "parts": 6,
+  "pieces": 6,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [
+   {
+    "geom": "jaw_shell",
+    "body": "left_jaw",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom5",
+    "body": "right_jaw",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [
+   "left_jaw",
+   "right_jaw"
+  ],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 6,
+  "mass_kg": 2.75,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": [
+   "left_jaw",
+   "right_jaw",
+   "left_jaw",
+   "right_jaw"
+  ]
+ },
+ "sweep": {
+  "body_to_left_jaw": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.04
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.167,
+   "blocked_by": [
+    "body_shell"
+   ],
+   "blocked_by_lenient": [
+    "body_shell"
+   ]
+  },
+  "body_to_right_jaw": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.04
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.167,
+   "blocked_by": [
+    "body_shell"
+   ],
+   "blocked_by_lenient": [
+    "body_shell"
+   ]
+  }
+ }
+}

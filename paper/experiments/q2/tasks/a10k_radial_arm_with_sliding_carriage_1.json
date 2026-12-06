@@ -1,0 +1,30 @@
+{
+ "id": "a10k_radial_arm_with_sliding_carriage_1",
+ "kind": "prompt",
+ "brief": "A swing-arm transfer axis with a fixed central mast, a broad radial beam, and a short rectangular truck riding on the top of that beam. The mast should read as the grounded support, the beam as the primary moving member, and the truck as a carried linear axis nested into the beam. Push the realism with machined slewing interfaces, beam stiffeners, guide covers, and believable support overlap through the full range of travel. The beam rotates on one vertical revolute stage around the mast and the truck slides on one prismatic stage along the beam. Keep every part mechanically grounded with no floating members, and make sure the articulation paths stay clear so nothing clips through covers, stops, housings, rails, or neighboring links.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   1,
+   1
+  ],
+  "prismatic": [
+   1,
+   1
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "One revolute slewing joint for the radial beam about the fixed mast; one prismatic joint for the truck sliding along the beam.",
+ "a10k": {
+  "record": "rec_radial_arm_with_sliding_carriage_e621c689145047a7b6ea2a2c548ee91b",
+  "category": "radial_arm_with_sliding_carriage",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

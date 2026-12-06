@@ -1,0 +1,309 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_drone_5545cd41dec248be8fe6c7f941331b20",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 2.0,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 7.24,
+  "parts": 55,
+  "pieces": 71,
+  "pins": 8,
+  "split_parts": [
+   {
+    "geom": "propeller",
+    "pieces": 3
+   },
+   {
+    "geom": "geom30",
+    "pieces": 3
+   },
+   {
+    "geom": "geom34",
+    "pieces": 3
+   },
+   {
+    "geom": "geom38",
+    "pieces": 3
+   },
+   {
+    "geom": "geom42",
+    "pieces": 3
+   },
+   {
+    "geom": "geom46",
+    "pieces": 3
+   },
+   {
+    "geom": "geom50",
+    "pieces": 3
+   },
+   {
+    "geom": "geom54",
+    "pieces": 3
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "rotor_0",
+    "groups": 3,
+    "loose": [
+     "propeller"
+    ]
+   },
+   {
+    "body": "rotor_1",
+    "groups": 3,
+    "loose": [
+     "geom30"
+    ]
+   },
+   {
+    "body": "rotor_2",
+    "groups": 3,
+    "loose": [
+     "geom34"
+    ]
+   },
+   {
+    "body": "rotor_3",
+    "groups": 3,
+    "loose": [
+     "geom38"
+    ]
+   },
+   {
+    "body": "rotor_4",
+    "groups": 3,
+    "loose": [
+     "geom42"
+    ]
+   },
+   {
+    "body": "rotor_5",
+    "groups": 3,
+    "loose": [
+     "geom46"
+    ]
+   },
+   {
+    "body": "rotor_6",
+    "groups": 3,
+    "loose": [
+     "geom50"
+    ]
+   },
+   {
+    "body": "rotor_7",
+    "groups": 3,
+    "loose": [
+     "geom54"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "propeller",
+    "body": "rotor_0",
+    "pieces": 2,
+    "of": 3
+   },
+   {
+    "geom": "geom30",
+    "body": "rotor_1",
+    "pieces": 2,
+    "of": 3
+   },
+   {
+    "geom": "geom34",
+    "body": "rotor_2",
+    "pieces": 2,
+    "of": 3
+   },
+   {
+    "geom": "geom38",
+    "body": "rotor_3",
+    "pieces": 2,
+    "of": 3
+   },
+   {
+    "geom": "geom42",
+    "body": "rotor_4",
+    "pieces": 2,
+    "of": 3
+   },
+   {
+    "geom": "geom46",
+    "body": "rotor_5",
+    "pieces": 2,
+    "of": 3
+   },
+   {
+    "geom": "geom50",
+    "body": "rotor_6",
+    "pieces": 2,
+    "of": 3
+   },
+   {
+    "geom": "geom54",
+    "body": "rotor_7",
+    "pieces": 2,
+    "of": 3
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 9,
+  "links_with_inertial": 9,
+  "mass_kg": 7.24,
+  "joints": 8,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "airframe_to_rotor_0": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "airframe_to_rotor_1": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "airframe_to_rotor_2": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "airframe_to_rotor_3": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "airframe_to_rotor_4": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "airframe_to_rotor_5": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "airframe_to_rotor_6": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "airframe_to_rotor_7": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

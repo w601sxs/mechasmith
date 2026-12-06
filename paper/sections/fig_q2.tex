@@ -1,0 +1,15 @@
+% Q2 qualitative examples. Made by scripts/fig_agents.py from the Q2 runs (mjcf/basic seed):
+% robotiq_2f85 s1, go2 s0, so101 s0, specify_leg s0, each beside mechasmith/basic s0.
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{q2_examples.pdf}
+  \caption{Invalid models written in raw MJCF (left of each pair) beside the \ms model for the same
+  task (right), all from runs with \code{basic} feedback. Red marks the parts that the
+  independent checker finds floating, that is, not connected to the base through touching parts;
+  grey parts are connected, and blue marks a valid model. Each MJCF model loads in MuJoCo, and in
+  the rebuild tasks its joints and total mass match the reference (in the specify task it meets
+  every stated requirement), so validity is the only criterion it fails. The four \ms models
+  shown are valid and solve their tasks. MJCF runs: Robotiq 2F-85 seed 1, Go2, SO-101 and the leg
+  seed 0; \ms runs: seed 0.}
+  \label{fig:q2examples}
+\end{figure*}

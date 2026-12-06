@@ -1,0 +1,30 @@
+{
+ "id": "a10k_multisegment_foldout_arm_1",
+ "kind": "prompt",
+ "brief": "A stacking support fold-out arm. A grounded side plate carries four short links that can nest close together and end in a plain platform face. The links are connected by four serial revolute joints in one plane.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   4,
+   4
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Four serial planar revolute joints connecting the four nesting links from the grounded side plate to the platform face; no sliders or spinning parts.",
+ "a10k": {
+  "record": "rec_multisegment_foldout_arm_fa7616b5d2ca4ab399459d06e90184f3",
+  "category": "multisegment_foldout_arm",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

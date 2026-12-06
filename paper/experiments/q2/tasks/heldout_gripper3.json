@@ -1,0 +1,236 @@
+{
+  "id": "heldout_gripper3",
+  "kind": "rebuild",
+  "class": "gripper",
+  "brief": "Rebuild this gripper as a simulation model. Its published numbers are below (JSON): every joint's name, type, axis and anchor in the world frame (the base is fixed) at the zero pose (millimetres), joint ranges (radians), actuators, link masses and the robot's overall extent. Use the same joint names and the same frame. Shape the parts yourself: they must be connected (no floating parts), must not overlap each other at the zero pose, and must give the listed masses. Add the listed actuators.",
+  "facts": {
+    "root_body": "palm",
+    "floating_base": false,
+    "frame": "world",
+    "joints": [
+      {
+        "name": "finger0_proximal_joint",
+        "type": "hinge",
+        "body": "finger0_proximal",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          35.0,
+          0.0,
+          30.0
+        ],
+        "range": [
+          -0.3,
+          1.2
+        ]
+      },
+      {
+        "name": "finger0_distal_joint",
+        "type": "hinge",
+        "body": "finger0_distal",
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "anchor_mm": [
+          35.0,
+          0.0,
+          80.0
+        ],
+        "range": [
+          0.0,
+          1.4
+        ]
+      },
+      {
+        "name": "finger1_proximal_joint",
+        "type": "hinge",
+        "body": "finger1_proximal",
+        "axis": [
+          -0.866,
+          -0.5,
+          0.0
+        ],
+        "anchor_mm": [
+          -17.5,
+          30.3,
+          30.0
+        ],
+        "range": [
+          -0.3,
+          1.2
+        ]
+      },
+      {
+        "name": "finger1_distal_joint",
+        "type": "hinge",
+        "body": "finger1_distal",
+        "axis": [
+          -0.866,
+          -0.5,
+          0.0
+        ],
+        "anchor_mm": [
+          -17.5,
+          30.3,
+          80.0
+        ],
+        "range": [
+          0.0,
+          1.4
+        ]
+      },
+      {
+        "name": "finger2_proximal_joint",
+        "type": "hinge",
+        "body": "finger2_proximal",
+        "axis": [
+          0.866,
+          -0.5,
+          0.0
+        ],
+        "anchor_mm": [
+          -17.5,
+          -30.3,
+          30.0
+        ],
+        "range": [
+          -0.3,
+          1.2
+        ]
+      },
+      {
+        "name": "finger2_distal_joint",
+        "type": "hinge",
+        "body": "finger2_distal",
+        "axis": [
+          0.866,
+          -0.5,
+          0.0
+        ],
+        "anchor_mm": [
+          -17.5,
+          -30.3,
+          80.0
+        ],
+        "range": [
+          0.0,
+          1.4
+        ]
+      }
+    ],
+    "actuators": [
+      {
+        "joint": "finger0_proximal_joint",
+        "kind": "position",
+        "kp": 5.0,
+        "force_limit": [
+          -2.0,
+          2.0
+        ]
+      },
+      {
+        "joint": "finger0_distal_joint",
+        "kind": "position",
+        "kp": 3.0,
+        "force_limit": [
+          -1.0,
+          1.0
+        ]
+      },
+      {
+        "joint": "finger1_proximal_joint",
+        "kind": "position",
+        "kp": 5.0,
+        "force_limit": [
+          -2.0,
+          2.0
+        ]
+      },
+      {
+        "joint": "finger1_distal_joint",
+        "kind": "position",
+        "kp": 3.0,
+        "force_limit": [
+          -1.0,
+          1.0
+        ]
+      },
+      {
+        "joint": "finger2_proximal_joint",
+        "kind": "position",
+        "kp": 5.0,
+        "force_limit": [
+          -2.0,
+          2.0
+        ]
+      },
+      {
+        "joint": "finger2_distal_joint",
+        "kind": "position",
+        "kp": 3.0,
+        "force_limit": [
+          -1.0,
+          1.0
+        ]
+      }
+    ],
+    "bodies": [
+      {
+        "name": "palm",
+        "parent": "world",
+        "mass_g": 350.0
+      },
+      {
+        "name": "finger0_proximal",
+        "parent": "palm",
+        "mass_g": 30.0
+      },
+      {
+        "name": "finger0_distal",
+        "parent": "finger0_proximal",
+        "mass_g": 20.0
+      },
+      {
+        "name": "finger1_proximal",
+        "parent": "palm",
+        "mass_g": 30.0
+      },
+      {
+        "name": "finger1_distal",
+        "parent": "finger1_proximal",
+        "mass_g": 20.0
+      },
+      {
+        "name": "finger2_proximal",
+        "parent": "palm",
+        "mass_g": 30.0
+      },
+      {
+        "name": "finger2_distal",
+        "parent": "finger2_proximal",
+        "mass_g": 20.0
+      }
+    ],
+    "total_mass_g": 500.0,
+    "extent_mm": {
+      "min": [
+        -45.0,
+        -45.0,
+        0.0
+      ],
+      "max": [
+        45.0,
+        45.0,
+        131.0
+      ]
+    }
+  },
+  "reference": "heldout/gripper3.xml",
+  "hide": [],
+  "heldout": true
+}

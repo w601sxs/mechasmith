@@ -273,6 +273,17 @@ class MotorUnit:
     face = ServoUnit.face
 
 
+def linear_actuator(force: float, speed: float = 100.0, *, stiffness: float | None = None, mode: str = "position",
+                    source: str = "") -> ActuatorModel:
+    """A linear actuator for `asm.slide`: peak `force` (N) and no-load `speed` (mm/s). In
+    position mode it holds its target with `stiffness` N/mm (default: full force at 5 mm of
+    error), critically damped."""
+    kp = (stiffness if stiffness is not None else force / 5.0) * 1e3          # N/m
+    return ActuatorModel(kp=kp, kv=0.0, forcerange=float(force), damping=0.0, frictionloss=0.0, armature=0.0,
+                         max_velocity=speed * 1e-3, source=source or f"linear actuator {force:g} N",
+                         mode=mode, dampratio=1.0 if mode == "position" else None)
+
+
 def motor(name: str, spec, *, reduction: float = 1.0, mode: str = "torque", armature: float | None = None) -> MotorUnit:
     """A joint motor from a datasheet `spec`; `reduction` is any extra stage after it (a belt,
     a linkage), which multiplies torque and reflected inertia and divides speed."""
@@ -455,6 +466,40 @@ class Assembly:
             child_link=child_link or f"{name}_link",
             dynamics=dict(stiffness=stiffness, springref=springref, damping=damping, armature=armature, pin=pin,
                           cross=cross))))
+
+    def slide(self, name: str, a: Component, b: Component, axis, travel: tuple[float, float], *,
+              actuator: ActuatorModel | None = None, damping: float | None = None, armature: float | None = None,
+              child_link: str | None = None) -> None:
+        """A prismatic joint: `b` slides along `axis` (world direction) on `a`, from travel[0] to
+        travel[1] mm from where it is drawn (0 = home). `b` must touch `a` at home and at both
+        ends of its travel (checked): a carriage rides on its rail, a jaw in its guide. Leave no
+        running clearance; draw the sliding faces flush. Passive unless you give an `actuator`
+        (see `linear_actuator`). Poses give a slide's position in mm."""
+        from build123d import Pos
+        axis = unit(axis)
+        self._require_placed(a, f"slide {name}")
+        if b.pose is None:
+            raise AttachmentError(f"slide {name}: {b.name} has no position; draw it with Component.world(...)")
+        if b.name in self.components:
+            raise AttachmentError(f"slide {name}: {b.name} is already connected; a slide cannot close a loop")
+        lo, hi = map(float, travel)
+        if not lo <= 0.0 <= hi or lo == hi:
+            raise AttachmentError(f"slide {name}: travel {travel} must contain 0 (the pose it is drawn in)")
+        if _apart(b.world_shape) > 1:
+            raise AttachmentError(f"slide {name}: {b.name} is in pieces that do not touch each other")
+        for q in (0.0, lo, hi):
+            moved = Pos(*(axis * q)) * b.world_shape
+            gap = a.world_shape.distance_to(moved)
+            if gap > TOUCH_MM and not _overlap(a.world_shape, moved):
+                where = "at home" if q == 0 else f"at {q:g} mm of travel"
+                raise AttachmentError(f"slide {name}: {b.name} does not touch {a.name} {where}: the gap is "
+                                      f"{gap:.2f} mm (a slide rides on its parent; draw it flush with its rail)")
+        self._register(b)
+        anchor = b.world_shape.center()
+        self.edges.append(_Edge(a, b, "joint", dict(
+            name=name, anchor=np.array([anchor.X, anchor.Y, anchor.Z]), axis=axis, range=(lo, hi),
+            actuator=actuator, child_link=child_link or f"{name}_link",
+            dynamics=dict(damping=damping, armature=armature, kind="slide"))))
 
     def rotor(self, name: str, part: Component, at, axis=(0, 0, 1.0), *, spin: int, thrust_max: float,
               torque_ratio: float, source: str = "") -> None:

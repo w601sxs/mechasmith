@@ -5,8 +5,10 @@
 The closest work is Articraft~\citep{zhou2026articraft}: an LLM agent writes one Python program
 against a domain SDK, and a compile-time harness reports disconnected and overlapping parts back to
 the agent. Its user study finds the SDK and harness preferred over the same model writing URDF
-directly. Articraft targets passive objects, places parts by explicit coordinates, skips joint
-sweeps for cost, and runs no dynamics in the loop. We build actuated robots, remove coordinate
+directly. Articraft targets articulated objects in general (its 10K dataset includes 428 robot
+arms, grippers, legs and drones), places parts by explicit coordinates, skips joint sweeps for
+cost, and runs no dynamics in the loop; we audit its robots and compare the two interfaces on its
+prompts (\cref{sec:agents,app:a10k}). We build actuated robots, remove coordinate
 placement from the interface, derive every joint frame from motor connections, and run sweeps and
 physical tests on every build. RoboForge~\citep{li2026roboforge} has an MLLM produce STEP, STL and
 URDF for actuated robots with real servos and scores the finished design with pre-fabrication

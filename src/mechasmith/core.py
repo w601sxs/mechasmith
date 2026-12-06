@@ -150,6 +150,7 @@ class Joint:
     armature: float | None = None
     pin: float = 0.0                   # mm: the pin may overlap both sides within this radius
     cross: bool = False                # a cross piece (asm.chain hub=None)
+    kind: str = "hinge"                # "hinge" (range in rad) | "slide" (range in mm, along axis)
 
 
 class Robot:
@@ -189,6 +190,11 @@ class Robot:
         self.links[child.name] = child
         self.joints.append(j)
         return j
+
+    def to_qpos(self, pose: dict | None) -> dict:
+        """A pose in design units (rad, and mm for slides) in MuJoCo's (rad, m)."""
+        slides = {j.name for j in self.joints if j.kind == "slide"}
+        return {k: v * 1e-3 if k in slides else v for k, v in (pose or {}).items()}
 
     def resolve_covers(self, home: dict | None = None) -> list[str]:
         """Cut every `clear_motion` cover clear of what moves past it (see covers.py)."""
@@ -280,14 +286,16 @@ class Robot:
             axis = M @ j.axis if axes == "vector" else -(M @ j.axis)
             lo, hi = j.range
             rng = (-hi, -lo) if axes == "vector" else (lo, hi)
-            if axes in ("closest", "same"):
+            if j.kind == "slide":                  # a direction: the mirror image moves the mirror way
+                axis, rng = M @ j.axis, (lo, hi)
+            elif axes in ("closest", "same"):
                 # reflect as a direction or as a rotation axis, whichever stays closest to the original
                 v, pz = M @ j.axis, -(M @ j.axis)
                 axis, rng = (v, (-hi, -lo)) if np.dot(v, j.axis) >= np.dot(pz, j.axis) else (pz, (lo, hi))
             keep = axes == "pseudo" or (axes in ("closest", "same") and rng == j.range)
             self.add_joint(rename(j.name), parent, child, M @ j.anchor, axis, rng, j.actuator,
                            stiffness=j.stiffness, springref=j.springref if keep else -j.springref,
-                           damping=j.damping, armature=j.armature, pin=j.pin, cross=j.cross)
+                           damping=j.damping, armature=j.armature, pin=j.pin, cross=j.cross, kind=j.kind)
         for a, b, p in list(self.loops):
             if a.name.startswith(src) or b.name.startswith(src):
                 self.loops.append((self.links[rename(a.name)] if a.name.startswith(src) else a,

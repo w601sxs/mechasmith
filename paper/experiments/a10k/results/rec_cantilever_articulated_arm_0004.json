@@ -1,0 +1,221 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_0004",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 2,
+  "exported_without_checks": false,
+  "seconds": 5.0,
+  "feedback": "e declared.\n  allow_overlap('base', 'shoulder_link'), elem_a='shoulder_knuckle', elem_b='shoulder_clevis': shoulder trunnion nests inside the fixed base clevis as an intentional hinge seat\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('elbow_link', 'shoulder_link'), elem_a='elbow_knuckle', elem_b='shoulder_body': elbow trunnion nests inside the shoulder clevis as an intentional hinge seat\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('elbow_link', 'wrist_tool_plate'), elem_a='roll_hub', elem_b='elbow_body': wrist roll hub is intentionally captured inside the clevis support cradle\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nDEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\nwarn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\npart='base' connected=3/5 disconnected=[shoulder_clevis__component_002:Mesh, shoulder_clevis__component_003:Mesh]\npart='shoulder_link' connected=2/3 disconnected=[shoulder_body__component_002:Mesh]\npart='elbow_link' connected=2/6 disconnected=[elbow_body__component_001:Mesh, elbow_body__component_003:Mesh, elbow_body__component_004:Mesh, elbow_body__component_005:Mesh]\nOverlaps detected but allowed by justification: 3 overlaps across 3 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 12.35,
+  "parts": 9,
+  "pieces": 16,
+  "pins": 3,
+  "split_parts": [
+   {
+    "geom": "shoulder_clevis",
+    "pieces": 3
+   },
+   {
+    "geom": "shoulder_body",
+    "pieces": 2
+   },
+   {
+    "geom": "elbow_body",
+    "pieces": 5
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "base",
+    "groups": 3,
+    "loose": [
+     "shoulder_clevis"
+    ]
+   },
+   {
+    "body": "shoulder_link",
+    "groups": 2,
+    "loose": [
+     "shoulder_body"
+    ]
+   },
+   {
+    "body": "elbow_link",
+    "groups": 5,
+    "loose": [
+     "elbow_body",
+     "elbow_knuckle"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "shoulder_body",
+    "body": "shoulder_link",
+    "pieces": 1,
+    "of": 2
+   },
+   {
+    "geom": "elbow_body",
+    "body": "elbow_link",
+    "pieces": 2,
+    "of": 5
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "elbow_body",
+    "b": "roll_hub",
+    "bodies": [
+     "elbow_link",
+     "wrist_tool_plate"
+    ],
+    "overlap_mm3": 1268.7,
+    "min_extent_mm": 5.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_clevis",
+    "b": "shoulder_knuckle",
+    "bodies": [
+     "base",
+     "shoulder_link"
+    ],
+    "overlap_mm3": 1205.9,
+    "min_extent_mm": 6.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_body",
+    "b": "elbow_knuckle",
+    "bodies": [
+     "shoulder_link",
+     "elbow_link"
+    ],
+    "overlap_mm3": 1059.9,
+    "min_extent_mm": 17.5,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 12.35,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "shoulder_link",
+    "base",
+    "shoulder_knuckle",
+    "shoulder_clevis"
+   ],
+   [
+    "elbow_link",
+    "shoulder_link",
+    "elbow_knuckle",
+    "shoulder_body"
+   ],
+   [
+    "wrist_tool_plate",
+    "elbow_link",
+    "roll_hub",
+    "elbow_body"
+   ],
+   [
+    "base",
+    "shoulder_link",
+    "shoulder_knuckle",
+    "shoulder_clevis"
+   ],
+   [
+    "elbow_link",
+    "shoulder_link",
+    "elbow_knuckle",
+    "shoulder_body"
+   ],
+   [
+    "elbow_link",
+    "wrist_tool_plate",
+    "roll_hub",
+    "elbow_body"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.0944
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.5,
+   "blocked_by": [
+    "shoulder_clevis"
+   ],
+   "blocked_by_lenient": [
+    "base_plate"
+   ]
+  },
+  "shoulder_to_elbow": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.3562,
+    0.0
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.833,
+   "blocked_by": [
+    "shoulder_body"
+   ],
+   "blocked_by_lenient": [
+    "shoulder_body"
+   ]
+  },
+  "elbow_to_wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.5708,
+    1.5708
+   ],
+   "usable": [
+    -1.5708,
+    1.5708
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

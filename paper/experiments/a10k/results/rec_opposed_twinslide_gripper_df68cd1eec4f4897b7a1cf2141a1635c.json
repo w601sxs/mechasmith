@@ -1,0 +1,123 @@
+{
+ "category": "opposed_twinslide_gripper",
+ "kind": "gripper",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 4,
+ "record": "rec_opposed_twinslide_gripper_df68cd1eec4f4897b7a1cf2141a1635c",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 0.7186,
+  "parts": 18,
+  "pieces": 18,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "mounting_plate",
+    "b": "finger",
+    "bodies": [
+     "center_body",
+     "jaw_carriage_0"
+    ],
+    "overlap_mm3": 728.0,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "mounting_plate",
+    "b": "finger",
+    "bodies": [
+     "center_body",
+     "jaw_carriage_1"
+    ],
+    "overlap_mm3": 728.0,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "mounting_plate",
+    "b": "pad",
+    "bodies": [
+     "center_body",
+     "jaw_carriage_0"
+    ],
+    "overlap_mm3": 112.0,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "mounting_plate",
+    "b": "pad",
+    "bodies": [
+     "center_body",
+     "jaw_carriage_1"
+    ],
+    "overlap_mm3": 112.0,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 0.719,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "guide_to_jaw_0": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.016
+   ],
+   "usable": [
+    0.0,
+    0.016
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "guide_to_jaw_1": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.016
+   ],
+   "usable": [
+    0.0,
+    0.016
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

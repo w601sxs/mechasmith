@@ -1,0 +1,55 @@
+{
+ "task": "a10k_robotic_leg_4",
+ "condition": "published",
+ "generator": "gpt-5.4",
+ "score": {
+  "task": "a10k_robotic_leg_4",
+  "loads": true,
+  "valid": true,
+  "mass_g": 54200.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "counts": {
+   "revolute": 3,
+   "spinning": 0,
+   "prismatic": 0
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "hip_pitch": {
+    "usable_fraction": 0.199,
+    "usable_fraction_lenient": 0.315,
+    "blocked_by": [
+     "front_lower_tie",
+     "rear_lower_tie"
+    ]
+   },
+   "knee_pitch": {
+    "usable_fraction": 0.583,
+    "usable_fraction_lenient": 0.667,
+    "blocked_by": [
+     "rear_rail"
+    ]
+   },
+   "ankle_pitch": {
+    "usable_fraction": 0.035,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": [
+     "left_ankle_cheek",
+     "right_ankle_cheek"
+    ]
+   }
+  },
+  "reaches_limits": false,
+  "reaches_limits_lenient": false,
+  "valid_lenient": true,
+  "solved": false,
+  "solved_lenient": false
+ }
+}

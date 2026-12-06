@@ -1,0 +1,288 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_drone_a0b2fe6ad7d14f75a1c417b5c11148ca",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 6.1,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=7\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 6 overlaps across 5 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 10.6367,
+  "parts": 63,
+  "pieces": 63,
+  "pins": 6,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "motor_cap_0",
+    "b": "shaft",
+    "bodies": [
+     "airframe",
+     "propeller_0"
+    ],
+    "overlap_mm3": 1228.0,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap_1",
+    "b": "shaft",
+    "bodies": [
+     "airframe",
+     "propeller_1"
+    ],
+    "overlap_mm3": 1228.0,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap_2",
+    "b": "shaft",
+    "bodies": [
+     "airframe",
+     "propeller_2"
+    ],
+    "overlap_mm3": 1228.0,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "motor_cap_3",
+    "b": "shaft",
+    "bodies": [
+     "airframe",
+     "propeller_3"
+    ],
+    "overlap_mm3": 1228.0,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "cheek_0",
+    "b": "pin_0",
+    "bodies": [
+     "gimbal_yaw",
+     "camera"
+    ],
+    "overlap_mm3": 902.2,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "cheek_1",
+    "b": "pin_1",
+    "bodies": [
+     "gimbal_yaw",
+     "camera"
+    ],
+    "overlap_mm3": 902.2,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 7,
+  "links_with_inertial": 0,
+  "mass_kg": 10.637,
+  "joints": 6,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "airframe",
+    "propeller_0",
+    "motor_cap_0",
+    "shaft"
+   ],
+   [
+    "airframe",
+    "propeller_1",
+    "motor_cap_1",
+    "shaft"
+   ],
+   [
+    "airframe",
+    "propeller_2",
+    "motor_cap_2",
+    "shaft"
+   ],
+   [
+    "airframe",
+    "propeller_3",
+    "motor_cap_3",
+    "shaft"
+   ],
+   [
+    "gimbal_yaw",
+    "camera",
+    "cheek_0",
+    "pin_0"
+   ],
+   [
+    "gimbal_yaw",
+    "camera",
+    "cheek_1",
+    "pin_1"
+   ],
+   [
+    "airframe",
+    "propeller_0",
+    "motor_cap_0",
+    "shaft"
+   ],
+   [
+    "airframe",
+    "propeller_1",
+    "motor_cap_1",
+    "shaft"
+   ],
+   [
+    "airframe",
+    "propeller_2",
+    "motor_cap_2",
+    "shaft"
+   ],
+   [
+    "airframe",
+    "propeller_3",
+    "motor_cap_3",
+    "shaft"
+   ],
+   [
+    "camera",
+    "gimbal_yaw",
+    "cheek_0",
+    "pin_0"
+   ],
+   [
+    "camera",
+    "gimbal_yaw",
+    "cheek_1",
+    "pin_1"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "motor_to_propeller_0": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "motor_to_propeller_1": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "motor_to_propeller_2": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "motor_to_propeller_3": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "airframe_to_gimbal": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.25,
+    1.25
+   ],
+   "usable": [
+    -1.25,
+    1.25
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "gimbal_to_camera": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.45,
+    1.05
+   ],
+   "usable": [
+    -0.1125,
+    0.0875
+   ],
+   "usable_fraction": 0.133,
+   "usable_fraction_lenient": 0.508,
+   "blocked_by": [
+    "yoke_bridge"
+   ],
+   "blocked_by_lenient": [
+    "yoke_bridge"
+   ]
+  }
+ }
+}

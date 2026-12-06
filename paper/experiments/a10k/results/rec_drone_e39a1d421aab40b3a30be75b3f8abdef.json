@@ -1,0 +1,252 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gemini-3.1-pro-preview",
+ "rating": 4,
+ "record": "rec_drone_e39a1d421aab40b3a30be75b3f8abdef",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 6.2,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=1\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 0.5127,
+  "parts": 13,
+  "pieces": 13,
+  "pins": 9,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "shell",
+    "b": "prop",
+    "bodies": [
+     "arm_front_left",
+     "rotor_front_left"
+    ],
+    "overlap_mm3": 450.5,
+    "min_extent_mm": 2.32,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "shell",
+    "b": "prop",
+    "bodies": [
+     "arm_front_right",
+     "rotor_front_right"
+    ],
+    "overlap_mm3": 450.5,
+    "min_extent_mm": 2.32,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "shell",
+    "b": "prop",
+    "bodies": [
+     "arm_rear_left",
+     "rotor_rear_left"
+    ],
+    "overlap_mm3": 450.5,
+    "min_extent_mm": 2.32,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "shell",
+    "b": "prop",
+    "bodies": [
+     "arm_rear_right",
+     "rotor_rear_right"
+    ],
+    "overlap_mm3": 450.5,
+    "min_extent_mm": 2.32,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 10,
+  "links_with_inertial": 0,
+  "mass_kg": 0.513,
+  "joints": 9,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "camera",
+    "body",
+    null,
+    null
+   ],
+   [
+    "body",
+    "camera",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "camera_tilt": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.0,
+    0.5
+   ],
+   "usable": [
+    -1.0,
+    0.5
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "hinge_front_left": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.36
+   ],
+   "usable": [
+    0.0,
+    1.9667
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "prop"
+   ],
+   "blocked_by_lenient": []
+  },
+  "spin_front_left": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "hinge_front_right": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.36,
+    0.0
+   ],
+   "usable": [
+    -2.36,
+    0.0
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "spin_front_right": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "hinge_rear_left": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.36,
+    0.0
+   ],
+   "usable": [
+    -2.36,
+    0.0
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "spin_rear_left": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "hinge_rear_right": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.36
+   ],
+   "usable": [
+    0.0,
+    1.9667
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "prop"
+   ],
+   "blocked_by_lenient": []
+  },
+  "spin_rear_right": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

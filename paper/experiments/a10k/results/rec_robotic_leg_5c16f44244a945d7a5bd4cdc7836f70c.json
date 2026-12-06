@@ -1,0 +1,129 @@
+{
+ "category": "robotic_leg",
+ "kind": "leg",
+ "generator": "gpt-5.4",
+ "rating": 3,
+ "record": "rec_robotic_leg_5c16f44244a945d7a5bd4cdc7836f70c",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.6,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 29.7,
+  "parts": 27,
+  "pieces": 27,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "knee_left_yoke",
+    "b": "knee_clevis",
+    "bodies": [
+     "thigh_link",
+     "shank_link"
+    ],
+    "overlap_mm3": 3250.0,
+    "min_extent_mm": 2.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "knee_right_yoke",
+    "b": "knee_clevis",
+    "bodies": [
+     "thigh_link",
+     "shank_link"
+    ],
+    "overlap_mm3": 3250.0,
+    "min_extent_mm": 2.5,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 29.7,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "hip_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.9599,
+    1.309
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.083,
+   "blocked_by": [
+    "front_bridge",
+    "motor_block"
+   ],
+   "blocked_by_lenient": [
+    "front_bridge",
+    "motor_block"
+   ]
+  },
+  "knee_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.2689
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.833,
+   "blocked_by": [
+    "knee_left_yoke",
+    "knee_right_yoke"
+   ],
+   "blocked_by_lenient": [
+    "knee_bridge"
+   ]
+  },
+  "ankle_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.6109,
+    0.6981
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "ankle_left_yoke",
+    "ankle_right_yoke"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "task": "heldout_gripper3",
+  "condition": "mechasmith/basic",
+  "seed": 2,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "oracle": false,
+  "wall_s": 115.5,
+  "leak": false,
+  "turns": 11,
+  "input_tokens": 262301,
+  "output_tokens": 10055,
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "stop": "done",
+  "tool_calls": {
+    "read_file": 10,
+    "list_files": 2,
+    "write_file": 2,
+    "run": 2,
+    "done": 1
+  },
+  "score": {
+    "task": "heldout_gripper3",
+    "loads": true,
+    "valid": true,
+    "mass_g": 500.0,
+    "floating": 0,
+    "detached": 0,
+    "overlaps": 0,
+    "split": 0,
+    "joint_success": 1.0,
+    "joints_missing": 0,
+    "sign_ok": true,
+    "axis_err_deg": 0.0,
+    "line_err_mm": 0.0,
+    "mass_err": 0.0,
+    "solved": true
+  }
+}

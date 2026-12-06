@@ -1,0 +1,186 @@
+{
+ "category": "opposed_twinslide_gripper",
+ "kind": "gripper",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_opposed_twinslide_gripper_1f39af4b4be042edb4ff05afafa9a875",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.5,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 0.3612,
+  "parts": 35,
+  "pieces": 35,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [
+   {
+    "geom": "carriage_shoe",
+    "body": "jaw_slider_0",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "slide_pad_0",
+    "body": "jaw_slider_0",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "slide_pad_1",
+    "body": "jaw_slider_0",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "tapered_jaw",
+    "body": "jaw_slider_0",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "tip_pad",
+    "body": "jaw_slider_0",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shoulder_bolt_0",
+    "body": "jaw_slider_0",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shoulder_bolt_1",
+    "body": "jaw_slider_0",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shoulder_bolt_2",
+    "body": "jaw_slider_0",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shoulder_bolt_3",
+    "body": "jaw_slider_0",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom26",
+    "body": "jaw_slider_1",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom27",
+    "body": "jaw_slider_1",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom28",
+    "body": "jaw_slider_1",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom29",
+    "body": "jaw_slider_1",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom30",
+    "body": "jaw_slider_1",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom31",
+    "body": "jaw_slider_1",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom32",
+    "body": "jaw_slider_1",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom33",
+    "body": "jaw_slider_1",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom34",
+    "body": "jaw_slider_1",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [
+   "jaw_slider_0",
+   "jaw_slider_1"
+  ],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 0,
+  "mass_kg": 0.361,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "body_to_jaw_slider_0": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.024
+   ],
+   "usable": [
+    0.0,
+    0.024
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_jaw_slider_1": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.024
+   ],
+   "usable": [
+    0.0,
+    0.024
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

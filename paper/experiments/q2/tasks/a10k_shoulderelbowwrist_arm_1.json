@@ -1,0 +1,30 @@
+{
+ "id": "a10k_shoulderelbowwrist_arm_1",
+ "kind": "prompt",
+ "brief": "A bench-mounted articulated arm with wrist. A heavy root bracket carries two major arm links and a short terminal wrist section that reads as its own rigid member. Three revolute joints in series provide shoulder, elbow, and wrist motion on clearly supported axes.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   3
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Three serial revolute joints (shoulder, elbow, wrist) on a bench-mounted bracket; no sliding or continuously spinning parts.",
+ "a10k": {
+  "record": "rec_shoulderelbowwrist_arm_0f0aeb6a8f8f4143b1bb6ebd174ed612",
+  "category": "shoulderelbowwrist_arm",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

@@ -1,0 +1,140 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_26c6aa540ca042789d78350fdd907a52",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 6.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=3\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 2 overlaps across 2 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 289.0,
+  "parts": 14,
+  "pieces": 14,
+  "pins": 2,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "pedestal_fork_casting",
+    "b": "shoulder_trunnion_sleeve",
+    "bodies": [
+     "base",
+     "first_link"
+    ],
+    "overlap_mm3": 36538.6,
+    "min_extent_mm": 216.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "deep_link_casting",
+    "b": "elbow_trunnion_sleeve",
+    "bodies": [
+     "first_link",
+     "second_link"
+    ],
+    "overlap_mm3": 2.7,
+    "min_extent_mm": 153.23,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 289.0,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "base",
+    "first_link",
+    "pedestal_fork_casting",
+    "shoulder_trunnion_sleeve"
+   ],
+   [
+    "first_link",
+    "second_link",
+    "deep_link_casting",
+    "elbow_trunnion_sleeve"
+   ],
+   [
+    "base",
+    "first_link",
+    "pedestal_fork_casting",
+    "shoulder_trunnion_sleeve"
+   ],
+   [
+    "first_link",
+    "second_link",
+    "deep_link_casting",
+    "elbow_trunnion_sleeve"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.15,
+    1.1
+   ],
+   "usable": [
+    -0.15,
+    1.1
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.15,
+    1.45
+   ],
+   "usable": [
+    -0.15,
+    1.45
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_roll": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

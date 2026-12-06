@@ -1,0 +1,124 @@
+{
+ "category": "radial_arm_with_sliding_carriage",
+ "kind": "arm",
+ "generator": "gemini-3.1-pro-preview",
+ "rating": 5,
+ "record": "rec_radial_arm_with_sliding_carriage_35570a16939f472da7e713e6594eebd9",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.1,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=3\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 2 overlaps across 2 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 302.8598,
+  "parts": 4,
+  "pieces": 4,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "column_vis",
+    "b": "arm_vis",
+    "bodies": [
+     "column",
+     "arm"
+    ],
+    "overlap_mm3": 281702.9,
+    "min_extent_mm": 299.91,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "arm_vis",
+    "b": "carriage_vis",
+    "bodies": [
+     "arm",
+     "carriage"
+    ],
+    "overlap_mm3": 238799.1,
+    "min_extent_mm": 150.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 302.86,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "column",
+    "arm",
+    null,
+    null
+   ],
+   [
+    "arm",
+    "carriage",
+    null,
+    null
+   ],
+   [
+    "arm",
+    "column",
+    null,
+    null
+   ],
+   [
+    "arm",
+    "carriage",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "column_to_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.57,
+    1.57
+   ],
+   "usable": [
+    -1.57,
+    1.57
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "arm_to_carriage": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.9
+   ],
+   "usable": [
+    0.0,
+    0.9
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

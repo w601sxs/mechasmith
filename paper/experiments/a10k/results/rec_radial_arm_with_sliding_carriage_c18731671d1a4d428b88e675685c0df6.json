@@ -1,0 +1,118 @@
+{
+ "category": "radial_arm_with_sliding_carriage",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_radial_arm_with_sliding_carriage_c18731671d1a4d428b88e675685c0df6",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 4.8,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=1 notes=0\nPrimary issue: compile passed with warnings.\n</summary>\n\n<warnings>\nWarnings (non-blocking):\n- WARNING [disconnected_geometry] Exact visual connectivity check found disconnected geometry within a part; this may be a real issue and should be investigated.\n  warn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\n  part='arm' connected=1/3 disconnected=[arm_body__component_002:Mesh, arm_body__component_003:Mesh]\n  part='carriage' connected=2/3 disconnected=[carriage_body__component_001:Mesh]\n</warnings>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nwarn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\npart='arm' connected=1/3 disconnected=[arm_body__component_002:Mesh, arm_body__component_003:Mesh]\npart='carriage' connected=2/3 disconnected=[carriage_body__component_001:Mesh]\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 263.0,
+  "parts": 7,
+  "pieces": 9,
+  "pins": 1,
+  "split_parts": [
+   {
+    "geom": "arm_body",
+    "pieces": 2
+   },
+   {
+    "geom": "carriage_body",
+    "pieces": 2
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "arm",
+    "groups": 2,
+    "loose": [
+     "arm_body"
+    ]
+   },
+   {
+    "body": "carriage",
+    "groups": 2,
+    "loose": [
+     "carriage_body",
+     "sensor_pod"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "arm_body",
+    "body": "arm",
+    "pieces": 1,
+    "of": 2
+   },
+   {
+    "geom": "carriage_body",
+    "body": "carriage",
+    "pieces": 2,
+    "of": 2
+   },
+   {
+    "geom": "sensor_pod",
+    "body": "carriage",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 3,
+  "mass_kg": 263.0,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "post_to_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "arm_to_carriage": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    -0.36,
+    0.28
+   ],
+   "usable": [
+    -0.36,
+    0.28
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "a10k_cantilever_articulated_arm_1",
+ "kind": "prompt",
+ "brief": "A wall-mounted transfer arm with a stout backplate, an angled shoulder bracket, a tapered first link, a deep elbow knuckle, and a square end plate. The arm should feel like a load-bearing reach mechanism with different link lengths and a visibly offset elbow package. The shoulder and elbow rotate about parallel horizontal pivots from supported knuckle blocks, and the end plate sits on its own wrist revolute axis.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   3
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Wall-mounted arm with three revolute joints: shoulder pivot, elbow pivot (parallel horizontal axes), and the wrist revolute carrying the end plate.",
+ "a10k": {
+  "record": "rec_cantilever_articulated_arm_8388b002d0f043628841a9586a811ce2",
+  "category": "cantilever_articulated_arm",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

@@ -1,0 +1,95 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_e66020a994604556ae4625eb7cf5d2b2",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 22.7546,
+  "parts": 33,
+  "pieces": 33,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 22.755,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_pivot": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.45,
+    1.15
+   ],
+   "usable": [
+    -0.15,
+    1.15
+   ],
+   "usable_fraction": 0.812,
+   "usable_fraction_lenient": 0.836,
+   "blocked_by": [
+    "column_tube",
+    "top_collar"
+   ],
+   "blocked_by_lenient": [
+    "column_tube"
+   ]
+  },
+  "elbow_pivot": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    -1.35,
+    1.35
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_pivot": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.65,
+    1.65
+   ],
+   "usable": [
+    -1.65,
+    1.65
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

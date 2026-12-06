@@ -1,0 +1,255 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 4,
+ "record": "rec_robotic_arms_5b162d368a664ce2b7ef05e83e4f2346",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 28.578,
+  "parts": 40,
+  "pieces": 40,
+  "pins": 8,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "shoulder_plate_0",
+    "b": "proximal_hub",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 15663.1,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_plate_1",
+    "b": "proximal_hub",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 15663.1,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "elbow_plate_0",
+    "b": "proximal_hub",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 11584.5,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "elbow_plate_1",
+    "b": "proximal_hub",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 11584.5,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "wrist_plate_0",
+    "b": "pitch_hub",
+    "bodies": [
+     "forearm",
+     "wrist_pitch"
+    ],
+    "overlap_mm3": 7242.6,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "wrist_plate_1",
+    "b": "pitch_hub",
+    "bodies": [
+     "forearm",
+     "wrist_pitch"
+    ],
+    "overlap_mm3": 7242.6,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 9,
+  "links_with_inertial": 0,
+  "mass_kg": 28.578,
+  "joints": 8,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_yaw": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.45
+   ],
+   "usable": [
+    -0.225,
+    1.45
+   ],
+   "usable_fraction": 0.598,
+   "usable_fraction_lenient": 0.598,
+   "blocked_by": [
+    "servo_column"
+   ],
+   "blocked_by_lenient": [
+    "servo_column"
+   ]
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.25,
+    2.35
+   ],
+   "usable": [
+    -0.25,
+    1.7625
+   ],
+   "usable_fraction": 0.774,
+   "usable_fraction_lenient": 0.774,
+   "blocked_by": [
+    "elbow_web"
+   ],
+   "blocked_by_lenient": [
+    "elbow_web"
+   ]
+  },
+  "wrist_pitch_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.7,
+    1.7
+   ],
+   "usable": [
+    -0.85,
+    1.7
+   ],
+   "usable_fraction": 0.75,
+   "usable_fraction_lenient": 0.792,
+   "blocked_by": [
+    "wrist_web"
+   ],
+   "blocked_by_lenient": [
+    "wrist_web"
+   ]
+  },
+  "wrist_yaw_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.9,
+    1.9
+   ],
+   "usable": [
+    -1.9,
+    1.9
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_roll_joint": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "finger_0_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    0.55
+   ],
+   "usable": [
+    0.0,
+    0.55
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "finger_1_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    0.0
+   ],
+   "usable": [
+    -0.55,
+    0.0
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

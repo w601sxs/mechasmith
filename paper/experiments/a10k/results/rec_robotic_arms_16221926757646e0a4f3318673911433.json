@@ -1,0 +1,192 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_robotic_arms_16221926757646e0a4f3318673911433",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 3.7753,
+  "parts": 44,
+  "pieces": 44,
+  "pins": 6,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "wrist_yaw_bearing",
+    "b": "yaw_to_pitch_link",
+    "bodies": [
+     "forearm",
+     "wrist_yaw"
+    ],
+    "overlap_mm3": 1182.1,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 9,
+  "links_with_inertial": 0,
+  "mass_kg": 3.775,
+  "joints": 8,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_yaw": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.25,
+    1.6
+   ],
+   "usable": [
+    -0.25,
+    0.8
+   ],
+   "usable_fraction": 0.568,
+   "usable_fraction_lenient": 0.64,
+   "blocked_by": [
+    "turret_neck"
+   ],
+   "blocked_by_lenient": [
+    "turret_neck"
+   ]
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.75
+   ],
+   "usable": [
+    0.0,
+    2.75
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_yaw": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.9,
+    1.9
+   ],
+   "usable": [
+    -1.9,
+    1.9
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    -1.0125,
+    1.35
+   ],
+   "usable_fraction": 0.875,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "turret_neck"
+   ],
+   "blocked_by_lenient": [
+    "turret_neck",
+    "yaw_bearing"
+   ]
+  },
+  "tool_roll": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "finger_slide": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.01
+   ],
+   "usable": [
+    0.0,
+    0.01
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "finger_slide_mate": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.01
+   ],
+   "usable": [
+    0.0,
+    0.01
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

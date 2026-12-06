@@ -1,0 +1,199 @@
+{
+ "category": "opposed_twinslide_gripper",
+ "kind": "gripper",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_opposed_twinslide_gripper_0001",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 1,
+  "warnings": 0,
+  "exported_without_checks": true,
+  "seconds": 5.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=failure failures=1 warnings=0 notes=0\nPrimary issue: TypeError: TestContextModelCheckMixin.fail_if_part_contains_disconnected_geometry_islands() got an unexpected keyword argument 'use'\n</summary>\n\n<failures>\nFailures (blocking):\n- FAILURE [compile_runtime] TypeError: TestContextModelCheckMixin.fail_if_part_contains_disconnected_geometry_islands() got an unexpected keyword argument 'use'\n  TestContextModelCheckMixin.fail_if_part_contains_disconnected_geometry_islands() got an unexpected keyword argument 'use'\n  Location: model.py:238\n  Code:     ctx.fail_if_part_contains_disconnected_geometry_islands(use=\"visual\")\n</failures>\n\n<response_rules>\nSuggested next steps:\n- Fix the compile/runtime error first. Geometry repair is blocked until the script executes cleanly.\n- Read the exception details and location lines before changing unrelated geometry or tests.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 2.05,
+  "parts": 14,
+  "pieces": 14,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [
+   {
+    "geom": "geom10",
+    "body": "left_jaw",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom11",
+    "body": "left_jaw",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom12",
+    "body": "right_jaw",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom13",
+    "body": "right_jaw",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [
+   "left_jaw",
+   "right_jaw"
+  ],
+  "overlaps": [
+   {
+    "a": "geom0",
+    "b": "geom6",
+    "bodies": [
+     "body",
+     "guide_rails"
+    ],
+    "overlap_mm3": 4184.0,
+    "min_extent_mm": 8.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "geom0",
+    "b": "geom7",
+    "bodies": [
+     "body",
+     "guide_rails"
+    ],
+    "overlap_mm3": 4184.0,
+    "min_extent_mm": 8.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "geom0",
+    "b": "geom8",
+    "bodies": [
+     "body",
+     "guide_rails"
+    ],
+    "overlap_mm3": 1309.7,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom0",
+    "b": "geom9",
+    "bodies": [
+     "body",
+     "guide_rails"
+    ],
+    "overlap_mm3": 1309.7,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom1",
+    "b": "geom8",
+    "bodies": [
+     "body",
+     "guide_rails"
+    ],
+    "overlap_mm3": 124.5,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom2",
+    "b": "geom9",
+    "bodies": [
+     "body",
+     "guide_rails"
+    ],
+    "overlap_mm3": 124.5,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom3",
+    "b": "geom8",
+    "bodies": [
+     "body",
+     "guide_rails"
+    ],
+    "overlap_mm3": 124.5,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom4",
+    "b": "geom9",
+    "bodies": [
+     "body",
+     "guide_rails"
+    ],
+    "overlap_mm3": 124.5,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 2.05,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "left_slide": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.018
+   ],
+   "usable": [
+    0.0,
+    0.018
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "right_slide": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.018
+   ],
+   "usable": [
+    0.0,
+    0.018
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

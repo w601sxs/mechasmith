@@ -1,0 +1,153 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gemini-3.1-pro-preview",
+ "rating": 5,
+ "record": "rec_drone_3841c83833864d36a7f95384646cad21",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 6.7,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=2\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 1 overlaps across 1 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 0.5397,
+  "parts": 14,
+  "pieces": 14,
+  "pins": 6,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 7,
+  "links_with_inertial": 0,
+  "mass_kg": 0.54,
+  "joints": 6,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "camera",
+    "gimbal_yaw",
+    null,
+    null
+   ],
+   [
+    "camera",
+    "gimbal_yaw",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "prop_fl_joint": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "prop_fr_joint": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "prop_rl_joint": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "prop_rr_joint": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "gimbal_yaw_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.5708,
+    1.5708
+   ],
+   "usable": [
+    -1.5708,
+    1.5708
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "gimbal_pitch_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.7854,
+    0.7854
+   ],
+   "usable": [
+    -0.5236,
+    0.7854
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "yaw_bracket"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

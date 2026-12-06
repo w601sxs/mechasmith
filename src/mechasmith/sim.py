@@ -65,7 +65,7 @@ def constrained(m) -> bool:
 def driven_joints(m) -> list[str]:
     """Joints you set directly: every hinge in an unconstrained model; otherwise only the
     actuated ones (passive pins in loops and coupled followers are worked out)."""
-    hinges = [m.joint(i).name for i in range(m.njnt) if m.jnt_type[i] == mujoco.mjtJoint.mjJNT_HINGE]
+    hinges = [m.joint(i).name for i in range(m.njnt) if int(m.jnt_type[i]) in (int(mujoco.mjtJoint.mjJNT_HINGE), int(mujoco.mjtJoint.mjJNT_SLIDE))]
     if not constrained(m):
         return hinges
     acted = {m.joint(m.actuator_trnid[i, 0]).name for i in range(m.nu) if m.actuator_trntype[i] == 0}

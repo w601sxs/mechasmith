@@ -1,0 +1,176 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_a82fbb6d0ad947859ec08ec0416bb255",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=4\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 3 overlaps across 3 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 24.3577,
+  "parts": 25,
+  "pieces": 25,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "shoulder_pin",
+    "b": "shoulder_plate",
+    "bodies": [
+     "support",
+     "shoulder_link"
+    ],
+    "overlap_mm3": 374422.9,
+    "min_extent_mm": 34.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "elbow_pin",
+    "b": "forelink_plate",
+    "bodies": [
+     "shoulder_link",
+     "forelink"
+    ],
+    "overlap_mm3": 81857.0,
+    "min_extent_mm": 30.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "wrist_pin",
+    "b": "receiver_plate",
+    "bodies": [
+     "forelink",
+     "wrist_face"
+    ],
+    "overlap_mm3": 56130.5,
+    "min_extent_mm": 28.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "wrist_pin",
+    "b": "wrist_neck",
+    "bodies": [
+     "forelink",
+     "wrist_face"
+    ],
+    "overlap_mm3": 654.0,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 24.358,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "support",
+    "shoulder_link",
+    "shoulder_pin",
+    "shoulder_plate"
+   ],
+   [
+    "forelink",
+    "shoulder_link",
+    "forelink_plate",
+    "elbow_pin"
+   ],
+   [
+    "forelink",
+    "wrist_face",
+    "wrist_pin",
+    "receiver_plate"
+   ],
+   [
+    "shoulder_link",
+    "support",
+    "shoulder_pin",
+    "shoulder_plate"
+   ],
+   [
+    "forelink",
+    "shoulder_link",
+    "forelink_plate",
+    "elbow_pin"
+   ],
+   [
+    "forelink",
+    "wrist_face",
+    "wrist_pin",
+    "receiver_plate"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    0.85
+   ],
+   "usable": [
+    -0.55,
+    0.85
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.05,
+    1.05
+   ],
+   "usable": [
+    -1.05,
+    1.05
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    -1.35,
+    1.35
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

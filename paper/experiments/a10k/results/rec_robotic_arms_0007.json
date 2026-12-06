@@ -1,0 +1,174 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_robotic_arms_0007",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 5.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=1 notes=0\nPrimary issue: compile passed with warnings.\n</summary>\n\n<warnings>\nWarnings (non-blocking):\n- WARNING [deprecated_test_api] Deprecated AABB-based test helper used; switch to exact visual checks.\n  DEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n</warnings>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nDEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 94.5,
+  "parts": 100,
+  "pieces": 100,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "top_bridge_cap",
+    "b": "upper_root_block",
+    "bodies": [
+     "shoulder_carriage",
+     "upper_arm"
+    ],
+    "overlap_mm3": 9600.1,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom13",
+    "b": "turntable_ring",
+    "bodies": [
+     "base",
+     "shoulder_carriage"
+    ],
+    "overlap_mm3": 234.9,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom14",
+    "b": "turntable_ring",
+    "bodies": [
+     "base",
+     "shoulder_carriage"
+    ],
+    "overlap_mm3": 234.9,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom15",
+    "b": "turntable_ring",
+    "bodies": [
+     "base",
+     "shoulder_carriage"
+    ],
+    "overlap_mm3": 234.9,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom16",
+    "b": "turntable_ring",
+    "bodies": [
+     "base",
+     "shoulder_carriage"
+    ],
+    "overlap_mm3": 234.9,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 5,
+  "mass_kg": 94.5,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_yaw": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.1,
+    1.0
+   ],
+   "usable": [
+    -0.825,
+    0.5833
+   ],
+   "usable_fraction": 0.671,
+   "usable_fraction_lenient": 0.754,
+   "blocked_by": [
+    "top_bridge_cap",
+    "yoke_bridge"
+   ],
+   "blocked_by_lenient": [
+    "base_plinth",
+    "top_bridge_cap",
+    "yoke_bridge"
+   ]
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.2
+   ],
+   "usable": [
+    -1.35,
+    1.2
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.4,
+    1.4
+   ],
+   "usable": [
+    -1.4,
+    1.4
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,12 +1,14 @@
-"""Evaluate a trained duck policy on a model of the duck (paper Q3).
+"""Evaluate a trained policy on a model of the robot (paper Q3).
 
-    python evaluate.py <policy.pkl> --xml <model.xml> [--episodes 32] [--seconds 10] [--out eval.json]
+    python evaluate.py <policy.pkl> --xml <model.xml> [--robot microduck|go2] [--episodes 32] [--seconds 10]
+                       [--out eval.json]
 
 Q3 trains on a faulty model and evaluates here on the correct one. Each episode starts from the
 home pose with small joint noise and holds one command, with no pushes:
   slow     forward 0.15 m/s
   fast     forward 0.30 m/s
   turn     forward 0.10 m/s while turning 0.6 rad/s
+For the Go2 (--robot go2) the commands are 0.5 m/s, 1.0 m/s, and 0.3 m/s while turning 0.6 rad/s.
 Reported per command: fall rate, mean time survived, and the mean absolute error between the
 commanded and measured forward speed and turn rate (over the steps before a fall).
 Runs on CPU or GPU; all episodes of a command run in parallel.
@@ -26,13 +28,26 @@ from brax import math
 from brax.training.acme import running_statistics
 from brax.training.agents.ppo import networks as ppo_networks
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "examples" / "rl_microduck"))
+EXAMPLES = Path(__file__).resolve().parents[3] / "examples"
+sys.path.insert(0, str(EXAMPLES / "rl_microduck"))
 from duck_env import DuckJoystick  # noqa: E402
 
 COMMANDS = {"slow": (0.15, 0.0, 0.0), "fast": (0.30, 0.0, 0.0), "turn": (0.10, 0.0, 0.6)}
+GO2_COMMANDS = {"slow": (0.5, 0.0, 0.0), "fast": (1.0, 0.0, 0.0), "turn": (0.3, 0.0, 0.6)}
 
 
-def load_policy(path: str, env: DuckJoystick):
+def robot_env(robot: str, xml: str):
+    """The evaluation environment (no pushes) and the held commands for a robot."""
+    if robot == "microduck":
+        return DuckJoystick(xml=xml, kick_vel=0.0), COMMANDS
+    if robot == "go2":
+        sys.path.insert(0, str(EXAMPLES / "rl_go2"))
+        from go2_env import Go2Joystick
+        return Go2Joystick(xml=xml, kick_vel=0.0), GO2_COMMANDS
+    raise ValueError(f"unknown robot {robot}")
+
+
+def load_policy(path: str, env):
     blob = pickle.loads(Path(path).read_bytes())
     normalizer, policy = (blob["normalizer"], blob["policy"]) if isinstance(blob, dict) else (blob[0], blob[1])
     policy = jax.tree.map(lambda x: jp.asarray(x, jp.float32), policy)
@@ -42,7 +57,7 @@ def load_policy(path: str, env: DuckJoystick):
     return ppo_networks.make_inference_fn(nets)((normalizer, policy), deterministic=True)
 
 
-def rollout_fn(env: DuckJoystick, act, command, steps: int):
+def rollout_fn(env, act, command, steps: int):
     cmd = jp.array(command)
 
     def episode(key):
@@ -68,12 +83,13 @@ def rollout_fn(env: DuckJoystick, act, command, steps: int):
     return jax.jit(jax.vmap(episode))
 
 
-def evaluate(policy_path: str, xml: str, episodes: int = 32, seconds: float = 10.0, seed: int = 0) -> dict:
-    env = DuckJoystick(xml=xml, kick_vel=0.0)
+def evaluate(policy_path: str, xml: str, episodes: int = 32, seconds: float = 10.0, seed: int = 0,
+             robot: str = "microduck") -> dict:
+    env, commands = robot_env(robot, xml)
     act = load_policy(policy_path, env)
     steps = int(round(seconds / env.dt))
     out = {"policy": policy_path, "xml": xml, "episodes": episodes, "seconds": seconds, "commands": {}}
-    for i, (name, command) in enumerate(COMMANDS.items()):
+    for i, (name, command) in enumerate(commands.items()):
         keys = jax.random.split(jax.random.PRNGKey(seed * 100 + i), episodes)
         measured, alive, alive_end = jax.device_get(rollout_fn(env, act, command, steps)(keys))
         alive = np.asarray(alive, bool)                       # (episodes, steps): before the fall
@@ -97,12 +113,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("policy")
     ap.add_argument("--xml", required=True)
+    ap.add_argument("--robot", default="microduck", choices=("microduck", "go2"))
     ap.add_argument("--episodes", type=int, default=32)
     ap.add_argument("--seconds", type=float, default=10.0)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--out")
     a = ap.parse_args()
-    res = evaluate(a.policy, a.xml, a.episodes, a.seconds, a.seed)
+    res = evaluate(a.policy, a.xml, a.episodes, a.seconds, a.seed, a.robot)
     text = json.dumps(res, indent=2)
     if a.out:
         Path(a.out).write_text(text + "\n")

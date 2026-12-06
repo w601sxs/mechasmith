@@ -9,12 +9,13 @@ exist because good models are scarce. Large language models have been proposed a
 designers~\citep{stella2023llmdesign} and used to evolve
 morphologies~\citep{ringel2025text2robot,qiu2026robomorph}, but these systems search over
 restricted, hand-built parameterisations, and agentic asset generators such as
-Articraft~\citep{zhou2026articraft} build passive objects rather than actuated robots. Asking a general coding agent to write a new model from
+Articraft~\citep{zhou2026articraft} check their assets only at rest, so that about half of its
+published robots have a joint that collides before its limit (\cref{app:a10k}). Asking a general coding agent to write a new model from
 scratch exposes the problem directly: the formats encode every body as a pose relative to its
 parent, so a single wrong offset produces a part that floats, a joint that turns about the wrong
 axis, or two links that overlap at rest. Nothing in the file reports the error. The agent, which
 is otherwise good at fixing what a tool tells it is wrong~\citep{shinn2023reflexion,madaan2023selfrefine,jimenez2024swebench},
-has nothing to read.
+has nothing to read (\cref{fig:teaser}a).
 
 We take the view that the design interface should make such errors unrepresentable where possible
 and loud where not, and should turn every remaining property that matters into a number an agent
@@ -46,11 +47,15 @@ Our contributions are:
   closed kinematic loops, thrust-vectoring rotors and torque-controlled legged platforms, each
   matching its reference's joint axes, and models that train walking policies without further
   editing (\cref{sec:fidelity,sec:rl}).
-\item A study of 147 coding-agent runs on seven rebuild and specification tasks, scored by an
+\item A study of 270 coding-agent runs on ten rebuild and specification tasks, scored by an
   independent checker, in which agents writing \ms produce valid models that meet the task in 20
-  of 21 runs with only build feedback (vs.\ 10 and 12 of 21 for MJCF and code CAD), and in which
-  the raw interfaces close the gap only when given that checker as a tool (\cref{sec:agents}).
-\item A fault-injection study on 96 training runs showing that a flipped joint axis, a moved
-  joint and a misplaced foot contact produce policies that walk on the faulty model and fall on the
-  correct one, and that domain randomization does not hide them (\cref{sec:faults}).
+  of 21 runs with only build feedback (vs.\ 10 and 12 of 21 for MJCF and code CAD, and 18 of 21 for
+  the Articraft SDK), in which the raw interfaces close the gap only when given that checker as a
+  tool, and in which three held-out robots with no public model rule out recall as the explanation;
+  and 180 runs on 45 robot prompts from Articraft-10K, on which \ms and the Articraft SDK tie once
+  \ms has a sliding joint (\cref{sec:agents}).
+\item A fault-injection study on 108 training runs over a biped and a quadruped showing that a
+  flipped joint axis, a moved joint and a misplaced foot contact produce policies that walk on the
+  faulty model and fall, or stand still, on the correct one, and that domain randomization does not
+  hide them (\cref{sec:faults}).
 \end{itemize}

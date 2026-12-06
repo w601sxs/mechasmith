@@ -1,0 +1,168 @@
+{
+ "category": "shoulderelbowwrist_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_shoulderelbowwrist_arm_eb6888757d21455cb25c8bf38039af08",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 6.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=5\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 4 overlaps across 2 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 58.6428,
+  "parts": 100,
+  "pieces": 100,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "wrist_bronze_liner",
+    "b": "wrist_shaft",
+    "bodies": [
+     "forearm",
+     "wrist"
+    ],
+    "overlap_mm3": 1.8,
+    "min_extent_mm": 40.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "wrist_bearing_ring",
+    "b": "wrist_shaft",
+    "bodies": [
+     "forearm",
+     "wrist"
+    ],
+    "overlap_mm3": 1.5,
+    "min_extent_mm": 34.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 58.643,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "forearm",
+    "upper_arm",
+    "elbow_trunnion_0",
+    "elbow_inner_bushing_0"
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    "elbow_trunnion_1",
+    "elbow_inner_bushing_1"
+   ],
+   [
+    "forearm",
+    "wrist",
+    "wrist_bronze_liner",
+    "wrist_shaft"
+   ],
+   [
+    "forearm",
+    "wrist",
+    "wrist_bearing_ring",
+    "wrist_shaft"
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    "elbow_trunnion_0",
+    "elbow_inner_bushing_0"
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    "elbow_trunnion_1",
+    "elbow_inner_bushing_1"
+   ],
+   [
+    "forearm",
+    "wrist",
+    "wrist_bronze_liner",
+    "wrist_shaft"
+   ],
+   [
+    "forearm",
+    "wrist",
+    "wrist_bearing_ring",
+    "wrist_shaft"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_axis": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.6,
+    2.6
+   ],
+   "usable": [
+    -2.6,
+    2.6
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_axis": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.25,
+    1.45
+   ],
+   "usable": [
+    -1.25,
+    0.6042
+   ],
+   "usable_fraction": 0.687,
+   "usable_fraction_lenient": 0.687,
+   "blocked_by": [
+    "elbow_yoke_bridge"
+   ],
+   "blocked_by_lenient": [
+    "elbow_yoke_bridge"
+   ]
+  },
+  "wrist_axis": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

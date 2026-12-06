@@ -1,0 +1,143 @@
+{
+ "category": "robotic_leg",
+ "kind": "leg",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_robotic_leg_4f66d800f12c4535aacbb6cce6168291",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 6.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 66.0,
+  "parts": 50,
+  "pieces": 50,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "hip_lug_left",
+    "b": "hip_seal",
+    "bodies": [
+     "hip_mount",
+     "upper_leg"
+    ],
+    "overlap_mm3": 6431.6,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "hip_lug_right",
+    "b": "hip_seal",
+    "bodies": [
+     "hip_mount",
+     "upper_leg"
+    ],
+    "overlap_mm3": 6431.6,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "knee_lug_left",
+    "b": "knee_seal",
+    "bodies": [
+     "upper_leg",
+     "lower_leg"
+    ],
+    "overlap_mm3": 4608.7,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "knee_lug_right",
+    "b": "knee_seal",
+    "bodies": [
+     "upper_leg",
+     "lower_leg"
+    ],
+    "overlap_mm3": 4608.7,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 66.0,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "hip_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.6,
+    1.0
+   ],
+   "usable": [
+    -0.6,
+    1.0
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "knee_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.95
+   ],
+   "usable": [
+    0.0,
+    1.625
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "knee_weather_shroud"
+   ],
+   "blocked_by_lenient": [
+    "knee_weather_shroud"
+   ]
+  },
+  "ankle_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    0.5
+   ],
+   "usable": [
+    -0.55,
+    0.5
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

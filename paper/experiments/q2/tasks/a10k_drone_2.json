@@ -1,0 +1,30 @@
+{
+ "id": "a10k_drone_2",
+ "kind": "prompt",
+ "brief": "An agricultural sprayer hexacopter with a wide flat frame, six motor arms, and a belly-mounted tank with a folding spray boom bar. The spray boom folds on a revolute hinge at the tank center bracket. Each propeller rotates continuously.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   1,
+   2
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   6,
+   6
+  ]
+ },
+ "facts": {
+  "floating_base": true
+ },
+ "extraction_note": "6 continuously spinning propellers on the six motor arms; 1 boom fold hinge at the tank center bracket (up to 2 if each boom half folds separately); flying drone so floating base",
+ "a10k": {
+  "record": "rec_drone_f365559e6649464e92c7cdab53cb40ec",
+  "category": "drone",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

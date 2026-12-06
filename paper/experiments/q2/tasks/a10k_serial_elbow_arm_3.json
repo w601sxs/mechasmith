@@ -1,0 +1,30 @@
+{
+ "id": "a10k_serial_elbow_arm_3",
+ "kind": "prompt",
+ "brief": "A serial elbow arm module. A grounded pedestal supports an upper arm link, a forearm link, and a compact end plate, with the shoulder and elbow hubs clearly carried by the fixed base and the upper arm. The shoulder and elbow are serial revolute joints about parallel horizontal axes.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   2,
+   2
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Two serial revolute joints on parallel horizontal axes: shoulder (pedestal to upper arm) and elbow (upper arm to forearm); end plate taken as fixed to the forearm.",
+ "a10k": {
+  "record": "rec_serial_elbow_arm_b6f8d1f7bbc449cbaa3e50bc173c3be9",
+  "category": "serial_elbow_arm",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

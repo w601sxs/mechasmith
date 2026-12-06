@@ -1,0 +1,135 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_drone_53c8abb4b36641e0b8faf7a74eb608d7",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.8,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 1.235,
+  "parts": 33,
+  "pieces": 36,
+  "pins": 4,
+  "split_parts": [
+   {
+    "geom": "blades",
+    "pieces": 2
+   },
+   {
+    "geom": "geom21",
+    "pieces": 2
+   },
+   {
+    "geom": "geom30",
+    "pieces": 2
+   }
+  ],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "rear_servo_block",
+    "b": "hinge_collar",
+    "bodies": [
+     "airframe",
+     "rear_pod"
+    ],
+    "overlap_mm3": 696.4,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 5,
+  "mass_kg": 1.235,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "front_left_prop_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "front_right_prop_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rear_tilt": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    0.55
+   ],
+   "usable": [
+    -0.1833,
+    0.1833
+   ],
+   "usable_fraction": 0.333,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "rear_left_hinge_cheek",
+    "rear_right_hinge_cheek"
+   ],
+   "blocked_by_lenient": []
+  },
+  "rear_prop_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

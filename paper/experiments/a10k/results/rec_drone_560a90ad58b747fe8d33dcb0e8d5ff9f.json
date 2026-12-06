@@ -1,0 +1,99 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_drone_560a90ad58b747fe8d33dcb0e8d5ff9f",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 1,
+  "warnings": 0,
+  "exported_without_checks": true,
+  "seconds": 1.9,
+  "feedback": "eal 3D overlap in the current pose. First decide whether it looks like intentional embedding or an unintended collision.\n- If the cause is not obvious from the reported pair and pose, consider using `probe_model` with `pair_report(...)`, `overlap_report(...)`, or `mount_report(...)` before another geometry edit.\n- Preserve prompt-critical visible geometry while repairing the overlap. Do not replace a hollow/open/cut/curved mesh with a simpler capped primitive unless that simpler shape is still faithful to the requested object.\n- If the overlap could be intentional, inspect any existing `allow_overlap(...)` coverage and compare its part and element scope to the reported pair before changing geometry.\n- When authoring an overlap allowance or geometry fix, use the exact reported part/element names; do not authorize nearby geometry while leaving the reported pair unhandled.\n- If any disconnected or overlapping finding appears intentional, declare or correct explicit allowances for every intentional case. Scope each allowance to the exact reported part or element pair, include a concrete reason, and pair it with an exact proof check such as `expect_overlap`, `expect_contact`, or `expect_within`. Otherwise, use the finding to guide the underlying support path, mount, geometry, or pose fix.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 2.28,
+  "parts": 25,
+  "pieces": 25,
+  "pins": 2,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "central_shaft",
+    "b": "hub_ring",
+    "bodies": [
+     "body",
+     "lower_rotor"
+    ],
+    "overlap_mm3": 1535.0,
+    "min_extent_mm": 5.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "central_shaft",
+    "b": "hub_ring",
+    "bodies": [
+     "body",
+     "upper_rotor"
+    ],
+    "overlap_mm3": 1504.7,
+    "min_extent_mm": 5.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 2.28,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "lower_rotor_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "upper_rotor_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

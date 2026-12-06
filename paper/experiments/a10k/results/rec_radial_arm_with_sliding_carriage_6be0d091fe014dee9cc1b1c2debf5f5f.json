@@ -1,0 +1,105 @@
+{
+ "category": "radial_arm_with_sliding_carriage",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_radial_arm_with_sliding_carriage_6be0d091fe014dee9cc1b1c2debf5f5f",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 6.6003,
+  "parts": 19,
+  "pieces": 19,
+  "pins": 1,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "left_cheek",
+    "b": "hub_block",
+    "bodies": [
+     "back_support",
+     "arm"
+    ],
+    "overlap_mm3": 4875.0,
+    "min_extent_mm": 5.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "right_cheek",
+    "b": "hub_block",
+    "bodies": [
+     "back_support",
+     "arm"
+    ],
+    "overlap_mm3": 4875.0,
+    "min_extent_mm": 5.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 6.6,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "support_to_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.2,
+    1.2
+   ],
+   "usable": [
+    -0.4,
+    0.4
+   ],
+   "usable_fraction": 0.333,
+   "usable_fraction_lenient": 0.417,
+   "blocked_by": [
+    "left_cheek",
+    "right_cheek"
+   ],
+   "blocked_by_lenient": [
+    "left_cheek",
+    "right_cheek"
+   ]
+  },
+  "arm_to_carriage": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    -0.1,
+    0.1
+   ],
+   "usable": [
+    -0.1,
+    0.1
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

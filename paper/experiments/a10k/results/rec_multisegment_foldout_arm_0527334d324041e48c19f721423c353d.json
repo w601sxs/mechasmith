@@ -1,0 +1,125 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 3,
+ "record": "rec_multisegment_foldout_arm_0527334d324041e48c19f721423c353d",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 12.0399,
+  "parts": 40,
+  "pieces": 40,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 0,
+  "mass_kg": 12.04,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "support_to_link_0": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.15,
+    1.15
+   ],
+   "usable": [
+    -0.9583,
+    1.15
+   ],
+   "usable_fraction": 0.917,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "ceiling_plate"
+   ],
+   "blocked_by_lenient": [
+    "ceiling_plate"
+   ]
+  },
+  "link_0_to_link_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    -1.35,
+    0.7875
+   ],
+   "usable_fraction": 0.792,
+   "usable_fraction_lenient": 0.792,
+   "blocked_by": [
+    "link_0_fork_bridge",
+    "link_0_proximal_eye",
+    "link_0_spine",
+    "upper_bushing_0",
+    "upper_bushing_1"
+   ],
+   "blocked_by_lenient": [
+    "link_0_fork_bridge",
+    "link_0_spine"
+   ]
+  },
+  "link_1_to_link_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    -0.7875,
+    1.35
+   ],
+   "usable_fraction": 0.792,
+   "usable_fraction_lenient": 0.792,
+   "blocked_by": [
+    "link_1_fork_bridge",
+    "link_1_spine"
+   ],
+   "blocked_by_lenient": [
+    "link_1_fork_bridge",
+    "link_1_spine"
+   ]
+  },
+  "link_2_to_platform": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.15,
+    1.15
+   ],
+   "usable": [
+    -1.15,
+    1.15
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

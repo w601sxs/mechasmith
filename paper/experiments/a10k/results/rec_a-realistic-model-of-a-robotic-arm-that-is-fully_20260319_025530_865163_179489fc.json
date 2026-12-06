@@ -1,0 +1,549 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_a-realistic-model-of-a-robotic-arm-that-is-fully_20260319_025530_865163_179489fc",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 1,
+  "warnings": 0,
+  "exported_without_checks": true,
+  "seconds": 1.5,
+  "feedback": "<compile_signals>\n<summary>\nstatus=failure failures=1 warnings=0 notes=0\nPrimary issue: TypeError: TestContextModelCheckMixin.fail_if_part_contains_disconnected_geometry_islands() got an unexpected keyword argument 'use'\n</summary>\n\n<failures>\nFailures (blocking):\n- FAILURE [compile_runtime] TypeError: TestContextModelCheckMixin.fail_if_part_contains_disconnected_geometry_islands() got an unexpected keyword argument 'use'\n  TestContextModelCheckMixin.fail_if_part_contains_disconnected_geometry_islands() got an unexpected keyword argument 'use'\n  Location: model.py:466\n  Code:     ctx.fail_if_part_contains_disconnected_geometry_islands(use=\"visual\")\n</failures>\n\n<response_rules>\nSuggested next steps:\n- Fix the compile/runtime error first. Geometry repair is blocked until the script executes cleanly.\n- Read the exception details and location lines before changing unrelated geometry or tests.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 65.8,
+  "parts": 29,
+  "pieces": 29,
+  "pins": 5,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "shoulder_motor",
+    "b": "shoulder_collar",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 947701.6,
+    "min_extent_mm": 98.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "elbow_hub",
+    "b": "elbow_collar",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 702636.1,
+    "min_extent_mm": 92.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "wrist_hub",
+    "b": "wrist_collar",
+    "bodies": [
+     "forearm",
+     "wrist"
+    ],
+    "overlap_mm3": 461123.0,
+    "min_extent_mm": 80.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "shoulder_motor",
+    "b": "upper_arm_shell",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 418326.1,
+    "min_extent_mm": 54.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "upper_arm_shell",
+    "b": "elbow_collar",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 345473.6,
+    "min_extent_mm": 46.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "elbow_hub",
+    "b": "forearm_shell",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 312313.5,
+    "min_extent_mm": 50.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "shoulder_bridge",
+    "b": "shoulder_collar",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 303809.1,
+    "min_extent_mm": 42.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "shoulder_bridge",
+    "b": "upper_arm_shell",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 249489.9,
+    "min_extent_mm": 45.17,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "forearm_shell",
+    "b": "wrist_collar",
+    "bodies": [
+     "forearm",
+     "wrist"
+    ],
+    "overlap_mm3": 213650.9,
+    "min_extent_mm": 40.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "wrist_hub",
+    "b": "wrist_body",
+    "bodies": [
+     "forearm",
+     "wrist"
+    ],
+    "overlap_mm3": 176144.9,
+    "min_extent_mm": 41.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "right_yoke",
+    "b": "shoulder_collar",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 70697.9,
+    "min_extent_mm": 20.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "left_yoke",
+    "b": "shoulder_collar",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 70697.4,
+    "min_extent_mm": 20.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "wrist_body",
+    "b": "roll_flange",
+    "bodies": [
+     "wrist",
+     "tool_head"
+    ],
+    "overlap_mm3": 49948.7,
+    "min_extent_mm": 32.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "rotating_column",
+    "b": "upper_arm_shell",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 45729.8,
+    "min_extent_mm": 12.4,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "rotating_column",
+    "b": "shoulder_collar",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 43106.2,
+    "min_extent_mm": 9.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "roll_nose",
+    "b": "roll_flange",
+    "bodies": [
+     "wrist",
+     "tool_head"
+    ],
+    "overlap_mm3": 42312.1,
+    "min_extent_mm": 32.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "roll_motor_cover",
+    "b": "roll_flange",
+    "bodies": [
+     "wrist",
+     "tool_head"
+    ],
+    "overlap_mm3": 24897.1,
+    "min_extent_mm": 20.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "right_yoke",
+    "b": "upper_arm_shell",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 19491.7,
+    "min_extent_mm": 10.42,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "left_yoke",
+    "b": "upper_arm_shell",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 19478.3,
+    "min_extent_mm": 10.42,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "wrist_hub",
+    "b": "roll_nose",
+    "bodies": [
+     "forearm",
+     "wrist"
+    ],
+    "overlap_mm3": 12688.4,
+    "min_extent_mm": 9.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "gripper_palm",
+    "b": "left_jaw",
+    "bodies": [
+     "tool_head",
+     "left_finger"
+    ],
+    "overlap_mm3": 11000.0,
+    "min_extent_mm": 10.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "gripper_palm",
+    "b": "right_jaw",
+    "bodies": [
+     "tool_head",
+     "right_finger"
+    ],
+    "overlap_mm3": 11000.0,
+    "min_extent_mm": 10.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "gripper_palm",
+    "b": "left_carriage",
+    "bodies": [
+     "tool_head",
+     "left_finger"
+    ],
+    "overlap_mm3": 5720.0,
+    "min_extent_mm": 13.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "gripper_palm",
+    "b": "right_carriage",
+    "bodies": [
+     "tool_head",
+     "right_finger"
+    ],
+    "overlap_mm3": 5720.0,
+    "min_extent_mm": 13.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "elbow_hub",
+    "b": "forearm_cable",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 1468.8,
+    "min_extent_mm": 12.33,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "tool_mount",
+    "b": "left_jaw",
+    "bodies": [
+     "tool_head",
+     "left_finger"
+    ],
+    "overlap_mm3": 1320.0,
+    "min_extent_mm": 6.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "tool_mount",
+    "b": "right_jaw",
+    "bodies": [
+     "tool_head",
+     "right_finger"
+    ],
+    "overlap_mm3": 1320.0,
+    "min_extent_mm": 6.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "gripper_palm",
+    "b": "left_pad",
+    "bodies": [
+     "tool_head",
+     "left_finger"
+    ],
+    "overlap_mm3": 1088.0,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "gripper_palm",
+    "b": "right_pad",
+    "bodies": [
+     "tool_head",
+     "right_finger"
+    ],
+    "overlap_mm3": 1088.0,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_motor",
+    "b": "upper_arm_cable",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 418.7,
+    "min_extent_mm": 9.18,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "forearm_cable",
+    "b": "wrist_collar",
+    "bodies": [
+     "forearm",
+     "wrist"
+    ],
+    "overlap_mm3": 59.8,
+    "min_extent_mm": 3.19,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "upper_arm_cable",
+    "b": "elbow_collar",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 36.5,
+    "min_extent_mm": 2.05,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 8,
+  "links_with_inertial": 8,
+  "mass_kg": 65.8,
+  "joints": 7,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_yaw": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.9,
+    2.9
+   ],
+   "usable": [
+    -2.9,
+    2.9
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.75,
+    1.55
+   ],
+   "usable": [
+    -0.6875,
+    1.55
+   ],
+   "usable_fraction": 0.973,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "shoulder_bridge"
+   ],
+   "blocked_by_lenient": []
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.25,
+    2.35
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.04,
+   "blocked_by": [
+    "upper_arm_shell"
+   ],
+   "blocked_by_lenient": [
+    "upper_arm_shell"
+   ]
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.45,
+    1.55
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.083,
+   "blocked_by": [
+    "forearm_shell"
+   ],
+   "blocked_by_lenient": [
+    "forearm_shell"
+   ]
+  },
+  "wrist_roll": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "left_finger_slide": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.018
+   ],
+   "usable": [
+    0.0,
+    0.018
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "right_finger_slide": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.018
+   ],
+   "usable": [
+    0.0,
+    0.018
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

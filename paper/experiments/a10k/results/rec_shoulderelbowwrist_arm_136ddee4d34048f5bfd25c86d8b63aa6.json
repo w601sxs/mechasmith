@@ -1,0 +1,131 @@
+{
+ "category": "shoulderelbowwrist_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 4,
+ "record": "rec_shoulderelbowwrist_arm_136ddee4d34048f5bfd25c86d8b63aa6",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 66.6012,
+  "parts": 33,
+  "pieces": 33,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "forearm_beam",
+    "b": "wrist_hub",
+    "bodies": [
+     "forearm",
+     "wrist"
+    ],
+    "overlap_mm3": 7193.8,
+    "min_extent_mm": 4.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_cheek_0",
+    "b": "shoulder_hub",
+    "bodies": [
+     "pedestal",
+     "upper_arm"
+    ],
+    "overlap_mm3": 1.8,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_cheek_1",
+    "b": "shoulder_hub",
+    "bodies": [
+     "pedestal",
+     "upper_arm"
+    ],
+    "overlap_mm3": 1.8,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 66.601,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.15,
+    1.35
+   ],
+   "usable": [
+    -1.15,
+    0.3375
+   ],
+   "usable_fraction": 0.595,
+   "usable_fraction_lenient": 0.595,
+   "blocked_by": [
+    "shoulder_saddle"
+   ],
+   "blocked_by_lenient": [
+    "shoulder_saddle"
+   ]
+  },
+  "elbow": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.65,
+    1.65
+   ],
+   "usable": [
+    -1.65,
+    1.65
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.75,
+    1.75
+   ],
+   "usable": [
+    -1.75,
+    1.75
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

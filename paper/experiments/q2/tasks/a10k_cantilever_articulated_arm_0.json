@@ -1,0 +1,30 @@
+{
+ "id": "a10k_cantilever_articulated_arm_0",
+ "kind": "prompt",
+ "brief": "A tower-mounted cantilever tooling arm. A short tower supports a long first link, a shorter second link, and a narrow wrist cartridge ending in a plain faceplate. The arm uses three serial revolute joints carried by the tower, upper link, and forelink.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   3
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Three serial revolute joints: tower to first link, first link to second link, second link to wrist cartridge; the faceplate is plain with no tool joint.",
+ "a10k": {
+  "record": "rec_cantilever_articulated_arm_7c6e804ed6014af5b070b43f591165dd",
+  "category": "cantilever_articulated_arm",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

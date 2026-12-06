@@ -1,0 +1,234 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_cantilever_articulated_arm_5274b640a3ba4652a2032c4d7fa253bc",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 7.3,
+  "feedback": "re', elem_b='upper_link_structure': Shoulder trunnion is intentionally nested within the pedestal yoke volume at the revolute axis.\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('forearm', 'upper_link'), elem_a='upper_link_structure', elem_b='forearm_structure': Elbow pin housing intentionally nests the forearm trunnion inside the upper-link clevis cheeks.\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('forearm', 'tool_flange'), elem_a='forearm_structure', elem_b='tool_flange_structure': Wrist pilot hub intentionally seats inside the forearm bearing housing around the tool axis.\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nwarn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\npart='pedestal' connected=1/2 disconnected=[pedestal_structure__component_002:Mesh]\npart='upper_link' connected=2/7 disconnected=[upper_link_structure__component_002:Mesh, upper_link_structure__component_003:Mesh, upper_link_structure__component_004:Mesh, upper_link_structure__component_005:Mesh, upper_link_structure__component_006:Mesh]\npart='forearm' connected=2/3 disconnected=[forearm_structure__component_002:Mesh]\npart='tool_flange' connected=1/2 disconnected=[tool_flange_structure__component_002:Mesh]\nOverlaps detected but allowed by justification: 4 overlaps across 3 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 66.1,
+  "parts": 6,
+  "pieces": 14,
+  "pins": 3,
+  "split_parts": [
+   {
+    "geom": "pedestal_structure",
+    "pieces": 2
+   },
+   {
+    "geom": "upper_link_structure",
+    "pieces": 6
+   },
+   {
+    "geom": "forearm_structure",
+    "pieces": 2
+   },
+   {
+    "geom": "tool_flange_structure",
+    "pieces": 2
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "pedestal",
+    "groups": 2,
+    "loose": [
+     "pedestal_structure"
+    ]
+   },
+   {
+    "body": "upper_link",
+    "groups": 6,
+    "loose": [
+     "upper_link_structure"
+    ]
+   },
+   {
+    "body": "forearm",
+    "groups": 2,
+    "loose": [
+     "forearm_structure"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "upper_link_structure",
+    "body": "upper_link",
+    "pieces": 5,
+    "of": 6
+   },
+   {
+    "geom": "upper_link_cover",
+    "body": "upper_link",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "forearm_structure",
+    "body": "forearm",
+    "pieces": 2,
+    "of": 2
+   },
+   {
+    "geom": "forearm_cover",
+    "body": "forearm",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "tool_flange_structure",
+    "body": "tool_flange",
+    "pieces": 2,
+    "of": 2
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "pedestal_structure",
+    "b": "upper_link_structure",
+    "bodies": [
+     "pedestal",
+     "upper_link"
+    ],
+    "overlap_mm3": 115764.2,
+    "min_extent_mm": 63.98,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "upper_link_structure",
+    "b": "forearm_structure",
+    "bodies": [
+     "upper_link",
+     "forearm"
+    ],
+    "overlap_mm3": 102901.5,
+    "min_extent_mm": 36.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "forearm_structure",
+    "b": "tool_flange_structure",
+    "bodies": [
+     "forearm",
+     "tool_flange"
+    ],
+    "overlap_mm3": 87604.7,
+    "min_extent_mm": 16.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 66.1,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "pedestal",
+    "upper_link",
+    "pedestal_structure",
+    "upper_link_structure"
+   ],
+   [
+    "upper_link",
+    "forearm",
+    "upper_link_structure",
+    "forearm_structure"
+   ],
+   [
+    "forearm",
+    "tool_flange",
+    "forearm_structure",
+    "tool_flange_structure"
+   ],
+   [
+    "pedestal",
+    "upper_link",
+    "pedestal_structure",
+    "upper_link_structure"
+   ],
+   [
+    "forearm",
+    "upper_link",
+    "upper_link_structure",
+    "forearm_structure"
+   ],
+   [
+    "forearm",
+    "tool_flange",
+    "forearm_structure",
+    "tool_flange_structure"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    1.18
+   ],
+   "usable": [
+    -0.55,
+    1.18
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.45,
+    1.1
+   ],
+   "usable": [
+    -1.45,
+    1.1
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.6,
+    2.6
+   ],
+   "usable": [
+    -2.6,
+    2.6
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

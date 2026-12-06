@@ -1,0 +1,82 @@
+{
+ "category": "serial_elbow_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_serial_elbow_arm_0004",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=1 notes=0\nPrimary issue: compile passed with warnings.\n</summary>\n\n<warnings>\nWarnings (non-blocking):\n- WARNING [deprecated_test_api] Deprecated AABB-based test helper used; switch to exact visual checks.\n  DEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n</warnings>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nDEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 7.05,
+  "parts": 18,
+  "pieces": 18,
+  "pins": 2,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 7.05,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.0944,
+    2.3562
+   ],
+   "usable": [
+    -2.0944,
+    1.9635
+   ],
+   "usable_fraction": 0.912,
+   "usable_fraction_lenient": 0.912,
+   "blocked_by": [
+    "base_disk"
+   ],
+   "blocked_by_lenient": [
+    "base_disk"
+   ]
+  },
+  "elbow_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.0944,
+    2.3562
+   ],
+   "usable": [
+    -2.0944,
+    1.9635
+   ],
+   "usable_fraction": 0.912,
+   "usable_fraction_lenient": 0.956,
+   "blocked_by": [
+    "upper_arm_body"
+   ],
+   "blocked_by_lenient": [
+    "upper_arm_body"
+   ]
+  }
+ }
+}

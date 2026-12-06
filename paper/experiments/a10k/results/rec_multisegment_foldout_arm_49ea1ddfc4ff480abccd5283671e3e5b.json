@@ -1,0 +1,106 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_49ea1ddfc4ff480abccd5283671e3e5b",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.7,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 12.2145,
+  "parts": 27,
+  "pieces": 27,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 0,
+  "mass_kg": 12.215,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_section_0": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.2,
+    1.2
+   ],
+   "usable": [
+    -1.2,
+    1.2
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "section_0_to_section_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    3.1416
+   ],
+   "usable": [
+    0.0,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "section_1_to_section_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    3.1416
+   ],
+   "usable": [
+    0.0,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "section_2_to_section_3": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    3.1416
+   ],
+   "usable": [
+    0.0,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

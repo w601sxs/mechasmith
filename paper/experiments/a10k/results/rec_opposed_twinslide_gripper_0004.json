@@ -1,0 +1,123 @@
+{
+ "category": "opposed_twinslide_gripper",
+ "kind": "gripper",
+ "generator": "gpt-5.4",
+ "rating": 3,
+ "record": "rec_opposed_twinslide_gripper_0004",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 4.9,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=1 notes=0\nPrimary issue: compile passed with warnings.\n</summary>\n\n<warnings>\nWarnings (non-blocking):\n- WARNING [deprecated_test_api] Deprecated AABB-based test helper used; switch to exact visual checks.\n  DEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n</warnings>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nDEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 1.74,
+  "parts": 11,
+  "pieces": 11,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "housing_body",
+    "b": "upper_pad",
+    "bodies": [
+     "housing",
+     "left_carriage"
+    ],
+    "overlap_mm3": 69.0,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "housing_body",
+    "b": "lower_pad",
+    "bodies": [
+     "housing",
+     "left_carriage"
+    ],
+    "overlap_mm3": 69.0,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "housing_body",
+    "b": "upper_pad",
+    "bodies": [
+     "housing",
+     "right_carriage"
+    ],
+    "overlap_mm3": 69.0,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "housing_body",
+    "b": "lower_pad",
+    "bodies": [
+     "housing",
+     "right_carriage"
+    ],
+    "overlap_mm3": 69.0,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 3,
+  "mass_kg": 1.74,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "left_slide": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.035
+   ],
+   "usable": [
+    0.0,
+    0.035
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "right_slide": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.035
+   ],
+   "usable": [
+    0.0,
+    0.035
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

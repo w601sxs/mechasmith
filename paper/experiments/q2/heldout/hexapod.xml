@@ -1,0 +1,103 @@
+<mujoco model="hexapod">
+  <compiler angle="radian"/>
+
+  <worldbody>
+    <body name="base" pos="0 0 0.16">
+      <joint type="free"/>
+      <geom name="base_plate" size="0.13 0.08 0.025" type="box" mass="1.6"/>
+      <body name="L1_coxa" pos="0.12 0.08 0">
+        <joint name="L1_coxa_joint" range="-0.8 0.8" limited="true"/>
+        <geom name="L1_coxa_geom" size="0.014 0.0225" pos="0.0184309 0.0129055 0" quat="0.707107 0.40558 -0.579228 0" type="capsule" mass="0.06"/>
+        <body name="L1_femur" pos="0.0368618 0.0258109 0">
+          <joint name="L1_femur_joint" range="-1.2 1.2" axis="-0.573576 0.819152 0" limited="true"/>
+          <geom name="L1_femur_geom" size="0.012 0.045" pos="0.0368618 0.0258109 0" quat="0.707107 0.40558 -0.579228 0" type="capsule" mass="0.09"/>
+          <body name="L1_tibia" pos="0.0737237 0.0516219 0">
+            <joint name="L1_tibia_joint" range="-1.8 0.6" axis="-0.573576 0.819152 0" limited="true"/>
+            <geom name="L1_tibia_geom" size="0.01 0.0585235" pos="0.016383 0.0114715 -0.055" quat="0.984833 0.0995172 -0.142125 0" type="capsule" mass="0.07"/>
+          </body>
+        </body>
+      </body>
+      <body name="L2_coxa" pos="0 0.08 0">
+        <joint name="L2_coxa_joint" range="-0.8 0.8" limited="true"/>
+        <geom name="L2_coxa_geom" size="0.014 0.0225" pos="0 0.0225 0" quat="0.707107 0.707107 0 0" type="capsule" mass="0.06"/>
+        <body name="L2_femur" pos="0 0.045 0">
+          <joint name="L2_femur_joint" range="-1.2 1.2" axis="-1 0 0" limited="true"/>
+          <geom name="L2_femur_geom" size="0.012 0.045" pos="0 0.045 0" quat="0.707107 0.707107 0 0" type="capsule" mass="0.09"/>
+          <body name="L2_tibia" pos="0 0.09 0">
+            <joint name="L2_tibia_joint" range="-1.8 0.6" axis="-1 0 0" limited="true"/>
+            <geom name="L2_tibia_geom" size="0.01 0.0585235" pos="0 0.02 -0.055" quat="0.984833 0.173503 0 0" type="capsule" mass="0.07"/>
+          </body>
+        </body>
+      </body>
+      <body name="L3_coxa" pos="-0.12 0.08 0">
+        <joint name="L3_coxa_joint" range="-0.8 0.8" limited="true"/>
+        <geom name="L3_coxa_geom" size="0.014 0.0225" pos="-0.0184309 0.0129055 0" quat="0.707107 0.40558 0.579228 0" type="capsule" mass="0.06"/>
+        <body name="L3_femur" pos="-0.0368618 0.0258109 0">
+          <joint name="L3_femur_joint" range="-1.2 1.2" axis="-0.573576 -0.819152 0" limited="true"/>
+          <geom name="L3_femur_geom" size="0.012 0.045" pos="-0.0368618 0.0258109 0" quat="0.707107 0.40558 0.579228 0" type="capsule" mass="0.09"/>
+          <body name="L3_tibia" pos="-0.0737237 0.0516219 0">
+            <joint name="L3_tibia_joint" range="-1.8 0.6" axis="-0.573576 -0.819152 0" limited="true"/>
+            <geom name="L3_tibia_geom" size="0.01 0.0585235" pos="-0.016383 0.0114715 -0.055" quat="0.984833 0.0995172 0.142125 0" type="capsule" mass="0.07"/>
+          </body>
+        </body>
+      </body>
+      <body name="R1_coxa" pos="0.12 -0.08 0">
+        <joint name="R1_coxa_joint" range="-0.8 0.8" limited="true"/>
+        <geom name="R1_coxa_geom" size="0.014 0.0225" pos="0.0184309 -0.0129055 0" quat="0.707107 -0.40558 -0.579228 0" type="capsule" mass="0.06"/>
+        <body name="R1_femur" pos="0.0368618 -0.0258109 0">
+          <joint name="R1_femur_joint" range="-1.2 1.2" axis="0.573576 0.819152 0" limited="true"/>
+          <geom name="R1_femur_geom" size="0.012 0.045" pos="0.0368618 -0.0258109 0" quat="0.707107 -0.40558 -0.579228 0" type="capsule" mass="0.09"/>
+          <body name="R1_tibia" pos="0.0737237 -0.0516219 0">
+            <joint name="R1_tibia_joint" range="-1.8 0.6" axis="0.573576 0.819152 0" limited="true"/>
+            <geom name="R1_tibia_geom" size="0.01 0.0585235" pos="0.016383 -0.0114715 -0.055" quat="0.984833 -0.0995172 -0.142125 0" type="capsule" mass="0.07"/>
+          </body>
+        </body>
+      </body>
+      <body name="R2_coxa" pos="0 -0.08 0">
+        <joint name="R2_coxa_joint" range="-0.8 0.8" limited="true"/>
+        <geom name="R2_coxa_geom" size="0.014 0.0225" pos="0 -0.0225 0" quat="0.707107 -0.707107 0 0" type="capsule" mass="0.06"/>
+        <body name="R2_femur" pos="0 -0.045 0">
+          <joint name="R2_femur_joint" range="-1.2 1.2" axis="1 0 0" limited="true"/>
+          <geom name="R2_femur_geom" size="0.012 0.045" pos="0 -0.045 0" quat="0.707107 -0.707107 0 0" type="capsule" mass="0.09"/>
+          <body name="R2_tibia" pos="0 -0.09 0">
+            <joint name="R2_tibia_joint" range="-1.8 0.6" axis="1 0 0" limited="true"/>
+            <geom name="R2_tibia_geom" size="0.01 0.0585235" pos="0 -0.02 -0.055" quat="0.984833 -0.173503 0 0" type="capsule" mass="0.07"/>
+          </body>
+        </body>
+      </body>
+      <body name="R3_coxa" pos="-0.12 -0.08 0">
+        <joint name="R3_coxa_joint" range="-0.8 0.8" limited="true"/>
+        <geom name="R3_coxa_geom" size="0.014 0.0225" pos="-0.0184309 -0.0129055 0" quat="0.707107 -0.40558 0.579228 0" type="capsule" mass="0.06"/>
+        <body name="R3_femur" pos="-0.0368618 -0.0258109 0">
+          <joint name="R3_femur_joint" range="-1.2 1.2" axis="0.573576 -0.819152 0" limited="true"/>
+          <geom name="R3_femur_geom" size="0.012 0.045" pos="-0.0368618 -0.0258109 0" quat="0.707107 -0.40558 0.579228 0" type="capsule" mass="0.09"/>
+          <body name="R3_tibia" pos="-0.0737237 -0.0516219 0">
+            <joint name="R3_tibia_joint" range="-1.8 0.6" axis="0.573576 -0.819152 0" limited="true"/>
+            <geom name="R3_tibia_geom" size="0.01 0.0585235" pos="-0.016383 -0.0114715 -0.055" quat="0.984833 -0.0995172 0.142125 0" type="capsule" mass="0.07"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <general name="L1_coxa_joint" joint="L1_coxa_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="L1_femur_joint" joint="L1_femur_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="L1_tibia_joint" joint="L1_tibia_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="L2_coxa_joint" joint="L2_coxa_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="L2_femur_joint" joint="L2_femur_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="L2_tibia_joint" joint="L2_tibia_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="L3_coxa_joint" joint="L3_coxa_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="L3_femur_joint" joint="L3_femur_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="L3_tibia_joint" joint="L3_tibia_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="R1_coxa_joint" joint="R1_coxa_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="R1_femur_joint" joint="R1_femur_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="R1_tibia_joint" joint="R1_tibia_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="R2_coxa_joint" joint="R2_coxa_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="R2_femur_joint" joint="R2_femur_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="R2_tibia_joint" joint="R2_tibia_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="R3_coxa_joint" joint="R3_coxa_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="R3_femur_joint" joint="R3_femur_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+    <general name="R3_tibia_joint" joint="R3_tibia_joint" forcelimited="true" forcerange="-2.5 2.5" input="pos" biastype="affine" gainprm="25" biasprm="0 -25"/>
+  </actuator>
+</mujoco>

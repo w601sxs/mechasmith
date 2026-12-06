@@ -1,0 +1,113 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_a8f7158c6e4348eba525b22def47c442",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 6.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=2\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 1 overlaps across 1 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 4.9088,
+  "parts": 4,
+  "pieces": 4,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 4.909,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "shoulder_link",
+    "support",
+    null,
+    null
+   ],
+   [
+    "shoulder_link",
+    "support",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "support_to_shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.45,
+    1.2
+   ],
+   "usable": [
+    -0.3375,
+    0.3
+   ],
+   "usable_fraction": 0.386,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "support_shell"
+   ],
+   "blocked_by_lenient": []
+  },
+  "shoulder_to_elbow": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.1,
+    1.1
+   ],
+   "usable": [
+    -0.3667,
+    0.3667
+   ],
+   "usable_fraction": 0.333,
+   "usable_fraction_lenient": 0.583,
+   "blocked_by": [
+    "shoulder_shell"
+   ],
+   "blocked_by_lenient": [
+    "shoulder_shell"
+   ]
+  },
+  "elbow_to_wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.9,
+    0.95
+   ],
+   "usable": [
+    -0.525,
+    0.475
+   ],
+   "usable_fraction": 0.541,
+   "usable_fraction_lenient": 0.833,
+   "blocked_by": [
+    "elbow_shell"
+   ],
+   "blocked_by_lenient": [
+    "elbow_shell"
+   ]
+  }
+ }
+}

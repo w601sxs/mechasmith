@@ -1,0 +1,251 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_drone_7d9f445e2c9c4257a743ad06d13ac5f8",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 6.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 5.1983,
+  "parts": 49,
+  "pieces": 49,
+  "pins": 7,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "roll_bridge",
+    "b": "camera_body",
+    "bodies": [
+     "gimbal_tilt",
+     "camera"
+    ],
+    "overlap_mm3": 800.0,
+    "min_extent_mm": 5.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 12,
+  "links_with_inertial": 0,
+  "mass_kg": 5.198,
+  "joints": 11,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "body_to_front_left_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.1
+   ],
+   "usable": [
+    0.0,
+    1.575
+   ],
+   "usable_fraction": 0.75,
+   "usable_fraction_lenient": 0.75,
+   "blocked_by": [
+    "carbon_boom",
+    "rotor"
+   ],
+   "blocked_by_lenient": [
+    "carbon_boom"
+   ]
+  },
+  "front_left_arm_to_propeller": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_front_right_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.1,
+    0.0
+   ],
+   "usable": [
+    -1.575,
+    0.0
+   ],
+   "usable_fraction": 0.75,
+   "usable_fraction_lenient": 0.75,
+   "blocked_by": [
+    "carbon_boom",
+    "rotor"
+   ],
+   "blocked_by_lenient": [
+    "carbon_boom"
+   ]
+  },
+  "front_right_arm_to_propeller": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_rear_left_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.1,
+    0.0
+   ],
+   "usable": [
+    -1.575,
+    0.0
+   ],
+   "usable_fraction": 0.75,
+   "usable_fraction_lenient": 0.75,
+   "blocked_by": [
+    "carbon_boom",
+    "rotor"
+   ],
+   "blocked_by_lenient": [
+    "carbon_boom"
+   ]
+  },
+  "rear_left_arm_to_propeller": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_rear_right_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.1
+   ],
+   "usable": [
+    0.0,
+    1.575
+   ],
+   "usable_fraction": 0.75,
+   "usable_fraction_lenient": 0.75,
+   "blocked_by": [
+    "carbon_boom",
+    "rotor"
+   ],
+   "blocked_by_lenient": [
+    "carbon_boom"
+   ]
+  },
+  "rear_right_arm_to_propeller": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_gimbal_pan": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "gimbal_pan_to_tilt": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.75,
+    1.15
+   ],
+   "usable": [
+    -0.75,
+    1.15
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "gimbal_tilt_to_camera": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.7,
+    0.7
+   ],
+   "usable": [
+    -0.7,
+    0.7
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

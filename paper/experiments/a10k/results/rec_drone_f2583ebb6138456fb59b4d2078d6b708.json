@@ -1,0 +1,250 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_drone_f2583ebb6138456fb59b4d2078d6b708",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 111.8701,
+  "parts": 120,
+  "pieces": 120,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 13,
+  "links_with_inertial": 0,
+  "mass_kg": 111.87,
+  "joints": 12,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "propeller_axle_0": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "propeller_axle_1": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "propeller_axle_2": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "propeller_axle_3": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "propeller_axle_4": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "propeller_axle_5": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "propeller_axle_6": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "propeller_axle_7": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "gear_hinge_0": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    0.95
+   ],
+   "usable": [
+    0.0,
+    0.7917
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "arm_1"
+   ],
+   "blocked_by_lenient": [
+    "arm_1"
+   ]
+  },
+  "gear_hinge_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    0.95
+   ],
+   "usable": [
+    0.0,
+    0.7917
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "arm_3"
+   ],
+   "blocked_by_lenient": [
+    "arm_3"
+   ]
+  },
+  "gear_hinge_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    0.95
+   ],
+   "usable": [
+    0.0,
+    0.7917
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "arm_5"
+   ],
+   "blocked_by_lenient": [
+    "arm_5"
+   ]
+  },
+  "gear_hinge_3": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    0.95
+   ],
+   "usable": [
+    0.0,
+    0.7917
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "arm_7"
+   ],
+   "blocked_by_lenient": [
+    "arm_7"
+   ]
+  }
+ }
+}

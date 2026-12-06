@@ -1,0 +1,137 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_33905e19a5ec445dabf9d85e497e917f",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 253.8133,
+  "parts": 30,
+  "pieces": 30,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "yoke_cheek_0",
+    "b": "shoulder_lug",
+    "bodies": [
+     "turret",
+     "upper_link"
+    ],
+    "overlap_mm3": 4.5,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "yoke_cheek_1",
+    "b": "shoulder_lug",
+    "bodies": [
+     "turret",
+     "upper_link"
+    ],
+    "overlap_mm3": 4.5,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 0,
+  "mass_kg": 253.813,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "support_to_turret": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.6,
+    2.6
+   ],
+   "usable": [
+    -2.6,
+    2.6
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "turret_to_upper_link": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.9,
+    1.35
+   ],
+   "usable": [
+    -0.75,
+    1.35
+   ],
+   "usable_fraction": 0.933,
+   "usable_fraction_lenient": 0.967,
+   "blocked_by": [
+    "turntable"
+   ],
+   "blocked_by_lenient": [
+    "turntable"
+   ]
+  },
+  "upper_link_to_forearm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.45,
+    1.7
+   ],
+   "usable": [
+    -1.45,
+    1.7
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "forearm_to_wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.14,
+    3.14
+   ],
+   "usable": [
+    -0.2617,
+    0.2617
+   ],
+   "usable_fraction": 0.083,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "wrist_roll_housing"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

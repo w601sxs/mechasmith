@@ -1,0 +1,118 @@
+{
+ "category": "robotic_leg",
+ "kind": "leg",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_robotic_leg_e49225a5c1c74727bb202ddd6d5862e1",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 4.8,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 24.2,
+  "parts": 21,
+  "pieces": 21,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "right_ankle_yoke",
+    "b": "ankle_hub",
+    "bodies": [
+     "shank_link",
+     "ankle_foot"
+    ],
+    "overlap_mm3": 589.1,
+    "min_extent_mm": 0.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "left_ankle_yoke",
+    "b": "ankle_hub",
+    "bodies": [
+     "shank_link",
+     "ankle_foot"
+    ],
+    "overlap_mm3": 589.0,
+    "min_extent_mm": 0.5,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 24.2,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "hip_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.7854,
+    1.1345
+   ],
+   "usable": [
+    -0.7854,
+    1.1345
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "knee_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.0944
+   ],
+   "usable": [
+    0.0,
+    2.0944
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "ankle_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.6109,
+    0.6109
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "left_ankle_yoke",
+    "right_ankle_yoke"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

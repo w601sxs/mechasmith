@@ -1,0 +1,51 @@
+{
+ "task": "a10k_cantilever_articulated_arm_4",
+ "condition": "published",
+ "generator": "gpt-5.4",
+ "score": {
+  "task": "a10k_cantilever_articulated_arm_4",
+  "loads": true,
+  "valid": false,
+  "mass_g": 1555.2,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 3,
+  "split": 0,
+  "counts": {
+   "revolute": 3,
+   "spinning": 0,
+   "prismatic": 0
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "base_to_upper_arm": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "upper_arm_to_forearm": {
+    "usable_fraction": 0.0,
+    "usable_fraction_lenient": 0.167,
+    "blocked_by": [
+     "elbow_block"
+    ]
+   },
+   "forearm_to_wrist": {
+    "usable_fraction": 0.0,
+    "usable_fraction_lenient": 0.25,
+    "blocked_by": [
+     "wrist_block"
+    ]
+   }
+  },
+  "reaches_limits": false,
+  "reaches_limits_lenient": false,
+  "valid_lenient": true,
+  "solved": false,
+  "solved_lenient": false
+ }
+}

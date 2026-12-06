@@ -1,0 +1,161 @@
+{
+ "category": "serial_elbow_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_serial_elbow_arm_0001",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 2,
+  "warnings": 4,
+  "exported_without_checks": true,
+  "seconds": 5.8,
+  "feedback": "allowed_overlap] Overlap allowance declared.\n  allow_overlap('pedestal', 'upper_arm'): The shoulder is modeled with a real spindle nested inside the upper-arm hub.\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('forearm', 'upper_arm'): The elbow is modeled with a real spindle nested inside the forearm hub.\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Make the next edit a small repair to the named compile defect; do not add new visual detail until that defect is gone.\n- Treat the compiler-owned floating/disconnected part finding as primary evidence before tuning authored exact checks.\n- If the support path is not obvious, consider using `probe_model` with `find_floating_parts(...)`, `nearest_neighbors(...)`, or `mount_report(...)` before another geometry edit.\n- If any disconnected or overlapping finding appears intentional, declare or correct explicit allowances for every intentional case. Scope each allowance to the exact reported part or element pair, include a concrete reason, and pair it with an exact proof check such as `expect_overlap`, `expect_contact`, or `expect_within`. Otherwise, use the finding to guide the underlying support path, mount, geometry, or pose fix.\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 25.0,
+  "parts": 3,
+  "pieces": 7,
+  "pins": 2,
+  "split_parts": [
+   {
+    "geom": "geom1",
+    "pieces": 4
+   },
+   {
+    "geom": "geom2",
+    "pieces": 2
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "upper_arm",
+    "groups": 4,
+    "loose": [
+     "geom1"
+    ]
+   },
+   {
+    "body": "forearm",
+    "groups": 2,
+    "loose": [
+     "geom2"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "geom1",
+    "body": "upper_arm",
+    "pieces": 3,
+    "of": 4
+   },
+   {
+    "geom": "geom2",
+    "body": "forearm",
+    "pieces": 2,
+    "of": 2
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "geom0",
+    "b": "geom1",
+    "bodies": [
+     "pedestal",
+     "upper_arm"
+    ],
+    "overlap_mm3": 167114.9,
+    "min_extent_mm": 87.81,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "geom1",
+    "b": "geom2",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 54264.3,
+    "min_extent_mm": 30.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 3,
+  "mass_kg": 25.0,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "pedestal",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "upper_arm",
+    "forearm",
+    null,
+    null
+   ],
+   [
+    "pedestal",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "pedestal_to_upper_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.2,
+    1.1
+   ],
+   "usable": [
+    -0.2,
+    1.1
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "upper_arm_to_forearm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.55
+   ],
+   "usable": [
+    0.0,
+    1.55
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

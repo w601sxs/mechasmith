@@ -1,0 +1,181 @@
+{
+ "category": "opposed_twinslide_gripper",
+ "kind": "gripper",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_opposed_twinslide_gripper_0002",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 5,
+  "warnings": 2,
+  "exported_without_checks": true,
+  "seconds": 8.5,
+  "feedback": " a part; this may be a real issue and should be investigated.\n  warn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\n  part='left_stop_block' connected=1/2 disconnected=[body__component_002:Mesh]\n  part='right_stop_block' connected=1/2 disconnected=[body__component_002:Mesh]\n</warnings>\n\n<response_rules>\nSuggested next steps:\n- Make the next edit a small repair to the named compile defect; do not add new visual detail until that defect is gone.\n- Treat the compiler-owned floating/disconnected part finding as primary evidence before tuning authored exact checks.\n- If the support path is not obvious, consider using `probe_model` with `find_floating_parts(...)`, `nearest_neighbors(...)`, or `mount_report(...)` before another geometry edit.\n- If any disconnected or overlapping finding appears intentional, declare or correct explicit allowances for every intentional case. Scope each allowance to the exact reported part or element pair, include a concrete reason, and pair it with an exact proof check such as `expect_overlap`, `expect_contact`, or `expect_within`. Otherwise, use the finding to guide the underlying support path, mount, geometry, or pose fix.\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 2.3454,
+  "parts": 21,
+  "pieces": 33,
+  "pins": 0,
+  "split_parts": [
+   {
+    "geom": "hardware",
+    "pieces": 4
+   },
+   {
+    "geom": "geom10",
+    "pieces": 4
+   },
+   {
+    "geom": "bushings",
+    "pieces": 4
+   },
+   {
+    "geom": "geom18",
+    "pieces": 4
+   }
+  ],
+  "split_bodies": [],
+  "floating_parts": [
+   {
+    "geom": "geom5",
+    "body": "front_sync_housing",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "plate",
+    "body": "front_access_cover",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "hardware",
+    "body": "front_access_cover",
+    "pieces": 4,
+    "of": 4
+   },
+   {
+    "geom": "geom8",
+    "body": "rear_sync_housing",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom9",
+    "body": "rear_access_cover",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom10",
+    "body": "rear_access_cover",
+    "pieces": 4,
+    "of": 4
+   },
+   {
+    "geom": "geom13",
+    "body": "left_slide",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "bushings",
+    "body": "left_slide",
+    "pieces": 4,
+    "of": 4
+   },
+   {
+    "geom": "bracket",
+    "body": "left_jaw",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "pad",
+    "body": "left_jaw",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom17",
+    "body": "right_slide",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom18",
+    "body": "right_slide",
+    "pieces": 4,
+    "of": 4
+   },
+   {
+    "geom": "geom19",
+    "body": "right_jaw",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom20",
+    "body": "right_jaw",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [
+   "front_sync_housing",
+   "rear_sync_housing",
+   "left_slide",
+   "right_slide"
+  ],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 15,
+  "links_with_inertial": 0,
+  "mass_kg": 2.345,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "frame_to_left_slide": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.022
+   ],
+   "usable": [
+    0.0,
+    0.022
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "frame_to_right_slide": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.022
+   ],
+   "usable": [
+    0.0,
+    0.022
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,0 +1,247 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 4,
+ "record": "rec_multisegment_foldout_arm_0abab78377be429ca0ce490dd2af2e18",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.7,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 11.6421,
+  "parts": 70,
+  "pieces": 70,
+  "pins": 6,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "web_plate_2",
+    "b": "cover_plate",
+    "bodies": [
+     "section_2",
+     "cover_2"
+    ],
+    "overlap_mm3": 1755.9,
+    "min_extent_mm": 0.54,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "web_plate_1",
+    "b": "cover_plate",
+    "bodies": [
+     "section_1",
+     "cover_1"
+    ],
+    "overlap_mm3": 1755.1,
+    "min_extent_mm": 0.53,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "web_plate_0",
+    "b": "cover_plate",
+    "bodies": [
+     "section_0",
+     "cover_0"
+    ],
+    "overlap_mm3": 1754.2,
+    "min_extent_mm": 0.52,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "web_plate_3",
+    "b": "cover_plate",
+    "bodies": [
+     "section_3",
+     "cover_3"
+    ],
+    "overlap_mm3": 1389.3,
+    "min_extent_mm": 0.55,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "toggle_root_barrel",
+    "b": "toggle_root_eye",
+    "bodies": [
+     "root_frame",
+     "toggle_link"
+    ],
+    "overlap_mm3": 1057.3,
+    "min_extent_mm": 1.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "proximal_barrel",
+    "b": "clevis_ear_0",
+    "bodies": [
+     "section_2",
+     "section_3"
+    ],
+    "overlap_mm3": 847.5,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "root_barrel_+0.13",
+    "b": "proximal_barrel",
+    "bodies": [
+     "root_frame",
+     "section_0"
+    ],
+    "overlap_mm3": 203.0,
+    "min_extent_mm": 0.2,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "toggle_root_barrel",
+    "b": "toggle_bar",
+    "bodies": [
+     "root_frame",
+     "toggle_link"
+    ],
+    "overlap_mm3": 87.4,
+    "min_extent_mm": 0.5,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 11,
+  "links_with_inertial": 0,
+  "mass_kg": 11.642,
+  "joints": 6,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "root_hinge": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    0.62
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.0,
+   "blocked_by": [
+    "toggle_arm_eye"
+   ],
+   "blocked_by_lenient": [
+    "toggle_arm_eye"
+   ]
+  },
+  "fold_0": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    3.1416
+   ],
+   "usable": [
+    0.0,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "fold_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    3.1416
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.0,
+   "blocked_by": [
+    "base_plate"
+   ],
+   "blocked_by_lenient": [
+    "base_plate"
+   ]
+  },
+  "fold_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    3.1416
+   ],
+   "usable": [
+    0.0,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "latch_pivot": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    0.95
+   ],
+   "usable": [
+    0.0,
+    0.95
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "toggle_pivot": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.5,
+    0.2
+   ],
+   "usable": [
+    -0.0417,
+    0.2
+   ],
+   "usable_fraction": 0.345,
+   "usable_fraction_lenient": 0.345,
+   "blocked_by": [
+    "toggle_lug_bridge"
+   ],
+   "blocked_by_lenient": [
+    "toggle_lug_bridge"
+   ]
+  }
+ }
+}

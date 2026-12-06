@@ -1,0 +1,240 @@
+{
+ "category": "robotic_leg",
+ "kind": "leg",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_robotic_leg_e9d840ac08a24f53af6557e30c463d49",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=7\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 6 overlaps across 3 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 49.1105,
+  "parts": 61,
+  "pieces": 61,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "hip_pivot_pin",
+    "b": "hip_bushing",
+    "bodies": [
+     "hip_mount",
+     "thigh"
+    ],
+    "overlap_mm3": 563873.1,
+    "min_extent_mm": 60.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "knee_pivot_pin",
+    "b": "knee_bushing",
+    "bodies": [
+     "thigh",
+     "shank"
+    ],
+    "overlap_mm3": 275295.4,
+    "min_extent_mm": 52.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "ankle_pivot_pin",
+    "b": "ankle_bushing",
+    "bodies": [
+     "shank",
+     "foot"
+    ],
+    "overlap_mm3": 159200.2,
+    "min_extent_mm": 44.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "hip_pivot_pin",
+    "b": "upper_hub_block",
+    "bodies": [
+     "hip_mount",
+     "thigh"
+    ],
+    "overlap_mm3": 147937.8,
+    "min_extent_mm": 20.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "knee_pivot_pin",
+    "b": "knee_hub_block",
+    "bodies": [
+     "thigh",
+     "shank"
+    ],
+    "overlap_mm3": 87730.4,
+    "min_extent_mm": 18.5,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "ankle_pivot_pin",
+    "b": "ankle_hub_block",
+    "bodies": [
+     "shank",
+     "foot"
+    ],
+    "overlap_mm3": 59437.2,
+    "min_extent_mm": 17.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 49.11,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "hip_mount",
+    "thigh",
+    "hip_pivot_pin",
+    "hip_bushing"
+   ],
+   [
+    "hip_mount",
+    "thigh",
+    "hip_pivot_pin",
+    "upper_hub_block"
+   ],
+   [
+    "thigh",
+    "shank",
+    "knee_pivot_pin",
+    "knee_bushing"
+   ],
+   [
+    "thigh",
+    "shank",
+    "knee_pivot_pin",
+    "knee_hub_block"
+   ],
+   [
+    "shank",
+    "foot",
+    "ankle_pivot_pin",
+    "ankle_bushing"
+   ],
+   [
+    "shank",
+    "foot",
+    "ankle_pivot_pin",
+    "ankle_hub_block"
+   ],
+   [
+    "hip_mount",
+    "thigh",
+    "hip_pivot_pin",
+    "hip_bushing"
+   ],
+   [
+    "hip_mount",
+    "thigh",
+    "hip_pivot_pin",
+    "upper_hub_block"
+   ],
+   [
+    "shank",
+    "thigh",
+    "knee_pivot_pin",
+    "knee_bushing"
+   ],
+   [
+    "shank",
+    "thigh",
+    "knee_pivot_pin",
+    "knee_hub_block"
+   ],
+   [
+    "foot",
+    "shank",
+    "ankle_pivot_pin",
+    "ankle_bushing"
+   ],
+   [
+    "foot",
+    "shank",
+    "ankle_pivot_pin",
+    "ankle_hub_block"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "hip_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.7,
+    0.9
+   ],
+   "usable": [
+    -0.2917,
+    0.9
+   ],
+   "usable_fraction": 0.745,
+   "usable_fraction_lenient": 0.781,
+   "blocked_by": [
+    "hip_actuator_can"
+   ],
+   "blocked_by_lenient": [
+    "hip_actuator_can"
+   ]
+  },
+  "knee_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.35
+   ],
+   "usable": [
+    0.0,
+    1.35
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "ankle_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.45,
+    0.7
+   ],
+   "usable": [
+    -0.45,
+    0.7
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_2b4ca8d07744455489bdaea75d988452",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 2.5,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 3.8073,
+  "parts": 27,
+  "pieces": 27,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 3.807,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.8,
+    1.2
+   ],
+   "usable": [
+    -0.6,
+    1.2
+   ],
+   "usable_fraction": 0.9,
+   "usable_fraction_lenient": 0.9,
+   "blocked_by": [
+    "base_plate"
+   ],
+   "blocked_by_lenient": [
+    "base_plate"
+   ]
+  },
+  "elbow": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.45,
+    1.65
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.5,
+   "blocked_by": [
+    "elbow_mount"
+   ],
+   "blocked_by_lenient": [
+    "elbow_mount"
+   ]
+  },
+  "wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.7,
+    1.7
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.417,
+   "blocked_by": [
+    "wrist_mount"
+   ],
+   "blocked_by_lenient": [
+    "wrist_mount"
+   ]
+  }
+ }
+}

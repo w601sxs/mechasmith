@@ -1,0 +1,304 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_941a7c20e23d44538f8fedaff86506e5",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=9\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 8 overlaps across 4 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 3.001,
+  "parts": 69,
+  "pieces": 69,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "base_pin",
+    "b": "boss_washer",
+    "bodies": [
+     "base",
+     "link_0"
+    ],
+    "overlap_mm3": 5638.7,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "far_pin",
+    "b": "boss_washer",
+    "bodies": [
+     "link_0",
+     "link_1"
+    ],
+    "overlap_mm3": 5638.7,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "far_pin",
+    "b": "boss_washer",
+    "bodies": [
+     "link_1",
+     "link_2"
+    ],
+    "overlap_mm3": 5638.7,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "far_pin",
+    "b": "boss_washer",
+    "bodies": [
+     "link_2",
+     "link_3"
+    ],
+    "overlap_mm3": 5638.7,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "base_pin",
+    "b": "near_boss",
+    "bodies": [
+     "base",
+     "link_0"
+    ],
+    "overlap_mm3": 4736.5,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "far_pin",
+    "b": "near_boss",
+    "bodies": [
+     "link_0",
+     "link_1"
+    ],
+    "overlap_mm3": 4736.5,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "far_pin",
+    "b": "near_boss",
+    "bodies": [
+     "link_1",
+     "link_2"
+    ],
+    "overlap_mm3": 4736.5,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "far_pin",
+    "b": "near_boss",
+    "bodies": [
+     "link_2",
+     "link_3"
+    ],
+    "overlap_mm3": 4736.5,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 0,
+  "mass_kg": 3.001,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "base",
+    "link_0",
+    "base_pin",
+    "near_boss"
+   ],
+   [
+    "base",
+    "link_0",
+    "base_pin",
+    "boss_washer"
+   ],
+   [
+    "link_0",
+    "link_1",
+    "far_pin",
+    "near_boss"
+   ],
+   [
+    "link_0",
+    "link_1",
+    "far_pin",
+    "boss_washer"
+   ],
+   [
+    "link_1",
+    "link_2",
+    "far_pin",
+    "near_boss"
+   ],
+   [
+    "link_1",
+    "link_2",
+    "far_pin",
+    "boss_washer"
+   ],
+   [
+    "link_2",
+    "link_3",
+    "far_pin",
+    "near_boss"
+   ],
+   [
+    "link_2",
+    "link_3",
+    "far_pin",
+    "boss_washer"
+   ],
+   [
+    "base",
+    "link_0",
+    "base_pin",
+    "near_boss"
+   ],
+   [
+    "base",
+    "link_0",
+    "base_pin",
+    "boss_washer"
+   ],
+   [
+    "link_0",
+    "link_1",
+    "far_pin",
+    "near_boss"
+   ],
+   [
+    "link_0",
+    "link_1",
+    "far_pin",
+    "boss_washer"
+   ],
+   [
+    "link_1",
+    "link_2",
+    "far_pin",
+    "near_boss"
+   ],
+   [
+    "link_1",
+    "link_2",
+    "far_pin",
+    "boss_washer"
+   ],
+   [
+    "link_2",
+    "link_3",
+    "far_pin",
+    "near_boss"
+   ],
+   [
+    "link_2",
+    "link_3",
+    "far_pin",
+    "boss_washer"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "base_pivot": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.0472
+   ],
+   "usable": [
+    0.0,
+    0.0873
+   ],
+   "usable_fraction": 0.083,
+   "usable_fraction_lenient": 0.083,
+   "blocked_by": [
+    "base_plate"
+   ],
+   "blocked_by_lenient": [
+    "base_plate"
+   ]
+  },
+  "pivot_0": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.0944
+   ],
+   "usable": [
+    0.0,
+    2.0944
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "pivot_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.0944
+   ],
+   "usable": [
+    0.0,
+    2.0944
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "pivot_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.0944
+   ],
+   "usable": [
+    0.0,
+    2.0944
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

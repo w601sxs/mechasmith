@@ -1,0 +1,30 @@
+{
+ "id": "a10k_robotic_arms_2",
+ "kind": "prompt",
+ "brief": "A three-joint robotic arm for pick-and-place work. A pedestal base carries a shoulder housing, upper arm link, forearm link, and compact wrist head. Joints: shoulder revolute about vertical, elbow revolute about horizontal, wrist revolute about the forearm axis. Nest the joints tightly so the whole assembly reads as dense and compact.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   3
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Three revolute joints: shoulder yaw about vertical, elbow pitch, and wrist roll about the forearm axis; the arm is mounted on a pedestal base.",
+ "a10k": {
+  "record": "rec_robotic_arms_61e0b7e58f0f43fbb6a0b3ba735a1ad8",
+  "category": "robotic_arms",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

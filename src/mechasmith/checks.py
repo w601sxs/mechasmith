@@ -34,7 +34,8 @@ class PosedGeometry:
             man = mf.Manifold(mf.Mesh(vert_properties=v.astype(np.float32),
                                       tri_verts=np.asarray(tm.faces, np.uint32)))
             self.parts.append((name, int(m.geom_bodyid[g]), man, v))
-        self.joint_names = [m.joint(i).name for i in range(m.njnt) if m.jnt_type[i] == mujoco.mjtJoint.mjJNT_HINGE]
+        self.joint_names = [m.joint(i).name for i in range(m.njnt)
+                            if int(m.jnt_type[i]) in (int(mujoco.mjtJoint.mjJNT_HINGE), int(mujoco.mjtJoint.mjJNT_SLIDE))]
         # Pins may overlap the parts they join: hinge joints with a pin radius (from the manifest)
         # excuse overlap inside that radius for body pairs one or two joints apart.
         import json
@@ -123,6 +124,8 @@ def interference_report(scene_xml: Path, steps: int = 24, base_pose: dict | None
 
     for jn in pg.joint_names:
         lo, hi = m.jnt_range[m.joint(jn).id]
+        # slides: qpos in m, reported in mm like the design's poses
+        k, unit = (1000.0, "at_mm") if m.jnt_type[m.joint(jn).id] == mujoco.mjtJoint.mjJNT_SLIDE else (1.0, "at_rad")
         q0 = float(np.clip(base.get(jn, 0.0), lo, hi))
         usable = [q0, q0]
         blocked = {}
@@ -131,12 +134,12 @@ def interference_report(scene_xml: Path, steps: int = 24, base_pose: dict | None
                 pg.set_pose({**base, jn: q})
                 hits = [h for h in pg.collisions() if h not in report["home_collisions"]]
                 if hits:
-                    blocked["upper" if direction > 0 else "lower"] = {"at_rad": round(float(q), 3), "first_hit": hits[0]}
+                    blocked["upper" if direction > 0 else "lower"] = {unit: round(float(q) * k, 3), "first_hit": hits[0]}
                     break
                 usable[0 if direction < 0 else 1] = float(q)
         report["joints"][jn] = {
-            "declared": [round(float(lo), 3), round(float(hi), 3)],
-            "usable": [round(usable[0], 3), round(usable[1], 3)],
+            "declared": [round(float(lo) * k, 3), round(float(hi) * k, 3)],
+            "usable": [round(usable[0] * k, 3), round(usable[1] * k, 3)],
             "blocked": blocked,
         }
     return report

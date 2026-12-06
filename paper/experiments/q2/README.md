@@ -32,6 +32,27 @@ mechasmith condition, their exported MJCF for the mjcf condition); `result.json`
 if submitted code names them. The models may still remember public robots (Menagerie is on
 GitHub); the specify tasks have no public answer.
 
+## Extension (2026-12-04): Articraft and held-out robots
+
+- **`articraft` interface** (`articraft/basic`, `articraft/native`): the agent writes `model.py`
+  against the Articraft SDK (Zhou et al., NeurIPS 2026; github.com/mattzh72/articraft at commit
+  `959f145`, Apache 2.0), with Articraft's own SDK docs, designer rules and examples in the
+  workspace. `articraft_compile.py` compiles it with Articraft's compiler in Articraft's own uv
+  environment (`ARTICRAFT_ROOT`); `run.py` converts the URDF to `robot.xml` with MuJoCo (free joint
+  if the base floats, a position actuator per hinge, a site for an empty part named like a required
+  site). `basic` exports without Articraft's checks; `native` returns Articraft's compile signals
+  (its QC for floating groups, disconnected islands and overlaps, plus `run_tests()`), the feedback
+  Articraft gives its own agent. Articraft has no actuators or sites, hence the conversion rules,
+  which the agent is told.
+- **Held-out robots** (`heldout_refs.py` writes `heldout/*.xml`; tasks `heldout_*`): an 18-DoF
+  hexapod with legs at 35/90/145 degrees, a 6-DoF arm on a base tilted 20 degrees, and a
+  three-finger gripper with fingers at 120 degrees. No public model exists, so recall cannot help;
+  briefs are made by the same `facts()` as the Menagerie tasks. Like the Menagerie files, the
+  primitive references overlap at their joints (oracle: joints 1.0, mass 0 %, not valid).
+- `grid_extra.sh` runs both: 2 Articraft conditions x 7 tasks x 3 seeds, and 9 conditions x 3
+  held-out tasks x 3 seeds (123 runs). `aggregate.py` writes `table_q2.tex` (original tasks, now
+  with the Articraft columns) and `table_q2_heldout.tex`.
+
 ## Running
 
 ```bash

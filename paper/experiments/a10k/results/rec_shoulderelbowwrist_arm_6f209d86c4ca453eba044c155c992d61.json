@@ -1,0 +1,191 @@
+{
+ "category": "shoulderelbowwrist_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_shoulderelbowwrist_arm_6f209d86c4ca453eba044c155c992d61",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 1,
+  "warnings": 1,
+  "exported_without_checks": true,
+  "seconds": 7.3,
+  "feedback": "erlap('forearm', 'upper_arm'): elbow joint is represented as an enclosed nested bearing cartridge rather than fully hollowed mating shells\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('forearm', 'wrist_cartridge'): wrist roll cartridge is represented as a compact nested bearing module at the forearm nose\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Make the next edit a small repair to the named compile defect; do not add new visual detail until that defect is gone.\n- Treat the compiler-owned floating/disconnected part finding as primary evidence before tuning authored exact checks.\n- If the support path is not obvious, consider using `probe_model` with `find_floating_parts(...)`, `nearest_neighbors(...)`, or `mount_report(...)` before another geometry edit.\n- If any disconnected or overlapping finding appears intentional, declare or correct explicit allowances for every intentional case. Scope each allowance to the exact reported part or element pair, include a concrete reason, and pair it with an exact proof check such as `expect_overlap`, `expect_contact`, or `expect_within`. Otherwise, use the finding to guide the underlying support path, mount, geometry, or pose fix.\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 17.6,
+  "parts": 8,
+  "pieces": 12,
+  "pins": 2,
+  "split_parts": [
+   {
+    "geom": "bench_shell",
+    "pieces": 2
+   },
+   {
+    "geom": "upper_arm_shell",
+    "pieces": 3
+   },
+   {
+    "geom": "forearm_shell",
+    "pieces": 2
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "bench_base",
+    "groups": 2,
+    "loose": [
+     "bench_shell"
+    ]
+   },
+   {
+    "body": "upper_arm",
+    "groups": 3,
+    "loose": [
+     "upper_arm_shell"
+    ]
+   },
+   {
+    "body": "forearm",
+    "groups": 2,
+    "loose": [
+     "forearm_shell"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "upper_arm_shell",
+    "body": "upper_arm",
+    "pieces": 2,
+    "of": 3
+   },
+   {
+    "geom": "forearm_shell",
+    "body": "forearm",
+    "pieces": 2,
+    "of": 2
+   },
+   {
+    "geom": "wrist_body",
+    "body": "wrist_cartridge",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "tool_flange",
+    "body": "wrist_cartridge",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [
+   "forearm"
+  ],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 5,
+  "mass_kg": 17.6,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "shoulder_pedestal",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "upper_arm",
+    "forearm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "wrist_cartridge",
+    null,
+    null
+   ],
+   [
+    "shoulder_pedestal",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "wrist_cartridge",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_yaw": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.35,
+    2.35
+   ],
+   "usable": [
+    -2.35,
+    2.35
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.35,
+    0.9
+   ],
+   "usable": [
+    -0.2625,
+    0.225
+   ],
+   "usable_fraction": 0.39,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "upper_arm_shell"
+   ],
+   "blocked_by_lenient": []
+  },
+  "wrist_roll": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.8,
+    2.8
+   ],
+   "usable": [
+    -2.8,
+    2.8
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

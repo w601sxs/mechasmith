@@ -1,0 +1,144 @@
+{
+ "category": "shoulderelbowwrist_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 3,
+ "record": "rec_shoulderelbowwrist_arm_2ba93d060b7e419689548798b2ff202e",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 6.3,
+  "feedback": "ent_008:Mesh, upper_shell__component_009:Mesh, upper_shell__component_010:Mesh, upper_shell__component_011:Mesh, upper_shell__component_012:Mesh]\n  part='forearm' connected=1/6 disconnected=[forearm_shell__component_002:Mesh, forearm_shell__component_003:Mesh, forearm_shell__component_004:Mesh, forearm_shell__component_005:Mesh, forearm_shell__component_006:Mesh]\n  part='wrist_block' connected=1/3 disconnected=[wrist_shell__component_002:Mesh, wrist_shell__component_003:Mesh]\n</warnings>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nwarn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\npart='upper_link' connected=1/12 disconnected=[upper_shell__component_002:Mesh, upper_shell__component_003:Mesh, upper_shell__component_004:Mesh, upper_shell__component_005:Mesh, upper_shell__component_006:Mesh, upper_shell__component_007:Mesh, upper_shell__component_008:Mesh, upper_shell__component_009:Mesh, upper_shell__component_010:Mesh, upper_shell__component_011:Mesh, upper_shell__component_012:Mesh]\npart='forearm' connected=1/6 disconnected=[forearm_shell__component_002:Mesh, forearm_shell__component_003:Mesh, forearm_shell__component_004:Mesh, forearm_shell__component_005:Mesh, forearm_shell__component_006:Mesh]\npart='wrist_block' connected=1/3 disconnected=[wrist_shell__component_002:Mesh, wrist_shell__component_003:Mesh]\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 37.0,
+  "parts": 4,
+  "pieces": 21,
+  "pins": 2,
+  "split_parts": [
+   {
+    "geom": "upper_shell",
+    "pieces": 12
+   },
+   {
+    "geom": "forearm_shell",
+    "pieces": 5
+   },
+   {
+    "geom": "wrist_shell",
+    "pieces": 3
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "upper_link",
+    "groups": 12,
+    "loose": [
+     "upper_shell"
+    ]
+   },
+   {
+    "body": "forearm",
+    "groups": 5,
+    "loose": [
+     "forearm_shell"
+    ]
+   },
+   {
+    "body": "wrist_block",
+    "groups": 3,
+    "loose": [
+     "wrist_shell"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "upper_shell",
+    "body": "upper_link",
+    "pieces": 11,
+    "of": 12
+   },
+   {
+    "geom": "forearm_shell",
+    "body": "forearm",
+    "pieces": 5,
+    "of": 5
+   },
+   {
+    "geom": "wrist_shell",
+    "body": "wrist_block",
+    "pieces": 3,
+    "of": 3
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 37.0,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_yaw": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.6,
+    2.6
+   ],
+   "usable": [
+    -2.6,
+    2.6
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.95,
+    1.15
+   ],
+   "usable": [
+    -0.95,
+    1.15
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    0.6
+   ],
+   "usable": [
+    -0.55,
+    0.6
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

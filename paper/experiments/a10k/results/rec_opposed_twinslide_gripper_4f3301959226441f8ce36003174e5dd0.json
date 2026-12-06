@@ -1,0 +1,172 @@
+{
+ "category": "opposed_twinslide_gripper",
+ "kind": "gripper",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 4,
+ "record": "rec_opposed_twinslide_gripper_4f3301959226441f8ce36003174e5dd0",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.8,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=5\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 4 overlaps across 2 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 4.5312,
+  "parts": 16,
+  "pieces": 16,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "guide_rail_0",
+    "b": "carriage_body",
+    "bodies": [
+     "housing",
+     "jaw_block_0"
+    ],
+    "overlap_mm3": 993.6,
+    "min_extent_mm": 16.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "guide_rail_0",
+    "b": "carriage_body",
+    "bodies": [
+     "housing",
+     "jaw_block_1"
+    ],
+    "overlap_mm3": 993.6,
+    "min_extent_mm": 16.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "guide_rail_1",
+    "b": "carriage_body",
+    "bodies": [
+     "housing",
+     "jaw_block_0"
+    ],
+    "overlap_mm3": 993.6,
+    "min_extent_mm": 16.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "guide_rail_1",
+    "b": "carriage_body",
+    "bodies": [
+     "housing",
+     "jaw_block_1"
+    ],
+    "overlap_mm3": 993.6,
+    "min_extent_mm": 16.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 4.531,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "housing",
+    "jaw_block_0",
+    "guide_rail_0",
+    "carriage_body"
+   ],
+   [
+    "housing",
+    "jaw_block_0",
+    "guide_rail_1",
+    "carriage_body"
+   ],
+   [
+    "housing",
+    "jaw_block_1",
+    "guide_rail_0",
+    "carriage_body"
+   ],
+   [
+    "housing",
+    "jaw_block_1",
+    "guide_rail_1",
+    "carriage_body"
+   ],
+   [
+    "housing",
+    "jaw_block_0",
+    "guide_rail_0",
+    "carriage_body"
+   ],
+   [
+    "housing",
+    "jaw_block_0",
+    "guide_rail_1",
+    "carriage_body"
+   ],
+   [
+    "housing",
+    "jaw_block_1",
+    "guide_rail_0",
+    "carriage_body"
+   ],
+   [
+    "housing",
+    "jaw_block_1",
+    "guide_rail_1",
+    "carriage_body"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "housing_to_jaw_0": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.052
+   ],
+   "usable": [
+    0.0,
+    0.052
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "housing_to_jaw_1": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.052
+   ],
+   "usable": [
+    0.0,
+    0.052
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

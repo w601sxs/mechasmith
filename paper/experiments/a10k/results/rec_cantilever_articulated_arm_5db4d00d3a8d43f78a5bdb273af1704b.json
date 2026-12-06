@@ -1,0 +1,205 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gemini-3.1-pro-preview",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_5db4d00d3a8d43f78a5bdb273af1704b",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=3\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 14.5637,
+  "parts": 16,
+  "pieces": 16,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "clevis_top",
+    "b": "hinge_cyl",
+    "bodies": [
+     "shoulder_link",
+     "forelink"
+    ],
+    "overlap_mm3": 5012.4,
+    "min_extent_mm": 1.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "clevis_bottom",
+    "b": "hinge_cyl",
+    "bodies": [
+     "shoulder_link",
+     "forelink"
+    ],
+    "overlap_mm3": 5012.1,
+    "min_extent_mm": 1.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "clevis_top",
+    "b": "hinge_cyl",
+    "bodies": [
+     "base_post",
+     "shoulder_link"
+    ],
+    "overlap_mm3": 4653.1,
+    "min_extent_mm": 1.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "clevis_bottom",
+    "b": "hinge_cyl",
+    "bodies": [
+     "base_post",
+     "shoulder_link"
+    ],
+    "overlap_mm3": 4652.8,
+    "min_extent_mm": 1.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "clevis_top",
+    "b": "hinge_cyl",
+    "bodies": [
+     "forelink",
+     "wrist"
+    ],
+    "overlap_mm3": 2819.3,
+    "min_extent_mm": 1.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "clevis_bottom",
+    "b": "hinge_cyl",
+    "bodies": [
+     "forelink",
+     "wrist"
+    ],
+    "overlap_mm3": 2819.3,
+    "min_extent_mm": 1.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 14.564,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "base_post",
+    "shoulder_link",
+    null,
+    null
+   ],
+   [
+    "shoulder_link",
+    "forelink",
+    null,
+    null
+   ],
+   [
+    "forelink",
+    "wrist",
+    null,
+    null
+   ],
+   [
+    "base_post",
+    "shoulder_link",
+    null,
+    null
+   ],
+   [
+    "forelink",
+    "shoulder_link",
+    null,
+    null
+   ],
+   [
+    "forelink",
+    "wrist",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.57,
+    1.57
+   ],
+   "usable": [
+    -1.57,
+    1.57
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.0,
+    2.0
+   ],
+   "usable": [
+    -1.6667,
+    1.6667
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "clevis_base"
+   ],
+   "blocked_by_lenient": []
+  },
+  "wrist_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.57,
+    1.57
+   ],
+   "usable": [
+    -0.3925,
+    0.3925
+   ],
+   "usable_fraction": 0.25,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "clevis_bottom",
+    "clevis_top"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

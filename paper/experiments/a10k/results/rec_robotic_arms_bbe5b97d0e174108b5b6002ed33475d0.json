@@ -1,0 +1,119 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_robotic_arms_bbe5b97d0e174108b5b6002ed33475d0",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 1053.0,
+  "parts": 90,
+  "pieces": 90,
+  "pins": 1,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 5,
+  "mass_kg": 1053.0,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_yaw": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.9671,
+    2.9671
+   ],
+   "usable": [
+    -2.9671,
+    2.9671
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.9599,
+    1.3963
+   ],
+   "usable": [
+    0.0,
+    1.3963
+   ],
+   "usable_fraction": 0.593,
+   "usable_fraction_lenient": 0.627,
+   "blocked_by": [
+    "rotary_table"
+   ],
+   "blocked_by_lenient": [
+    "rotary_table"
+   ]
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.0944,
+    1.2217
+   ],
+   "usable": [
+    -0.6981,
+    1.2217
+   ],
+   "usable_fraction": 0.579,
+   "usable_fraction_lenient": 0.632,
+   "blocked_by": [
+    "elbow_base_plate"
+   ],
+   "blocked_by_lenient": [
+    "elbow_base_plate",
+    "elbow_mount_block"
+   ]
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.4835,
+    1.4835
+   ],
+   "usable": [
+    -1.4835,
+    0.989
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 0.875,
+   "blocked_by": [
+    "wrist_seat_pad"
+   ],
+   "blocked_by_lenient": [
+    "wrist_seat_pad"
+   ]
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_b6c05f66ca4c482eb481f1617afd9943",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 3.4888,
+  "parts": 56,
+  "pieces": 56,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 0,
+  "mass_kg": 3.489,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_link_0": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.35,
+    2.35
+   ],
+   "usable": [
+    -2.35,
+    0.3917
+   ],
+   "usable_fraction": 0.583,
+   "usable_fraction_lenient": 0.583,
+   "blocked_by": [
+    "base_plate"
+   ],
+   "blocked_by_lenient": [
+    "base_plate"
+   ]
+  },
+  "link_0_to_link_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.35,
+    2.35
+   ],
+   "usable": [
+    -2.1542,
+    1.175
+   ],
+   "usable_fraction": 0.708,
+   "usable_fraction_lenient": 0.75,
+   "blocked_by": [
+    "base_plate",
+    "fork_bridge"
+   ],
+   "blocked_by_lenient": [
+    "base_plate"
+   ]
+  },
+  "link_1_to_link_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.35,
+    2.35
+   ],
+   "usable": [
+    -2.1542,
+    2.1542
+   ],
+   "usable_fraction": 0.917,
+   "usable_fraction_lenient": 0.958,
+   "blocked_by": [
+    "base_plate",
+    "fork_bridge"
+   ],
+   "blocked_by_lenient": [
+    "base_plate"
+   ]
+  },
+  "link_2_to_link_3": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.35,
+    2.35
+   ],
+   "usable": [
+    -2.1542,
+    2.1542
+   ],
+   "usable_fraction": 0.917,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "fork_bridge"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

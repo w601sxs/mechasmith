@@ -1,0 +1,106 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_d33d7423a8474451a62c8c2f341d473a",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 6.6,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 2.07,
+  "parts": 5,
+  "pieces": 5,
+  "pins": 0,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 5,
+  "mass_kg": 2.07,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_proximal": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.3
+   ],
+   "usable": [
+    0.0,
+    2.3
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "proximal_to_middle": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.45
+   ],
+   "usable": [
+    0.0,
+    2.45
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "middle_to_distal": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.45
+   ],
+   "usable": [
+    0.0,
+    2.45
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "distal_to_platform": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.2
+   ],
+   "usable": [
+    0.0,
+    2.2
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

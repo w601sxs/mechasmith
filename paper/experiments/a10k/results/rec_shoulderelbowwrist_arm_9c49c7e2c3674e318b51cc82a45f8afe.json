@@ -1,0 +1,124 @@
+{
+ "category": "shoulderelbowwrist_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_shoulderelbowwrist_arm_9c49c7e2c3674e318b51cc82a45f8afe",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 110.6954,
+  "parts": 32,
+  "pieces": 32,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "shoulder_cheek_0",
+    "b": "shoulder_hub",
+    "bodies": [
+     "rear_frame",
+     "upper_arm"
+    ],
+    "overlap_mm3": 1.0,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_cheek_1",
+    "b": "shoulder_hub",
+    "bodies": [
+     "rear_frame",
+     "upper_arm"
+    ],
+    "overlap_mm3": 1.0,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 110.695,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.7,
+    1.15
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.637,
+   "blocked_by": [
+    "shoulder_cheek_0",
+    "shoulder_cheek_1"
+   ],
+   "blocked_by_lenient": [
+    "top_bridge"
+   ]
+  },
+  "elbow": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.2,
+    1.35
+   ],
+   "usable": [
+    -1.2,
+    1.0125
+   ],
+   "usable_fraction": 0.868,
+   "usable_fraction_lenient": 0.868,
+   "blocked_by": [
+    "upper_bridge_cap"
+   ],
+   "blocked_by_lenient": [
+    "upper_bridge_cap"
+   ]
+  },
+  "wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.45,
+    1.45
+   ],
+   "usable": [
+    -1.45,
+    1.45
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

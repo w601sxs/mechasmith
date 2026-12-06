@@ -1,0 +1,137 @@
+{
+ "mechasmith_report": {
+  "n": 90,
+  "loads": 90,
+  "valid": 87,
+  "valid_lenient": 88,
+  "requirements": 90,
+  "reaches_limits": 90,
+  "reaches_limits_lenient": 90,
+  "solved": 87,
+  "solved_lenient": 88,
+  "median_tokens": 105122,
+  "solved_lenient_by_kind": {
+   "arm": [
+    60,
+    60
+   ],
+   "drone": [
+    10,
+    10
+   ],
+   "gripper": [
+    10,
+    10
+   ],
+   "leg": [
+    8,
+    10
+   ]
+  },
+  "no_slide": {
+   "n": 70,
+   "valid": 67,
+   "solved": 67,
+   "solved_lenient": 68
+  },
+  "slide": {
+   "n": 20,
+   "valid": 20,
+   "solved": 20,
+   "solved_lenient": 20
+  }
+ },
+ "articraft_native": {
+  "n": 90,
+  "loads": 90,
+  "valid": 88,
+  "valid_lenient": 90,
+  "requirements": 90,
+  "reaches_limits": 85,
+  "reaches_limits_lenient": 90,
+  "solved": 84,
+  "solved_lenient": 90,
+  "median_tokens": 191294,
+  "solved_lenient_by_kind": {
+   "arm": [
+    60,
+    60
+   ],
+   "drone": [
+    10,
+    10
+   ],
+   "gripper": [
+    10,
+    10
+   ],
+   "leg": [
+    10,
+    10
+   ]
+  },
+  "no_slide": {
+   "n": 70,
+   "valid": 68,
+   "solved": 64,
+   "solved_lenient": 70
+  },
+  "slide": {
+   "n": 20,
+   "valid": 20,
+   "solved": 20,
+   "solved_lenient": 20
+  }
+ },
+ "published": {
+  "n": 45,
+  "loads": 45,
+  "valid": 27,
+  "valid_lenient": 42,
+  "requirements": 45,
+  "reaches_limits": 26,
+  "reaches_limits_lenient": 29,
+  "solved": 17,
+  "solved_lenient": 26,
+  "median_tokens": null,
+  "solved_lenient_by_kind": {
+   "arm": [
+    15,
+    30
+   ],
+   "drone": [
+    4,
+    5
+   ],
+   "gripper": [
+    4,
+    5
+   ],
+   "leg": [
+    3,
+    5
+   ]
+  },
+  "no_slide": {
+   "n": 35,
+   "valid": 20,
+   "solved": 10,
+   "solved_lenient": 18
+  },
+  "slide": {
+   "n": 10,
+   "valid": 7,
+   "solved": 7,
+   "solved_lenient": 8
+  }
+ },
+ "mechasmith_report_before_slide": {
+  "n": 20,
+  "valid": 2,
+  "solved": 2,
+  "solved_lenient": 2
+ },
+ "fisher_p_solved": 0.4965,
+ "fisher_p_solved_lenient": 0.4972,
+ "fisher_p_reaches_limits_lenient": 1.0
+}

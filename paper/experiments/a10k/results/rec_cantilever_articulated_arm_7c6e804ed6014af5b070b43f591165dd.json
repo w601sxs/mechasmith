@@ -1,0 +1,98 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_7c6e804ed6014af5b070b43f591165dd",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.7,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 35.3,
+  "parts": 5,
+  "pieces": 5,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 35.3,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "tower_yaw": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    -1.35,
+    1.35
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "upper_to_forelink": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    1.15
+   ],
+   "usable": [
+    -0.55,
+    0.3833
+   ],
+   "usable_fraction": 0.549,
+   "usable_fraction_lenient": 0.718,
+   "blocked_by": [
+    "upper_link_body"
+   ],
+   "blocked_by_lenient": [
+    "upper_link_body"
+   ]
+  },
+  "forelink_to_wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    -1.35,
+    0.9
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "forelink_body"
+   ],
+   "blocked_by_lenient": [
+    "forelink_body"
+   ]
+  }
+ }
+}

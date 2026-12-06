@@ -1,0 +1,195 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_robotic_arms_d13e0c2a54754a2aa1ac8d23a87dd008",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 12.8,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=4\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 3 overlaps across 3 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 99.1442,
+  "parts": 10,
+  "pieces": 10,
+  "pins": 2,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 8,
+  "links_with_inertial": 0,
+  "mass_kg": 99.144,
+  "joints": 7,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "shoulder",
+    "upper_arm",
+    "shoulder_yoke",
+    "upper_arm_link"
+   ],
+   [
+    "upper_arm",
+    "forearm",
+    "upper_arm_link",
+    "forearm_link"
+   ],
+   [
+    "forearm",
+    "wrist_pitch",
+    "forearm_link",
+    "wrist_pitch_housing"
+   ],
+   [
+    "shoulder",
+    "upper_arm",
+    "shoulder_yoke",
+    "upper_arm_link"
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    "upper_arm_link",
+    "forearm_link"
+   ],
+   [
+    "forearm",
+    "wrist_pitch",
+    "forearm_link",
+    "wrist_pitch_housing"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "base_yaw": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.15
+   ],
+   "usable": [
+    -1.35,
+    1.15
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.15,
+    2.15
+   ],
+   "usable": [
+    -2.15,
+    1.9708
+   ],
+   "usable_fraction": 0.958,
+   "usable_fraction_lenient": 0.958,
+   "blocked_by": [
+    "base_casting"
+   ],
+   "blocked_by_lenient": [
+    "base_casting"
+   ]
+  },
+  "wrist_pitch_axis": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.85,
+    1.85
+   ],
+   "usable": [
+    -1.85,
+    1.85
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_roll_axis": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "finger_0_slide": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.036
+   ],
+   "usable": [
+    0.0,
+    0.036
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "finger_1_slide": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.036
+   ],
+   "usable": [
+    0.0,
+    0.036
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

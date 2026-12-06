@@ -1,0 +1,130 @@
+{
+ "category": "shoulderelbowwrist_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_shoulderelbowwrist_arm_0004",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=1 notes=0\nPrimary issue: compile passed with warnings.\n</summary>\n\n<warnings>\nWarnings (non-blocking):\n- WARNING [deprecated_test_api] Deprecated AABB-based test helper used; switch to exact visual checks.\n  DEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n</warnings>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nDEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 4.1222,
+  "parts": 21,
+  "pieces": 21,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "arm_beam",
+    "b": "elbow_hub",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 722.9,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "forearm_beam",
+    "b": "wrist_hub",
+    "bodies": [
+     "forearm",
+     "wrist"
+    ],
+    "overlap_mm3": 610.7,
+    "min_extent_mm": 2.5,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 4.122,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "pedestal_to_upper_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.0944,
+    2.3562
+   ],
+   "usable": [
+    -2.0944,
+    0.0
+   ],
+   "usable_fraction": 0.471,
+   "usable_fraction_lenient": 0.471,
+   "blocked_by": [
+    "shoulder_carrier"
+   ],
+   "blocked_by_lenient": [
+    "shoulder_carrier"
+   ]
+  },
+  "upper_arm_to_forearm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.0944,
+    2.3562
+   ],
+   "usable": [
+    -1.3963,
+    0.0
+   ],
+   "usable_fraction": 0.314,
+   "usable_fraction_lenient": 0.397,
+   "blocked_by": [
+    "arm_beam",
+    "elbow_bridge"
+   ],
+   "blocked_by_lenient": [
+    "arm_beam",
+    "elbow_bridge"
+   ]
+  },
+  "forearm_to_wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.5708,
+    1.5708
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.667,
+   "blocked_by": [
+    "wrist_plate_left",
+    "wrist_plate_right"
+   ],
+   "blocked_by_lenient": [
+    "wrist_bridge"
+   ]
+  }
+ }
+}

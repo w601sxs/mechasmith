@@ -1,0 +1,123 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_a8555910d9c044f5a47d6adcbaac71eb",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.6,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=3\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 2 overlaps across 2 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 7.05,
+  "parts": 4,
+  "pieces": 4,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 7.05,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "primary_link",
+    "secondary_link",
+    null,
+    null
+   ],
+   [
+    "secondary_link",
+    "wrist_face",
+    null,
+    null
+   ],
+   [
+    "primary_link",
+    "secondary_link",
+    null,
+    null
+   ],
+   [
+    "secondary_link",
+    "wrist_face",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.45,
+    1.15
+   ],
+   "usable": [
+    -0.225,
+    0.0
+   ],
+   "usable_fraction": 0.141,
+   "usable_fraction_lenient": 0.401,
+   "blocked_by": [
+    "base_shell"
+   ],
+   "blocked_by_lenient": [
+    "base_shell"
+   ]
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.2,
+    1.45
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "primary_link_body"
+   ],
+   "blocked_by_lenient": []
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.1,
+    1.1
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "secondary_link_body"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

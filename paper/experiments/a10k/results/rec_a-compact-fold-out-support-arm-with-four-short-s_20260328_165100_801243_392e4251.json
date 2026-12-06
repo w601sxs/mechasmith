@@ -1,0 +1,121 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_a-compact-fold-out-support-arm-with-four-short-s_20260328_165100_801243_392e4251",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 4.9,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 0.0954,
+  "parts": 22,
+  "pieces": 22,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 0,
+  "mass_kg": 0.095,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_link1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.75,
+    0.75
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "fork_lower",
+    "fork_upper"
+   ],
+   "blocked_by_lenient": []
+  },
+  "link1_to_link2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.75,
+    0.75
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "core",
+    "fork_lower",
+    "fork_upper"
+   ],
+   "blocked_by_lenient": []
+  },
+  "link2_to_link3": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.75,
+    0.75
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "core",
+    "fork_lower",
+    "fork_upper"
+   ],
+   "blocked_by_lenient": []
+  },
+  "link3_to_link4": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.75,
+    0.75
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "core",
+    "fork_lower",
+    "fork_upper"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

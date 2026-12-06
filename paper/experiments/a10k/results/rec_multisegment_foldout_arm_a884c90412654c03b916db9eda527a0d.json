@@ -1,0 +1,300 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_a884c90412654c03b916db9eda527a0d",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.6,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=9\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 8 overlaps across 4 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 8.7058,
+  "parts": 67,
+  "pieces": 67,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "near_clevis_cheek",
+    "b": "shoulder_bolt",
+    "bodies": [
+     "foot",
+     "long_link_0"
+    ],
+    "overlap_mm3": 6035.8,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "far_clevis_cheek",
+    "b": "shoulder_bolt",
+    "bodies": [
+     "foot",
+     "long_link_0"
+    ],
+    "overlap_mm3": 6035.8,
+    "min_extent_mm": 12.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "near_plate",
+    "b": "shoulder_bolt",
+    "bodies": [
+     "long_link_0",
+     "short_link_0"
+    ],
+    "overlap_mm3": 3207.8,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "far_plate",
+    "b": "shoulder_bolt",
+    "bodies": [
+     "long_link_0",
+     "short_link_0"
+    ],
+    "overlap_mm3": 3207.2,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "near_plate",
+    "b": "shoulder_bolt",
+    "bodies": [
+     "short_link_0",
+     "long_link_1"
+    ],
+    "overlap_mm3": 2956.3,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "far_plate",
+    "b": "shoulder_bolt",
+    "bodies": [
+     "short_link_0",
+     "long_link_1"
+    ],
+    "overlap_mm3": 2956.3,
+    "min_extent_mm": 8.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "near_plate",
+    "b": "wrist_shoulder_bolt",
+    "bodies": [
+     "long_link_1",
+     "tray_bracket"
+    ],
+    "overlap_mm3": 2806.8,
+    "min_extent_mm": 7.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "far_plate",
+    "b": "wrist_shoulder_bolt",
+    "bodies": [
+     "long_link_1",
+     "tray_bracket"
+    ],
+    "overlap_mm3": 2803.8,
+    "min_extent_mm": 7.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 0,
+  "mass_kg": 8.706,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "foot",
+    "long_link_0",
+    "near_clevis_cheek",
+    "shoulder_bolt"
+   ],
+   [
+    "foot",
+    "long_link_0",
+    "far_clevis_cheek",
+    "shoulder_bolt"
+   ],
+   [
+    "long_link_0",
+    "short_link_0",
+    "near_plate",
+    "shoulder_bolt"
+   ],
+   [
+    "long_link_0",
+    "short_link_0",
+    "far_plate",
+    "shoulder_bolt"
+   ],
+   [
+    "long_link_1",
+    "short_link_0",
+    "shoulder_bolt",
+    "near_plate"
+   ],
+   [
+    "long_link_1",
+    "short_link_0",
+    "shoulder_bolt",
+    "far_plate"
+   ],
+   [
+    "long_link_1",
+    "tray_bracket",
+    "near_plate",
+    "wrist_shoulder_bolt"
+   ],
+   [
+    "long_link_1",
+    "tray_bracket",
+    "far_plate",
+    "wrist_shoulder_bolt"
+   ],
+   [
+    "foot",
+    "long_link_0",
+    "near_clevis_cheek",
+    "shoulder_bolt"
+   ],
+   [
+    "foot",
+    "long_link_0",
+    "far_clevis_cheek",
+    "shoulder_bolt"
+   ],
+   [
+    "long_link_0",
+    "short_link_0",
+    "near_plate",
+    "shoulder_bolt"
+   ],
+   [
+    "long_link_0",
+    "short_link_0",
+    "far_plate",
+    "shoulder_bolt"
+   ],
+   [
+    "long_link_1",
+    "short_link_0",
+    "shoulder_bolt",
+    "near_plate"
+   ],
+   [
+    "long_link_1",
+    "short_link_0",
+    "shoulder_bolt",
+    "far_plate"
+   ],
+   [
+    "long_link_1",
+    "tray_bracket",
+    "near_plate",
+    "wrist_shoulder_bolt"
+   ],
+   [
+    "long_link_1",
+    "tray_bracket",
+    "far_plate",
+    "wrist_shoulder_bolt"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "foot_to_long": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.32,
+    0.4
+   ],
+   "usable": [
+    -0.32,
+    0.4
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "long_to_short": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.38,
+    0.42
+   ],
+   "usable": [
+    -0.38,
+    0.42
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "short_to_long": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.36,
+    0.44
+   ],
+   "usable": [
+    -0.36,
+    0.44
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "long_to_tray": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    0.62
+   ],
+   "usable": [
+    -0.55,
+    0.62
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

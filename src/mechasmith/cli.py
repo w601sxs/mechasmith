@@ -147,7 +147,8 @@ def _build(args) -> dict:
               "scene": str(scene), "urdf": str(urdf_path), "mass": checks.mass_report(manifest)}
     if args.sim:
         report["sim_model"] = str(out / f"robot_{args.sim}.xml")
-    home = dz.home
+    home = robot.to_qpos(dz.home)          # MuJoCo units (slides in m) from here on
+    poses = {k: robot.to_qpos(v) for k, v in dz.poses.items()}
     if args.no_sweep:
         pg = checks.PosedGeometry(scene)
         pg.set_pose(home)
@@ -155,7 +156,7 @@ def _build(args) -> dict:
     else:
         report["interference"] = checks.interference_report(scene, steps=args.steps, base_pose=home)
     report["renders"] = [str(render.contact_sheet(scene, out / "views.png", qpos=home, title=robot.name))]
-    for name, pose in dz.poses.items():
+    for name, pose in poses.items():
         report["renders"].append(str(render.contact_sheet(scene, out / f"pose_{name}.png", qpos=pose,
                                                           title=f"{robot.name}: {name}")))
     if robot.rotors:
@@ -170,7 +171,7 @@ def _build(args) -> dict:
                 title=f"{robot.name}: after {st['seconds']} s holding HOME ({'standing' if st['stands'] else 'FELL'})")))
     if not robot.floating and dz.tool_site:
         report["arm"] = sim.arm_test(scene, home, dz.tool_site, dz.payload_kg)
-    report["viewer"] = str(viewer.write_viewer(out, {"home": home, **dz.poses}, report))
+    report["viewer"] = str(viewer.write_viewer(out, {"home": dz.home, **dz.poses}, report))
     report["timing_s"] = {"export": round(t_export, 1), "total": round(time.time() - t0, 1)}
     (out / "report.json").write_text(json.dumps(report, indent=2))
     return report

@@ -1,0 +1,112 @@
+{
+ "category": "shoulderelbowwrist_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_shoulderelbowwrist_arm_0f0aeb6a8f8f4143b1bb6ebd174ed612",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.2,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 7.45,
+  "parts": 22,
+  "pieces": 22,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "root_bracket_body",
+    "b": "upper_arm_root_block",
+    "bodies": [
+     "root_bracket",
+     "upper_arm"
+    ],
+    "overlap_mm3": 198.0,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 7.45,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.35,
+    1.2
+   ],
+   "usable": [
+    -0.1167,
+    0.7
+   ],
+   "usable_fraction": 0.527,
+   "usable_fraction_lenient": 0.871,
+   "blocked_by": [
+    "root_bracket_body"
+   ],
+   "blocked_by_lenient": [
+    "root_bracket_body"
+   ]
+  },
+  "elbow_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.9,
+    1.1
+   ],
+   "usable": [
+    -0.9,
+    0.9167
+   ],
+   "usable_fraction": 0.908,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "upper_arm_elbow_ear_left",
+    "upper_arm_elbow_ear_right"
+   ],
+   "blocked_by_lenient": []
+  },
+  "wrist_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.8,
+    0.9
+   ],
+   "usable": [
+    -0.6,
+    0.6
+   ],
+   "usable_fraction": 0.706,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "forearm_wrist_anchor"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -1,0 +1,322 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_robotic_arms_0005",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 8.7,
+  "feedback": ", elem_a='shoulder_right_sleeve', elem_b='shoulder_hub': Upper-arm shoulder hub sits inside the carriage bearing sleeves.\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('forearm', 'upper_arm'), elem_a='elbow_left_sleeve', elem_b='elbow_hub': Forearm elbow hub nests in reinforced elbow collars.\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('forearm', 'upper_arm'), elem_a='elbow_right_sleeve', elem_b='elbow_hub': Forearm elbow hub nests in reinforced elbow collars.\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('forearm', 'wrist_head'), elem_a='wrist_left_sleeve', elem_b='wrist_hub': Wrist pitch hub nests inside the forearm wrist collars.\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('forearm', 'wrist_head'), elem_a='wrist_right_sleeve', elem_b='wrist_hub': Wrist pitch hub nests inside the forearm wrist collars.\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('tool_flange', 'wrist_head'), elem_a='roll_bearing', elem_b='roll_spindle': Tool spindle is captured by the wrist roll bearing.\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nDEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\nOverlaps detected but allowed by justification: 8 overlaps across 5 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 131.5,
+  "parts": 79,
+  "pieces": 79,
+  "pins": 5,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "shoulder_left_sleeve",
+    "b": "shoulder_hub",
+    "bodies": [
+     "shoulder_carriage",
+     "upper_arm"
+    ],
+    "overlap_mm3": 236905.0,
+    "min_extent_mm": 25.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_right_sleeve",
+    "b": "shoulder_hub",
+    "bodies": [
+     "shoulder_carriage",
+     "upper_arm"
+    ],
+    "overlap_mm3": 236905.0,
+    "min_extent_mm": 25.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "elbow_left_sleeve",
+    "b": "elbow_hub",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 126307.6,
+    "min_extent_mm": 17.5,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "elbow_right_sleeve",
+    "b": "elbow_hub",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 126307.6,
+    "min_extent_mm": 17.5,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "wrist_left_sleeve",
+    "b": "wrist_hub",
+    "bodies": [
+     "forearm",
+     "wrist_head"
+    ],
+    "overlap_mm3": 72376.3,
+    "min_extent_mm": 16.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "wrist_right_sleeve",
+    "b": "wrist_hub",
+    "bodies": [
+     "forearm",
+     "wrist_head"
+    ],
+    "overlap_mm3": 72376.3,
+    "min_extent_mm": 16.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "roll_bearing",
+    "b": "roll_spindle",
+    "bodies": [
+     "wrist_head",
+     "tool_flange"
+    ],
+    "overlap_mm3": 61399.5,
+    "min_extent_mm": 25.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 6,
+  "mass_kg": 131.5,
+  "joints": 5,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "base",
+    "shoulder_carriage",
+    "slew_base_ring",
+    "yaw_turntable"
+   ],
+   [
+    "shoulder_carriage",
+    "upper_arm",
+    "shoulder_left_sleeve",
+    "shoulder_hub"
+   ],
+   [
+    "shoulder_carriage",
+    "upper_arm",
+    "shoulder_right_sleeve",
+    "shoulder_hub"
+   ],
+   [
+    "upper_arm",
+    "forearm",
+    "elbow_left_sleeve",
+    "elbow_hub"
+   ],
+   [
+    "upper_arm",
+    "forearm",
+    "elbow_right_sleeve",
+    "elbow_hub"
+   ],
+   [
+    "forearm",
+    "wrist_head",
+    "wrist_left_sleeve",
+    "wrist_hub"
+   ],
+   [
+    "forearm",
+    "wrist_head",
+    "wrist_right_sleeve",
+    "wrist_hub"
+   ],
+   [
+    "wrist_head",
+    "tool_flange",
+    "roll_bearing",
+    "roll_spindle"
+   ],
+   [
+    "base",
+    "shoulder_carriage",
+    "slew_base_ring",
+    "yaw_turntable"
+   ],
+   [
+    "shoulder_carriage",
+    "upper_arm",
+    "shoulder_left_sleeve",
+    "shoulder_hub"
+   ],
+   [
+    "shoulder_carriage",
+    "upper_arm",
+    "shoulder_right_sleeve",
+    "shoulder_hub"
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    "elbow_left_sleeve",
+    "elbow_hub"
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    "elbow_right_sleeve",
+    "elbow_hub"
+   ],
+   [
+    "forearm",
+    "wrist_head",
+    "wrist_left_sleeve",
+    "wrist_hub"
+   ],
+   [
+    "forearm",
+    "wrist_head",
+    "wrist_right_sleeve",
+    "wrist_hub"
+   ],
+   [
+    "tool_flange",
+    "wrist_head",
+    "roll_bearing",
+    "roll_spindle"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "base_yaw": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.6,
+    2.6
+   ],
+   "usable": [
+    -2.6,
+    2.6
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.2,
+    1.35
+   ],
+   "usable": [
+    -1.0,
+    0.675
+   ],
+   "usable_fraction": 0.657,
+   "usable_fraction_lenient": 0.701,
+   "blocked_by": [
+    "base_plate",
+    "shoulder_bridge",
+    "slew_base_ring"
+   ],
+   "blocked_by_lenient": [
+    "base_plate",
+    "shoulder_bridge",
+    "slew_base_ring"
+   ]
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.5,
+    1.45
+   ],
+   "usable": [
+    -1.5,
+    1.2083
+   ],
+   "usable_fraction": 0.918,
+   "usable_fraction_lenient": 0.918,
+   "blocked_by": [
+    "elbow_bridge"
+   ],
+   "blocked_by_lenient": [
+    "elbow_bridge"
+   ]
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.9,
+    1.9
+   ],
+   "usable": [
+    -1.425,
+    1.1083
+   ],
+   "usable_fraction": 0.667,
+   "usable_fraction_lenient": 0.708,
+   "blocked_by": [
+    "forearm_keel",
+    "wrist_bridge"
+   ],
+   "blocked_by_lenient": [
+    "forearm_keel",
+    "wrist_bridge"
+   ]
+  },
+  "wrist_roll": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

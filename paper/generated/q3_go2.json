@@ -1,0 +1,94 @@
+[
+  {
+    "model": "clean",
+    "target": "",
+    "severity": 0.0,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.10404248483123417,
+      0.010399256270775405
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.10404092033602397,
+      0.010398719502256515
+    ]
+  },
+  {
+    "model": "anchor_shift",
+    "target": "FL_calf",
+    "severity": 20,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.10030974755717532,
+      0.0008692347226300428
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.10074022621020774,
+      0.01867583674668022
+    ]
+  },
+  {
+    "model": "axis_tilt",
+    "target": "FL_calf_joint",
+    "severity": 180,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.09054006354352645,
+      0.009644017969342125
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.6016807225402242,
+      0.0017763930995869826
+    ]
+  },
+  {
+    "model": "foot_offset",
+    "target": "FL_foot_collision",
+    "severity": 20,
+    "dr": false,
+    "seeds": 3,
+    "on_train_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_train_model_speed_err": [
+      0.10041310514391975,
+      0.0047389156263088
+    ],
+    "on_correct_model_fall_rate": [
+      0.0,
+      0.0
+    ],
+    "on_correct_model_speed_err": [
+      0.1809390672948895,
+      0.07708601066842759
+    ]
+  }
+]

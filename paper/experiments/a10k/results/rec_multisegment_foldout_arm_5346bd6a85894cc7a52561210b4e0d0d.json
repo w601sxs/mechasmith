@@ -1,0 +1,204 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_5346bd6a85894cc7a52561210b4e0d0d",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.5,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=6\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 1 overlaps across 1 part pair(s).\nOverlaps detected but allowed by justification: 4 overlaps across 4 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 8.25,
+  "parts": 5,
+  "pieces": 5,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "link_1_body",
+    "b": "link_2_body",
+    "bodies": [
+     "link_1",
+     "link_2"
+    ],
+    "overlap_mm3": 272.0,
+    "min_extent_mm": 1.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "link_2_body",
+    "b": "link_3_body",
+    "bodies": [
+     "link_2",
+     "link_3"
+    ],
+    "overlap_mm3": 272.0,
+    "min_extent_mm": 1.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "link_3_body",
+    "b": "platform_bracket_body",
+    "bodies": [
+     "link_3",
+     "platform_bracket"
+    ],
+    "overlap_mm3": 272.0,
+    "min_extent_mm": 1.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "spine_body",
+    "b": "link_1_body",
+    "bodies": [
+     "spine",
+     "link_1"
+    ],
+    "overlap_mm3": 191.3,
+    "min_extent_mm": 1.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 5,
+  "mass_kg": 8.25,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "spine",
+    "link_1",
+    null,
+    null
+   ],
+   [
+    "link_1",
+    "link_2",
+    null,
+    null
+   ],
+   [
+    "link_2",
+    "link_3",
+    null,
+    null
+   ],
+   [
+    "link_3",
+    "platform_bracket",
+    null,
+    null
+   ],
+   [
+    "link_1",
+    "spine",
+    null,
+    null
+   ],
+   [
+    "link_1",
+    "link_2",
+    null,
+    null
+   ],
+   [
+    "link_2",
+    "link_3",
+    null,
+    null
+   ],
+   [
+    "link_3",
+    "platform_bracket",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "spine_to_link_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    1.45
+   ],
+   "usable": [
+    -0.55,
+    1.45
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "link_1_to_link_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.1,
+    1.45
+   ],
+   "usable": [
+    -1.1,
+    1.45
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "link_2_to_link_3": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.1,
+    1.45
+   ],
+   "usable": [
+    -1.1,
+    1.45
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "link_3_to_platform_bracket": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.0,
+    1.15
+   ],
+   "usable": [
+    -1.0,
+    1.15
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

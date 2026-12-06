@@ -27,7 +27,8 @@ Parts are placed only by connection, root outward:
   if it touches \code{base}; otherwise it raises an error reporting the gap.
 \item \code{joint(name, actuator, range)} makes a placed servo or motor the joint between its
   case and its output; \code{hinge} adds an unactuated pin whose axis must pass through both
-  parts, and a hinge between parts already connected closes a kinematic loop.
+  parts, and a hinge between parts already connected closes a kinematic loop; \code{slide} adds a
+  prismatic joint whose part must touch its rail at home and at both ends of its travel.
 \item Higher-level constructors are built from these: \code{link} draws a printed link around a
   servo, cut clear of its swept volume and pocketed for the next one; \code{chain} builds a limb
   from a joint table; \code{rotor} adds thrust and reaction torque.
@@ -38,7 +39,8 @@ which catches over-constrained mistakes. Stated precisely, let an assembly after
 calls be the graph $G_k=(V_k,E_k)$ whose vertices are the registered parts and whose edges are the
 contacts the calls established (a face-to-face seat for \code{fasten}, a measured contact of at
 most the touch tolerance for \code{attach}, the case--output pair of an actuator for
-\code{joint}, and a pin axis passing through both parts for \code{hinge}).
+\code{joint}, a pin axis passing through both parts for \code{hinge}, and a measured contact at
+home and at both ends of the travel for \code{slide}).
 
 \paragraph{Invariant.} For every $k$, every part in $V_k$ is reachable from the root in $G_k$, and
 every edge of $E_k$ joins two parts whose geometry satisfies that edge's contact condition at the

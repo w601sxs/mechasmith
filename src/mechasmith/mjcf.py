@@ -94,9 +94,11 @@ def build_spec(robot: Robot, out_dir: Path, base_height: float = 0.0, sim: str |
         pj = robot.parent_joint(link)
         if pj is not None:
             a = pj.actuator
+            slide = pj.kind == "slide"
             jnt = body.add_joint(
-                name=pj.name, type=mujoco.mjtJoint.mjJNT_HINGE, axis=pj.axis,
-                range=pj.range, limited=mujoco.mjtLimited.mjLIMITED_TRUE,
+                name=pj.name, type=mujoco.mjtJoint.mjJNT_SLIDE if slide else mujoco.mjtJoint.mjJNT_HINGE,
+                axis=pj.axis, range=[v * 1e-3 for v in pj.range] if slide else pj.range,
+                limited=mujoco.mjtLimited.mjLIMITED_TRUE,
                 damping=pj.damping if pj.damping is not None else (a.damping if a else 0.0),
                 frictionloss=a.frictionloss if a else 0.0,
                 armature=pj.armature if pj.armature is not None else (a.armature if a else 0.0),
@@ -145,7 +147,8 @@ def build_spec(robot: Robot, out_dir: Path, base_height: float = 0.0, sim: str |
 
         manifest["bodies"][link.name] = {"origin_mm": origin.tolist(), "mass": m, "parts": parts_meta,
                                          "parent": pj.parent.name if pj else None,
-                                         "joint": None if pj is None else {"name": pj.name, "axis": pj.axis.tolist(),
+                                         "joint": None if pj is None else {"name": pj.name, "type": pj.kind,
+                                                                          "axis": pj.axis.tolist(),
                                                                           "range": list(pj.range), "pin_mm": pj.pin}}
         for j in robot.children(link):
             add_link(j.child, body, origin)
@@ -199,9 +202,9 @@ def build_spec(robot: Robot, out_dir: Path, base_height: float = 0.0, sim: str |
                 act.set_to_position(kp=a.kp, dampratio=a.dampratio)
             else:
                 act.set_to_position(kp=a.kp, kv=a.kv)
-            act.ctrlrange = list(j.range)
+            act.ctrlrange = [v * 1e-3 for v in j.range] if j.kind == "slide" else list(j.range)
 
-    manifest["joints"] = [{"name": j.name, "parent": j.parent.name, "child": j.child.name,
+    manifest["joints"] = [{"name": j.name, "type": j.kind, "parent": j.parent.name, "child": j.child.name,
                            "anchor_mm": j.anchor.tolist(), "axis": j.axis.tolist(),
                            "range": list(j.range),
                            "actuator": (j.actuator.source if j.actuator else None)} for j in robot.joints]
@@ -369,6 +372,7 @@ def hover_trim(model, pose: dict | None = None):
 def _with_keys(spec, robot: Robot, keyframes: dict | None):
     """Compile `spec`, adding the hover key (rotorcraft) and one key per keyframe pose."""
     import numpy as np
+    keyframes = {k: robot.to_qpos(v) for k, v in (keyframes or {}).items()} or None
     model = spec.compile()  # raises with a clear message if the model is invalid
     has_joint_acts = bool(np.any(model.actuator_trntype == mujoco.mjtTrn.mjTRN_JOINT))
     if robot.rotors and robot.floating:

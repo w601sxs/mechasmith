@@ -1,0 +1,122 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_1820bb84a237429987e465cfb8023e3b",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 5.3148,
+  "parts": 55,
+  "pieces": 55,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 0,
+  "mass_kg": 5.315,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_segment_0": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.5708,
+    1.5708
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.083,
+   "blocked_by": [
+    "root_yoke"
+   ],
+   "blocked_by_lenient": [
+    "root_yoke"
+   ]
+  },
+  "segment_0_to_segment_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.5708,
+    1.5708
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.083,
+   "blocked_by": [
+    "distal_lug"
+   ],
+   "blocked_by_lenient": [
+    "distal_lug"
+   ]
+  },
+  "segment_1_to_segment_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.5708,
+    1.5708
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.083,
+   "blocked_by": [
+    "distal_lug"
+   ],
+   "blocked_by_lenient": [
+    "distal_lug"
+   ]
+  },
+  "segment_2_to_segment_3": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.5708,
+    1.5708
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.083,
+   "blocked_by": [
+    "distal_lug"
+   ],
+   "blocked_by_lenient": [
+    "distal_lug"
+   ]
+  }
+ }
+}

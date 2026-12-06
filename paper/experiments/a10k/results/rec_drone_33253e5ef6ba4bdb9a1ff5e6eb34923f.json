@@ -1,0 +1,91 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 4,
+ "record": "rec_drone_33253e5ef6ba4bdb9a1ff5e6eb34923f",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 6.9,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 159.7376,
+  "parts": 20,
+  "pieces": 20,
+  "pins": 2,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "tail_fin_saddle",
+    "b": "fin_root_fairing",
+    "bodies": [
+     "fuselage",
+     "vertical_fin"
+    ],
+    "overlap_mm3": 12600.2,
+    "min_extent_mm": 0.5,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 0,
+  "mass_kg": 159.738,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "fuselage_to_propeller": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "fuselage_to_camera_pod": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.7,
+    0.55
+   ],
+   "usable": [
+    -0.7,
+    0.3208
+   ],
+   "usable_fraction": 0.817,
+   "usable_fraction_lenient": 0.817,
+   "blocked_by": [
+    "fuselage_shell"
+   ],
+   "blocked_by_lenient": [
+    "fuselage_shell"
+   ]
+  }
+ }
+}

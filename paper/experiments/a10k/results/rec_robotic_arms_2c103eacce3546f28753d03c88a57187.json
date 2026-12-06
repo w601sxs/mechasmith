@@ -1,0 +1,96 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 3,
+ "record": "rec_robotic_arms_2c103eacce3546f28753d03c88a57187",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.7,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 144.0,
+  "parts": 29,
+  "pieces": 29,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 5,
+  "mass_kg": 144.0,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_yaw": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.8,
+    2.8
+   ],
+   "usable": [
+    -2.8,
+    2.8
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.15,
+    2.2
+   ],
+   "usable": [
+    -0.15,
+    0.1833
+   ],
+   "usable_fraction": 0.142,
+   "usable_fraction_lenient": 0.142,
+   "blocked_by": [
+    "elbow_bridge_top"
+   ],
+   "blocked_by_lenient": [
+    "elbow_bridge_top"
+   ]
+  },
+  "wrist_roll": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -2.3562,
+    2.3562
+   ],
+   "usable_fraction": 0.75,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "wrist_support_ring"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

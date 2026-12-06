@@ -1,0 +1,30 @@
+{
+ "id": "a10k_opposed_twinslide_gripper_4",
+ "kind": "prompt",
+ "brief": "A heavy block gripper with mirrored slides. A grounded housing carries two wide jaw carriages and short stepped fingers, with the carriage bodies clearly larger than the fingers they support. The mirrored carriages are separate prismatic joints on a common axis.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   0,
+   0
+  ],
+  "prismatic": [
+   2,
+   2
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Two mirrored jaw carriages as separate prismatic joints on a common axis; fingers fixed to carriages; housing grounded.",
+ "a10k": {
+  "record": "rec_opposed_twinslide_gripper_654da5272cbb46d8988849d0013d90e2",
+  "category": "opposed_twinslide_gripper",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

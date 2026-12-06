@@ -1,0 +1,163 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_e3473cf01e124edaa9bb654d3f01e589",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.2,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=7\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 1 overlaps across 1 part pair(s).\nOverlaps detected but allowed by justification: 2 overlaps across 2 part pair(s).\nOverlaps detected but allowed by justification: 4 overlaps across 4 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 0.0667,
+  "parts": 6,
+  "pieces": 6,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 0,
+  "mass_kg": 0.067,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "base",
+    "link_1",
+    null,
+    null
+   ],
+   [
+    "link_1",
+    "link_2",
+    null,
+    null
+   ],
+   [
+    "link_2",
+    "link_3",
+    null,
+    null
+   ],
+   [
+    "link_3",
+    "link_4",
+    null,
+    null
+   ],
+   [
+    "base",
+    "link_1",
+    null,
+    null
+   ],
+   [
+    "link_1",
+    "link_2",
+    null,
+    null
+   ],
+   [
+    "link_2",
+    "link_3",
+    null,
+    null
+   ],
+   [
+    "link_3",
+    "link_4",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_link_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.05,
+    1.05
+   ],
+   "usable": [
+    -0.175,
+    0.175
+   ],
+   "usable_fraction": 0.167,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "base_body"
+   ],
+   "blocked_by_lenient": []
+  },
+  "link_1_to_link_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.05,
+    1.05
+   ],
+   "usable": [
+    -0.175,
+    0.175
+   ],
+   "usable_fraction": 0.167,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "link_1_body"
+   ],
+   "blocked_by_lenient": []
+  },
+  "link_2_to_link_3": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.05,
+    1.05
+   ],
+   "usable": [
+    -0.175,
+    0.175
+   ],
+   "usable_fraction": 0.167,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "link_2_body"
+   ],
+   "blocked_by_lenient": []
+  },
+  "link_3_to_link_4": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.05,
+    1.05
+   ],
+   "usable": [
+    -0.175,
+    0.175
+   ],
+   "usable_fraction": 0.167,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "link_3_body"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

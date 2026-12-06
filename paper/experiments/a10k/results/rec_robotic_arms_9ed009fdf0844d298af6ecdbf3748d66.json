@@ -1,0 +1,456 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_robotic_arms_9ed009fdf0844d298af6ecdbf3748d66",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=6\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 5 overlaps across 5 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 189.1141,
+  "parts": 106,
+  "pieces": 106,
+  "pins": 5,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "yaw_socket",
+    "b": "yaw_drum",
+    "bodies": [
+     "pedestal",
+     "turret"
+    ],
+    "overlap_mm3": 6822863.9,
+    "min_extent_mm": 80.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_pin",
+    "b": "shoulder_bearing",
+    "bodies": [
+     "turret",
+     "upper_arm"
+    ],
+    "overlap_mm3": 995173.4,
+    "min_extent_mm": 76.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "roll_hub",
+    "b": "flange_coupler",
+    "bodies": [
+     "wrist",
+     "tool_flange"
+    ],
+    "overlap_mm3": 602639.5,
+    "min_extent_mm": 90.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "elbow_pin",
+    "b": "elbow_bearing",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 479292.3,
+    "min_extent_mm": 60.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "yaw_socket",
+    "b": "turret_deck",
+    "bodies": [
+     "pedestal",
+     "turret"
+    ],
+    "overlap_mm3": 329121.5,
+    "min_extent_mm": 2.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "wrist_pin",
+    "b": "wrist_bearing",
+    "bodies": [
+     "forearm",
+     "wrist"
+    ],
+    "overlap_mm3": 216527.3,
+    "min_extent_mm": 48.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "wrist_gearbox",
+    "b": "flange_coupler",
+    "bodies": [
+     "wrist",
+     "tool_flange"
+    ],
+    "overlap_mm3": 15859.1,
+    "min_extent_mm": 2.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "roll_bolt_0",
+    "b": "tool_faceplate",
+    "bodies": [
+     "wrist",
+     "tool_flange"
+    ],
+    "overlap_mm3": 311.4,
+    "min_extent_mm": 4.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "roll_bolt_1",
+    "b": "tool_faceplate",
+    "bodies": [
+     "wrist",
+     "tool_flange"
+    ],
+    "overlap_mm3": 311.4,
+    "min_extent_mm": 4.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "roll_bolt_2",
+    "b": "tool_faceplate",
+    "bodies": [
+     "wrist",
+     "tool_flange"
+    ],
+    "overlap_mm3": 311.4,
+    "min_extent_mm": 4.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "roll_bolt_3",
+    "b": "tool_faceplate",
+    "bodies": [
+     "wrist",
+     "tool_flange"
+    ],
+    "overlap_mm3": 311.4,
+    "min_extent_mm": 4.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "roll_bolt_4",
+    "b": "tool_faceplate",
+    "bodies": [
+     "wrist",
+     "tool_flange"
+    ],
+    "overlap_mm3": 311.4,
+    "min_extent_mm": 4.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "roll_bolt_5",
+    "b": "tool_faceplate",
+    "bodies": [
+     "wrist",
+     "tool_flange"
+    ],
+    "overlap_mm3": 311.4,
+    "min_extent_mm": 4.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "upper_side_strap_0",
+    "b": "elbow_bolt_2",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 236.9,
+    "min_extent_mm": 2.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "upper_side_strap_0",
+    "b": "elbow_bolt_3",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 236.9,
+    "min_extent_mm": 2.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "upper_side_strap_0",
+    "b": "elbow_bolt_4",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 236.9,
+    "min_extent_mm": 2.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "roll_bolt_0",
+    "b": "flange_coupler",
+    "bodies": [
+     "wrist",
+     "tool_flange"
+    ],
+    "overlap_mm3": 49.7,
+    "min_extent_mm": 1.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "roll_bolt_1",
+    "b": "flange_coupler",
+    "bodies": [
+     "wrist",
+     "tool_flange"
+    ],
+    "overlap_mm3": 49.7,
+    "min_extent_mm": 1.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "roll_bolt_2",
+    "b": "flange_coupler",
+    "bodies": [
+     "wrist",
+     "tool_flange"
+    ],
+    "overlap_mm3": 49.7,
+    "min_extent_mm": 1.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "roll_bolt_3",
+    "b": "flange_coupler",
+    "bodies": [
+     "wrist",
+     "tool_flange"
+    ],
+    "overlap_mm3": 49.7,
+    "min_extent_mm": 1.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "roll_bolt_4",
+    "b": "flange_coupler",
+    "bodies": [
+     "wrist",
+     "tool_flange"
+    ],
+    "overlap_mm3": 49.7,
+    "min_extent_mm": 1.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "roll_bolt_5",
+    "b": "flange_coupler",
+    "bodies": [
+     "wrist",
+     "tool_flange"
+    ],
+    "overlap_mm3": 49.7,
+    "min_extent_mm": 1.5,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 0,
+  "mass_kg": 189.114,
+  "joints": 5,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "pedestal",
+    "turret",
+    "yaw_socket",
+    "yaw_drum"
+   ],
+   [
+    "turret",
+    "upper_arm",
+    "shoulder_pin",
+    "shoulder_bearing"
+   ],
+   [
+    "upper_arm",
+    "forearm",
+    "elbow_pin",
+    "elbow_bearing"
+   ],
+   [
+    "forearm",
+    "wrist",
+    "wrist_pin",
+    "wrist_bearing"
+   ],
+   [
+    "wrist",
+    "tool_flange",
+    "roll_hub",
+    "flange_coupler"
+   ],
+   [
+    "pedestal",
+    "turret",
+    "yaw_socket",
+    "yaw_drum"
+   ],
+   [
+    "turret",
+    "upper_arm",
+    "shoulder_pin",
+    "shoulder_bearing"
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    "elbow_pin",
+    "elbow_bearing"
+   ],
+   [
+    "forearm",
+    "wrist",
+    "wrist_pin",
+    "wrist_bearing"
+   ],
+   [
+    "tool_flange",
+    "wrist",
+    "roll_hub",
+    "flange_coupler"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "base_yaw": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.75,
+    1.05
+   ],
+   "usable": [
+    -0.4375,
+    1.05
+   ],
+   "usable_fraction": 0.826,
+   "usable_fraction_lenient": 0.861,
+   "blocked_by": [
+    "shoulder_adapter"
+   ],
+   "blocked_by_lenient": [
+    "shoulder_adapter"
+   ]
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.2,
+    1.35
+   ],
+   "usable": [
+    -0.7,
+    0.7875
+   ],
+   "usable_fraction": 0.583,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "upper_side_strap_0"
+   ],
+   "blocked_by_lenient": []
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.4,
+    1.4
+   ],
+   "usable": [
+    -1.4,
+    1.4
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_roll": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -1.5708,
+    1.5708
+   ],
+   "usable_fraction": 0.5,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "roll_hub"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

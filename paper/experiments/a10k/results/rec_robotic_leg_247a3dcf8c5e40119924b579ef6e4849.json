@@ -1,0 +1,112 @@
+{
+ "category": "robotic_leg",
+ "kind": "leg",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_robotic_leg_247a3dcf8c5e40119924b579ef6e4849",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.5,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 30.4792,
+  "parts": 37,
+  "pieces": 37,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "ankle_yoke_bridge",
+    "b": "ankle_hub",
+    "bodies": [
+     "shin",
+     "foot"
+    ],
+    "overlap_mm3": 7390.7,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 30.479,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "hip_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.45,
+    1.1
+   ],
+   "usable": [
+    -0.375,
+    1.1
+   ],
+   "usable_fraction": 0.952,
+   "usable_fraction_lenient": 0.976,
+   "blocked_by": [
+    "hip_yoke_bridge"
+   ],
+   "blocked_by_lenient": [
+    "hip_yoke_bridge"
+   ]
+  },
+  "knee_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.1
+   ],
+   "usable": [
+    0.0,
+    0.35
+   ],
+   "usable_fraction": 0.167,
+   "usable_fraction_lenient": 0.333,
+   "blocked_by": [
+    "knee_yoke_bridge"
+   ],
+   "blocked_by_lenient": [
+    "knee_yoke_bridge",
+    "thigh_rear_spine"
+   ]
+  },
+  "ankle_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.65,
+    0.45
+   ],
+   "usable": [
+    -0.65,
+    0.45
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

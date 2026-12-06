@@ -1,0 +1,139 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_robotic_arms_b04b60f1f1cb48e1a9bf2fe03b9da825",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.5,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 148.0,
+  "parts": 30,
+  "pieces": 30,
+  "pins": 2,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 6,
+  "mass_kg": 148.0,
+  "joints": 5,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_yaw": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.45,
+    1.35
+   ],
+   "usable": [
+    -0.4833,
+    1.35
+   ],
+   "usable_fraction": 0.655,
+   "usable_fraction_lenient": 0.698,
+   "blocked_by": [
+    "yaw_cartridge"
+   ],
+   "blocked_by_lenient": [
+    "turret_core",
+    "yaw_cartridge"
+   ]
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.3,
+    2.3
+   ],
+   "usable": [
+    -1.5333,
+    1.3417
+   ],
+   "usable_fraction": 0.625,
+   "usable_fraction_lenient": 0.667,
+   "blocked_by": [
+    "elbow_motor_cover",
+    "upper_arm_beam"
+   ],
+   "blocked_by_lenient": [
+    "elbow_motor_cover",
+    "upper_arm_beam"
+   ]
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.0,
+    2.0
+   ],
+   "usable": [
+    -1.3333,
+    1.3333
+   ],
+   "usable_fraction": 0.667,
+   "usable_fraction_lenient": 0.75,
+   "blocked_by": [
+    "forearm_beam",
+    "wrist_pitch_drive_cover"
+   ],
+   "blocked_by_lenient": [
+    "forearm_beam",
+    "wrist_pitch_drive_cover"
+   ]
+  },
+  "wrist_roll": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

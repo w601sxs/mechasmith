@@ -1,0 +1,54 @@
+{
+ "task": "a10k_shoulderelbowwrist_arm_1",
+ "condition": "published",
+ "generator": "gpt-5.4",
+ "score": {
+  "task": "a10k_shoulderelbowwrist_arm_1",
+  "loads": true,
+  "valid": false,
+  "mass_g": 7450.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 1,
+  "split": 0,
+  "counts": {
+   "revolute": 3,
+   "spinning": 0,
+   "prismatic": 0
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "shoulder_joint": {
+    "usable_fraction": 0.527,
+    "usable_fraction_lenient": 0.871,
+    "blocked_by": [
+     "root_bracket_body"
+    ]
+   },
+   "elbow_joint": {
+    "usable_fraction": 0.908,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": [
+     "upper_arm_elbow_ear_left",
+     "upper_arm_elbow_ear_right"
+    ]
+   },
+   "wrist_joint": {
+    "usable_fraction": 0.706,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": [
+     "forearm_wrist_anchor"
+    ]
+   }
+  },
+  "reaches_limits": false,
+  "reaches_limits_lenient": false,
+  "valid_lenient": true,
+  "solved": false,
+  "solved_lenient": false
+ }
+}

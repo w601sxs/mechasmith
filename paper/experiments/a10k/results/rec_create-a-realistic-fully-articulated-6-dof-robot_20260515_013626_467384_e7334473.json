@@ -1,0 +1,183 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_create-a-realistic-fully-articulated-6-dof-robot_20260515_013626_467384_e7334473",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.7,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 150.9318,
+  "parts": 118,
+  "pieces": 118,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "shoulder_cheek_0",
+    "b": "shoulder_barrel",
+    "bodies": [
+     "yaw",
+     "upper_arm"
+    ],
+    "overlap_mm3": 19648.1,
+    "min_extent_mm": 0.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_cheek_1",
+    "b": "shoulder_barrel",
+    "bodies": [
+     "yaw",
+     "upper_arm"
+    ],
+    "overlap_mm3": 19648.1,
+    "min_extent_mm": 0.5,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 7,
+  "links_with_inertial": 0,
+  "mass_kg": 150.932,
+  "joints": 6,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_yaw": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_roll": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.75,
+    1.75
+   ],
+   "usable": [
+    -1.75,
+    0.875
+   ],
+   "usable_fraction": 0.75,
+   "usable_fraction_lenient": 0.75,
+   "blocked_by": [
+    "hydraulic_line_0",
+    "hydraulic_line_1"
+   ],
+   "blocked_by_lenient": [
+    "hydraulic_line_0",
+    "hydraulic_line_1"
+   ]
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.15,
+    2.15
+   ],
+   "usable": [
+    -0.5375,
+    0.1792
+   ],
+   "usable_fraction": 0.167,
+   "usable_fraction_lenient": 0.167,
+   "blocked_by": [
+    "safety_band_2",
+    "tapered_body"
+   ],
+   "blocked_by_lenient": [
+    "safety_band_2",
+    "tapered_body"
+   ]
+  },
+  "wrist_roll": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.75,
+    1.75
+   ],
+   "usable": [
+    -0.1458,
+    0.1458
+   ],
+   "usable_fraction": 0.083,
+   "usable_fraction_lenient": 0.167,
+   "blocked_by": [
+    "roll_motor"
+   ],
+   "blocked_by_lenient": [
+    "roll_motor"
+   ]
+  },
+  "wrist_yaw": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.0,
+   "blocked_by": [
+    "pitch_motor_case"
+   ],
+   "blocked_by_lenient": [
+    "pitch_motor_case"
+   ]
+  }
+ }
+}

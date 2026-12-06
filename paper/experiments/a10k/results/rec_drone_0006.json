@@ -1,0 +1,327 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_drone_0006",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 2,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "t_pod'), elem_a='front_right_hinge_axle', elem_b='hinge_ear_neg': front_right tilt hinge axle intentionally passes through the lower hinge ear as a real pinned joint\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('frame', 'rear_right_pod'), elem_a='rear_right_hinge_axle', elem_b='hinge_ear_pos': rear_right tilt hinge axle intentionally passes through the upper hinge ear as a real pinned joint\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('frame', 'rear_right_pod'), elem_a='rear_right_hinge_axle', elem_b='hinge_ear_neg': rear_right tilt hinge axle intentionally passes through the lower hinge ear as a real pinned joint\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nDEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\nOverlaps detected but allowed by justification: 8 overlaps across 4 part pair(s).\nOverlaps detected but allowed by justification: 2 overlaps across 1 part pair(s).\nOverlaps detected but allowed by justification: 1 overlaps across 1 part pair(s).\nwarn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\npart='frame' connected=16/20 disconnected=[front_left_hinge_axle:Cylinder, rear_left_hinge_axle:Cylinder, front_right_hinge_axle:Cylinder, rear_right_hinge_axle:Cylinder]\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 3.12,
+  "parts": 68,
+  "pieces": 68,
+  "pins": 8,
+  "split_parts": [],
+  "split_bodies": [
+   {
+    "body": "frame",
+    "groups": 5,
+    "loose": [
+     "front_left_hinge_axle",
+     "front_right_hinge_axle",
+     "rear_left_hinge_axle",
+     "rear_right_hinge_axle"
+    ]
+   }
+  ],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "front_left_hinge_axle",
+    "b": "hinge_ear_neg",
+    "bodies": [
+     "frame",
+     "front_left_pod"
+    ],
+    "overlap_mm3": 1.0,
+    "min_extent_mm": 2.44,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "rear_left_hinge_axle",
+    "b": "hinge_ear_pos",
+    "bodies": [
+     "frame",
+     "rear_left_pod"
+    ],
+    "overlap_mm3": 1.0,
+    "min_extent_mm": 2.44,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "front_right_hinge_axle",
+    "b": "hinge_ear_pos",
+    "bodies": [
+     "frame",
+     "front_right_pod"
+    ],
+    "overlap_mm3": 1.0,
+    "min_extent_mm": 2.44,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "rear_right_hinge_axle",
+    "b": "hinge_ear_neg",
+    "bodies": [
+     "frame",
+     "rear_right_pod"
+    ],
+    "overlap_mm3": 1.0,
+    "min_extent_mm": 2.44,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 9,
+  "links_with_inertial": 9,
+  "mass_kg": 3.12,
+  "joints": 8,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "frame",
+    "front_left_pod",
+    "front_left_hinge_axle",
+    "hinge_ear_pos"
+   ],
+   [
+    "frame",
+    "front_left_pod",
+    "front_left_hinge_axle",
+    "hinge_ear_neg"
+   ],
+   [
+    "frame",
+    "rear_left_pod",
+    "rear_left_hinge_axle",
+    "hinge_ear_pos"
+   ],
+   [
+    "frame",
+    "rear_left_pod",
+    "rear_left_hinge_axle",
+    "hinge_ear_neg"
+   ],
+   [
+    "frame",
+    "front_right_pod",
+    "front_right_hinge_axle",
+    "hinge_ear_pos"
+   ],
+   [
+    "frame",
+    "front_right_pod",
+    "front_right_hinge_axle",
+    "hinge_ear_neg"
+   ],
+   [
+    "frame",
+    "rear_right_pod",
+    "rear_right_hinge_axle",
+    "hinge_ear_pos"
+   ],
+   [
+    "frame",
+    "rear_right_pod",
+    "rear_right_hinge_axle",
+    "hinge_ear_neg"
+   ],
+   [
+    "frame",
+    "front_left_pod",
+    "front_left_hinge_axle",
+    "hinge_ear_pos"
+   ],
+   [
+    "frame",
+    "front_left_pod",
+    "front_left_hinge_axle",
+    "hinge_ear_neg"
+   ],
+   [
+    "frame",
+    "rear_left_pod",
+    "rear_left_hinge_axle",
+    "hinge_ear_pos"
+   ],
+   [
+    "frame",
+    "rear_left_pod",
+    "rear_left_hinge_axle",
+    "hinge_ear_neg"
+   ],
+   [
+    "frame",
+    "front_right_pod",
+    "front_right_hinge_axle",
+    "hinge_ear_pos"
+   ],
+   [
+    "frame",
+    "front_right_pod",
+    "front_right_hinge_axle",
+    "hinge_ear_neg"
+   ],
+   [
+    "frame",
+    "rear_right_pod",
+    "rear_right_hinge_axle",
+    "hinge_ear_pos"
+   ],
+   [
+    "frame",
+    "rear_right_pod",
+    "rear_right_hinge_axle",
+    "hinge_ear_neg"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "frame_to_front_left_pod": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.8,
+    0.15
+   ],
+   "usable": [
+    -0.8,
+    0.15
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "front_left_pod_to_prop": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "frame_to_rear_left_pod": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.8,
+    0.15
+   ],
+   "usable": [
+    -0.8,
+    0.15
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rear_left_pod_to_prop": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "frame_to_front_right_pod": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.8,
+    0.15
+   ],
+   "usable": [
+    -0.8,
+    0.15
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "front_right_pod_to_prop": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "frame_to_rear_right_pod": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.8,
+    0.15
+   ],
+   "usable": [
+    -0.8,
+    0.15
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rear_right_pod_to_prop": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

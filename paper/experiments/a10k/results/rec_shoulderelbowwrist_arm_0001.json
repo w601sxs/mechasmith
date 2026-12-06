@@ -1,0 +1,184 @@
+{
+ "category": "shoulderelbowwrist_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_shoulderelbowwrist_arm_0001",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 4,
+  "exported_without_checks": false,
+  "seconds": 6.2,
+  "feedback": "overlap] Overlap allowance declared.\n  allow_overlap('base', 'upper_arm'): shoulder clevis envelopes the arm-side hub around the hinge pin\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('forearm', 'upper_arm'): elbow clevis nests the forearm hub at the hinge\n- NOTE [allowed_overlap] Overlap allowance declared.\n  allow_overlap('forearm', 'tool_flange'): wrist yoke wraps the wrist carrier around the hinge axis\n</notes>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nDEPRECATED: check_mesh_files_exist() uses legacy AABB-envelope semantics. Use check_mesh_assets_ready() for exact visual-geometry checks.\nOverlaps detected but allowed by justification: 120 overlaps.\nDEPRECATED: expect_aabb_overlap(...) uses legacy AABB-envelope semantics. Use expect_overlap(...) for exact visual-geometry checks.\nDEPRECATED: expect_joint_motion_axis(...) uses legacy AABB-envelope semantics. Use pose-specific exact contact/gap/overlap checks for exact visual-geometry checks.\nwarn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\npart='upper_arm' connected=1/2 disconnected=[mesh__component_002:Mesh]\npart='forearm' connected=1/2 disconnected=[mesh__component_002:Mesh]\npart='tool_flange' connected=1/2 disconnected=[mesh__component_002:Mesh]\nOverlaps detected but allowed by justification: 3 overlaps across 3 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 5.25,
+  "parts": 4,
+  "pieces": 5,
+  "pins": 2,
+  "split_parts": [
+   {
+    "geom": "geom3",
+    "pieces": 2
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "tool_flange",
+    "groups": 2,
+    "loose": [
+     "geom3"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "geom3",
+    "body": "tool_flange",
+    "pieces": 1,
+    "of": 2
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "geom0",
+    "b": "geom1",
+    "bodies": [
+     "base",
+     "upper_arm"
+    ],
+    "overlap_mm3": 98162.1,
+    "min_extent_mm": 50.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "geom1",
+    "b": "geom2",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 22408.3,
+    "min_extent_mm": 32.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "geom2",
+    "b": "geom3",
+    "bodies": [
+     "forearm",
+     "tool_flange"
+    ],
+    "overlap_mm3": 16723.7,
+    "min_extent_mm": 31.0,
+    "allowed": true,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 5.25,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "base",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "upper_arm",
+    "forearm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "tool_flange",
+    null,
+    null
+   ],
+   [
+    "base",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "upper_arm",
+    null,
+    null
+   ],
+   [
+    "forearm",
+    "tool_flange",
+    null,
+    null
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_hinge": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    1.2
+   ],
+   "usable": [
+    -0.55,
+    1.2
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "elbow_hinge": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.75
+   ],
+   "usable": [
+    0.0,
+    1.75
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "wrist_hinge": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.1,
+    1.1
+   ],
+   "usable": [
+    -1.1,
+    1.1
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

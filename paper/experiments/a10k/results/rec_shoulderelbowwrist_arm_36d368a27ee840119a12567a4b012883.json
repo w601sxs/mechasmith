@@ -1,0 +1,115 @@
+{
+ "category": "shoulderelbowwrist_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_shoulderelbowwrist_arm_36d368a27ee840119a12567a4b012883",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.2,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 2.0142,
+  "parts": 13,
+  "pieces": 13,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "base_support",
+    "b": "shoulder_hub",
+    "bodies": [
+     "base",
+     "shoulder_link"
+    ],
+    "overlap_mm3": 310.9,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 2.014,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.35,
+    1.25
+   ],
+   "usable": [
+    -0.1458,
+    1.25
+   ],
+   "usable_fraction": 0.872,
+   "usable_fraction_lenient": 0.927,
+   "blocked_by": [
+    "base_column"
+   ],
+   "blocked_by_lenient": [
+    "base_column"
+   ]
+  },
+  "elbow_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.95
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.083,
+   "blocked_by": [
+    "elbow_end"
+   ],
+   "blocked_by_lenient": [
+    "elbow_end"
+   ]
+  },
+  "wrist_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.1,
+    1.1
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.167,
+   "blocked_by": [
+    "forearm_body"
+   ],
+   "blocked_by_lenient": [
+    "forearm_body"
+   ]
+  }
+ }
+}

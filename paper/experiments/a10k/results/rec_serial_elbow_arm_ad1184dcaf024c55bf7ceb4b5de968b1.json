@@ -1,0 +1,100 @@
+{
+ "category": "serial_elbow_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_serial_elbow_arm_ad1184dcaf024c55bf7ceb4b5de968b1",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 3.3824,
+  "parts": 16,
+  "pieces": 16,
+  "pins": 2,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "shoulder_block",
+    "b": "shoulder_barrel",
+    "bodies": [
+     "base",
+     "upper_arm"
+    ],
+    "overlap_mm3": 272.6,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 3.382,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.35,
+    1.2
+   ],
+   "usable": [
+    -0.0292,
+    0.2
+   ],
+   "usable_fraction": 0.148,
+   "usable_fraction_lenient": 0.352,
+   "blocked_by": [
+    "shoulder_block",
+    "shoulder_cheek_left",
+    "shoulder_cheek_right"
+   ],
+   "blocked_by_lenient": [
+    "shoulder_block",
+    "shoulder_cheek_left",
+    "shoulder_cheek_right"
+   ]
+  },
+  "elbow": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.0
+   ],
+   "usable": [
+    0.0,
+    0.1667
+   ],
+   "usable_fraction": 0.083,
+   "usable_fraction_lenient": 0.75,
+   "blocked_by": [
+    "elbow_cheek_left",
+    "elbow_cheek_right"
+   ],
+   "blocked_by_lenient": [
+    "elbow_root_block"
+   ]
+  }
+ }
+}

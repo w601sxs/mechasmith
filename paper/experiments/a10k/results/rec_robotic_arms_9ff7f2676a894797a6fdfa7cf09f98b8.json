@@ -1,0 +1,119 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_robotic_arms_9ff7f2676a894797a6fdfa7cf09f98b8",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 6.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 1058.0,
+  "parts": 44,
+  "pieces": 44,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 5,
+  "mass_kg": 1058.0,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "pedestal_yaw": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.4363,
+    1.309
+   ],
+   "usable": [
+    -0.2182,
+    0.2182
+   ],
+   "usable_fraction": 0.25,
+   "usable_fraction_lenient": 0.562,
+   "blocked_by": [
+    "shoulder_cartridge_left",
+    "shoulder_cartridge_right"
+   ],
+   "blocked_by_lenient": [
+    "shoulder_bridge"
+   ]
+  },
+  "elbow_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.1745,
+    2.2689
+   ],
+   "usable": [
+    -0.1745,
+    0.7563
+   ],
+   "usable_fraction": 0.381,
+   "usable_fraction_lenient": 0.845,
+   "blocked_by": [
+    "elbow_cartridge_left",
+    "elbow_cartridge_right"
+   ],
+   "blocked_by_lenient": [
+    "upper_arm_shell"
+   ]
+  },
+  "wrist_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.6581,
+    1.5708
+   ],
+   "usable": [
+    -1.3817,
+    1.309
+   ],
+   "usable_fraction": 0.833,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "wrist_cartridge_left",
+    "wrist_cartridge_right"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

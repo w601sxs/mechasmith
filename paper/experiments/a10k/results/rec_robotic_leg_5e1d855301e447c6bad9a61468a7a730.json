@@ -1,0 +1,98 @@
+{
+ "category": "robotic_leg",
+ "kind": "leg",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_robotic_leg_5e1d855301e447c6bad9a61468a7a730",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 29.4976,
+  "parts": 73,
+  "pieces": 73,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 29.498,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "hip_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.75,
+    0.95
+   ],
+   "usable": [
+    -0.5,
+    0.95
+   ],
+   "usable_fraction": 0.853,
+   "usable_fraction_lenient": 0.89,
+   "blocked_by": [
+    "hip_rear_bridge"
+   ],
+   "blocked_by_lenient": [
+    "hip_rear_bridge"
+   ]
+  },
+  "knee_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.75
+   ],
+   "usable": [
+    0.0,
+    1.75
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "ankle_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.65,
+    0.65
+   ],
+   "usable": [
+    -0.4875,
+    0.65
+   ],
+   "usable_fraction": 0.875,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "ankle_rear_bridge"
+   ],
+   "blocked_by_lenient": [
+    "ankle_rear_bridge"
+   ]
+  }
+ }
+}

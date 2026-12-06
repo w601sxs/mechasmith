@@ -1,0 +1,236 @@
+{
+  "id": "heldout_arm6",
+  "kind": "rebuild",
+  "class": "arm",
+  "brief": "Rebuild this arm as a simulation model. Its published numbers are below (JSON): every joint's name, type, axis and anchor in the world frame (the base is fixed) at the zero pose (millimetres), joint ranges (radians), actuators, link masses and the robot's overall extent. Use the same joint names and the same frame. Shape the parts yourself: they must be connected (no floating parts), must not overlap each other at the zero pose, and must give the listed masses. Add the listed actuators.",
+  "facts": {
+    "root_body": "base",
+    "floating_base": false,
+    "frame": "world",
+    "joints": [
+      {
+        "name": "base_yaw",
+        "type": "hinge",
+        "body": "turret",
+        "axis": [
+          0.0,
+          -0.342,
+          0.9397
+        ],
+        "anchor_mm": [
+          0.0,
+          -17.1,
+          47.0
+        ],
+        "range": [
+          -2.8,
+          2.8
+        ]
+      },
+      {
+        "name": "shoulder_pitch",
+        "type": "hinge",
+        "body": "upper_arm",
+        "axis": [
+          0.0,
+          0.9397,
+          0.342
+        ],
+        "anchor_mm": [
+          0.0,
+          -47.9,
+          131.6
+        ],
+        "range": [
+          -1.9,
+          1.9
+        ]
+      },
+      {
+        "name": "elbow_pitch",
+        "type": "hinge",
+        "body": "forearm",
+        "axis": [
+          0.0,
+          0.9397,
+          0.342
+        ],
+        "anchor_mm": [
+          35.0,
+          -136.8,
+          375.9
+        ],
+        "range": [
+          -2.4,
+          2.4
+        ]
+      },
+      {
+        "name": "forearm_roll",
+        "type": "hinge",
+        "body": "wrist_1",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          255.0,
+          -136.8,
+          375.9
+        ],
+        "range": [
+          -3.0,
+          3.0
+        ]
+      },
+      {
+        "name": "wrist_pitch",
+        "type": "hinge",
+        "body": "wrist_2",
+        "axis": [
+          0.0,
+          0.9397,
+          0.342
+        ],
+        "anchor_mm": [
+          315.0,
+          -136.8,
+          375.9
+        ],
+        "range": [
+          -2.0,
+          2.0
+        ]
+      },
+      {
+        "name": "wrist_roll",
+        "type": "hinge",
+        "body": "flange",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          365.0,
+          -136.8,
+          375.9
+        ],
+        "range": [
+          -3.0,
+          3.0
+        ]
+      }
+    ],
+    "actuators": [
+      {
+        "joint": "base_yaw",
+        "kind": "position",
+        "kp": 60.0,
+        "force_limit": [
+          -12.0,
+          12.0
+        ]
+      },
+      {
+        "joint": "shoulder_pitch",
+        "kind": "position",
+        "kp": 60.0,
+        "force_limit": [
+          -12.0,
+          12.0
+        ]
+      },
+      {
+        "joint": "elbow_pitch",
+        "kind": "position",
+        "kp": 60.0,
+        "force_limit": [
+          -8.0,
+          8.0
+        ]
+      },
+      {
+        "joint": "forearm_roll",
+        "kind": "position",
+        "kp": 60.0,
+        "force_limit": [
+          -3.0,
+          3.0
+        ]
+      },
+      {
+        "joint": "wrist_pitch",
+        "kind": "position",
+        "kp": 60.0,
+        "force_limit": [
+          -3.0,
+          3.0
+        ]
+      },
+      {
+        "joint": "wrist_roll",
+        "kind": "position",
+        "kp": 60.0,
+        "force_limit": [
+          -2.0,
+          2.0
+        ]
+      }
+    ],
+    "bodies": [
+      {
+        "name": "base",
+        "parent": "world",
+        "mass_g": 900.0
+      },
+      {
+        "name": "turret",
+        "parent": "base",
+        "mass_g": 500.0
+      },
+      {
+        "name": "upper_arm",
+        "parent": "turret",
+        "mass_g": 700.0
+      },
+      {
+        "name": "forearm",
+        "parent": "upper_arm",
+        "mass_g": 450.0
+      },
+      {
+        "name": "wrist_1",
+        "parent": "forearm",
+        "mass_g": 200.0
+      },
+      {
+        "name": "wrist_2",
+        "parent": "wrist_1",
+        "mass_g": 150.0
+      },
+      {
+        "name": "flange",
+        "parent": "wrist_2",
+        "mass_g": 80.0
+      }
+    ],
+    "total_mass_g": 2980.0,
+    "extent_mm": {
+      "min": [
+        -60.0,
+        -175.0,
+        -21.0
+      ],
+      "max": [
+        413.0,
+        56.0,
+        414.0
+      ]
+    }
+  },
+  "reference": "heldout/arm6.xml",
+  "hide": [],
+  "heldout": true
+}

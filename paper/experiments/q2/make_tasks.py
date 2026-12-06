@@ -26,6 +26,13 @@ REBUILD = {   # task id: (Menagerie file, class, the mechasmith example to hide 
     "rebuild_go2": ("unitree_go2/go2.xml", "quadruped", "go2"),
     "rebuild_g1": ("unitree_g1/g1.xml", "humanoid", "g1"),
 }
+# Held-out robots (heldout_refs.py): no public model exists, so recall cannot help. Their reference
+# files live in this folder, not in Menagerie; nothing is hidden from the agent.
+HELDOUT = {
+    "heldout_hexapod": ("heldout/hexapod.xml", "hexapod"),
+    "heldout_arm6": ("heldout/arm6.xml", "arm"),
+    "heldout_gripper3": ("heldout/gripper3.xml", "gripper"),
+}
 
 SPECIFY = [
     {
@@ -109,8 +116,10 @@ def main():
     ap.add_argument("--out", type=Path, default=HERE / "tasks")
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
-    for tid, (rel, cls, hide) in REBUILD.items():
-        f = facts(a.menagerie / rel)
+    todo = [(tid, a.menagerie / rel, rel, cls, [hide]) for tid, (rel, cls, hide) in REBUILD.items()]
+    todo += [(tid, HERE / rel, rel, cls, []) for tid, (rel, cls) in HELDOUT.items()]
+    for tid, path, rel, cls, hide in todo:
+        f = facts(path)
         frame = (f"the frame of the root body `{f['root_body']}`" if f["floating_base"]
                  else "the world frame (the base is fixed)")
         brief = (f"Rebuild this {cls} as a simulation model. Its published numbers are below (JSON): every "
@@ -120,7 +129,9 @@ def main():
                  "parts yourself: they must be connected (no floating parts), must not overlap each other "
                  "at the zero pose, and must give the listed masses. Add the listed actuators.")
         task = {"id": tid, "kind": "rebuild", "class": cls, "brief": brief, "facts": f,
-                "reference": rel, "hide": [hide]}
+                "reference": rel, "hide": hide}
+        if tid in HELDOUT:
+            task["heldout"] = True
         (a.out / f"{tid}.json").write_text(json.dumps(task, indent=2) + "\n")
         print(tid, len(f["joints"]), "joints", f["total_mass_g"], "g")
     for t in SPECIFY:

@@ -1,0 +1,248 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_multisegment_foldout_arm_ec083e9c210a431d9b48a8902dd5fa50",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=5\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 4 overlaps across 4 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 2.0234,
+  "parts": 29,
+  "pieces": 29,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "base_thrust_washer",
+    "b": "proximal_boss",
+    "bodies": [
+     "side_plate",
+     "link_0"
+    ],
+    "overlap_mm3": 1804.4,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "hinge_standoff",
+    "b": "proximal_boss",
+    "bodies": [
+     "side_plate",
+     "link_0"
+    ],
+    "overlap_mm3": 1589.5,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "base_pin",
+    "b": "proximal_boss",
+    "bodies": [
+     "side_plate",
+     "link_0"
+    ],
+    "overlap_mm3": 1127.7,
+    "min_extent_mm": 10.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "distal_pin",
+    "b": "proximal_boss",
+    "bodies": [
+     "link_0",
+     "link_1"
+    ],
+    "overlap_mm3": 1127.7,
+    "min_extent_mm": 10.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "distal_pin",
+    "b": "proximal_boss",
+    "bodies": [
+     "link_1",
+     "link_2"
+    ],
+    "overlap_mm3": 1127.7,
+    "min_extent_mm": 10.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "distal_pin",
+    "b": "proximal_boss",
+    "bodies": [
+     "link_2",
+     "link_3"
+    ],
+    "overlap_mm3": 1127.7,
+    "min_extent_mm": 10.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "base_thrust_washer",
+    "b": "link_web",
+    "bodies": [
+     "side_plate",
+     "link_0"
+    ],
+    "overlap_mm3": 76.9,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 0,
+  "mass_kg": 2.023,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "side_plate",
+    "link_0",
+    "base_pin",
+    "proximal_boss"
+   ],
+   [
+    "link_0",
+    "link_1",
+    "distal_pin",
+    "proximal_boss"
+   ],
+   [
+    "link_1",
+    "link_2",
+    "distal_pin",
+    "proximal_boss"
+   ],
+   [
+    "link_2",
+    "link_3",
+    "distal_pin",
+    "proximal_boss"
+   ],
+   [
+    "link_0",
+    "side_plate",
+    "base_pin",
+    "proximal_boss"
+   ],
+   [
+    "link_0",
+    "link_1",
+    "distal_pin",
+    "proximal_boss"
+   ],
+   [
+    "link_1",
+    "link_2",
+    "distal_pin",
+    "proximal_boss"
+   ],
+   [
+    "link_2",
+    "link_3",
+    "distal_pin",
+    "proximal_boss"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "side_to_link_0": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.6,
+    2.6
+   ],
+   "usable": [
+    -0.4333,
+    0.4333
+   ],
+   "usable_fraction": 0.167,
+   "usable_fraction_lenient": 0.667,
+   "blocked_by": [
+    "hinge_standoff"
+   ],
+   "blocked_by_lenient": [
+    "wall_plate"
+   ]
+  },
+  "link_0_to_link_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.6,
+    2.6
+   ],
+   "usable": [
+    -2.3833,
+    2.3833
+   ],
+   "usable_fraction": 0.917,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "wall_plate"
+   ],
+   "blocked_by_lenient": [
+    "wall_plate"
+   ]
+  },
+  "link_1_to_link_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.6,
+    2.6
+   ],
+   "usable": [
+    -2.6,
+    2.6
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "link_2_to_link_3": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.6,
+    2.6
+   ],
+   "usable": [
+    -2.6,
+    2.6
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

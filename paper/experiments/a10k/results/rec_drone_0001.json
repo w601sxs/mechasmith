@@ -1,0 +1,446 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.4",
+ "rating": 4,
+ "record": "rec_drone_0001",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 1,
+  "warnings": 0,
+  "exported_without_checks": true,
+  "seconds": 1.5,
+  "feedback": "<compile_signals>\n<summary>\nstatus=failure failures=1 warnings=0 notes=0\nPrimary issue: TypeError: TestContextModelCheckMixin.fail_if_part_contains_disconnected_geometry_islands() got an unexpected keyword argument 'use'\n</summary>\n\n<failures>\nFailures (blocking):\n- FAILURE [compile_runtime] TypeError: TestContextModelCheckMixin.fail_if_part_contains_disconnected_geometry_islands() got an unexpected keyword argument 'use'\n  TestContextModelCheckMixin.fail_if_part_contains_disconnected_geometry_islands() got an unexpected keyword argument 'use'\n  Location: model.py:452\n  Code:     ctx.fail_if_part_contains_disconnected_geometry_islands(use=\"visual\")\n</failures>\n\n<response_rules>\nSuggested next steps:\n- Fix the compile/runtime error first. Geometry repair is blocked until the script executes cleanly.\n- Read the exception details and location lines before changing unrelated geometry or tests.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 1.948,
+  "parts": 82,
+  "pieces": 82,
+  "pins": 6,
+  "split_parts": [],
+  "split_bodies": [
+   {
+    "body": "body",
+    "groups": 8,
+    "loose": [
+     "geom10",
+     "geom11",
+     "geom12",
+     "geom13",
+     "geom14",
+     "geom15",
+     "geom16",
+     "geom3",
+     "geom4",
+     "geom9"
+    ]
+   },
+   {
+    "body": "camera_pitch",
+    "groups": 2,
+    "loose": [
+     "geom39",
+     "geom40"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "geom17",
+    "body": "landing_gear",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom18",
+    "body": "landing_gear",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom19",
+    "body": "landing_gear",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom20",
+    "body": "landing_gear",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom21",
+    "body": "landing_gear",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom22",
+    "body": "landing_gear",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom23",
+    "body": "landing_gear",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom24",
+    "body": "landing_gear",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom25",
+    "body": "landing_gear",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom26",
+    "body": "landing_gear",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom27",
+    "body": "landing_gear",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom28",
+    "body": "landing_gear",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom29",
+    "body": "landing_gear",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom30",
+    "body": "landing_gear",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom31",
+    "body": "landing_gear",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom41",
+    "body": "camera_pitch",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom42",
+    "body": "camera_pitch",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom43",
+    "body": "camera_pitch",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom44",
+    "body": "camera_pitch",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom45",
+    "body": "camera_pitch",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [
+   "landing_gear"
+  ],
+  "overlaps": [
+   {
+    "a": "geom13",
+    "b": "geom46",
+    "bodies": [
+     "body",
+     "motor_front_left"
+    ],
+    "overlap_mm3": 1066.0,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom14",
+    "b": "geom55",
+    "bodies": [
+     "body",
+     "motor_front_right"
+    ],
+    "overlap_mm3": 1066.0,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom15",
+    "b": "geom64",
+    "bodies": [
+     "body",
+     "motor_rear_left"
+    ],
+    "overlap_mm3": 1065.0,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom16",
+    "b": "geom73",
+    "bodies": [
+     "body",
+     "motor_rear_right"
+    ],
+    "overlap_mm3": 1065.0,
+    "min_extent_mm": 4.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom13",
+    "b": "geom47",
+    "bodies": [
+     "body",
+     "motor_front_left"
+    ],
+    "overlap_mm3": 739.6,
+    "min_extent_mm": 4.99,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom14",
+    "b": "geom56",
+    "bodies": [
+     "body",
+     "motor_front_right"
+    ],
+    "overlap_mm3": 739.6,
+    "min_extent_mm": 4.99,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom15",
+    "b": "geom65",
+    "bodies": [
+     "body",
+     "motor_rear_left"
+    ],
+    "overlap_mm3": 736.9,
+    "min_extent_mm": 4.99,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom16",
+    "b": "geom74",
+    "bodies": [
+     "body",
+     "motor_rear_right"
+    ],
+    "overlap_mm3": 736.9,
+    "min_extent_mm": 4.99,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom33",
+    "b": "geom39",
+    "bodies": [
+     "gimbal_yaw",
+     "camera_pitch"
+    ],
+    "overlap_mm3": 418.0,
+    "min_extent_mm": 2.5,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom13",
+    "b": "geom48",
+    "bodies": [
+     "body",
+     "motor_front_left"
+    ],
+    "overlap_mm3": 108.6,
+    "min_extent_mm": 1.49,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom14",
+    "b": "geom57",
+    "bodies": [
+     "body",
+     "motor_front_right"
+    ],
+    "overlap_mm3": 108.6,
+    "min_extent_mm": 1.49,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom15",
+    "b": "geom66",
+    "bodies": [
+     "body",
+     "motor_rear_left"
+    ],
+    "overlap_mm3": 107.1,
+    "min_extent_mm": 1.49,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "geom16",
+    "b": "geom75",
+    "bodies": [
+     "body",
+     "motor_rear_right"
+    ],
+    "overlap_mm3": 107.1,
+    "min_extent_mm": 1.49,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 12,
+  "links_with_inertial": 12,
+  "mass_kg": 1.948,
+  "joints": 6,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "gimbal_yaw": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.9,
+    0.9
+   ],
+   "usable": [
+    -0.9,
+    0.9
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "gimbal_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.35,
+    0.65
+   ],
+   "usable": [
+    -0.3208,
+    0.4333
+   ],
+   "usable_fraction": 0.754,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "geom33",
+    "geom34"
+   ],
+   "blocked_by_lenient": []
+  },
+  "spin_front_left": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "spin_front_right": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "spin_rear_left": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "spin_rear_right": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

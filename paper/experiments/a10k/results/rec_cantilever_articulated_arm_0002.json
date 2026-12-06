@@ -1,0 +1,163 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_0002",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 4,
+  "warnings": 5,
+  "exported_without_checks": true,
+  "seconds": 6.6,
+  "feedback": "bedding or an unintended collision.\n- If the cause is not obvious from the reported pair and pose, consider using `probe_model` with `pair_report(...)`, `overlap_report(...)`, or `mount_report(...)` before another geometry edit.\n- Preserve prompt-critical visible geometry while repairing the overlap. Do not replace a hollow/open/cut/curved mesh with a simpler capped primitive unless that simpler shape is still faithful to the requested object.\n- If the overlap could be intentional, inspect any existing `allow_overlap(...)` coverage and compare its part and element scope to the reported pair before changing geometry.\n- When authoring an overlap allowance or geometry fix, use the exact reported part/element names; do not authorize nearby geometry while leaving the reported pair unhandled.\n- If any disconnected or overlapping finding appears intentional, declare or correct explicit allowances for every intentional case. Scope each allowance to the exact reported part or element pair, include a concrete reason, and pair it with an exact proof check such as `expect_overlap`, `expect_contact`, or `expect_within`. Otherwise, use the finding to guide the underlying support path, mount, geometry, or pose fix.\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 31.3,
+  "parts": 5,
+  "pieces": 7,
+  "pins": 4,
+  "split_parts": [
+   {
+    "geom": "geom4",
+    "pieces": 3
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "tool_head",
+    "groups": 3,
+    "loose": [
+     "geom4"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "geom4",
+    "body": "tool_head",
+    "pieces": 2,
+    "of": 3
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "geom2",
+    "b": "geom3",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 862136.1,
+    "min_extent_mm": 60.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "geom1",
+    "b": "geom2",
+    "bodies": [
+     "yaw_housing",
+     "upper_arm"
+    ],
+    "overlap_mm3": 418143.1,
+    "min_extent_mm": 25.0,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "geom3",
+    "b": "geom4",
+    "bodies": [
+     "forearm",
+     "tool_head"
+    ],
+    "overlap_mm3": 197850.9,
+    "min_extent_mm": 20.0,
+    "allowed": false,
+    "lenient": true
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 5,
+  "mass_kg": 31.3,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "pedestal_to_turret": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.6,
+    1.6
+   ],
+   "usable": [
+    -1.6,
+    1.6
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "turret_to_upper_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.25,
+    1.05
+   ],
+   "usable": [
+    -0.25,
+    1.05
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "upper_arm_to_forearm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.15,
+    1.55
+   ],
+   "usable": [
+    -0.15,
+    1.55
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "forearm_to_tool": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.15,
+    1.15
+   ],
+   "usable": [
+    -1.15,
+    1.15
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

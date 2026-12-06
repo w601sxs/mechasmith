@@ -76,9 +76,9 @@ def to_urdf(robot: Robot, mesh_dir: str = "meshes", base_height: float = 0.0) ->
         out.extend(link_xml(link))
         for j in robot.children(link):
             a = j.actuator
-            lo, hi = j.range
+            lo, hi = (v * 1e-3 for v in j.range) if j.kind == "slide" else j.range
             out.extend([
-                f"  <joint name={quoteattr(j.name)} type=\"revolute\">",
+                f"  <joint name={quoteattr(j.name)} type=\"{'prismatic' if j.kind == 'slide' else 'revolute'}\">",
                 f"    <parent link={quoteattr(link.name)}/>", f"    <child link={quoteattr(j.child.name)}/>",
                 f'    <origin xyz="{_v((j.anchor - robot.body_origin(link)) * 1e-3)}" rpy="0 0 0"/>',
                 f'    <axis xyz="{_v(j.axis)}"/>',

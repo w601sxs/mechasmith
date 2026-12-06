@@ -1,0 +1,87 @@
+{
+ "category": "radial_arm_with_sliding_carriage",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_radial_arm_with_sliding_carriage_282345b49d894148824609753863a121",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 1,
+  "exported_without_checks": false,
+  "seconds": 6.8,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=1 notes=0\nPrimary issue: compile passed with warnings.\n</summary>\n\n<warnings>\nWarnings (non-blocking):\n- WARNING [disconnected_geometry] Exact visual connectivity check found disconnected geometry within a part; this may be a real issue and should be investigated.\n  warn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\n  part='mast' connected=1/2 disconnected=[mast_body__component_002:Mesh]\n  part='beam' connected=3/4 disconnected=[beam_body__component_002:Mesh]\n  part='truck' connected=3/4 disconnected=[truck_body__component_002:Mesh]\n</warnings>\n\n<response_rules>\nSuggested next steps:\n- Warnings are not blocking, but they are design evidence and should not be ignored.\n</response_rules>\n</compile_signals>\nwarn_if_part_contains_disconnected_geometry_islands(tol=1e-06): Disconnected geometry islands detected:\npart='mast' connected=1/2 disconnected=[mast_body__component_002:Mesh]\npart='beam' connected=3/4 disconnected=[beam_body__component_002:Mesh]\npart='truck' connected=3/4 disconnected=[truck_body__component_002:Mesh]\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 307.0,
+  "parts": 7,
+  "pieces": 8,
+  "pins": 1,
+  "split_parts": [
+   {
+    "geom": "mast_body",
+    "pieces": 2
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "mast",
+    "groups": 2,
+    "loose": [
+     "mast_body"
+    ]
+   }
+  ],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 3,
+  "mass_kg": 307.0,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "mast_to_beam": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.8,
+    2.8
+   ],
+   "usable": [
+    -2.8,
+    2.8
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "beam_to_truck": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.62
+   ],
+   "usable": [
+    0.0,
+    0.62
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

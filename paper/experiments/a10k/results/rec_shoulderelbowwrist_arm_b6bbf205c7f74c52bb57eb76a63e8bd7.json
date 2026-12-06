@@ -1,0 +1,96 @@
+{
+ "category": "shoulderelbowwrist_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_shoulderelbowwrist_arm_b6bbf205c7f74c52bb57eb76a63e8bd7",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 11.5086,
+  "parts": 26,
+  "pieces": 26,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 11.509,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.2,
+    1.2
+   ],
+   "usable": [
+    -1.2,
+    0.4
+   ],
+   "usable_fraction": 0.667,
+   "usable_fraction_lenient": 0.708,
+   "blocked_by": [
+    "short_column",
+    "shoulder_saddle"
+   ],
+   "blocked_by_lenient": [
+    "short_column",
+    "shoulder_saddle"
+   ]
+  },
+  "shoulder_to_forearm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.45
+   ],
+   "usable": [
+    -1.35,
+    1.45
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "forearm_to_wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.6,
+    1.6
+   ],
+   "usable": [
+    -1.6,
+    1.6
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

@@ -56,7 +56,13 @@ def home_transforms(robot, home: dict | None) -> dict:
         if j is None:
             break
         todo.remove(j)
-        T[j.child.name] = T[j.parent.name] @ _about(j.anchor, j.axis, home.get(j.name, 0.0))
+        q = home.get(j.name, 0.0)
+        if j.kind == "slide":
+            M = np.eye(4)
+            M[:3, 3] = np.asarray(j.axis, float) * q
+        else:
+            M = _about(j.anchor, j.axis, q)
+        T[j.child.name] = T[j.parent.name] @ M
     for name in robot.links:
         T.setdefault(name, np.eye(4))
     return T
@@ -174,6 +180,8 @@ def resolve_covers(robot, home: dict | None = None) -> list[str]:
         TL_inv = np.linalg.inv(T[L.name])
         cuts = []
         for j in robot.joints:
+            if j.kind == "slide":
+                continue                                    # covers clear turning parts only
             child_side = L.name in subs[j.name]
             others = [l for n, l in robot.links.items() if (n not in subs[j.name]) == child_side]
             q = (home or {}).get(j.name, 0.0)

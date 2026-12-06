@@ -1,0 +1,333 @@
+{
+ "category": "multisegment_foldout_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 4,
+ "record": "rec_multisegment_foldout_arm_8eee8904827a4096a09fbc962c5d1fd9",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=9\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 8 overlaps across 4 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 11.7556,
+  "parts": 52,
+  "pieces": 52,
+  "pins": 4,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "shoulder_hinge_pin",
+    "b": "proximal_bearing",
+    "bodies": [
+     "base",
+     "link_0"
+    ],
+    "overlap_mm3": 47891.6,
+    "min_extent_mm": 28.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "distal_hinge_pin",
+    "b": "proximal_bearing",
+    "bodies": [
+     "link_0",
+     "link_1"
+    ],
+    "overlap_mm3": 47891.6,
+    "min_extent_mm": 27.97,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "distal_hinge_pin",
+    "b": "proximal_bearing",
+    "bodies": [
+     "link_1",
+     "link_2"
+    ],
+    "overlap_mm3": 47891.6,
+    "min_extent_mm": 27.99,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "distal_hinge_pin",
+    "b": "proximal_bearing",
+    "bodies": [
+     "link_2",
+     "platform"
+    ],
+    "overlap_mm3": 47891.6,
+    "min_extent_mm": 28.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_hinge_pin",
+    "b": "proximal_hub",
+    "bodies": [
+     "base",
+     "link_0"
+    ],
+    "overlap_mm3": 45435.7,
+    "min_extent_mm": 28.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "distal_hinge_pin",
+    "b": "proximal_hub",
+    "bodies": [
+     "link_0",
+     "link_1"
+    ],
+    "overlap_mm3": 45435.6,
+    "min_extent_mm": 27.97,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "distal_hinge_pin",
+    "b": "proximal_hub",
+    "bodies": [
+     "link_1",
+     "link_2"
+    ],
+    "overlap_mm3": 45435.6,
+    "min_extent_mm": 27.99,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "distal_hinge_pin",
+    "b": "proximal_hub",
+    "bodies": [
+     "link_2",
+     "platform"
+    ],
+    "overlap_mm3": 45435.6,
+    "min_extent_mm": 28.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_crosshead",
+    "b": "proximal_hub",
+    "bodies": [
+     "base",
+     "link_0"
+    ],
+    "overlap_mm3": 352.0,
+    "min_extent_mm": 1.75,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 5,
+  "links_with_inertial": 0,
+  "mass_kg": 11.756,
+  "joints": 4,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "base",
+    "link_0",
+    "shoulder_hinge_pin",
+    "proximal_bearing"
+   ],
+   [
+    "base",
+    "link_0",
+    "shoulder_hinge_pin",
+    "proximal_hub"
+   ],
+   [
+    "link_0",
+    "link_1",
+    "distal_hinge_pin",
+    "proximal_bearing"
+   ],
+   [
+    "link_0",
+    "link_1",
+    "distal_hinge_pin",
+    "proximal_hub"
+   ],
+   [
+    "link_1",
+    "link_2",
+    "distal_hinge_pin",
+    "proximal_bearing"
+   ],
+   [
+    "link_1",
+    "link_2",
+    "distal_hinge_pin",
+    "proximal_hub"
+   ],
+   [
+    "link_2",
+    "platform",
+    "distal_hinge_pin",
+    "proximal_bearing"
+   ],
+   [
+    "link_2",
+    "platform",
+    "distal_hinge_pin",
+    "proximal_hub"
+   ],
+   [
+    "base",
+    "link_0",
+    "shoulder_hinge_pin",
+    "proximal_bearing"
+   ],
+   [
+    "base",
+    "link_0",
+    "shoulder_hinge_pin",
+    "proximal_hub"
+   ],
+   [
+    "link_0",
+    "link_1",
+    "distal_hinge_pin",
+    "proximal_bearing"
+   ],
+   [
+    "link_0",
+    "link_1",
+    "distal_hinge_pin",
+    "proximal_hub"
+   ],
+   [
+    "link_1",
+    "link_2",
+    "distal_hinge_pin",
+    "proximal_bearing"
+   ],
+   [
+    "link_1",
+    "link_2",
+    "distal_hinge_pin",
+    "proximal_hub"
+   ],
+   [
+    "link_2",
+    "platform",
+    "distal_hinge_pin",
+    "proximal_bearing"
+   ],
+   [
+    "link_2",
+    "platform",
+    "distal_hinge_pin",
+    "proximal_hub"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_link_0": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.2,
+    1.2
+   ],
+   "usable": [
+    -0.1,
+    0.5
+   ],
+   "usable_fraction": 0.25,
+   "usable_fraction_lenient": 0.292,
+   "blocked_by": [
+    "base_foot",
+    "upright_block"
+   ],
+   "blocked_by_lenient": [
+    "base_foot",
+    "upright_block"
+   ]
+  },
+  "link_0_to_link_1": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.2,
+    1.2
+   ],
+   "usable": [
+    -1.0,
+    0.4
+   ],
+   "usable_fraction": 0.583,
+   "usable_fraction_lenient": 0.667,
+   "blocked_by": [
+    "distal_lower_bridge"
+   ],
+   "blocked_by_lenient": [
+    "distal_lower_bridge"
+   ]
+  },
+  "link_1_to_link_2": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.2,
+    1.2
+   ],
+   "usable": [
+    -0.5,
+    0.9
+   ],
+   "usable_fraction": 0.583,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "distal_lower_bridge"
+   ],
+   "blocked_by_lenient": [
+    "distal_lower_bridge"
+   ]
+  },
+  "link_2_to_platform": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    -0.5625,
+    0.1125
+   ],
+   "usable_fraction": 0.25,
+   "usable_fraction_lenient": 0.333,
+   "blocked_by": [
+    "distal_clear_plate_neg",
+    "distal_clear_plate_pos"
+   ],
+   "blocked_by_lenient": [
+    "distal_clear_plate_neg",
+    "distal_clear_plate_pos",
+    "distal_lower_bridge"
+   ]
+  }
+ }
+}

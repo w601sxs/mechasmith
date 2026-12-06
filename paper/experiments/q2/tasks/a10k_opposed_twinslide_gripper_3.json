@@ -1,0 +1,30 @@
+{
+ "id": "a10k_opposed_twinslide_gripper_3",
+ "kind": "prompt",
+ "brief": "A wafer-handling gripper with a central body, twin linear guideways, mirrored jaw carriages, and long thin fork tips facing a common pickup zone. The body should be short and dense while the jaw fingers stay slender and tall. The left and right jaws are separate prismatic joints moving toward and away from the center along the same closing axis.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   0,
+   0
+  ],
+  "prismatic": [
+   2,
+   2
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Two separate prismatic jaw carriages (left and right) sliding on the guideways along a common closing axis; body and fork tips are fixed, with no hinges or rotors.",
+ "a10k": {
+  "record": "rec_opposed_twinslide_gripper_d1cc743a9d09486685b39e6b673b9dd5",
+  "category": "opposed_twinslide_gripper",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

@@ -1,0 +1,256 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_drone_0645c54490154ab2b0291d20e1f9c855",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 1.6,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 11.82,
+  "parts": 73,
+  "pieces": 73,
+  "pins": 5,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "body_shell",
+    "b": "hinge_root",
+    "bodies": [
+     "body",
+     "front_left_arm"
+    ],
+    "overlap_mm3": 41.4,
+    "min_extent_mm": 2.23,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "body_shell",
+    "b": "hinge_root",
+    "bodies": [
+     "body",
+     "front_right_arm"
+    ],
+    "overlap_mm3": 41.4,
+    "min_extent_mm": 2.23,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "body_shell",
+    "b": "hinge_root",
+    "bodies": [
+     "body",
+     "rear_right_arm"
+    ],
+    "overlap_mm3": 41.4,
+    "min_extent_mm": 2.23,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "body_shell",
+    "b": "hinge_root",
+    "bodies": [
+     "body",
+     "rear_left_arm"
+    ],
+    "overlap_mm3": 35.7,
+    "min_extent_mm": 1.84,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 10,
+  "links_with_inertial": 10,
+  "mass_kg": 11.82,
+  "joints": 9,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "body_to_front_left_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.18
+   ],
+   "usable": [
+    0.0,
+    0.295
+   ],
+   "usable_fraction": 0.25,
+   "usable_fraction_lenient": 0.667,
+   "blocked_by": [
+    "front_left_arm_hinge_cheek_pos"
+   ],
+   "blocked_by_lenient": [
+    "front_left_arm_hinge_cheek_pos"
+   ]
+  },
+  "front_left_prop_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_front_right_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.18,
+    0.0
+   ],
+   "usable": [
+    -0.295,
+    0.0
+   ],
+   "usable_fraction": 0.25,
+   "usable_fraction_lenient": 0.667,
+   "blocked_by": [
+    "front_right_arm_hinge_cheek_neg"
+   ],
+   "blocked_by_lenient": [
+    "front_right_arm_hinge_cheek_neg"
+   ]
+  },
+  "front_right_prop_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_rear_left_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.18,
+    0.0
+   ],
+   "usable": [
+    -0.295,
+    0.0
+   ],
+   "usable_fraction": 0.25,
+   "usable_fraction_lenient": 0.667,
+   "blocked_by": [
+    "rear_left_arm_hinge_cheek_neg"
+   ],
+   "blocked_by_lenient": [
+    "rear_left_arm_hinge_cheek_neg"
+   ]
+  },
+  "rear_left_prop_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_rear_right_arm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.18
+   ],
+   "usable": [
+    0.0,
+    0.295
+   ],
+   "usable_fraction": 0.25,
+   "usable_fraction_lenient": 0.667,
+   "blocked_by": [
+    "rear_right_arm_hinge_cheek_pos"
+   ],
+   "blocked_by_lenient": [
+    "rear_right_arm_hinge_cheek_pos"
+   ]
+  },
+  "rear_right_prop_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_landing_gear": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    0.78
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.0,
+   "blocked_by": [
+    "gear_mount",
+    "payload_belly"
+   ],
+   "blocked_by_lenient": [
+    "payload_belly"
+   ]
+  }
+ }
+}

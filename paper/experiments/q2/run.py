@@ -10,9 +10,13 @@ Conditions are an interface and a feedback level:
               codecad     the agent writes build.py, which models parts with build123d and writes
                           robot.xml with mesh files
               mechasmith  the agent writes design.py with mechasmith; it is exported to robot.xml
+              articraft   the agent writes model.py against the Articraft SDK (Zhou et al. 2026);
+                          Articraft compiles it to URDF, which is converted to robot.xml
   feedback    basic       the `run` tool says whether the deliverable builds and loads, with the error
               checker     also a `check` tool: the independent checker's JSON (any interface)
               report      mechasmith only: `run` returns mechasmith's own report (sweeps, tests)
+              native      articraft only: `run` returns Articraft's own compile signals (its QC for
+                          floating groups, disconnected islands and overlaps, and run_tests())
 
 Every condition gets the same tools otherwise (write_file, read_file, list_files, run, done), the
 same turn budget and examples of the same robots in its own format where possible, and is scored
@@ -40,9 +44,13 @@ ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent / "checker"))
 
-INTERFACES = {"mjcf": "robot.xml", "codecad": "build.py", "mechasmith": "design.py"}
+INTERFACES = {"mjcf": "robot.xml", "codecad": "build.py", "mechasmith": "design.py", "articraft": "model.py"}
 CONDITIONS = ["mjcf/basic", "mjcf/checker", "codecad/basic", "codecad/checker",
-              "mechasmith/basic", "mechasmith/checker", "mechasmith/report"]
+              "mechasmith/basic", "mechasmith/checker", "mechasmith/report",
+              "articraft/basic", "articraft/native"]
+# Articraft checkout (https://github.com/mattzh72/articraft, commit 959f145) with its own uv env.
+ARTICRAFT_ROOT = Path(os.environ.get("ARTICRAFT_ROOT", ROOT.parent / "articraft"))
+TASK: dict = {}
 EXAMPLE_DESIGNS = ["duck_leg", "so101", "robotiq_2f85", "crazyflie2", "microduck", "go2", "g1"]
 TIMEOUT = 900
 OUT_CHARS = 6000
@@ -65,6 +73,15 @@ HOW = {
                "loads robot.xml with MuJoCo.",
     "mechasmith": "Write the robot as a mechasmith design in design.py (docs/api.md is the API, "
                   "docs/AGENTS.md how to use it). `run` builds it and exports out/robot.xml.",
+    "articraft": "Write the robot as an Articraft SDK script in model.py (docs/sdk/references/quickstart.md "
+                 "is the entry point and script contract; docs/designer_common.md and "
+                 "docs/link_naming.md are Articraft's authoring rules). `run` compiles model.py to URDF "
+                 "with Articraft and converts it to MuJoCo MJCF in robot.xml: every revolute joint gets "
+                 "a position actuator, a floating-base robot gets a free joint on its root part, and a "
+                 "part with no visuals named like a required site (e.g. `tool`, `foot`) becomes a site "
+                 "of that name at the part's frame origin. Give parts their masses with inertials "
+                 "(see core-types.md); a part without one gets its mass from its collision geometry "
+                 "at 1000 kg/m^3.",
 }
 CHECK = (", check", " `check` runs an independent checker on the exported MJCF: floating parts, "
                     "detached bodies, overlapping parts and parts split in pieces.")
@@ -76,7 +93,10 @@ def setup(ws: Path, interface: str, task: dict):
     hide = set(task.get("hide", []))
     ex = ws / "examples"
     ex.mkdir(parents=True)
-    for name in [n for n in EXAMPLE_DESIGNS if n not in hide]:
+    # Articraft-10K prompts: mechasmith's slide example too (Articraft's own examples include an
+    # opposed twin-slide gripper and slide stages); added 2026-12-05 with asm.slide
+    names = EXAMPLE_DESIGNS + (["twin_slide_gripper"] if task["kind"] == "prompt" else [])
+    for name in [n for n in names if n not in hide]:
         if interface == "mechasmith":
             shutil.copy(ROOT / "designs" / f"{name}.py", ex / f"{name}.py")
         elif interface == "mjcf":
@@ -85,6 +105,17 @@ def setup(ws: Path, interface: str, task: dict):
                 shutil.copy(src, ex / f"{name}.xml")
     if interface == "codecad":
         shutil.copy(HERE / "examples" / "codecad_two_link.py", ex / "two_link.py")
+    if interface == "articraft":
+        sys.path.insert(0, str(ARTICRAFT_ROOT))
+        from agent.workspace_docs import _DOC_PATH_ALIASES
+        for src, dst in _DOC_PATH_ALIASES.items():
+            d = ws / "docs" / "sdk" / dst
+            d.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy(ARTICRAFT_ROOT / src, d)
+        for name in ("designer_common.md", "link_naming.md"):
+            shutil.copy(ARTICRAFT_ROOT / "agent" / "prompts" / "sections" / name, ws / "docs" / name)
+        for src in sorted((ARTICRAFT_ROOT / "sdk" / "_examples").rglob("*.md")):
+            shutil.copy(src, ex / src.name)
     if interface == "mechasmith":
         (ws / "docs").mkdir()
         shutil.copy(ROOT / "docs" / "api.md", ws / "docs" / "api.md")
@@ -142,6 +173,22 @@ def tool_run(ws: Path, interface: str, feedback: str) -> str:
         head = f"build.py exited with {p.returncode}\n{_tail(p.stdout + p.stderr)}\n"
         x = ws / "robot.xml"
         return head + (_load_summary(x) if x.exists() else "robot.xml was not written")
+    if interface == "articraft":
+        if not (ws / "model.py").exists():
+            return "model.py does not exist yet"
+        (ws / "robot.xml").unlink(missing_ok=True)
+        cmd = ["uv", "run", "-q", "--project", str(ARTICRAFT_ROOT), "python", str(HERE / "articraft_compile.py"),
+               "model.py", "out", "native" if feedback == "native" else "basic"]
+        p = subprocess.run(cmd, cwd=ws, capture_output=True, text=True, timeout=TIMEOUT,
+                           env={**env, "ARTICRAFT_ROOT": str(ARTICRAFT_ROOT), "VIRTUAL_ENV": ""})
+        head = _tail(p.stdout + (p.stderr if p.returncode else "")) + "\n"
+        if p.returncode != 0:
+            return head
+        try:
+            x = urdf_to_mjcf(ws, TASK)
+        except Exception as e:
+            return head + f"converting the URDF to MJCF failed: {type(e).__name__}: {e}"
+        return head + _load_summary(x)
     if not (ws / "design.py").exists():
         return "design.py does not exist yet"
     cmd = [sys.executable, "-m", "mechasmith.cli", "build", "design.py", "--out", "out"]
@@ -156,6 +203,37 @@ def tool_run(ws: Path, interface: str, feedback: str) -> str:
             rep.pop(k, None)
         return "built out/robot.xml\n" + _tail(json.dumps(rep, indent=1))
     return "built out/robot.xml\n" + _load_summary(ws / "out" / "robot.xml")
+
+
+def urdf_to_mjcf(ws: Path, task: dict) -> Path:
+    """Articraft's URDF to robot.xml: free joint if the base floats, actuators, named sites."""
+    import re
+
+    import mujoco
+    u = (ws / "out" / "robot.urdf").read_text()
+    u = re.sub(r"<robot([^>]*)>", r'<robot\1><mujoco><compiler discardvisual="true" fusestatic="false" '
+               r'strippath="false" balanceinertia="true"/></mujoco>', u, count=1)
+    spec = mujoco.MjSpec.from_string(u)
+    spec.meshdir = str(ws)
+    root = spec.worldbody.first_body()
+    if task.get("facts", {}).get("floating_base") and root is not None and \
+            not any(j.type == mujoco.mjtJoint.mjJNT_FREE for j in root.joints):
+        root.add_freejoint()
+    req = task.get("requires", {})
+    for site in (req.get("tool_site"), req.get("foot_site")):
+        b = spec.body(site) if site else None
+        if b is not None:
+            b.add_site(name=site, size=[0.003, 0, 0])
+    for j in spec.joints:
+        if j.type == mujoco.mjtJoint.mjJNT_HINGE:
+            a = spec.add_actuator(name=j.name, target=j.name, trntype=mujoco.mjtTrn.mjTRN_JOINT)
+            a.set_to_position(kp=20.0)
+            if j.limited and j.range[1] > j.range[0]:     # continuous joints come in with an empty range
+                a.ctrllimited, a.ctrlrange = 1, j.range
+    spec.compile()
+    x = ws / "robot.xml"
+    x.write_text(spec.to_xml())
+    return x
 
 
 def tool_check(ws: Path, interface: str) -> str:
@@ -277,12 +355,12 @@ NOT_AN_ANSWER = {"rebuild_so101"}
 def oracle(ws: Path, interface: str, task: dict, menagerie: Path) -> dict:
     """Submit the known answer: the reference MJCF itself, or our mechasmith design of the robot."""
     if interface == "mjcf" and task["kind"] == "rebuild":
-        src = menagerie / task["reference"]
+        src = (HERE / task["reference"]) if task.get("heldout") else menagerie / task["reference"]
         for p in src.parent.iterdir():
             dst = ws / p.name
             (shutil.copytree if p.is_dir() else shutil.copy)(p, dst)
         shutil.copy(src, ws / "robot.xml")
-    elif interface == "mechasmith" and task["kind"] == "rebuild" and \
+    elif interface == "mechasmith" and task["kind"] == "rebuild" and task.get("hide") and \
             (ROOT / "designs" / f"{task['hide'][0]}.py").exists() and task["id"].endswith(task["hide"][0]) and \
             task["id"] not in NOT_AN_ANSWER:
         shutil.copy(ROOT / "designs" / f"{task['hide'][0]}.py", ws / "design.py")
@@ -316,6 +394,7 @@ def main():
     ap.add_argument("--oracle", action="store_true")
     a = ap.parse_args()
     task = json.loads(a.task.read_text())
+    TASK.update(task)
     interface, feedback = a.condition.split("/")
     run_dir = a.runs / task["id"] / a.condition.replace("/", "_") / (f"s{a.seed}" + ("_oracle" if a.oracle else ""))
     if (run_dir / "result.json").exists():
@@ -331,7 +410,7 @@ def main():
         shutil.rmtree(run_dir)
         print(f"no oracle for {task['id']} {a.condition}")
         return
-    if interface == "codecad" and (ws / "build.py").exists() and not a.oracle:
+    if interface in ("codecad", "articraft") and (ws / INTERFACES[interface]).exists() and not a.oracle:
         tool_run(ws, interface, feedback)          # the final build.py defines the answer
     if interface == "mechasmith" and (ws / "design.py").exists() and not a.oracle:
         tool_run(ws, interface, "basic")

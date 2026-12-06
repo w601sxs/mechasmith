@@ -1,0 +1,111 @@
+{
+ "category": "opposed_twinslide_gripper",
+ "kind": "gripper",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_opposed_twinslide_gripper_5f56be3bbb454f7ea1de7c0a5049db66",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 5.6,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 0.1138,
+  "parts": 8,
+  "pieces": 10,
+  "pins": 0,
+  "split_parts": [
+   {
+    "geom": "left_shoe",
+    "pieces": 2
+   },
+   {
+    "geom": "right_shoe",
+    "pieces": 2
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "left_carriage",
+    "groups": 2,
+    "loose": [
+     "left_shoe"
+    ]
+   },
+   {
+    "body": "right_carriage",
+    "groups": 2,
+    "loose": [
+     "right_shoe"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "left_shoe",
+    "body": "left_carriage",
+    "pieces": 1,
+    "of": 2
+   },
+   {
+    "geom": "right_shoe",
+    "body": "right_carriage",
+    "pieces": 1,
+    "of": 2
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 0,
+  "mass_kg": 0.114,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "body_to_left_carriage": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.009
+   ],
+   "usable": [
+    0.0,
+    0.009
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "body_to_right_carriage": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.009
+   ],
+   "usable": [
+    0.0,
+    0.009
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

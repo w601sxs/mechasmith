@@ -1,0 +1,110 @@
+{
+ "category": "shoulderelbowwrist_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_shoulderelbowwrist_arm_66ea70d9bf5d40b7a0865c4715ac5804",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 19.8311,
+  "parts": 29,
+  "pieces": 29,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 19.831,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_revolute": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.55,
+    1.55
+   ],
+   "usable": [
+    -1.4208,
+    1.4208
+   ],
+   "usable_fraction": 0.917,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "lower_side_gusset",
+    "upper_side_gusset"
+   ],
+   "blocked_by_lenient": [
+    "lower_side_gusset",
+    "upper_side_gusset"
+   ]
+  },
+  "elbow_revolute": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.15,
+    2.15
+   ],
+   "usable": [
+    -1.2542,
+    1.2542
+   ],
+   "usable_fraction": 0.583,
+   "usable_fraction_lenient": 0.667,
+   "blocked_by": [
+    "upper_side_rail_0",
+    "upper_side_rail_1"
+   ],
+   "blocked_by_lenient": [
+    "upper_side_rail_0",
+    "upper_side_rail_1"
+   ]
+  },
+  "wrist_revolute": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.6,
+    2.6
+   ],
+   "usable": [
+    -2.3833,
+    2.3833
+   ],
+   "usable_fraction": 0.917,
+   "usable_fraction_lenient": 0.917,
+   "blocked_by": [
+    "forearm_beam",
+    "forearm_side_rail_0",
+    "forearm_side_rail_1"
+   ],
+   "blocked_by_lenient": [
+    "forearm_beam",
+    "forearm_side_rail_0",
+    "forearm_side_rail_1"
+   ]
+  }
+ }
+}

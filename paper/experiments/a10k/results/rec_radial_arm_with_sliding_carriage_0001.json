@@ -1,0 +1,119 @@
+{
+ "category": "radial_arm_with_sliding_carriage",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_radial_arm_with_sliding_carriage_0001",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 1,
+  "warnings": 0,
+  "exported_without_checks": true,
+  "seconds": 5.6,
+  "feedback": "<compile_signals>\n<summary>\nstatus=failure failures=1 warnings=0 notes=0\nPrimary issue: TypeError: TestContextModelCheckMixin.fail_if_part_contains_disconnected_geometry_islands() got an unexpected keyword argument 'use'\n</summary>\n\n<failures>\nFailures (blocking):\n- FAILURE [compile_runtime] TypeError: TestContextModelCheckMixin.fail_if_part_contains_disconnected_geometry_islands() got an unexpected keyword argument 'use'\n  TestContextModelCheckMixin.fail_if_part_contains_disconnected_geometry_islands() got an unexpected keyword argument 'use'\n  Location: model.py:202\n  Code:     ctx.fail_if_part_contains_disconnected_geometry_islands(use=\"visual\")\n</failures>\n\n<response_rules>\nSuggested next steps:\n- Fix the compile/runtime error first. Geometry repair is blocked until the script executes cleanly.\n- Read the exception details and location lines before changing unrelated geometry or tests.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 58.0,
+  "parts": 4,
+  "pieces": 5,
+  "pins": 1,
+  "split_parts": [
+   {
+    "geom": "geom2",
+    "pieces": 2
+   }
+  ],
+  "split_bodies": [
+   {
+    "body": "carriage",
+    "groups": 2,
+    "loose": [
+     "geom2"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "geom2",
+    "body": "carriage",
+    "pieces": 1,
+    "of": 2
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "geom0",
+    "b": "geom1",
+    "bodies": [
+     "base",
+     "arm"
+    ],
+    "overlap_mm3": 1058502.1,
+    "min_extent_mm": 57.5,
+    "allowed": false,
+    "lenient": true
+   },
+   {
+    "a": "geom1",
+    "b": "geom2",
+    "bodies": [
+     "arm",
+     "carriage"
+    ],
+    "overlap_mm3": 490348.2,
+    "min_extent_mm": 90.0,
+    "allowed": false,
+    "lenient": true
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 3,
+  "links_with_inertial": 3,
+  "mass_kg": 58.0,
+  "joints": 2,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "arm_swing": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.2,
+    2.2
+   ],
+   "usable": [
+    -2.2,
+    2.2
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "carriage_slide": {
+   "type": "slide",
+   "limited": true,
+   "range": [
+    0.0,
+    0.24
+   ],
+   "usable": [
+    0.0,
+    0.24
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

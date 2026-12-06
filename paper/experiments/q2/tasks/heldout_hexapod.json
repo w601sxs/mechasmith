@@ -1,0 +1,632 @@
+{
+  "id": "heldout_hexapod",
+  "kind": "rebuild",
+  "class": "hexapod",
+  "brief": "Rebuild this hexapod as a simulation model. Its published numbers are below (JSON): every joint's name, type, axis and anchor in the frame of the root body `base` at the zero pose (millimetres), joint ranges (radians), actuators, link masses and the robot's overall extent. Use the same joint names and the same frame. Shape the parts yourself: they must be connected (no floating parts), must not overlap each other at the zero pose, and must give the listed masses. Add the listed actuators.",
+  "facts": {
+    "root_body": "base",
+    "floating_base": true,
+    "frame": "root body",
+    "joints": [
+      {
+        "name": "L1_coxa_joint",
+        "type": "hinge",
+        "body": "L1_coxa",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "anchor_mm": [
+          120.0,
+          80.0,
+          0.0
+        ],
+        "range": [
+          -0.8,
+          0.8
+        ]
+      },
+      {
+        "name": "L1_femur_joint",
+        "type": "hinge",
+        "body": "L1_femur",
+        "axis": [
+          -0.5736,
+          0.8192,
+          0.0
+        ],
+        "anchor_mm": [
+          156.9,
+          105.8,
+          0.0
+        ],
+        "range": [
+          -1.2,
+          1.2
+        ]
+      },
+      {
+        "name": "L1_tibia_joint",
+        "type": "hinge",
+        "body": "L1_tibia",
+        "axis": [
+          -0.5736,
+          0.8192,
+          0.0
+        ],
+        "anchor_mm": [
+          230.6,
+          157.4,
+          0.0
+        ],
+        "range": [
+          -1.8,
+          0.6
+        ]
+      },
+      {
+        "name": "L2_coxa_joint",
+        "type": "hinge",
+        "body": "L2_coxa",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "anchor_mm": [
+          0.0,
+          80.0,
+          0.0
+        ],
+        "range": [
+          -0.8,
+          0.8
+        ]
+      },
+      {
+        "name": "L2_femur_joint",
+        "type": "hinge",
+        "body": "L2_femur",
+        "axis": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          0.0,
+          125.0,
+          0.0
+        ],
+        "range": [
+          -1.2,
+          1.2
+        ]
+      },
+      {
+        "name": "L2_tibia_joint",
+        "type": "hinge",
+        "body": "L2_tibia",
+        "axis": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          0.0,
+          215.0,
+          0.0
+        ],
+        "range": [
+          -1.8,
+          0.6
+        ]
+      },
+      {
+        "name": "L3_coxa_joint",
+        "type": "hinge",
+        "body": "L3_coxa",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "anchor_mm": [
+          -120.0,
+          80.0,
+          0.0
+        ],
+        "range": [
+          -0.8,
+          0.8
+        ]
+      },
+      {
+        "name": "L3_femur_joint",
+        "type": "hinge",
+        "body": "L3_femur",
+        "axis": [
+          -0.5736,
+          -0.8192,
+          0.0
+        ],
+        "anchor_mm": [
+          -156.9,
+          105.8,
+          0.0
+        ],
+        "range": [
+          -1.2,
+          1.2
+        ]
+      },
+      {
+        "name": "L3_tibia_joint",
+        "type": "hinge",
+        "body": "L3_tibia",
+        "axis": [
+          -0.5736,
+          -0.8192,
+          0.0
+        ],
+        "anchor_mm": [
+          -230.6,
+          157.4,
+          0.0
+        ],
+        "range": [
+          -1.8,
+          0.6
+        ]
+      },
+      {
+        "name": "R1_coxa_joint",
+        "type": "hinge",
+        "body": "R1_coxa",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "anchor_mm": [
+          120.0,
+          -80.0,
+          0.0
+        ],
+        "range": [
+          -0.8,
+          0.8
+        ]
+      },
+      {
+        "name": "R1_femur_joint",
+        "type": "hinge",
+        "body": "R1_femur",
+        "axis": [
+          0.5736,
+          0.8192,
+          0.0
+        ],
+        "anchor_mm": [
+          156.9,
+          -105.8,
+          0.0
+        ],
+        "range": [
+          -1.2,
+          1.2
+        ]
+      },
+      {
+        "name": "R1_tibia_joint",
+        "type": "hinge",
+        "body": "R1_tibia",
+        "axis": [
+          0.5736,
+          0.8192,
+          0.0
+        ],
+        "anchor_mm": [
+          230.6,
+          -157.4,
+          0.0
+        ],
+        "range": [
+          -1.8,
+          0.6
+        ]
+      },
+      {
+        "name": "R2_coxa_joint",
+        "type": "hinge",
+        "body": "R2_coxa",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "anchor_mm": [
+          0.0,
+          -80.0,
+          0.0
+        ],
+        "range": [
+          -0.8,
+          0.8
+        ]
+      },
+      {
+        "name": "R2_femur_joint",
+        "type": "hinge",
+        "body": "R2_femur",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          0.0,
+          -125.0,
+          0.0
+        ],
+        "range": [
+          -1.2,
+          1.2
+        ]
+      },
+      {
+        "name": "R2_tibia_joint",
+        "type": "hinge",
+        "body": "R2_tibia",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "anchor_mm": [
+          0.0,
+          -215.0,
+          0.0
+        ],
+        "range": [
+          -1.8,
+          0.6
+        ]
+      },
+      {
+        "name": "R3_coxa_joint",
+        "type": "hinge",
+        "body": "R3_coxa",
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "anchor_mm": [
+          -120.0,
+          -80.0,
+          0.0
+        ],
+        "range": [
+          -0.8,
+          0.8
+        ]
+      },
+      {
+        "name": "R3_femur_joint",
+        "type": "hinge",
+        "body": "R3_femur",
+        "axis": [
+          0.5736,
+          -0.8192,
+          0.0
+        ],
+        "anchor_mm": [
+          -156.9,
+          -105.8,
+          0.0
+        ],
+        "range": [
+          -1.2,
+          1.2
+        ]
+      },
+      {
+        "name": "R3_tibia_joint",
+        "type": "hinge",
+        "body": "R3_tibia",
+        "axis": [
+          0.5736,
+          -0.8192,
+          0.0
+        ],
+        "anchor_mm": [
+          -230.6,
+          -157.4,
+          0.0
+        ],
+        "range": [
+          -1.8,
+          0.6
+        ]
+      }
+    ],
+    "actuators": [
+      {
+        "joint": "L1_coxa_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "L1_femur_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "L1_tibia_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "L2_coxa_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "L2_femur_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "L2_tibia_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "L3_coxa_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "L3_femur_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "L3_tibia_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "R1_coxa_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "R1_femur_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "R1_tibia_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "R2_coxa_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "R2_femur_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "R2_tibia_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "R3_coxa_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "R3_femur_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "joint": "R3_tibia_joint",
+        "kind": "position",
+        "kp": 25.0,
+        "force_limit": [
+          -2.5,
+          2.5
+        ]
+      }
+    ],
+    "bodies": [
+      {
+        "name": "base",
+        "parent": "world",
+        "mass_g": 1600.0
+      },
+      {
+        "name": "L1_coxa",
+        "parent": "base",
+        "mass_g": 60.0
+      },
+      {
+        "name": "L1_femur",
+        "parent": "L1_coxa",
+        "mass_g": 90.0
+      },
+      {
+        "name": "L1_tibia",
+        "parent": "L1_femur",
+        "mass_g": 70.0
+      },
+      {
+        "name": "L2_coxa",
+        "parent": "base",
+        "mass_g": 60.0
+      },
+      {
+        "name": "L2_femur",
+        "parent": "L2_coxa",
+        "mass_g": 90.0
+      },
+      {
+        "name": "L2_tibia",
+        "parent": "L2_femur",
+        "mass_g": 70.0
+      },
+      {
+        "name": "L3_coxa",
+        "parent": "base",
+        "mass_g": 60.0
+      },
+      {
+        "name": "L3_femur",
+        "parent": "L3_coxa",
+        "mass_g": 90.0
+      },
+      {
+        "name": "L3_tibia",
+        "parent": "L3_femur",
+        "mass_g": 70.0
+      },
+      {
+        "name": "R1_coxa",
+        "parent": "base",
+        "mass_g": 60.0
+      },
+      {
+        "name": "R1_femur",
+        "parent": "R1_coxa",
+        "mass_g": 90.0
+      },
+      {
+        "name": "R1_tibia",
+        "parent": "R1_femur",
+        "mass_g": 70.0
+      },
+      {
+        "name": "R2_coxa",
+        "parent": "base",
+        "mass_g": 60.0
+      },
+      {
+        "name": "R2_femur",
+        "parent": "R2_coxa",
+        "mass_g": 90.0
+      },
+      {
+        "name": "R2_tibia",
+        "parent": "R2_femur",
+        "mass_g": 70.0
+      },
+      {
+        "name": "R3_coxa",
+        "parent": "base",
+        "mass_g": 60.0
+      },
+      {
+        "name": "R3_femur",
+        "parent": "R3_coxa",
+        "mass_g": 90.0
+      },
+      {
+        "name": "R3_tibia",
+        "parent": "R3_femur",
+        "mass_g": 70.0
+      }
+    ],
+    "total_mass_g": 2920.0,
+    "extent_mm": {
+      "min": [
+        -276.0,
+        -268.0,
+        -124.0
+      ],
+      "max": [
+        276.0,
+        268.0,
+        25.0
+      ]
+    }
+  },
+  "reference": "heldout/hexapod.xml",
+  "hide": [],
+  "heldout": true
+}

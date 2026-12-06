@@ -1,0 +1,262 @@
+{
+ "category": "robotic_leg",
+ "kind": "leg",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_robotic_leg_0003",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 1,
+  "warnings": 0,
+  "exported_without_checks": true,
+  "seconds": 8.8,
+  "feedback": "<compile_signals>\n<summary>\nstatus=failure failures=1 warnings=0 notes=0\nPrimary issue: AttributeError: 'TestContext' object has no attribute 'warn_if_articulation_origin_near_geometry'\n</summary>\n\n<failures>\nFailures (blocking):\n- FAILURE [compile_runtime] AttributeError: 'TestContext' object has no attribute 'warn_if_articulation_origin_near_geometry'\n  'TestContext' object has no attribute 'warn_if_articulation_origin_near_geometry'\n  Location: model.py:513\n  Code:     ctx.warn_if_articulation_origin_near_geometry(tol=0.030)\n</failures>\n\n<response_rules>\nSuggested next steps:\n- Fix the compile/runtime error first. Geometry repair is blocked until the script executes cleanly.\n- Read the exception details and location lines before changing unrelated geometry or tests.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 6.5,
+  "parts": 49,
+  "pieces": 49,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [
+   {
+    "body": "lower_leg",
+    "groups": 4,
+    "loose": [
+     "ankle_left_axis_cap",
+     "ankle_left_cheek",
+     "ankle_left_mount",
+     "ankle_right_axis_cap",
+     "ankle_right_cheek",
+     "ankle_right_mount",
+     "lower_right_actuator_bay",
+     "lower_right_fastener_a",
+     "lower_right_fastener_b"
+    ]
+   },
+   {
+    "body": "foot",
+    "groups": 2,
+    "loose": [
+     "heel_bumper",
+     "sole_pad"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "ankle_left_cheek",
+    "body": "lower_leg",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "ankle_left_mount",
+    "body": "lower_leg",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "ankle_right_cheek",
+    "body": "lower_leg",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "ankle_right_mount",
+    "body": "lower_leg",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "ankle_left_axis_cap",
+    "body": "lower_leg",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "ankle_right_axis_cap",
+    "body": "lower_leg",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "lower_right_actuator_bay",
+    "body": "lower_leg",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "lower_right_fastener_a",
+    "body": "lower_leg",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "lower_right_fastener_b",
+    "body": "lower_leg",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "ankle_barrel",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "geom44",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_shell",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_upper_band",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "sole_pad",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "heel_bumper",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "knee_left_cheek",
+    "b": "knee_barrel",
+    "bodies": [
+     "upper_leg",
+     "lower_leg"
+    ],
+    "overlap_mm3": 152.0,
+    "min_extent_mm": 0.2,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "knee_right_cheek",
+    "b": "knee_barrel",
+    "bodies": [
+     "upper_leg",
+     "lower_leg"
+    ],
+    "overlap_mm3": 152.0,
+    "min_extent_mm": 0.2,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "ankle_left_cheek",
+    "b": "ankle_barrel",
+    "bodies": [
+     "lower_leg",
+     "foot"
+    ],
+    "overlap_mm3": 131.7,
+    "min_extent_mm": 0.2,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "ankle_right_cheek",
+    "b": "ankle_barrel",
+    "bodies": [
+     "lower_leg",
+     "foot"
+    ],
+    "overlap_mm3": 131.7,
+    "min_extent_mm": 0.2,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 6.5,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "hip_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.65,
+    1.1
+   ],
+   "usable": [
+    -0.65,
+    0.9167
+   ],
+   "usable_fraction": 0.895,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "hip_bridge"
+   ],
+   "blocked_by_lenient": []
+  },
+  "knee_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.45
+   ],
+   "usable": [
+    0.0,
+    0.9667
+   ],
+   "usable_fraction": 0.667,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "knee_left_mount",
+    "knee_right_mount"
+   ],
+   "blocked_by_lenient": []
+  },
+  "ankle_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    0.45
+   ],
+   "usable": [
+    -0.55,
+    0.225
+   ],
+   "usable_fraction": 0.775,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "ankle_left_mount",
+    "ankle_right_mount"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

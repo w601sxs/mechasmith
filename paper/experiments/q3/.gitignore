@@ -1,3 +1,6 @@
 policies/
 models/
 logs/
+policies_go2/
+models_go2/
+logs_go2/

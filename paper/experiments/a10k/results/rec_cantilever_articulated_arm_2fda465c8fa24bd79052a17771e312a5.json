@@ -1,0 +1,102 @@
+{
+ "category": "cantilever_articulated_arm",
+ "kind": "arm",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_cantilever_articulated_arm_2fda465c8fa24bd79052a17771e312a5",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 2.1565,
+  "parts": 22,
+  "pieces": 22,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [],
+  "valid": true
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 2.157,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "shoulder_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.4,
+    0.85
+   ],
+   "usable": [
+    -0.4,
+    0.6375
+   ],
+   "usable_fraction": 0.83,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "left_shoulder_bridge",
+    "right_shoulder_bridge"
+   ],
+   "blocked_by_lenient": []
+  },
+  "elbow_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.95,
+    0.95
+   ],
+   "usable": [
+    -0.0792,
+    0.0792
+   ],
+   "usable_fraction": 0.083,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "left_elbow_bridge",
+    "right_elbow_bridge"
+   ],
+   "blocked_by_lenient": []
+  },
+  "wrist_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.5708,
+    1.5708
+   ],
+   "usable": [
+    0.0,
+    0.0
+   ],
+   "usable_fraction": 0.0,
+   "usable_fraction_lenient": 0.25,
+   "blocked_by": [
+    "left_wrist_cheek",
+    "right_wrist_cheek"
+   ],
+   "blocked_by_lenient": [
+    "left_wrist_cheek",
+    "right_wrist_cheek"
+   ]
+  }
+ }
+}

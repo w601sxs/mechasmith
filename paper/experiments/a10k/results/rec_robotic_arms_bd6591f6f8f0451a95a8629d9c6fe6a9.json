@@ -1,0 +1,285 @@
+{
+ "category": "robotic_arms",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_robotic_arms_bd6591f6f8f0451a95a8629d9c6fe6a9",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.4,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 327.2922,
+  "parts": 109,
+  "pieces": 109,
+  "pins": 5,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "shoulder_cheek_side_0",
+    "b": "shoulder_face_seal_side_0",
+    "bodies": [
+     "shoulder",
+     "upper_arm"
+    ],
+    "overlap_mm3": 4.1,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_cheek_side_1",
+    "b": "shoulder_face_seal_side_1",
+    "bodies": [
+     "shoulder",
+     "upper_arm"
+    ],
+    "overlap_mm3": 4.1,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_cheek_side_0",
+    "b": "shoulder_hub",
+    "bodies": [
+     "shoulder",
+     "upper_arm"
+    ],
+    "overlap_mm3": 3.2,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "shoulder_cheek_side_1",
+    "b": "shoulder_hub",
+    "bodies": [
+     "shoulder",
+     "upper_arm"
+    ],
+    "overlap_mm3": 3.2,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "elbow_cheek_side_0",
+    "b": "elbow_face_seal_side_0",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 3.0,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "elbow_cheek_side_1",
+    "b": "elbow_face_seal_side_1",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 3.0,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "elbow_cheek_side_0",
+    "b": "elbow_hub",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 2.3,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "elbow_cheek_side_1",
+    "b": "elbow_hub",
+    "bodies": [
+     "upper_arm",
+     "forearm"
+    ],
+    "overlap_mm3": 2.3,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "wrist_pitch_cheek_side_0",
+    "b": "wrist_pitch_face_seal_side_0",
+    "bodies": [
+     "forearm",
+     "wrist_pitch"
+    ],
+    "overlap_mm3": 1.5,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "wrist_pitch_cheek_side_1",
+    "b": "wrist_pitch_face_seal_side_1",
+    "bodies": [
+     "forearm",
+     "wrist_pitch"
+    ],
+    "overlap_mm3": 1.5,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "wrist_pitch_cheek_side_0",
+    "b": "wrist_pitch_hub",
+    "bodies": [
+     "forearm",
+     "wrist_pitch"
+    ],
+    "overlap_mm3": 1.1,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "wrist_pitch_cheek_side_1",
+    "b": "wrist_pitch_hub",
+    "bodies": [
+     "forearm",
+     "wrist_pitch"
+    ],
+    "overlap_mm3": 1.1,
+    "min_extent_mm": 0.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 6,
+  "links_with_inertial": 0,
+  "mass_kg": 327.292,
+  "joints": 5,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "pedestal_to_shoulder": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.8,
+    2.8
+   ],
+   "usable": [
+    -2.8,
+    2.8
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "shoulder_to_upper": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.65,
+    1.25
+   ],
+   "usable": [
+    -0.2167,
+    0.5208
+   ],
+   "usable_fraction": 0.388,
+   "usable_fraction_lenient": 0.388,
+   "blocked_by": [
+    "shoulder_drip_brow",
+    "shoulder_yoke_base"
+   ],
+   "blocked_by_lenient": [
+    "shoulder_drip_brow",
+    "shoulder_yoke_base"
+   ]
+  },
+  "upper_to_forearm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.35,
+    1.35
+   ],
+   "usable": [
+    -1.35,
+    0.3375
+   ],
+   "usable_fraction": 0.625,
+   "usable_fraction_lenient": 0.667,
+   "blocked_by": [
+    "elbow_drip_brow"
+   ],
+   "blocked_by_lenient": [
+    "elbow_drip_brow"
+   ]
+  },
+  "forearm_to_wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.4,
+    1.4
+   ],
+   "usable": [
+    -1.4,
+    0.2333
+   ],
+   "usable_fraction": 0.583,
+   "usable_fraction_lenient": 0.625,
+   "blocked_by": [
+    "wrist_upper_bridge"
+   ],
+   "blocked_by_lenient": [
+    "wrist_pitch_drip_brow",
+    "wrist_upper_bridge"
+   ]
+  },
+  "wrist_to_tool": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -1.309,
+    1.309
+   ],
+   "usable_fraction": 0.417,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "roll_face_seal",
+    "roll_socket_cartridge"
+   ],
+   "blocked_by_lenient": []
+  }
+ }
+}

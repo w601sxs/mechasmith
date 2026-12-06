@@ -114,13 +114,16 @@ const DATA = __DATA__;
       mesh.userData = { part: p.name, body: b.name, mass: b.mass_g };
       g.add(mesh); meshes.push(mesh);
     }
-    if (b.joint) joints.push({ ...b.joint, group: g, axis3: new THREE.Vector3(...b.joint.axis), q: 0 });
+    if (b.joint) joints.push({ ...b.joint, group: g, axis3: new THREE.Vector3(...b.joint.axis), base: g.position.clone(), q: 0 });
   }
   const floor = new THREE.GridHelper(2000, 80, css("--grid"), css("--grid"));
   scene.add(floor);
 
   function applyPose() {
-    for (const j of joints) j.group.quaternion.setFromAxisAngle(j.axis3, j.q);
+    for (const j of joints) {
+      if (j.type === "slide") j.group.position.copy(j.base).addScaledVector(j.axis3, j.q);
+      else j.group.quaternion.setFromAxisAngle(j.axis3, j.q);
+    }
     world.position.y = 0;
     world.updateMatrixWorld(true);
     const box = new THREE.Box3().setFromObject(world);
@@ -193,6 +196,7 @@ const DATA = __DATA__;
   const used = new Set(), groupsEl = document.getElementById("groups"), inputs = {};
   groupsEl.className = "group"; groupsEl.style.gap = "18px";
   const deg = (r) => `${(r * 180 / Math.PI).toFixed(0)}°`;
+  const fmt = (j, v) => (j.type === "slide" ? `${v.toFixed(0)} mm` : deg(v));
   for (const [title, test] of families) {
     const js = joints.filter((j) => !used.has(j.name) && test(j.name));
     if (!js.length) continue;
@@ -203,12 +207,12 @@ const DATA = __DATA__;
       const row = document.createElement("div"); row.className = "joint";
       const id = "j_" + j.name;
       const short = j.name.replace(/^(left|right)_/, "").replace(/_/g, " ");
-      row.innerHTML = `<label for="${id}">${short}</label><output id="o_${j.name}">0°</output>` +
-        `<input type="range" id="${id}" min="${j.range[0]}" max="${j.range[1]}" step="0.005" value="0">` +
-        (limited[j.name] ? `<span class="lim">collision-free ${deg(limited[j.name][0])} to ${deg(limited[j.name][1])}</span>` : "");
+      row.innerHTML = `<label for="${id}">${short}</label><output id="o_${j.name}">${fmt(j, 0)}</output>` +
+        `<input type="range" id="${id}" min="${j.range[0]}" max="${j.range[1]}" step="${j.type === "slide" ? 0.5 : 0.005}" value="0">` +
+        (limited[j.name] ? `<span class="lim">collision-free ${fmt(j, limited[j.name][0])} to ${fmt(j, limited[j.name][1])}</span>` : "");
       g.appendChild(row);
       const inp = row.querySelector("input"), out = row.querySelector("output");
-      inp.addEventListener("input", () => { j.q = +inp.value; out.textContent = deg(j.q); follow(j.name); setActive(null); applyPose(); render(); });
+      inp.addEventListener("input", () => { j.q = +inp.value; out.textContent = fmt(j, j.q); follow(j.name); setActive(null); applyPose(); render(); });
       inputs[j.name] = { inp, out, j, row };
     }
     sec.appendChild(g); groupsEl.appendChild(sec);
@@ -228,7 +232,7 @@ const DATA = __DATA__;
     const u = Math.max(0, Math.min(1, (q - xs[i]) / (xs[i + 1] - xs[i] || 1)));
     for (const [dep, ys] of Object.entries(t.deps)) {
       const r = inputs[dep]; if (!r) continue;
-      r.j.q = ys[i] + (ys[i + 1] - ys[i]) * u; r.inp.value = r.j.q; r.out.textContent = deg(r.j.q);
+      r.j.q = ys[i] + (ys[i + 1] - ys[i]) * u; r.inp.value = r.j.q; r.out.textContent = fmt(r.j, r.j.q);
     }
   }
   const posesEl = document.getElementById("poses"), poseBtns = {};
@@ -243,7 +247,7 @@ const DATA = __DATA__;
     cancelAnimationFrame(anim);
     const step = (t) => {
       const u = dur ? Math.min(1, (t - t0) / dur) : 1, e = u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2;
-      joints.forEach((j, i) => { j.q = start[i] + (end[i] - start[i]) * e; const r = inputs[j.name]; r.inp.value = j.q; r.out.textContent = deg(j.q); });
+      joints.forEach((j, i) => { j.q = start[i] + (end[i] - start[i]) * e; const r = inputs[j.name]; r.inp.value = j.q; r.out.textContent = fmt(j, j.q); });
       applyPose(); render();
       if (u < 1) anim = requestAnimationFrame(step);
     };

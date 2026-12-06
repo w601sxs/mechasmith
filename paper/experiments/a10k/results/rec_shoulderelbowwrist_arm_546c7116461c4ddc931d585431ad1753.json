@@ -1,0 +1,131 @@
+{
+ "category": "shoulderelbowwrist_arm",
+ "kind": "arm",
+ "generator": "gpt-5.5-2026-04-23",
+ "rating": 5,
+ "record": "rec_shoulderelbowwrist_arm_546c7116461c4ddc931d585431ad1753",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=2\nCompile passed cleanly.\n</summary>\n</compile_signals>\nOverlaps detected but allowed by justification: 1 overlaps across 1 part pair(s).\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 69.4949,
+  "parts": 50,
+  "pieces": 50,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "wrist_axle",
+    "b": "wrist_hub",
+    "bodies": [
+     "forearm",
+     "wrist_block"
+    ],
+    "overlap_mm3": 83227.7,
+    "min_extent_mm": 36.0,
+    "allowed": true,
+    "lenient": false
+   },
+   {
+    "a": "elbow_bridge",
+    "b": "elbow_hub",
+    "bodies": [
+     "upper_link",
+     "forearm"
+    ],
+    "overlap_mm3": 5784.6,
+    "min_extent_mm": 3.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 0,
+  "mass_kg": 69.495,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [
+   [
+    "forearm",
+    "wrist_block",
+    "wrist_axle",
+    "wrist_hub"
+   ],
+   [
+    "forearm",
+    "wrist_block",
+    "wrist_axle",
+    "wrist_hub"
+   ]
+  ],
+  "isolated": []
+ },
+ "sweep": {
+  "base_to_upper": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -2.4,
+    2.4
+   ],
+   "usable": [
+    -2.4,
+    2.4
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "upper_to_forearm": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    0.82
+   ],
+   "usable": [
+    -0.1833,
+    0.1367
+   ],
+   "usable_fraction": 0.234,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "elbow_cheek_neg",
+    "elbow_cheek_pos"
+   ],
+   "blocked_by_lenient": []
+  },
+  "forearm_to_wrist": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.85,
+    0.85
+   ],
+   "usable": [
+    -0.85,
+    0.85
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

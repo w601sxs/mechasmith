@@ -1,0 +1,30 @@
+{
+ "id": "a10k_multisegment_foldout_arm_2",
+ "kind": "prompt",
+ "brief": "A multi-segment fold-out arm. A fixed base plate carries four short boxed links in series ending at a small platform bracket, with the links sized so the assembly can fold tightly near the root. The arm uses four serial revolute joints about parallel axes in one plane.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   4,
+   4
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Four serial parallel-axis revolute joints connecting the fixed base plate, the four boxed links and the end platform bracket; no sliding or continuously spinning parts.",
+ "a10k": {
+  "record": "rec_multisegment_foldout_arm_5d38dbb8cc3f4fd9980398b5066754f7",
+  "category": "multisegment_foldout_arm",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

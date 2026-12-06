@@ -1,0 +1,319 @@
+{
+ "category": "drone",
+ "kind": "drone",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_drone_a48c8e94909f42d3977f58b9f4c01d60",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 6.1,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 3.04,
+  "parts": 80,
+  "pieces": 80,
+  "pins": 6,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "arm_mount_0_lug_outer",
+    "b": "arm_bridge",
+    "bodies": [
+     "fuselage",
+     "front_left_arm"
+    ],
+    "overlap_mm3": 28.0,
+    "min_extent_mm": 2.05,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "arm_mount_0_lug_inner",
+    "b": "arm_bridge",
+    "bodies": [
+     "fuselage",
+     "front_left_arm"
+    ],
+    "overlap_mm3": 28.0,
+    "min_extent_mm": 2.05,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "arm_mount_1_lug_outer",
+    "b": "arm_bridge",
+    "bodies": [
+     "fuselage",
+     "front_right_arm"
+    ],
+    "overlap_mm3": 28.0,
+    "min_extent_mm": 2.05,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "arm_mount_1_lug_inner",
+    "b": "arm_bridge",
+    "bodies": [
+     "fuselage",
+     "front_right_arm"
+    ],
+    "overlap_mm3": 28.0,
+    "min_extent_mm": 2.05,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "arm_mount_2_lug_outer",
+    "b": "arm_bridge",
+    "bodies": [
+     "fuselage",
+     "rear_left_arm"
+    ],
+    "overlap_mm3": 28.0,
+    "min_extent_mm": 2.05,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "arm_mount_2_lug_inner",
+    "b": "arm_bridge",
+    "bodies": [
+     "fuselage",
+     "rear_left_arm"
+    ],
+    "overlap_mm3": 28.0,
+    "min_extent_mm": 2.05,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "arm_mount_3_lug_outer",
+    "b": "arm_bridge",
+    "bodies": [
+     "fuselage",
+     "rear_right_arm"
+    ],
+    "overlap_mm3": 28.0,
+    "min_extent_mm": 2.05,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "arm_mount_3_lug_inner",
+    "b": "arm_bridge",
+    "bodies": [
+     "fuselage",
+     "rear_right_arm"
+    ],
+    "overlap_mm3": 28.0,
+    "min_extent_mm": 2.05,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 13,
+  "links_with_inertial": 13,
+  "mass_kg": 3.04,
+  "joints": 11,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "front_left_fold": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.2566
+   ],
+   "usable": [
+    0.0,
+    1.2566
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "front_left_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "front_right_fold": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.2566
+   ],
+   "usable": [
+    0.0,
+    1.2566
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "front_right_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rear_left_fold": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.2566
+   ],
+   "usable": [
+    0.0,
+    1.2566
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rear_left_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rear_right_fold": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.2566
+   ],
+   "usable": [
+    0.0,
+    1.2566
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "rear_right_spin": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "gimbal_pan_joint": {
+   "type": "hinge",
+   "limited": false,
+   "range": [
+    -3.1416,
+    3.1416
+   ],
+   "usable": [
+    -3.1416,
+    3.1416
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "gimbal_tilt_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.309,
+    0.6109
+   ],
+   "usable": [
+    -1.309,
+    0.6109
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "gimbal_roll_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.6981,
+    0.6981
+   ],
+   "usable": [
+    0.0,
+    0.6981
+   ],
+   "usable_fraction": 0.5,
+   "usable_fraction_lenient": 0.75,
+   "blocked_by": [
+    "tilt_hanger_right"
+   ],
+   "blocked_by_lenient": [
+    "tilt_hanger_right"
+   ]
+  }
+ }
+}

@@ -1,0 +1,472 @@
+{
+ "category": "robotic_leg",
+ "kind": "leg",
+ "generator": "gpt-5.4",
+ "rating": 5,
+ "record": "rec_robotic_leg_0002",
+ "compile": {
+  "ok": true,
+  "status": "failure",
+  "failures": 1,
+  "warnings": 0,
+  "exported_without_checks": true,
+  "seconds": 8.6,
+  "feedback": "<compile_signals>\n<summary>\nstatus=failure failures=1 warnings=0 notes=0\nPrimary issue: AttributeError: 'TestContext' object has no attribute 'warn_if_articulation_origin_near_geometry'\n</summary>\n\n<failures>\nFailures (blocking):\n- FAILURE [compile_runtime] AttributeError: 'TestContext' object has no attribute 'warn_if_articulation_origin_near_geometry'\n  'TestContext' object has no attribute 'warn_if_articulation_origin_near_geometry'\n  Location: model.py:556\n  Code:     ctx.warn_if_articulation_origin_near_geometry(tol=0.015)\n</failures>\n\n<response_rules>\nSuggested next steps:\n- Fix the compile/runtime error first. Geometry repair is blocked until the script executes cleanly.\n- Read the exception details and location lines before changing unrelated geometry or tests.\n</response_rules>\n</compile_signals>\nAUDIT: exported without checks\n<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 19.0,
+  "parts": 83,
+  "pieces": 83,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [
+   {
+    "body": "thigh",
+    "groups": 3,
+    "loose": [
+     "knee_axis_cap_left",
+     "knee_axis_cap_right",
+     "thigh_knee_lug_left",
+     "thigh_knee_lug_right",
+     "thigh_knee_web_left",
+     "thigh_knee_web_right"
+    ]
+   },
+   {
+    "body": "shank",
+    "groups": 4,
+    "loose": [
+     "ankle_axis_cap_left",
+     "ankle_axis_cap_right",
+     "shank_actuator_bay_left",
+     "shank_ankle_lug_left",
+     "shank_ankle_lug_right",
+     "shank_ankle_web_left",
+     "shank_ankle_web_right",
+     "shank_left_fastener_0_0",
+     "shank_left_fastener_0_1",
+     "shank_left_fastener_1_0",
+     "shank_left_fastener_1_1",
+     "shank_left_fastener_2_0",
+     "shank_left_fastener_2_1"
+    ]
+   }
+  ],
+  "floating_parts": [
+   {
+    "geom": "thigh_knee_lug_right",
+    "body": "thigh",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "thigh_knee_lug_left",
+    "body": "thigh",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "knee_axis_cap_right",
+    "body": "thigh",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "knee_axis_cap_left",
+    "body": "thigh",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "thigh_knee_web_right",
+    "body": "thigh",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "thigh_knee_web_left",
+    "body": "thigh",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_shell",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_knee_hub_right",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_knee_hub_left",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_knee_web_right",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_knee_web_left",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "knee_receiver_saddle",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_actuator_bay_right",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_actuator_bay_left",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_front_rib",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_ankle_lug_right",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_ankle_lug_left",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "ankle_axis_cap_right",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "ankle_axis_cap_left",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_ankle_web_right",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_ankle_web_left",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "ankle_joint_saddle",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_right_fastener_0_0",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_right_fastener_0_1",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_right_fastener_1_0",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_right_fastener_1_1",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_right_fastener_2_0",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_right_fastener_2_1",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_left_fastener_0_0",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_left_fastener_0_1",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_left_fastener_1_0",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_left_fastener_1_1",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_left_fastener_2_0",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "shank_left_fastener_2_1",
+    "body": "shank",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_shell",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_ankle_hub_right",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_ankle_hub_left",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_ankle_bridge",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_dorsal_housing",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_sole",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "toe_bumper",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "heel_pad",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_right_fastener_0_0",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_right_fastener_0_1",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_right_fastener_1_0",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_right_fastener_1_1",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_left_fastener_0_0",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_left_fastener_0_1",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_left_fastener_1_0",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   },
+   {
+    "geom": "foot_left_fastener_1_1",
+    "body": "foot",
+    "pieces": 1,
+    "of": 1
+   }
+  ],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "thigh_knee_web_right",
+    "b": "shank_knee_hub_right",
+    "bodies": [
+     "thigh",
+     "shank"
+    ],
+    "overlap_mm3": 708.2,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "thigh_knee_web_left",
+    "b": "shank_knee_hub_left",
+    "bodies": [
+     "thigh",
+     "shank"
+    ],
+    "overlap_mm3": 708.2,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "shank_ankle_web_right",
+    "b": "foot_ankle_hub_right",
+    "bodies": [
+     "shank",
+     "foot"
+    ],
+    "overlap_mm3": 582.9,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "shank_ankle_web_left",
+    "b": "foot_ankle_hub_left",
+    "bodies": [
+     "shank",
+     "foot"
+    ],
+    "overlap_mm3": 582.9,
+    "min_extent_mm": 2.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 19.0,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "hip_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.55,
+    0.85
+   ],
+   "usable": [
+    -0.55,
+    0.85
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "knee_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    1.2
+   ],
+   "usable": [
+    0.0,
+    1.2
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  },
+  "ankle_pitch": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.4,
+    0.35
+   ],
+   "usable": [
+    -0.4,
+    0.35
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}

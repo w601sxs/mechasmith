@@ -67,7 +67,9 @@ def reach_mm(m, site: int, samples: int = 2000, seed: int = 0) -> float:
 
 
 def score(xml: Path, task: dict, menagerie: Path | None) -> dict:
-    ref = str(menagerie / task["reference"]) if task["kind"] == "rebuild" else None
+    ref = None
+    if task["kind"] == "rebuild":     # held-out references live next to this file, the rest in Menagerie
+        ref = str(HERE / task["reference"]) if task.get("heldout") else str(menagerie / task["reference"])
     c = check(str(xml), reference=ref)
     out = {"task": task["id"], "loads": c["loads"]}
     if not c["loads"]:
@@ -86,6 +88,8 @@ def score(xml: Path, task: dict, menagerie: Path | None) -> dict:
         out["mass_err"] = round(abs(c["mass_kg"] / c["reference_mass_kg"] - 1), 4)
         out["solved"] = bool(out["valid"] and out["joint_success"] == 1.0 and out["sign_ok"] and out["mass_err"] < 0.10)
         return out
+    if task["kind"] == "prompt":
+        return {**out, **prompt_score(xml, m, task, c)}
     req, ok = task["requires"], {}
     if "fixed_base" in req:
         ok["fixed_base"] = _fixed(m) == req["fixed_base"]
@@ -115,6 +119,74 @@ def score(xml: Path, task: dict, menagerie: Path | None) -> dict:
     out["requirements"] = ok
     out["solved"] = bool(out["valid"] and all(ok.values()))
     return out
+
+
+def prompt_score(xml: Path, m, task: dict, c: dict) -> dict:
+    """Articraft-10K prompt tasks: the joints the prompt asks for, and the joint sweep of ../a10k/audit.py.
+
+    Counts: a hinge is revolute if limited to under a full turn, spinning otherwise; a site
+    actuator (a mechasmith rotor's thrust) is spinning. A wrist roll may be either, so revolute and
+    spinning are checked together against their summed range, and spinning alone against its minimum.
+    """
+    sys.path.insert(0, str(HERE.parent / "a10k"))
+    from audit import LENIENT_MM, LENIENT_MM3, _allowed, sweep, urdf_names  # noqa: F401
+    # A propeller with both a full-turn axle and a thrust site is one spinning part.
+    # A range of +-3.14 is a full turn (tolerance 0.01 rad).
+    rev = slide = 0
+    spinning_bodies = set()
+    for j in range(m.njnt):
+        t = m.jnt_type[j]
+        if t == HINGE:
+            full = not m.jnt_limited[j] or m.jnt_range[j][1] - m.jnt_range[j][0] >= 2 * np.pi - 1e-2
+            if full:
+                spinning_bodies.add(int(m.jnt_bodyid[j]))
+            rev += not full
+        elif t == mujoco.mjtJoint.mjJNT_SLIDE:
+            slide += 1
+    # a thrust site counts unless its body already turns on a propeller axle (rotors without a
+    # propeller body put their thrust sites on the frame: each one is a spinning part)
+    spin = len(spinning_bodies) + sum(1 for a in range(m.nu) if m.actuator_trntype[a] == mujoco.mjtTrn.mjTRN_SITE
+                                      and int(m.site_bodyid[m.actuator_trnid[a][0]]) not in spinning_bodies)
+    req = task["requires"]
+    ok = {"rotary": req["revolute"][0] + req["spinning"][0] <= rev + spin <= req["revolute"][1] + req["spinning"][1],
+          "spinning": spin >= req["spinning"][0],
+          "prismatic": req["prismatic"][0] <= slide <= req["prismatic"][1]}
+    ws = xml.parent
+    allow = json.loads((ws / "out" / "allowances.json").read_text()) if (ws / "out" / "allowances.json").exists() else {}
+    names = urdf_names(ws / "out" / "robot.urdf", m) if (ws / "out" / "robot.urdf").exists() else {}
+    sw = sweep(xml, allow, names)
+    fr = [v for v in sw.values() if "usable_fraction" in v]
+    reach = bool(fr) and all(v["usable_fraction"] >= 0.999 for v in fr) or not fr and spin > 0
+    reach_l = bool(fr) and all(v["usable_fraction_lenient"] >= 0.999 for v in fr) or not fr and spin > 0
+    # Articraft's reading of the rest-pose faults: overlaps under its tolerances or allowed by the script
+    # are excused (the overlap entries carry bodies and geom names as the checker reports them)
+    d = mujoco.MjData(m)
+    mujoco.mj_forward(m, d)
+    sys.path.insert(0, str(HERE.parent / "checker"))
+    from audit import _inter
+    from checker import _geom_mesh
+    gid = {m.geom(g).name: g for g in range(m.ngeom) if m.geom(g).name}
+    lenient_overlaps = 0
+    for o in c["overlaps"]:
+        a = gid.get(o["a"], int(o["a"][4:]) if o["a"].startswith("geom") and o["a"][4:].isdigit() else None)
+        b = gid.get(o["b"], int(o["b"][4:]) if o["b"].startswith("geom") and o["b"][4:].isdigit() else None)
+        if a is None or b is None:
+            lenient_overlaps += 1
+            continue
+        v, e = _inter(_geom_mesh(m, d, a), _geom_mesh(m, d, b))
+        if v > LENIENT_MM3 and e > LENIENT_MM and not _allowed(allow, *o["bodies"], names.get(a, o["a"]), names.get(b, o["b"])):
+            lenient_overlaps += 1
+    iso = set(allow.get("isolated", []))
+    floating_l = sum(f["body"] not in iso for f in c["floating_parts"]) + sum(b not in iso for b in c["detached_bodies"])
+    valid_l = floating_l == 0 and lenient_overlaps == 0
+    ok = {k: bool(v) for k, v in ok.items()}
+    return {"counts": {"revolute": int(rev), "spinning": int(spin), "prismatic": int(slide)}, "requirements": ok,
+            "sweep": {k: {kk: v[kk] for kk in ("usable_fraction", "usable_fraction_lenient", "blocked_by")}
+                      for k, v in sw.items() if "usable_fraction" in v},
+            "reaches_limits": bool(reach), "reaches_limits_lenient": bool(reach_l),
+            "valid_lenient": bool(valid_l),
+            "solved": bool(c["valid"] and all(ok.values()) and reach),
+            "solved_lenient": bool(valid_l and all(ok.values()) and reach_l)}
 
 
 def main():

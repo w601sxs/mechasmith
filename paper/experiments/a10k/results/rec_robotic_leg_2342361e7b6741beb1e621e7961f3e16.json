@@ -1,0 +1,122 @@
+{
+ "category": "robotic_leg",
+ "kind": "leg",
+ "generator": "gpt-5.4",
+ "rating": 3,
+ "record": "rec_robotic_leg_2342361e7b6741beb1e621e7961f3e16",
+ "compile": {
+  "ok": true,
+  "status": "success",
+  "failures": 0,
+  "warnings": 0,
+  "exported_without_checks": false,
+  "seconds": 0.3,
+  "feedback": "<compile_signals>\n<summary>\nstatus=success failures=0 warnings=0 notes=0\nCompile passed cleanly.\n</summary>\n</compile_signals>\n"
+ },
+ "checker": {
+  "loads": true,
+  "mass_kg": 2.35,
+  "parts": 24,
+  "pieces": 24,
+  "pins": 3,
+  "split_parts": [],
+  "split_bodies": [],
+  "floating_parts": [],
+  "detached_bodies": [],
+  "overlaps": [
+   {
+    "a": "left_knee_ear",
+    "b": "shank_beam",
+    "bodies": [
+     "thigh_link",
+     "shank_link"
+    ],
+    "overlap_mm3": 80.0,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   },
+   {
+    "a": "right_knee_ear",
+    "b": "shank_beam",
+    "bodies": [
+     "thigh_link",
+     "shank_link"
+    ],
+    "overlap_mm3": 80.0,
+    "min_extent_mm": 1.0,
+    "allowed": false,
+    "lenient": false
+   }
+  ],
+  "valid": false
+ },
+ "sim": {
+  "links": 4,
+  "links_with_inertial": 4,
+  "mass_kg": 2.35,
+  "joints": 3,
+  "actuators": 0
+ },
+ "allowances": {
+  "overlaps": [],
+  "isolated": []
+ },
+ "sweep": {
+  "hip_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -1.0,
+    1.2
+   ],
+   "usable": [
+    -0.9167,
+    0.9
+   ],
+   "usable_fraction": 0.826,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [
+    "front_nose",
+    "main_pod"
+   ],
+   "blocked_by_lenient": []
+  },
+  "knee_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    0.0,
+    2.2
+   ],
+   "usable": [
+    0.0,
+    1.4667
+   ],
+   "usable_fraction": 0.667,
+   "usable_fraction_lenient": 0.75,
+   "blocked_by": [
+    "thigh_beam"
+   ],
+   "blocked_by_lenient": [
+    "thigh_beam"
+   ]
+  },
+  "ankle_joint": {
+   "type": "hinge",
+   "limited": true,
+   "range": [
+    -0.7,
+    0.6
+   ],
+   "usable": [
+    -0.7,
+    0.6
+   ],
+   "usable_fraction": 1.0,
+   "usable_fraction_lenient": 1.0,
+   "blocked_by": [],
+   "blocked_by_lenient": []
+  }
+ }
+}
