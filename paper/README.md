@@ -19,13 +19,19 @@ here as a stand-in. When the 2027 kit appears, add `icml2027.sty`/`icml2027.bst`
 lines marked `STYLE` in `main.tex`, and re-read the 2027 call for papers (page limit, impact
 statement, checklist) before submitting. Check the official deadline on icml.cc.
 
+## Contributing
+
+To add an experiment or write a section, read [CONTRIBUTING.md](CONTRIBUTING.md): the results
+pipeline, which script writes each table and figure, what is not in the repository, and the page
+budget.
+
 ## Layout
 
 | Path | What |
 |---|---|
 | `main.tex` | preamble, title, section includes |
 | `sections/*.tex` | one file per section |
-| `generated/` | tables written by `scripts/collect_results.py`. Never edit by hand |
+| `generated/` | tables and JSON written by `scripts/collect_results.py` and the experiments' `aggregate.py` scripts (see [CONTRIBUTING.md](CONTRIBUTING.md)). Never edit by hand |
 | `figures/` | figures (`gallery.png` is a copy of `docs/media/gallery.png`) |
 | `refs.bib` | bibliography. Verify every entry against the publisher's page before submission |
 

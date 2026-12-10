@@ -4,6 +4,10 @@
 
 Audit: results/*.json (audit.py). Same prompts: q2/runs_grid/a10k_*/<condition>/s*/result.json
 (grid_a10k.sh) and published/*.json (the dataset's own asset for each prompt, score_published.py).
+
+The agent run workspaces (q2/runs_grid*) are not in the repository. When they are present this
+script snapshots each run's task, condition, seed, tokens, turns and score into runs.json (which is
+committed); when they are absent it reads runs.json instead, so a fresh clone reproduces the tables.
 """
 from __future__ import annotations
 
@@ -16,6 +20,8 @@ from scipy.stats import fisher_exact
 HERE = Path(__file__).resolve().parent
 GEN = HERE.parents[1] / "generated"
 RUNS = HERE.parent / "q2" / "runs_grid"
+OLD_RUNS = HERE.parent / "q2" / "runs_grid_a10k_hinge_workaround"
+SNAPSHOT = HERE / "runs.json"
 CONDS = [("mechasmith_report", "\\ms{} (report)"), ("articraft_native", "Articraft SDK (native)"),
          ("published", "Articraft-10K asset")]
 KINDS = {"robotic_arms": "arm", "serial_elbow_arm": "arm", "shoulderelbowwrist_arm": "arm",
@@ -33,12 +39,30 @@ def slides(task_id: str) -> bool:
     return t["requires"]["prismatic"][0] > 0
 
 
-def rows() -> list[dict]:
+def _scan(root: Path) -> list[dict]:
     out = []
-    for p in sorted(RUNS.glob("a10k_*/*/s*/result.json")):
+    for p in sorted(root.glob("a10k_*/*/s*/result.json")):
         r = json.loads(p.read_text())
         out.append({"task": r["task"], "cond": p.parent.parent.name, "seed": r["seed"], "score": r["score"],
                     "tokens": (r.get("input_tokens") or 0) + (r.get("output_tokens") or 0), "turns": r.get("turns")})
+    return out
+
+
+def agent_runs() -> dict[str, list[dict]]:
+    """{"grid": [...], "hinge_workaround": [...]} from the workspaces if present, else from runs.json."""
+    if RUNS.is_dir():
+        snap = {"grid": _scan(RUNS), "hinge_workaround": _scan(OLD_RUNS) if OLD_RUNS.is_dir() else []}
+        if not snap["hinge_workaround"] and SNAPSHOT.exists():
+            snap["hinge_workaround"] = json.loads(SNAPSHOT.read_text())["hinge_workaround"]
+        SNAPSHOT.write_text(json.dumps(snap, indent=0, sort_keys=True) + "\n")
+        return snap
+    if not SNAPSHOT.exists():
+        raise SystemExit(f"neither {RUNS} nor {SNAPSHOT} exists: nothing to aggregate")
+    return json.loads(SNAPSHOT.read_text())
+
+
+def rows() -> list[dict]:
+    out = list(agent_runs()["grid"])
     for p in sorted((HERE / "published").glob("*.json")):
         r = json.loads(p.read_text())
         out.append({"task": r["task"], "cond": "published", "seed": 0, "score": r["score"], "tokens": None, "turns": None})
@@ -77,8 +101,7 @@ def q2() -> dict:
         d["slide"] = {"n": len(sl), **{k: sum(flag(r["score"], k) for r in sl) for k in ("valid", "solved", "solved_lenient")}}
         res[c] = d
     # the slide prompts' first mechasmith runs, before asm.slide existed (a hinge patched into a slide)
-    old = [json.loads(p.read_text())["score"] for p in sorted((HERE.parent / "q2" / "runs_grid_a10k_hinge_workaround")
-                                                              .glob("a10k_*/mechasmith_report/s*/result.json"))]
+    old = [r["score"] for r in agent_runs()["hinge_workaround"] if r["cond"] == "mechasmith_report"]
     if old:
         res["mechasmith_report_before_slide"] = {"n": len(old), **{k: sum(flag(s, k) for s in old)
                                                                   for k in ("valid", "solved", "solved_lenient")}}

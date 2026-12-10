@@ -1,0 +1,81 @@
+# Adding an experiment or a section to the paper
+
+Read [README.md](README.md) first (thesis, positioning, claims and what was run), then
+[experiments/README.md](experiments/README.md) and the README of the experiment you build on.
+
+## The pipeline
+
+Every number in the paper comes from a committed file, through a script:
+
+```
+experiments/<name>/<runner>.py  ->  experiments/<name>/results/*.json   (one file per run, committed)
+experiments/<name>/aggregate.py ->  generated/<name>.json + generated/table_<name>.tex
+sections/*.tex                  ->  \input{generated/table_<name>} and numbers quoted from the JSON
+```
+
+Rules:
+
+- **Never edit `generated/` by hand.** Each file says which script wrote it. Rerun the script.
+- **Commit per-run results, not just aggregates.** Large workspaces (agent transcripts, policies,
+  build folders) stay out of git; commit a compact JSON per run (scores, tokens, turns, seed), so
+  a fresh clone can rerun `aggregate.py` and get identical tables. `a10k/aggregate.py` shows how
+  to snapshot from a workspace when it is present and fall back to the snapshot when it is not.
+- **An aggregate must not write a partial table.** If its inputs are missing, exit with an error.
+- **Numbers in the text are copied from `generated/*.json`.** After changing results, grep the
+  sections for the old numbers (abstract, introduction and discussion repeat the headline ones).
+
+## Where each table and figure comes from
+
+| Output | Script | Inputs (committed unless noted) |
+|---|---|---|
+| `table_designs.tex`, `results.json` | `scripts/collect_results.py` (`make results`) | builds of every design |
+| `table_calibrate.tex` | `experiments/checker/calibrate.py --table` | MuJoCo Menagerie checkout (not included) |
+| `table_detect.tex`, `detect.json` | `experiments/checker/detect.py` | built designs |
+| `table_mutate.tex`, `mutate.json` | `experiments/checker/mutate.py` | design sources |
+| `table_q2.tex`, `table_q2_heldout.tex`, `q2.json` | `experiments/q2/aggregate.py` | `q2/results/*.json` |
+| `table_a10k_audit.tex`, `table_a10k_q2.tex`, `a10k*.json` | `experiments/a10k/aggregate.py` | `a10k/results`, `a10k/published`, `a10k/runs.json` |
+| `table_q3*.tex`, `q3*.json` | `experiments/q3/aggregate.py` | `q3/results`, `q3/results_go2` |
+| `figures/q4_curves.pdf`, `q4.json` | `experiments/q3/curves.py` | `q3/curves/*.json` |
+| `figures/teaser.pdf`, `figures/q2_examples.pdf` | `scripts/fig_agents.py` | `q2/runs_grid/` (**not in git**) |
+| `figures/gallery.png` | copy of `docs/media/gallery.png` | |
+
+Not in the repository: the Q2 agent workspaces (`q2/runs*/`: transcripts, the designs the agents
+wrote, renders), the Q3 policies, and the Articraft checkout and Articraft-10K dataset used by
+`a10k/audit.py`. Anything that needs them (a new analysis of the agents' transcripts, rescoring
+the agents' designs with a new check, redrawing the Q2 figures) needs a rerun or a copy from the
+authors.
+
+## Adding an experiment
+
+1. Make `experiments/<name>/` with a README (question, how to run, cost), a runner that writes
+   one JSON per run to `results/`, and an `aggregate.py` that writes `generated/`. Copy the
+   closest existing one: `q2/` for agent runs, `q3/` for training runs, `checker/` for CPU checks.
+2. Make it resumable (skip runs whose result exists) and give it a `--smoke` or `--oracle` mode
+   that checks the pipeline cheaply. Q2's `--oracle` runs without API calls; Q3's `--smoke` runs on
+   CPU in about 5 minutes.
+3. Model access: `q2/run.py` uses the Anthropic Messages API (`ANTHROPIC_API_KEY`, or a gateway via
+   `ANTHROPIC_BASE_URL`). Record the model, effort and settings in each result, as `run.py` does.
+4. GPUs: `q3/run_q3_job.sh` runs on any GPU machine. The `scale_train*.sh` wrappers are for Scale
+   Train only.
+5. Add the claim and its evidence to the table in [README.md](README.md), and the new aggregate
+   to the table above.
+
+## Writing a section
+
+- **Page budget.** ICML allows 8 pages of main text; references, the impact statement and the
+  appendix are free. The main text currently ends on the last line of page 8, so anything added
+  to it needs an equal cut elsewhere. Put details, full tables and secondary results in
+  `sections/appendix.tex` and leave a sentence and a `\cref` in the main text.
+- **Checking the length.** Build, then check that the impact statement starts on page 9:
+  `pdftotext -f 9 -l 9 main.pdf - | grep -c "Impact Statement"` must print 1, and the same
+  command with `-f 8 -l 8` must print 0.
+- **Draft markers.** Use `\planned{...}` for a claim whose experiment has not run and `\note{...}`
+  for a reviewer note. `make check` fails while any remain; none may be left at submission.
+- **Claims.** Stay within the positioning table in [README.md](README.md): no "first" claims it
+  lists as already done by others. State the number, the denominator and the test (Fisher's exact
+  test for solve rates); say what was not run.
+- **Style.** Plain declarative sentences, numbers with units, one term per concept (use the
+  names in the existing sections: "connection", "report", "checker", "condition"). Use `\ms{}`
+  for the library's name and `\code{}` for identifiers. Cross-reference with `\cref`.
+- **Build:** `tectonic -X compile main.tex`, or `make` with TeX Live. Check the log for undefined
+  references and overfull boxes before committing.

@@ -1,0 +1,9785 @@
+{
+"grid": [
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 1
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 53200.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_cantilever_articulated_arm_0",
+"tokens": 160445,
+"turns": 8
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 35000.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_cantilever_articulated_arm_0",
+"tokens": 153273,
+"turns": 8
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 16351.2,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_cantilever_articulated_arm_0",
+"tokens": 125004,
+"turns": 7
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 16723.8,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_cantilever_articulated_arm_0",
+"tokens": 276754,
+"turns": 12
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 1
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 39300.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_cantilever_articulated_arm_1",
+"tokens": 282065,
+"turns": 9
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 1
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 21300.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_cantilever_articulated_arm_1",
+"tokens": 383981,
+"turns": 11
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 1
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 14301.8,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_cantilever_articulated_arm_1",
+"tokens": 123636,
+"turns": 6
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 1
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 9443.9,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_cantilever_articulated_arm_1",
+"tokens": 205546,
+"turns": 8
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 1
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 6250.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_cantilever_articulated_arm_2",
+"tokens": 186408,
+"turns": 9
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 1
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 5650.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_cantilever_articulated_arm_2",
+"tokens": 125484,
+"turns": 7
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 2351.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_cantilever_articulated_arm_2",
+"tokens": 105122,
+"turns": 6
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 3353.9,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_cantilever_articulated_arm_2",
+"tokens": 383361,
+"turns": 15
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 19300.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_cantilever_articulated_arm_3",
+"tokens": 238821,
+"turns": 10
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 67500.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_cantilever_articulated_arm_3",
+"tokens": 245082,
+"turns": 10
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 28700.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_cantilever_articulated_arm_3",
+"tokens": 154059,
+"turns": 8
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 14865.3,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_cantilever_articulated_arm_3",
+"tokens": 123598,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 30500.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_cantilever_articulated_arm_4",
+"tokens": 320798,
+"turns": 11
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 10400.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_cantilever_articulated_arm_4",
+"tokens": 152337,
+"turns": 7
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 6541.2,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_cantilever_articulated_arm_4",
+"tokens": 148476,
+"turns": 8
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 6784.5,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_cantilever_articulated_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_cantilever_articulated_arm_4",
+"tokens": 214600,
+"turns": 10
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 0,
+"spinning": 6
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 2308.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"propeller_0_spin": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"propeller_1_spin": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"propeller_2_spin": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"propeller_3_spin": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"propeller_4_spin": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"propeller_5_spin": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_drone_0",
+"tokens": 225980,
+"turns": 9
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 0,
+"spinning": 6
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 2288.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"motor_to_propeller_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"motor_to_propeller_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"motor_to_propeller_2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"motor_to_propeller_3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"motor_to_propeller_4": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"motor_to_propeller_5": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_drone_0",
+"tokens": 364552,
+"turns": 12
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 0,
+"spinning": 6
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 1187.9,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {},
+"task": "a10k_drone_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_drone_0",
+"tokens": 51436,
+"turns": 5
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 0,
+"spinning": 6
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 1266.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {},
+"task": "a10k_drone_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_drone_0",
+"tokens": 33653,
+"turns": 4
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 1,
+"spinning": 4
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 600.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"camera_tilt": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"front_left_motor": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"front_right_motor": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"rear_left_motor": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"rear_right_motor": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_drone_1",
+"tokens": 129685,
+"turns": 6
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 1,
+"spinning": 4
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 532.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"arm_0_to_propeller_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"arm_1_to_propeller_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"arm_2_to_propeller_2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"arm_3_to_propeller_3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"frame_to_camera_plate": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_drone_1",
+"tokens": 130141,
+"turns": 6
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 1,
+"spinning": 4
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 436.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"camera_tilt": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"prop_bl_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"prop_br_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"prop_fl_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"prop_fr_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_drone_1",
+"tokens": 300127,
+"turns": 12
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 1,
+"spinning": 4
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 477.3,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"camera_tilt": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"prop_bl_spin": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"prop_br_spin": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"prop_fl_spin": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"prop_fr_spin": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_drone_1",
+"tokens": 86001,
+"turns": 6
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 1,
+"spinning": 6
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 18100.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"boom_fold": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"propeller_spin_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"propeller_spin_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"propeller_spin_2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"propeller_spin_3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"propeller_spin_4": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"propeller_spin_5": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_drone_2",
+"tokens": 133533,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 1,
+"spinning": 6
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 31300.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"frame_to_propeller_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"frame_to_propeller_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"frame_to_propeller_2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"frame_to_propeller_3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"frame_to_propeller_4": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"frame_to_propeller_5": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"frame_to_spray_boom": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_drone_2",
+"tokens": 59890,
+"turns": 4
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 1,
+"spinning": 6
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 26780.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"boom_fold": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_drone_2",
+"tokens": 87858,
+"turns": 6
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 1,
+"spinning": 6
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 24800.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"boom_fold": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_drone_2",
+"tokens": 121659,
+"turns": 8
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 1,
+"spinning": 4
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 38.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"frame_to_battery_door": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"frame_to_propeller_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"frame_to_propeller_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"frame_to_propeller_2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"frame_to_propeller_3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_drone_3",
+"tokens": 126878,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 1,
+"spinning": 4
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 36.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"frame_to_battery_door": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"frame_to_propeller_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"frame_to_propeller_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"frame_to_propeller_2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"frame_to_propeller_3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_drone_3",
+"tokens": 245910,
+"turns": 10
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 1,
+"spinning": 4
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 28.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"bay_door_hinge": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_drone_3",
+"tokens": 65288,
+"turns": 5
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 1,
+"spinning": 4
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 31.9,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"battery_door_hinge": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_drone_3",
+"tokens": 51740,
+"turns": 5
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 0,
+"spinning": 4
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 640.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"front_left_spin": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"front_right_spin": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"rear_left_spin": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"rear_right_spin": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_drone_4",
+"tokens": 69306,
+"turns": 5
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 0,
+"spinning": 4
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 640.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"spin_front_left": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"spin_front_right": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"spin_rear_left": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"spin_rear_right": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_drone_4",
+"tokens": 169011,
+"turns": 8
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 0,
+"spinning": 4
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 433.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"prop_bl_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"prop_br_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"prop_fl_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"prop_fr_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_drone_4",
+"tokens": 95922,
+"turns": 7
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 0,
+"spinning": 4
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 441.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"prop_0_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"prop_1_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"prop_2_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"prop_3_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_drone_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_drone_4",
+"tokens": 75733,
+"turns": 6
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 4050.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"cheek_to_link_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"link_0_to_link_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"link_1_to_link_2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"link_2_to_bracket": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_multisegment_foldout_arm_0",
+"tokens": 126129,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 2960.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"cheek_to_link_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"link_0_to_link_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"link_1_to_link_2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"link_2_to_platform": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_multisegment_foldout_arm_0",
+"tokens": 74238,
+"turns": 5
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 284.2,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"j1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j4": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_multisegment_foldout_arm_0",
+"tokens": 39222,
+"turns": 4
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 199.1,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"j1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j4": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_multisegment_foldout_arm_0",
+"tokens": 40888,
+"turns": 4
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 1860.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"link_0_to_link_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"link_1_to_link_2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"link_2_to_link_3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"plate_to_link_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_multisegment_foldout_arm_1",
+"tokens": 97066,
+"turns": 6
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 2080.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"joint_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"joint_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"joint_2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"joint_3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_multisegment_foldout_arm_1",
+"tokens": 272513,
+"turns": 10
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 232.9,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"j1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j4": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_multisegment_foldout_arm_1",
+"tokens": 51655,
+"turns": 5
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 564.8,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"j1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j4": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_multisegment_foldout_arm_1",
+"tokens": 59975,
+"turns": 5
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 2785.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"base_to_link_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"link_0_to_link_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"link_1_to_link_2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"link_2_to_link_3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_multisegment_foldout_arm_2",
+"tokens": 128620,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 3880.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"joint_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"joint_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"joint_2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"joint_3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_multisegment_foldout_arm_2",
+"tokens": 97596,
+"turns": 6
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 258.2,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"joint1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"joint2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"joint3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"joint4": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_multisegment_foldout_arm_2",
+"tokens": 109977,
+"turns": 6
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 854.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"j1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j4": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_multisegment_foldout_arm_2",
+"tokens": 73900,
+"turns": 5
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 2950.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"elbow_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_multisegment_foldout_arm_3",
+"tokens": 135944,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 2937.5,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"cheek_to_link_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"link_0_to_link_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"link_1_to_link_2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"link_2_to_platform_bracket": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_multisegment_foldout_arm_3",
+"tokens": 139061,
+"turns": 7
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 191.2,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"j1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j4": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_multisegment_foldout_arm_3",
+"tokens": 52904,
+"turns": 5
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 541.2,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"j1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j4": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_multisegment_foldout_arm_3",
+"tokens": 56775,
+"turns": 6
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 3600.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"forearm_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_multisegment_foldout_arm_4",
+"tokens": 187423,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 4000.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"platform_tilt": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_multisegment_foldout_arm_4",
+"tokens": 164250,
+"turns": 8
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 476.5,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 4,
+"sweep": {
+"j1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"j4": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_multisegment_foldout_arm_4",
+"tokens": 50965,
+"turns": 4
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 382.1,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"joint1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"joint2": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"joint3": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"joint4": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_multisegment_foldout_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_multisegment_foldout_arm_4",
+"tokens": 72980,
+"turns": 6
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 1140.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"body_to_left_carriage": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"body_to_right_carriage": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_opposed_twinslide_gripper_0",
+"tokens": 192355,
+"turns": 10
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 1500.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"body_to_left_carriage": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"body_to_right_carriage": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_opposed_twinslide_gripper_0",
+"tokens": 134164,
+"turns": 8
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 324.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"left_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_opposed_twinslide_gripper_0",
+"tokens": 30954,
+"turns": 4
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 504.1,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"left_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_opposed_twinslide_gripper_0",
+"tokens": 30820,
+"turns": 4
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 1260.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"housing_to_jaw_block_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"housing_to_jaw_block_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_opposed_twinslide_gripper_1",
+"tokens": 147475,
+"turns": 8
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 1140.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"housing_to_jaw_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"housing_to_jaw_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_opposed_twinslide_gripper_1",
+"tokens": 191311,
+"turns": 9
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 231.5,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"left_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_opposed_twinslide_gripper_1",
+"tokens": 33069,
+"turns": 4
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 320.1,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"left_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_opposed_twinslide_gripper_1",
+"tokens": 49132,
+"turns": 5
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 550.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"guide_0_to_carriage_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"guide_1_to_carriage_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_opposed_twinslide_gripper_2",
+"tokens": 276158,
+"turns": 10
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 830.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"guide_0_to_jaw_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"guide_1_to_jaw_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_opposed_twinslide_gripper_2",
+"tokens": 325229,
+"turns": 11
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 291.1,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"left_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_opposed_twinslide_gripper_2",
+"tokens": 102862,
+"turns": 7
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 240.1,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"left_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_opposed_twinslide_gripper_2",
+"tokens": 105542,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 2240.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"body_to_left_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"body_to_right_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_opposed_twinslide_gripper_3",
+"tokens": 112642,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 2760.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"body_to_left_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"body_to_right_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_opposed_twinslide_gripper_3",
+"tokens": 203160,
+"turns": 9
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 449.1,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"left_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_opposed_twinslide_gripper_3",
+"tokens": 46986,
+"turns": 5
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 487.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"left_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_opposed_twinslide_gripper_3",
+"tokens": 32701,
+"turns": 4
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 5540.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"housing_to_carriage_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"housing_to_carriage_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_opposed_twinslide_gripper_4",
+"tokens": 149845,
+"turns": 8
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 6600.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"housing_to_carriage_0": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"housing_to_carriage_1": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_opposed_twinslide_gripper_4",
+"tokens": 151986,
+"turns": 8
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 2041.2,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"left_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_opposed_twinslide_gripper_4",
+"tokens": 42893,
+"turns": 5
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 3100.5,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"left_carriage": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_carriage": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_opposed_twinslide_gripper_4",
+"tokens": 30504,
+"turns": 4
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 2070000.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"column_swing": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"saddle_travel": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_radial_arm_with_sliding_carriage_0",
+"tokens": 140525,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 1320000.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"column_swing": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"saddle_travel": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_radial_arm_with_sliding_carriage_0",
+"tokens": 125755,
+"turns": 7
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 987087.9,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"beam_swing": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"saddle_travel": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_radial_arm_with_sliding_carriage_0",
+"tokens": 63280,
+"turns": 5
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 176784.2,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"beam_swing": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"saddle_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_radial_arm_with_sliding_carriage_0",
+"tokens": 67231,
+"turns": 5
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 325000.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"beam_to_truck": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"mast_to_beam": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_radial_arm_with_sliding_carriage_1",
+"tokens": 544068,
+"turns": 13
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 588000.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"beam_to_truck": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"mast_to_beam": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_radial_arm_with_sliding_carriage_1",
+"tokens": 325879,
+"turns": 9
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 151482.9,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"slew": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"truck": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_radial_arm_with_sliding_carriage_1",
+"tokens": 511187,
+"turns": 15
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 521158.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"slew": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"truck_travel": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_radial_arm_with_sliding_carriage_1",
+"tokens": 101699,
+"turns": 6
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 82000.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"beam_to_carriage": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"column_to_beam": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_radial_arm_with_sliding_carriage_2",
+"tokens": 83516,
+"turns": 6
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 91000.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"beam_to_carriage": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"column_to_beam": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_radial_arm_with_sliding_carriage_2",
+"tokens": 134488,
+"turns": 7
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 14072.5,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"carriage": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"turret": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_radial_arm_with_sliding_carriage_2",
+"tokens": 52000,
+"turns": 6
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 10609.8,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"carriage": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"turret": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_radial_arm_with_sliding_carriage_2",
+"tokens": 44894,
+"turns": 5
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 88000.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"arm_swing": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"carriage_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_radial_arm_with_sliding_carriage_3",
+"tokens": 531093,
+"turns": 15
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 76000.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"arm_to_carriage": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"post_to_arm": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_radial_arm_with_sliding_carriage_3",
+"tokens": 679181,
+"turns": 17
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 37130.3,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"arm_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"carriage": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_radial_arm_with_sliding_carriage_3",
+"tokens": 68272,
+"turns": 6
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 57928.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"arm_slew": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"carriage_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_radial_arm_with_sliding_carriage_3",
+"tokens": 78721,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 50000.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"arm_to_carriage": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"column_to_arm": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_radial_arm_with_sliding_carriage_4",
+"tokens": 92030,
+"turns": 6
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 50000.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"arm_swing": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"carriage_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_radial_arm_with_sliding_carriage_4",
+"tokens": 194979,
+"turns": 8
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 11473.5,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"arm_swing": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"carriage_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_radial_arm_with_sliding_carriage_4",
+"tokens": 61902,
+"turns": 5
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 10974.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"arm_swing": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"carriage_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_radial_arm_with_sliding_carriage_4",
+"tokens": 60260,
+"turns": 5
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 6,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 26250.0,
+"overlaps": 0,
+"reaches_limits": false,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"base_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"elbow_pitch": {
+"blocked_by": [
+"elbow_collar"
+],
+"usable_fraction": 0.708,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_pitch": {
+"blocked_by": [
+"shoulder_collar"
+],
+"usable_fraction": 0.5,
+"usable_fraction_lenient": 1.0
+},
+"tool_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_arms_0",
+"tokens": 355738,
+"turns": 10
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 6,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 27760.0,
+"overlaps": 0,
+"reaches_limits": false,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [
+"elbow_stator_collar"
+],
+"usable_fraction": 0.875,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_lift": {
+"blocked_by": [
+"shoulder_stator_collar"
+],
+"usable_fraction": 0.667,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_pan": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_arms_0",
+"tokens": 356475,
+"turns": 10
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 6,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 27706.2,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"flange_roll_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"forearm_roll_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"waist_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_pitch_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_arms_0",
+"tokens": 622444,
+"turns": 17
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 6,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 25599.3,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"base_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"elbow_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"tool_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_arms_0",
+"tokens": 495217,
+"turns": 12
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 5,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 49600.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"base_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"elbow_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"tool_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_arms_1",
+"tokens": 298880,
+"turns": 10
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 6,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 150410.0,
+"overlaps": 4,
+"reaches_limits": false,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"base_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"elbow_pitch": {
+"blocked_by": [
+"geom108",
+"geom110"
+],
+"usable_fraction": 0.537,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_pitch": {
+"blocked_by": [
+"geom47",
+"geom51"
+],
+"usable_fraction": 0.417,
+"usable_fraction_lenient": 1.0
+},
+"tool_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_pitch_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll_joint": {
+"blocked_by": [
+"roll_flange"
+],
+"usable_fraction": 0.333,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_1",
+"valid": false,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_arms_1",
+"tokens": 409732,
+"turns": 12
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 6,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 48200.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"base_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"elbow_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"forearm_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_arms_1",
+"tokens": 498524,
+"turns": 16
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 6,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 68500.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"base_yaw_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"elbow_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"forearm_roll_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"tool_roll_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_bend_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_arms_1",
+"tokens": 619662,
+"turns": 18
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 19500.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_arms_2",
+"tokens": 260957,
+"turns": 9
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 21600.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_arms_2",
+"tokens": 191294,
+"turns": 8
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 6341.5,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_arms_2",
+"tokens": 102449,
+"turns": 6
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 6406.8,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_arms_2",
+"tokens": 169048,
+"turns": 9
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 1
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 47300.0,
+"overlaps": 1,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_3",
+"valid": false,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_arms_3",
+"tokens": 256543,
+"turns": 9
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 65800.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_arms_3",
+"tokens": 293312,
+"turns": 11
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 23261.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_arms_3",
+"tokens": 102005,
+"turns": 6
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 26590.3,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_arms_3",
+"tokens": 76458,
+"turns": 5
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 37300.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_arms_4",
+"tokens": 137573,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 22600.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_arms_4",
+"tokens": 216068,
+"turns": 9
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 12300.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_arms_4",
+"tokens": 123251,
+"turns": 7
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 6602.2,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_arms_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_arms_4",
+"tokens": 72480,
+"turns": 5
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 6600.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_leg_0",
+"tokens": 388396,
+"turns": 10
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 5800.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_leg_0",
+"tokens": 270435,
+"turns": 10
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 6921.2,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_leg_0",
+"tokens": 337973,
+"turns": 12
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 5343.2,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_leg_0",
+"tokens": 488746,
+"turns": 14
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 6000.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_leg_1",
+"tokens": 295297,
+"turns": 10
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 5900.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_leg_1",
+"tokens": 247851,
+"turns": 9
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 6089.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_leg_1",
+"tokens": 401759,
+"turns": 12
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 4481.6,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_leg_1",
+"tokens": 110804,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 6,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 13900.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"ankle_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_leg_2",
+"tokens": 2001974,
+"turns": 30
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 5,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 13700.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle_pitch_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_roll_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_yaw_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_leg_2",
+"tokens": 1557678,
+"turns": 29
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 6,
+"spinning": 0
+},
+"detached": 0,
+"floating": 2,
+"loads": true,
+"mass_g": 11192.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 3,
+"sweep": {
+"ankle_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"ankle_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_2",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 0,
+"task": "a10k_robotic_leg_2",
+"tokens": 927752,
+"turns": 21
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 6,
+"spinning": 0
+},
+"detached": 0,
+"floating": 1,
+"loads": true,
+"mass_g": 10930.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 3,
+"sweep": {
+"ankle_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"ankle_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_2",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 1,
+"task": "a10k_robotic_leg_2",
+"tokens": 1765816,
+"turns": 28
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 8300.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_leg_3",
+"tokens": 246994,
+"turns": 9
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 6400.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_leg_3",
+"tokens": 230633,
+"turns": 10
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 7101.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_leg_3",
+"tokens": 288987,
+"turns": 13
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 6180.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_leg_3",
+"tokens": 133667,
+"turns": 8
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 4,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 23400.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_leg_4",
+"tokens": 327703,
+"turns": 9
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 20000.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_leg_4",
+"tokens": 142457,
+"turns": 6
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 13574.9,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_robotic_leg_4",
+"tokens": 480382,
+"turns": 12
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 10716.5,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"ankle": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"hip_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"knee": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_robotic_leg_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_robotic_leg_4",
+"tokens": 470323,
+"turns": 13
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 31200.0,
+"overlaps": 0,
+"reaches_limits": false,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [
+"cheek_top_0",
+"cheek_top_1"
+],
+"usable_fraction": 0.812,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_serial_elbow_arm_0",
+"tokens": 128264,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 22750.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_serial_elbow_arm_0",
+"tokens": 181523,
+"turns": 8
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 3918.4,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": true,
+"split": 1,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_0",
+"valid": false,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_serial_elbow_arm_0",
+"tokens": 66370,
+"turns": 5
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 3399.5,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_serial_elbow_arm_0",
+"tokens": 142371,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 31400.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_serial_elbow_arm_1",
+"tokens": 139370,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 27000.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_serial_elbow_arm_1",
+"tokens": 139233,
+"turns": 7
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 6569.9,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_serial_elbow_arm_1",
+"tokens": 95559,
+"turns": 6
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 8720.9,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_serial_elbow_arm_1",
+"tokens": 81327,
+"turns": 5
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 5600.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_serial_elbow_arm_2",
+"tokens": 134268,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 8100.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_serial_elbow_arm_2",
+"tokens": 164612,
+"turns": 8
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 3011.2,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_serial_elbow_arm_2",
+"tokens": 76131,
+"turns": 5
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 4645.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_serial_elbow_arm_2",
+"tokens": 51890,
+"turns": 4
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 10700.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_serial_elbow_arm_3",
+"tokens": 212115,
+"turns": 9
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 10550.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_serial_elbow_arm_3",
+"tokens": 279876,
+"turns": 11
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 3358.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_serial_elbow_arm_3",
+"tokens": 207716,
+"turns": 10
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 8842.6,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_serial_elbow_arm_3",
+"tokens": 293965,
+"turns": 12
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 10100.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_serial_elbow_arm_4",
+"tokens": 156858,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 12300.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_serial_elbow_arm_4",
+"tokens": 281031,
+"turns": 10
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 8867.4,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_serial_elbow_arm_4",
+"tokens": 197787,
+"turns": 8
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 11927.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_serial_elbow_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_serial_elbow_arm_4",
+"tokens": 122347,
+"turns": 6
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 2,
+"spinning": 1
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 5951.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_shoulderelbowwrist_arm_0",
+"tokens": 247804,
+"turns": 9
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 10200.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_shoulderelbowwrist_arm_0",
+"tokens": 150274,
+"turns": 7
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 4272.5,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_shoulderelbowwrist_arm_0",
+"tokens": 69179,
+"turns": 5
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 9979.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_shoulderelbowwrist_arm_0",
+"tokens": 149363,
+"turns": 8
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 13350.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_shoulderelbowwrist_arm_1",
+"tokens": 151255,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 10850.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_shoulderelbowwrist_arm_1",
+"tokens": 152437,
+"turns": 7
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 15985.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_shoulderelbowwrist_arm_1",
+"tokens": 196550,
+"turns": 9
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 13400.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_1",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_shoulderelbowwrist_arm_1",
+"tokens": 179418,
+"turns": 9
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 29500.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_shoulderelbowwrist_arm_2",
+"tokens": 293870,
+"turns": 10
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 23400.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_shoulderelbowwrist_arm_2",
+"tokens": 216857,
+"turns": 8
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 45050.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_shoulderelbowwrist_arm_2",
+"tokens": 208411,
+"turns": 8
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 39200.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_roll": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_shoulderelbowwrist_arm_2",
+"tokens": 238249,
+"turns": 9
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 12900.0,
+"overlaps": 0,
+"reaches_limits": false,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [
+"shoulder_housing"
+],
+"usable_fraction": 0.979,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_shoulderelbowwrist_arm_3",
+"tokens": 284913,
+"turns": 10
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 12400.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_shoulderelbowwrist_arm_3",
+"tokens": 188174,
+"turns": 8
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 6405.2,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_shoulderelbowwrist_arm_3",
+"tokens": 105166,
+"turns": 6
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 4887.9,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_3",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_shoulderelbowwrist_arm_3",
+"tokens": 157061,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 32110.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_pitch": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_shoulderelbowwrist_arm_4",
+"tokens": 147878,
+"turns": 7
+},
+{
+"cond": "articraft_native",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 31510.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_shoulderelbowwrist_arm_4",
+"tokens": 455210,
+"turns": 13
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 17095.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist_joint": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_shoulderelbowwrist_arm_4",
+"tokens": 173643,
+"turns": 9
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 0,
+"revolute": 3,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 12057.5,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"elbow": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"shoulder": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"wrist": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_shoulderelbowwrist_arm_4",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 1,
+"task": "a10k_shoulderelbowwrist_arm_4",
+"tokens": 290386,
+"turns": 12
+}
+],
+"hinge_workaround": [
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 2,
+"floating": 6,
+"loads": true,
+"mass_g": 401.1,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"left_jaw_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_0",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 0,
+"task": "a10k_opposed_twinslide_gripper_0",
+"tokens": 390742,
+"turns": 14
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 2,
+"floating": 10,
+"loads": true,
+"mass_g": 533.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"left_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_0",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 1,
+"task": "a10k_opposed_twinslide_gripper_0",
+"tokens": 200927,
+"turns": 11
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 2,
+"floating": 4,
+"loads": true,
+"mass_g": 506.4,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"left_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_1",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 0,
+"task": "a10k_opposed_twinslide_gripper_1",
+"tokens": 454785,
+"turns": 16
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 2,
+"floating": 4,
+"loads": true,
+"mass_g": 470.9,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"left_jaw_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_1",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 1,
+"task": "a10k_opposed_twinslide_gripper_1",
+"tokens": 773905,
+"turns": 21
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 440.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"left_jaw_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_2",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_opposed_twinslide_gripper_2",
+"tokens": 714094,
+"turns": 20
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 2,
+"floating": 26,
+"loads": true,
+"mass_g": 161.3,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"left_jaw_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_2",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 1,
+"task": "a10k_opposed_twinslide_gripper_2",
+"tokens": 616348,
+"turns": 17
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 2,
+"floating": 6,
+"loads": true,
+"mass_g": 1857.9,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"left_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_3",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 0,
+"task": "a10k_opposed_twinslide_gripper_3",
+"tokens": 800824,
+"turns": 19
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 2,
+"floating": 4,
+"loads": true,
+"mass_g": 2197.6,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"left_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_3",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 1,
+"task": "a10k_opposed_twinslide_gripper_3",
+"tokens": 739892,
+"turns": 23
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 2,
+"floating": 4,
+"loads": true,
+"mass_g": 5020.3,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"left_jaw_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_4",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 0,
+"task": "a10k_opposed_twinslide_gripper_4",
+"tokens": 477218,
+"turns": 16
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 2,
+"revolute": 0,
+"spinning": 0
+},
+"detached": 2,
+"floating": 4,
+"loads": true,
+"mass_g": 4346.4,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"left_jaw_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"right_jaw_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_opposed_twinslide_gripper_4",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 1,
+"task": "a10k_opposed_twinslide_gripper_4",
+"tokens": 483696,
+"turns": 17
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 0,
+"floating": 0,
+"loads": true,
+"mass_g": 746868.6,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": true,
+"solved_lenient": true,
+"split": 0,
+"sweep": {
+"beam_swing": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"saddle_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_0",
+"valid": true,
+"valid_lenient": true
+},
+"seed": 0,
+"task": "a10k_radial_arm_with_sliding_carriage_0",
+"tokens": 542895,
+"turns": 16
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 1,
+"floating": 1,
+"loads": true,
+"mass_g": 638126.2,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"beam_swing": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"saddle_travel": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_0",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 1,
+"task": "a10k_radial_arm_with_sliding_carriage_0",
+"tokens": 389958,
+"turns": 15
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 1,
+"floating": 2,
+"loads": true,
+"mass_g": 765243.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"slew": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"truck_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_1",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 0,
+"task": "a10k_radial_arm_with_sliding_carriage_1",
+"tokens": 1530448,
+"turns": 27
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 1,
+"floating": 7,
+"loads": true,
+"mass_g": 546239.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"beam_slew": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"truck_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_1",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 1,
+"task": "a10k_radial_arm_with_sliding_carriage_1",
+"tokens": 718609,
+"turns": 18
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 1,
+"floating": 1,
+"loads": true,
+"mass_g": 28078.8,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"carriage_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"turret": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_2",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 0,
+"task": "a10k_radial_arm_with_sliding_carriage_2",
+"tokens": 559887,
+"turns": 16
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 1,
+"floating": 1,
+"loads": true,
+"mass_g": 41036.5,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"carriage_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"turret_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_2",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 1,
+"task": "a10k_radial_arm_with_sliding_carriage_2",
+"tokens": 492159,
+"turns": 16
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 1,
+"floating": 2,
+"loads": true,
+"mass_g": 142444.0,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"arm_slew": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"carriage_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_3",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 0,
+"task": "a10k_radial_arm_with_sliding_carriage_3",
+"tokens": 420127,
+"turns": 14
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 1,
+"floating": 1,
+"loads": true,
+"mass_g": 101109.8,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"arm_slew": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"carriage_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_3",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 1,
+"task": "a10k_radial_arm_with_sliding_carriage_3",
+"tokens": 879458,
+"turns": 22
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 1,
+"floating": 2,
+"loads": true,
+"mass_g": 39251.5,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"arm_swing": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"carriage_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_4",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 0,
+"task": "a10k_radial_arm_with_sliding_carriage_4",
+"tokens": 335734,
+"turns": 13
+},
+{
+"cond": "mechasmith_report",
+"score": {
+"counts": {
+"prismatic": 1,
+"revolute": 1,
+"spinning": 0
+},
+"detached": 1,
+"floating": 2,
+"loads": true,
+"mass_g": 25507.7,
+"overlaps": 0,
+"reaches_limits": true,
+"reaches_limits_lenient": true,
+"requirements": {
+"prismatic": true,
+"rotary": true,
+"spinning": true
+},
+"solved": false,
+"solved_lenient": false,
+"split": 0,
+"sweep": {
+"arm_yaw": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+},
+"carriage_slide": {
+"blocked_by": [],
+"usable_fraction": 1.0,
+"usable_fraction_lenient": 1.0
+}
+},
+"task": "a10k_radial_arm_with_sliding_carriage_4",
+"valid": false,
+"valid_lenient": false
+},
+"seed": 1,
+"task": "a10k_radial_arm_with_sliding_carriage_4",
+"tokens": 328745,
+"turns": 13
+}
+]
+}
