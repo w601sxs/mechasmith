@@ -47,18 +47,11 @@ every edge of $E_k$ joins two parts whose geometry satisfies that edge's contact
 home pose. \code{robot()} builds the kinematic tree from $G_k$ alone, so a part outside $V_k$ is
 never exported.
 
-The proof is by induction over calls. $G_0$ holds only the root, which the \code{Assembly}
-constructor places. Each connection call first requires one of its parts to be in $V_k$ (otherwise
-it raises \code{AttachmentError} before changing anything), then places the other part relative
-to it, or checks that the other part's existing pose agrees with the new connection, and checks
-the contact condition; it adds the part and the edge only if every check passes. A successful call
-therefore adds at most one vertex, joined by a checked edge to a vertex already reachable from the
-root, and a failed call leaves $G_k$ unchanged. Higher-level constructors (\code{link},
-\code{chain}, \code{rotor}) are compositions of these calls and inherit the invariant. As a
-consequence, a model with a floating part or with a body detached from its parent cannot be
-expressed, whereas a raw MJCF file admits both without complaint. Interference between parts that are \emph{not}
-connected is a separate property, which the build report checks (\cref{sec:report}) rather than
-the construction ruling it out.
+The proof, by induction over calls, is in \cref{app:invariant}: each call first requires one of
+its parts to be placed, and adds a part and an edge only if every check passes. A model with a
+floating part or a detached body therefore cannot be expressed, whereas raw MJCF admits both;
+interference between parts that are \emph{not} connected is checked by the report
+(\cref{sec:report}).
 
 \subsection{Derivation}
 \label{sec:derive}

@@ -2,66 +2,48 @@
 \label{sec:related}
 
 \paragraph{Agents that author articulated assets and robots.}
-The closest work is Articraft~\citep{zhou2026articraft}: an LLM agent writes one Python program
-against a domain SDK, and a compile-time harness reports disconnected and overlapping parts back to
-the agent. Its user study finds the SDK and harness preferred over the same model writing URDF
-directly. Articraft targets articulated objects in general (its 10K dataset includes 428 robot
-arms, grippers, legs and drones), places parts by explicit coordinates, skips joint sweeps for
-cost, and runs no dynamics in the loop; we audit its robots and compare the two interfaces on its
-prompts (\cref{sec:agents,app:a10k}). We build actuated robots, remove coordinate
-placement from the interface, derive every joint frame from motor connections, and run sweeps and
-physical tests on every build. RoboForge~\citep{li2026roboforge} has an MLLM produce STEP, STL and
-URDF for actuated robots with real servos and scores the finished design with pre-fabrication
-checks, after which remaining issues are fixed by hand. In \ms the checks run inside the agent's
-loop and the most common errors cannot be written at all. RobotDesignGPT~\citep{sontakke2026robotdesigngpt}
-has a VLM write MJCF directly, refined from rendered views.
+Closest is Articraft~\citep{zhou2026articraft}: an LLM agent writes one Python program against a
+domain SDK, and a compile-time harness reports disconnected and overlapping parts back to it. It
+targets articulated objects in general (its 10K dataset includes 428 robots), places parts by
+explicit coordinates, checks them at rest, and runs no dynamics in the loop; we audit its robots
+and compare the two interfaces on its prompts (\cref{sec:agents,app:a10k}).
+RoboForge~\citep{li2026roboforge} produces STEP, STL and URDF for servo robots and scores the
+finished design with pre-fabrication checks, and RobotDesignGPT~\citep{sontakke2026robotdesigngpt}
+has a VLM write MJCF refined from renders. In \ms the checks run inside the agent's loop and the
+most common errors cannot be written at all.
 
-\paragraph{Articulated objects from code and images.}
+\paragraph{Articulated objects, CAD and assemblies.}
 Articulate-Anything~\citep{le2025articulateanything} and Real2Code~\citep{mandi2025real2code} cast
-articulation as code that compiles to URDF or MJCF; URDFormer~\citep{chen2024urdformer},
+articulation as code compiling to URDF or MJCF; URDFormer~\citep{chen2024urdformer},
 URDF-Anything~\citep{li2025urdfanything} and PhysX-Anything~\citep{cao2026physxanything} predict
 URDFs from images or point clouds, and CAGE~\citep{liu2024cage} generates part graphs. All produce
-passive objects (typically evaluated on PartNet-Mobility~\citep{xiang2020sapien}) without
-actuators or a dynamics check. We adopt their joint-axis and origin errors
-(\cref{sec:agents}) so our numbers are comparable.
+passive objects~\citep{xiang2020sapien} without actuators or a dynamics check; we adopt their joint
+metric. LLMs generate CAD parts as sketch-extrude sequences~\citep{khan2024text2cad} or CadQuery
+programs~\citep{alrashedy2025cadcodeverify,rukhovich2025cadrecode,guan2025cadcoder,kolodiazhnyi2026cadrille,mallis2025cadassistant}.
+ArtiCAD~\citep{shui2026articad} aligns connector frames and exports URDF, and
+AssemCAD~\citep{dong2026assemcad} places parts by mates and checks clashes on the B-Rep; neither
+models actuators or mass or runs a simulator, while
+CADEngBench~\citep{singh2026cadengbench}, BesiegeField~\citep{zhang2026besiegefield} and
+LMBuild~\citep{liu2026lmbuild} score agent-built machines. Connection-based placement is not new;
+\ms adds a connection layer whose joints are actuators and whose output is a simulatable robot
+checked dynamically.
 
-\paragraph{Text-to-CAD and assemblies.}
-LLMs generate single CAD parts as sketch-extrude sequences~\citep{khan2024text2cad} or CadQuery
-programs~\citep{alrashedy2025cadcodeverify,rukhovich2025cadrecode,guan2025cadcoder,kolodiazhnyi2026cadrille,mallis2025cadassistant},
-with feedback from renders or geometric rewards. Assembly-level systems are recent:
-ArtiCAD~\citep{shui2026articad} aligns LLM-defined connector frames and exports URDF, checking
-interference with a VLM; AssemCAD~\citep{dong2026assemcad} places typed parts by mates and checks
-clashes and connectivity on the B-Rep. Neither models actuators or mass or runs a simulator.
-CADEngBench~\citep{singh2026cadengbench} adds static FEA and joint checks; BesiegeField~\citep{zhang2026besiegefield}
-and LMBuild~\citep{liu2026lmbuild} score agent-built machines in simulation. Connection-based
-placement is therefore not new; what \ms adds is a connection layer whose joints are actuators and
-whose output is a simulatable robot checked dynamically.
-
-\paragraph{LLM-driven robot design.}
-LLMs have been proposed as robot designers~\citep{stella2023llmdesign} and used as mutation
-operators over robot programs~\citep{lehman2022elm}, modular grammars~\citep{qiu2026robomorph},
-voxel robots~\citep{song2025laser}, and MJCF parameters with rewards~\citep{fang2025robomore,qiu2026debate2create};
-Text2Robot~\citep{ringel2025text2robot} evolves and fabricates quadrupeds from text. Classical
-co-design~\citep{sims1994evolving,bhatia2021evogym,yuan2022transform2act} searches fixed spaces.
-These methods search inside a template; \ms is an open language that such a search could target.
-
-\paragraph{Model error and learned policies.}
-Domain randomisation~\citep{peng2018dynrand} and identified models~\citep{tan2018simtoreal,hwangbo2019anymal,bjelonic2026bridging}
-address the gap between a model and the robot; accurate models reduce the randomisation
-needed~\citep{xie2021dynrandrevisited}, and policies are trained to be robust to smooth kinematic
-and dynamic perturbations~\citep{exarchos2021kinematic,campanaro2024erfi,mankowitz2020robust}.
-Optimisers are known to exploit simulator errors~\citep{lehman2020creativity}, and public URDFs
-contain many inconsistencies~\citep{tola2024urdf}. We study a different perturbation: the discrete
-authoring faults (detached parts, flipped axes, interpenetration, wrong mass) that model files
-actually contain, and whether policies trained on them work on the correct model
+\paragraph{Robot design and model error.}
+LLMs mutate robot programs~\citep{lehman2022elm}, modular grammars~\citep{qiu2026robomorph},
+voxel robots~\citep{song2025laser} and MJCF parameters~\citep{fang2025robomore,qiu2026debate2create};
+classical co-design~\citep{sims1994evolving,bhatia2021evogym,yuan2022transform2act} searches fixed
+spaces, and \ms is an open language such a search could target. Domain
+randomisation~\citep{peng2018dynrand} and identified
+models~\citep{tan2018simtoreal,hwangbo2019anymal,bjelonic2026bridging} address the gap between a
+model and the robot~\citep{xie2021dynrandrevisited}, and policies are trained to be robust to smooth
+perturbations~\citep{exarchos2021kinematic,campanaro2024erfi,mankowitz2020robust}. Optimisers
+exploit simulator errors~\citep{lehman2020creativity}, and public URDFs contain many
+inconsistencies~\citep{tola2024urdf}; we study the discrete authoring faults model files contain
 (\cref{sec:faults}).
 
-\paragraph{Agents and verifiers; simulation.}
-Agents improve with precise environment feedback~\citep{jimenez2024swebench,shinn2023reflexion,madaan2023selfrefine,romeraparedes2024funsearch,ma2024eureka}.
-Generative simulation creates tasks and assets for robot learning~\citep{wang2024robogen,wang2024gensim}
-on GPU simulators~\citep{freeman2021brax,makoviychuk2021isaac,rudin2021legged}. The Embodied First
-Exam~\citep{wang2026efe} scores coding agents on 1,156 tasks over 47 simulated robots, in which the
-agent controls a given robot (directly, by writing a controller, or by training a policy) and a
-separate verifier grades the outcome. \ms supplies the robot model these pipelines and benchmarks
-take as given, and \cref{sec:agents} asks the question they leave out: can an agent build that
-model correctly?
+\paragraph{Agents, verifiers and simulation.}
+Agents improve with precise feedback~\citep{jimenez2024swebench,shinn2023reflexion,madaan2023selfrefine,romeraparedes2024funsearch,ma2024eureka}.
+Generative simulation creates tasks and assets~\citep{wang2024robogen,wang2024gensim} on GPU
+simulators~\citep{freeman2021brax,makoviychuk2021isaac,rudin2021legged}, and the Embodied First
+Exam~\citep{wang2026efe} scores coding agents controlling 47 given robots. \ms supplies the robot
+these take as given, and asks whether an agent can build it correctly.

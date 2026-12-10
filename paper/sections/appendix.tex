@@ -57,6 +57,21 @@ the most consequential are that a URDF cannot carry the gripper's loops, that th
 thrust is linear in its control with no motor dynamics, and that the Go2's torso roll inertia is
 43\% below the reference's because its internal layout is not modelled.
 
+\section{Proof of the connection invariant}
+\label{app:invariant}
+The proof is by induction over calls. $G_0$ holds only the root, which the \code{Assembly}
+constructor places. Each connection call first requires one of its parts to be in $V_k$ (otherwise
+it raises \code{AttachmentError} before changing anything), then places the other part relative
+to it, or checks that the other part's existing pose agrees with the new connection, and checks
+the contact condition; it adds the part and the edge only if every check passes. A successful call
+therefore adds at most one vertex, joined by a checked edge to a vertex already reachable from the
+root, and a failed call leaves $G_k$ unchanged. Higher-level constructors (\code{link},
+\code{chain}, \code{rotor}) are compositions of these calls and inherit the invariant. As a
+consequence, a model with a floating part or with a body detached from its parent cannot be
+expressed, whereas a raw MJCF file admits both without complaint. Interference between parts that are \emph{not}
+connected is a separate property, which the build report checks (\cref{sec:report}) rather than
+the construction ruling it out.
+
 \section{The independent checker}
 \label{app:checker}
 The checker (\code{paper/experiments/checker/checker.py}) reads only an MJCF file and uses
@@ -166,6 +181,140 @@ rerun from the start.
 
 \paragraph{Checker.} The checker that scores Q2 and the detection study is described in
 \cref{app:checker}.
+
+\paragraph{Agent study settings.} Every run uses Claude Opus 5.5 (\code{claude-opus-5-5}, effort
+\code{high}) with 16{,}000 output tokens per turn. The Articraft conditions and the held-out tasks
+were run a day after the rest, with the same harness and model. A turn that reaches the output
+limit is discarded (a truncated reply cannot be returned to the model) and the agent is told so,
+within the same turn budget. This rule and the 20{,}000-character \code{read\_file} parts were
+added after a pilot in which both \ms runs on G1 used a whole turn deliberating before writing the
+29-joint design and ended with no deliverable; they apply identically to every condition.
+Articraft compiles to URDF without actuators or sites; we convert its output to MJCF, adding a free
+joint where the base floats, a position actuator per hinge, and a site for each empty part named
+after a required one, and the agent is told these rules. Submissions that name a withheld example
+are flagged: the scan flagged 33 runs, none in the MJCF conditions, and on inspection every flag
+came from a body name the brief itself lists (the SO-101's \code{moving\_jaw\_so101\_v1}) or from
+the agent naming its model after the robot it recognized; no run copied a withheld example.
+
+\paragraph{Oracle.} An oracle mode replaces the agent with a known answer to test the pipeline.
+Each Menagerie file submitted as the MJCF answer scores full joint success, right signs and zero
+mass error but is not valid (overlaps on the arms and the gripper, loose pieces on Go2 and G1),
+so validity is a stricter bar than the references meet (\cref{tab:calibrate}). Our \ms designs of
+the Robotiq, Go2 and G1 are solved. Our SO-101 follows the older calibration of the vendor's model,
+whose zero pose differs from Menagerie's, so it is not an answer to that task.
+
+\paragraph{Results in detail.} Against MJCF with \code{basic} feedback, the Articraft SDK's 18 and
+20 of 21 give $p = 0.020$ and $p = 0.0014$; it uses 0.37--0.38\,M input tokens per run. Its other
+failures without checks are 4 floating parts on one SO-ARM100 and one overlap on the leg; its one
+failure with its own signals is an overlap on the G1. The SO-101 is not solved in any of its six
+\code{basic} runs in either raw interface. The \ms failures on the leg, and the one code-CAD
+failure with the checker, put the \code{foot} site at the middle of the sole's thickness,
+1.5--15.7\,mm above its lowest point. On the held-out robots, the raw MJCF failures have 8
+floating parts on one arm and 12 on one gripper, and every run gets every joint right; briefs that
+list every anchor and mass of a robot made of simple shapes are too easy to separate the
+interfaces. The held-out hexapod's legs leave the body at 35, 90 and 145\textdegree, and the
+gripper's fingers are 120\textdegree{} apart; all three are primitive-shape MJCF references,
+briefed as the rebuild tasks are.
+
+\begin{table}[h]
+\caption{Agent study on the three held-out robots, which have no public model: runs solved out of
+three per task and condition, solved and valid out of 9, mean joint success, turns and input
+tokens. Conditions as in \cref{tab:agents}.}
+\label{tab:heldout}
+\centering\small
+\input{generated/table_q2_heldout}
+\end{table}
+
+\section{Fault detection details}
+\label{app:detect}
+\paragraph{Faults in the model.} Each fault is injected at three sizes and five random targets per
+design: a part moved off its mount, a joint moved with its subtree, and a joint axis tilted or
+flipped. The checks are MuJoCo compiling the model (all the feedback hand-written MJCF gets), the
+joint metric of~\citet{le2025articulateanything}, axis sign, and the checker's geometry tests
+(\cref{tab:detect}). A fault that moves a part within clearance or into a part of the same body is
+invisible to a gap or overlap test: on \code{g1}, whose bodies hold several touching parts, only 3
+of 15 moved parts were caught.
+
+\begin{table}[h]
+\caption{Share of faults injected into the exported MJCF that each check catches, over seven
+designs (five random targets per design, fault and size; the quadrotor has no joints or
+non-root parts and is left out).}
+\label{tab:detect}
+\centering\small
+\input{generated/table_detect}
+\end{table}
+
+\paragraph{Slips in \ms source.} Mutation sites are drawn inside the design's functions, and each
+mutant is built in a fresh process. A mutant counts as \emph{rejected} if \ms raises,
+\emph{flagged by the report} if it builds with a home-pose collision, a blocked sweep or a failed
+stand, hover or arm test, and \emph{unflagged} if it builds clean but differs from the original
+(an axis off by more than 0.5\textdegree, an axis line by more than 0.5\,mm, mass by more than
+0.5\%, or any part's bounding box by more than 0.1\,mm). Mutants identical to the original are
+left out (40 of 231).
+
+\begin{table}[h]
+\caption{What happens to random edits of \ms source, over eight designs (191 edits that change
+the robot). Rejected, Report and Unflagged partition the edits. Geometry, Joint metric and Axis
+sign show what the independent checker and a reference model would add: every edit the
+geometry tests flag is also flagged by the report.}
+\label{tab:mutate}
+\centering\small
+\input{generated/table_mutate}
+\end{table}
+
+\paragraph{Defects found in our designs.} Building the checker exposed two defects in our own
+designs: the Go2 hip arm stopped 26\,mm short of the motor ring, and the Microduck knee bearing
+seat left a disc inside the bearing touching nothing of its own part. Both were one
+\code{Component} made of solids that do not touch, which \code{attach} now rejects. That rule then
+found a third, which the checker had passed: in each jet pack duct the inner wall touched only the
+fan's stator vanes, not its own part.
+
+\section{Fault study details, Go2 and training curves}
+\label{app:go2}
+\Cref{tab:faults_full} gives the Microduck results on both the training and the correct model. To see whether the Q3 effects are specific to a 0.7\,kg servo biped, we repeat the three most
+severe faults on \ms's Go2 (\cref{tab:faults_go2}): the front-left knee axis flipped, the
+front-left knee joint moved by 20\,mm and the front-left foot contact moved by 20\,mm, with three
+seeds and no DR. The environment follows MuJoCo Playground's Go1 joystick task; since the Go2
+export drives its motors by torque, a PD loop (Kp 50, Kd 1) runs around the policy's joint
+targets. Each run is $2\times10^8$ steps (24\,min on one H100), and evaluation uses commands of
+0.5 and 1.0\,m/s forward and 0.3\,m/s while turning at 0.6\,rad/s. Every policy walks on the model
+it was trained on, with the speed error of the correct model (0.09--0.10\,m/s). With the flipped
+knee, the speed error on the correct model equals the command (0.50, 1.00 and 0.30\,m/s) and the
+turn error the commanded turn rate in all three seeds: the quadruped stands in place. The foot
+contact's effect comes almost entirely from one seed at 1.0\,m/s (0.62\,m/s). The study covers two
+robots and one training setup, and we expect the thresholds, though not the ordering of the faults,
+to depend on both.
+
+\begin{table}[h]
+\caption{Policies trained on a faulty \code{microduck} model, evaluated on that model (trained)
+and on the correct one (correct). Means over three seeds of the fall rate and the forward-speed
+error, over 64 episodes of 10\,s for each of three velocity commands; DR is domain randomization
+of masses, centres of mass and friction during training.}
+\label{tab:faults_full}
+\centering\small
+\input{generated/table_q3}
+\end{table}
+
+\begin{table}[h]
+\caption{Policies trained on a faulty Go2 model, evaluated as in \cref{tab:faults}: means over three
+seeds and three velocity commands (0.5 and 1.0\,m/s forward, 0.3\,m/s turning at 0.6\,rad/s), no
+domain randomization.}
+\label{tab:faults_go2}
+\centering\small
+\input{generated/table_q3_go2}
+\end{table}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.6\linewidth]{q4_curves.pdf}
+  \caption{Training \code{microduck} on its unedited MJX export: evaluation reward and episode
+  length (limit 1000) against environment steps, mean over three seeds with the range shaded,
+  with and without domain randomization. All six runs finished within 0.7\,min of each other.
+  The jet-pack policy's per-skill scorecard over three start states is in
+  \code{examples/rl\_jetpack/README.md}; its later reward iterations ran up to $1.5\times10^9$
+  steps (about 2.5--3\,h on one H100, one seed each).}
+  \label{fig:curves}
+\end{figure}
 
 \section{Audit of the Articraft-10K robot records}
 \label{app:a10k}

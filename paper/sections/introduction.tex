@@ -1,61 +1,45 @@
 \section{Introduction}
 \label{sec:intro}
 
-Simulation is where most robot learning now happens, and every simulated robot starts as a model
-file: an MJCF for MuJoCo~\citep{todorov2012mujoco}, a URDF for ROS-based
-stacks~\citep{quigley2009ros}, or a USD for Isaac~\citep{makoviychuk2021isaac}. Writing one is
-slow, expert work, and curated collections such as MuJoCo Menagerie~\citep{zakka2022menagerie}
-exist because good models are scarce. Large language models have been proposed as robot
-designers~\citep{stella2023llmdesign} and used to evolve
-morphologies~\citep{ringel2025text2robot,qiu2026robomorph}, but these systems search over
-restricted, hand-built parameterisations, and agentic asset generators such as
-Articraft~\citep{zhou2026articraft} check their assets only at rest, so that about half of its
-published robots have a joint that collides before its limit (\cref{app:a10k}). Asking a general coding agent to write a new model from
-scratch exposes the problem directly: the formats encode every body as a pose relative to its
-parent, so a single wrong offset produces a part that floats, a joint that turns about the wrong
-axis, or two links that overlap at rest. Nothing in the file reports the error. The agent, which
-is otherwise good at fixing what a tool tells it is wrong~\citep{shinn2023reflexion,madaan2023selfrefine,jimenez2024swebench},
-has nothing to read (\cref{fig:teaser}a).
+Most robot learning now happens in simulation, and every simulated robot starts as a model file:
+an MJCF for MuJoCo~\citep{todorov2012mujoco}, a URDF for ROS~\citep{quigley2009ros}, or a USD for
+Isaac~\citep{makoviychuk2021isaac}. Writing one is slow, expert work, and curated collections such
+as MuJoCo Menagerie~\citep{zakka2022menagerie} exist because good models are scarce. Language
+models have been proposed as robot designers~\citep{stella2023llmdesign} and used to evolve
+morphologies~\citep{ringel2025text2robot,qiu2026robomorph}, but over restricted, hand-built
+parameterisations, and agentic asset generators such as Articraft~\citep{zhou2026articraft} check
+their assets only at rest, so that about half of its published robots have a joint that collides
+before its limit (\cref{app:a10k}). A general coding agent asked to write a new model meets the
+problem directly: the formats encode every body as a pose relative to its parent, so one wrong
+offset gives a part that floats, a joint about the wrong axis, or links that overlap at rest, and
+nothing in the file reports it. The agent, otherwise good at fixing what a tool says is
+wrong~\citep{shinn2023reflexion,madaan2023selfrefine,jimenez2024swebench}, has nothing to read
+(\cref{fig:teaser}a).
 
 We take the view that the design interface should make such errors unrepresentable where possible
-and loud where not, and should turn every remaining property that matters into a number an agent
-can read. \ms implements this view as a Python library with three commitments:
-
-\begin{enumerate}
-\item \textbf{Connect, don't place.} There is no API to position a part. A part enters the robot
-  only by being fastened face to face to a connector on a part already placed, attached with a
-  checked contact, or made the moving side of a joint. Placement is derived, so a robot is
-  connected by construction, and a shape that does not touch what it is attached to raises an
-  \code{AttachmentError} naming the gap in millimetres (\cref{sec:connect}).
-\item \textbf{Everything derived.} Joint anchors, axes, kinematic tree, body frames, inertias and
-  actuator limits are computed from the connections, the solids and datasheet specifications; the
-  designer never writes them (\cref{sec:derive}).
-\item \textbf{A report, not a picture.} A build emits MJCF, URDF and a JSON report of checks: mass
-  per body, collisions at home, the usable range of each joint with the first contact that ends
-  it, and a test matched to the robot class. Every parameter carries a declared range, so an agent
-  can explore without leaving the space the designer validated (\cref{sec:report}).
-\end{enumerate}
+and loud where not, and turn every remaining property that matters into a number an agent can
+read. \ms does so with three commitments. \textbf{Connect, don't place}: there is no API to position
+a part; a part enters the robot only fastened face to face to a part already placed, attached with
+a checked contact, or as the moving side of a joint, and a shape that does not touch what it is
+attached to raises an \code{AttachmentError} naming the gap (\cref{sec:connect}).
+\textbf{Everything derived}: joint anchors, axes, body frames, inertias and actuator limits are
+computed from the connections, the solids and datasheets (\cref{sec:derive}). \textbf{A report,
+not a picture}: a build emits MJCF, URDF and a JSON report of mass, collisions, the usable range of
+each joint with what ends it, and a test matched to the robot class (\cref{sec:report}).
 
 Our contributions are:
 \begin{itemize}
-\item A robot description language for agents in which actuated robots are built only through
-  checked connections, with every joint anchor, axis and body frame derived from the actuators
-  rather than written, so detached parts and misplaced joints cannot be expressed.
-\item A verifier suite that converts physical validity into structured feedback suited to
-  agentic iteration, from geometric checks to closed-loop simulation tests.
-\item Evidence of expressiveness: six real robots rebuilt from public references, including
-  closed kinematic loops, thrust-vectoring rotors and torque-controlled legged platforms, each
-  matching its reference's joint axes, and models that train walking policies without further
-  editing (\cref{sec:fidelity,sec:rl}).
-\item A study of 270 coding-agent runs on ten rebuild and specification tasks, scored by an
-  independent checker, in which agents writing \ms produce valid models that meet the task in 20
-  of 21 runs with only build feedback (vs.\ 10 and 12 of 21 for MJCF and code CAD, and 18 of 21 for
-  the Articraft SDK), in which the raw interfaces close the gap only when given that checker as a
-  tool, and in which three held-out robots with no public model rule out recall as the explanation;
-  and 180 runs on 45 robot prompts from Articraft-10K, on which \ms and the Articraft SDK tie once
-  \ms has a sliding joint (\cref{sec:agents}).
-\item A fault-injection study on 108 training runs over a biped and a quadruped showing that a
-  flipped joint axis, a moved joint and a misplaced foot contact produce policies that walk on the
-  faulty model and fall, or stand still, on the correct one, and that domain randomization does not
-  hide them (\cref{sec:faults}).
+\item A robot description language for agents in which robots are built only through checked
+  connections, with every joint frame derived, so detached parts and misplaced joints cannot be
+  expressed, and a report that turns physical validity into feedback an agent can act on.
+\item Six real robots rebuilt from public references, including closed loops, thrust-vectoring
+  rotors and torque-controlled legs, each matching its reference's joint axes, whose models train
+  walking policies unedited (\cref{sec:fidelity,sec:rl}).
+\item A study of 270 coding-agent runs, scored by an independent checker, in which \ms gives valid
+  models that meet the task in 20 of 21 runs with build feedback alone (vs.\ 10 and 12 of 21 for
+  MJCF and code CAD) and raw interfaces close the gap only with that checker as a tool; and 180
+  runs on Articraft-10K prompts, on which \ms and the Articraft SDK tie (\cref{sec:agents}).
+\item A fault-injection study over 108 training runs on a biped and a quadruped showing that a
+  flipped axis, a moved joint and a misplaced foot contact give policies that walk on the faulty
+  model and fail on the correct one, which domain randomization does not hide (\cref{sec:faults}).
 \end{itemize}

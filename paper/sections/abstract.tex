@@ -1,27 +1,20 @@
 \begin{abstract}
-Coding agents can now write and debug substantial software, yet asking one to design a robot that
-can be simulated mostly yields models that fail silently: parts float millimetres from where they
-should attach, joint axes point the wrong way, links interpenetrate, and the masses are guesses.
-These errors are invisible in the text of an MJCF or URDF file and surface only as odd behaviour
-in simulation, long after they were made. We argue that the description language, not the agent,
-is the bottleneck. We present \ms, a Python library in which a robot is one program and a part
-can enter the robot only through a \emph{connection} to a part already in it; the library derives
-every pose, joint anchor, axis and body frame from those connections and rejects a design with a
-floating part at the line that caused it. Each build returns a machine-readable report of
-verifiable properties: mass from the CAD solids, collisions at rest, the usable range of every
-joint and what blocks it, and a physical test matched to the robot (standing on its actuators,
-hovering, holding a payload). With this interface, six robots spanning an arm, a closed-loop
-gripper, a quadrotor, a biped, a quadruped and a 29-DoF humanoid were rebuilt from public
-references in 62--244 lines each, with every joint axis within 0.8\,mm of the reference's and
-total mass within 6.2\% where the reference's mass is independent, and the resulting models train
-locomotion policies directly.
-In a study of 270 runs of a coding agent on ten rebuild and specification tasks, agents writing
-\ms produce a valid model that meets the task in 20 of 21 runs on the seven main tasks with only
-build-and-load feedback (vs.\ 10 of 21 writing MJCF and 12 of 21 writing code CAD), as often as
-agents writing against the Articraft SDK (18 and 20 of 21); the raw interfaces close the gap only
-when given an independent checker as a tool, and on three held-out robots with no public model
-every interface does well. On 45 robot prompts from Articraft-10K the two structured interfaces
-tie (87 vs.\ 84 of 90 runs) once \ms gained a sliding joint, without which it solved 2 of the 20
-runs that need one, and 47\% of the dataset's own robots have a joint that collides before its
-declared limit.
+Coding agents can write and debug substantial software, yet a robot model one writes for
+simulation mostly fails silently: parts float millimetres from where they should attach, joint
+axes point the wrong way, links interpenetrate. These errors are invisible in an MJCF or URDF file.
+We argue that the description language, not the agent, is the bottleneck. We present \ms, a Python
+library in which a part can enter the robot only through a \emph{connection} to a part already in
+it; the library derives every pose, joint anchor, axis and body frame from those connections and
+rejects a floating part at the line that caused it. Each build returns a machine-readable report:
+mass from the CAD solids, collisions at rest, the usable range of every joint and what blocks it,
+and a physical test matched to the robot. Six robots, from a closed-loop gripper to a 29-DoF
+humanoid, were rebuilt from public references in 62--244 lines each, with every joint axis within
+0.7\,mm of the reference's, and the models train locomotion policies directly. In 270 runs of a
+coding agent on ten rebuild and specification tasks, agents writing \ms produce a valid model that
+meets the task in 20 of 21 runs with only build-and-load feedback, against 10 of 21 writing MJCF
+and 12 of 21 writing code CAD, and as often as agents writing the Articraft SDK; the raw interfaces
+close the gap only when given an independent checker. On 45 prompts from Articraft-10K the two
+structured interfaces tie (87 vs.\ 84 of 90 runs) once \ms gained a sliding joint, and 47\% of the
+dataset's own robots have a joint that collides before its limit. Policies trained on models with
+a flipped axis or a misplaced contact walk on the faulty model and fail on the correct one.
 \end{abstract}
