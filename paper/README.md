@@ -59,42 +59,42 @@ study of discrete authoring faults on learned policies.
 
 ## Claims and evidence
 
-| Claim | Evidence | Status |
+Every claim below has been run; the paper's numbers come from `generated/`.
+
+| Claim | Evidence | Where |
 |---|---|---|
-| The language expresses real robots faithfully | Table 1 (generated): 6 reference robots, mass within 6.2 % | have it; add axis errors (Articulate-Anything definitions) |
-| Agents build valid robots more often with mechasmith | Q2 benchmark | **not run** |
-| Feedback alone does not explain the gain | Q2 condition A+ (raw URDF + checker) | **not run** |
-| Authoring faults corrupt policies silently | Q3 fault injection | **not run** |
-| Models are usable for learning unedited | `examples/rl_microduck`, `examples/rl_jetpack` | have runs; need curves, seeds |
+| The language expresses real robots faithfully | 6 rebuilt robots: every joint axis within 0.7 mm of the reference's, mass within 6.2 % | Q1, Table 1 |
+| Agents build valid robots more often with mechasmith | 270 runs (10 tasks × 9 conditions × 3 seeds): 20/21 solved with `basic` feedback vs 10/21 MJCF, 12/21 code CAD | Q2, `experiments/q2` |
+| Feedback alone does not explain the gain | raw MJCF and code CAD reach mechasmith's level only with the independent checker as a tool | Q2 `checker` conditions |
+| Structured SDKs close most of the gap | Articraft SDK 18/21 (`basic`), 20/21 (`native`); on 45 Articraft-10K prompts 87 vs 84 of 90 after `asm.slide` | Q2, `experiments/a10k` |
+| Authoring faults corrupt policies silently | 96 Microduck runs (15 faults × 2 DR settings × 3 seeds, plus clean) and 12 Go2 runs | Q3, `experiments/q3` |
+| Models are usable for learning unedited | Microduck training curves, 3 seeds with and without DR | Q4, Fig. in the appendix |
 
-## Q2 protocol (to do)
+## What was run against the original plan
 
-1. **Tasks.** Rebuild (reference numbers, no model file), Specify (brief with a class-test target),
-   Repair (injected faults). 30+ tasks on robots not in `designs/`.
-2. **Conditions.** (A) raw MJCF/URDF; (A+) raw plus the checker as a tool; (B) CadQuery with render
-   feedback (CADCodeVerify style) and an MJCF exporter; (C) Articraft SDK, URDF to MJCF, actuators
-   added from the spec; (D) mechasmith; (D-) ablations. Same model, scaffold, budget everywhere.
-3. **Checker.** Reads only MJCF: loads, floating bodies, home collisions, axis/origin error
-   (Articulate-Anything: success below 0.25 rad and 50 mm), mass error, class test.
-4. **Runs.** 2+ agent models, 3+ seeds per task, bootstrap CIs.
-5. **Leakage.** No reference model files visible; log tool calls.
+The protocol was scaled down from the first plan. What the paper did instead, and what was not done:
 
-## Q3 protocol (to do)
-
-Go2 and Microduck; faults: shifted part, flipped/tilted axis, interpenetration, mass/inertia
-scale; 3 severities; 3 seeds; PPO on faulty model, evaluate on correct model; plus a
-domain-randomised policy per fault. About 90 runs (~40 GPU-hours if Go2 trains as fast as
-Microduck; unmeasured).
+| Planned | Done | Status |
+|---|---|---|
+| Rebuild, Specify and Repair tasks, 30+ robots | 5 rebuild, 2 specify, 3 held-out rebuild tasks; plus 45 Articraft-10K prompts | **Repair tasks not run** |
+| Conditions A, A+, B (CadQuery + render feedback), C (Articraft), D, D- (ablations) | raw MJCF, code CAD (build123d), mechasmith, Articraft SDK × `basic`/`checker`/`report`/`native` | code CAD got build-and-load feedback, not renders; **ablations not run** |
+| 2+ agent models, bootstrap CIs | one model (Claude Opus 5.5), Fisher's exact tests | **second model not run**; stated as a limitation |
+| Q3 on Go2 and Microduck, incl. interpenetration | Microduck: 5 faults × 3 severities, ± DR; Go2: 3 most severe faults, no DR | interpenetration not injected (training collides with the floor only; explained in the Q3 appendix) |
 
 ## Next steps
 
 - [x] Write the independent checker (and calibrate it on Menagerie).
 - [x] Assemble the Q2 task set and harness (`experiments/q2`; oracle-checked).
-- [ ] Run a pilot (3 tasks x 3 conditions) to size the budget (needs an API key).
-- [ ] Axis-error columns in `collect_results.py`.
-- [ ] Figure 2: snippet, `AttachmentError`, report fragment.
-- [ ] Formal statement of the connectivity invariant.
-- [ ] RL curves and seeds for Q4.
-- [ ] Verify the 14 bibliography entries above the VERIFIED line in `refs.bib`.
-- [ ] Confirm Articraft's NeurIPS 2026 venue (one source only) and Debate2Create's venue.
-- [ ] Write the fault injector and start Q3 runs (independent of Q2).
+- [x] Run a pilot to size the budget (`experiments/q2/runs_pilot`).
+- [x] Axis-error columns in `collect_results.py`.
+- [x] Figure 2: snippet, `AttachmentError`, report fragment.
+- [x] Formal statement of the connectivity invariant (proof in the appendix).
+- [x] RL curves and seeds for Q4.
+- [x] Verify the bibliography entries (`refs.bib`, checked 2026-11-28).
+- [x] Write the fault injector and run Q3.
+- [x] Cut the main text to 8 pages.
+- [ ] Confirm Articraft's NeurIPS 2026 track and proceedings (one source only), and the other
+      single-source venues named at the top of `refs.bib`.
+- [ ] Switch to the ICML 2027 style files when they are published (see Build).
+- [ ] Decide whether "mechasmith", public on PyPI and GitHub, needs renaming for double-blind review.
+- [ ] Optional, for reviewers: a second agent model on Q2; Repair tasks.

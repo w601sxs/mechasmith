@@ -271,7 +271,9 @@ fan's stator vanes, not its own part.
 
 \section{Fault study details, Go2 and training curves}
 \label{app:go2}
-\Cref{tab:faults_full} gives the Microduck results on both the training and the correct model. To see whether the Q3 effects are specific to a 0.7\,kg servo biped, we repeat the three most
+\Cref{tab:faults_full} gives the Microduck results on both the training and the correct model. Links overlapping each other are not among the injected faults: training models for GPU
+simulation usually collide the robot only with the floor, so such overlaps have no effect during
+training and only a geometric check (\cref{sec:detect}) finds them. To see whether the Q3 effects are specific to a 0.7\,kg servo biped, we repeat the three most
 severe faults on \ms's Go2 (\cref{tab:faults_go2}): the front-left knee axis flipped, the
 front-left knee joint moved by 20\,mm and the front-left foot contact moved by 20\,mm, with three
 seeds and no DR. The environment follows MuJoCo Playground's Go1 joystick task; since the Go2
