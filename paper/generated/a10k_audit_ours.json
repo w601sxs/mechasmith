@@ -1,0 +1,66 @@
+{
+ "so101": {
+  "joints": 6,
+  "blocked": 1,
+  "blocked_lenient": 1,
+  "over_half": 0,
+  "over_half_lenient": 0,
+  "min_fraction": 0.842
+ },
+ "robotiq_2f85": {
+  "joints": 8,
+  "blocked": 2,
+  "blocked_lenient": 0,
+  "over_half": 2,
+  "over_half_lenient": 0,
+  "min_fraction": 0.417
+ },
+ "crazyflie2": {
+  "joints": 0,
+  "blocked": 0,
+  "blocked_lenient": 0,
+  "over_half": 0,
+  "over_half_lenient": 0,
+  "min_fraction": 1.0
+ },
+ "microduck": {
+  "joints": 14,
+  "blocked": 9,
+  "blocked_lenient": 3,
+  "over_half": 0,
+  "over_half_lenient": 0,
+  "min_fraction": 0.833
+ },
+ "microduck_jetpack": {
+  "joints": 16,
+  "blocked": 12,
+  "blocked_lenient": 6,
+  "over_half": 0,
+  "over_half_lenient": 0,
+  "min_fraction": 0.667
+ },
+ "go2": {
+  "joints": 12,
+  "blocked": 6,
+  "blocked_lenient": 6,
+  "over_half": 0,
+  "over_half_lenient": 0,
+  "min_fraction": 0.54
+ },
+ "g1": {
+  "joints": 29,
+  "blocked": 10,
+  "blocked_lenient": 10,
+  "over_half": 0,
+  "over_half_lenient": 0,
+  "min_fraction": 0.583
+ },
+ "duck_leg": {
+  "joints": 5,
+  "blocked": 0,
+  "blocked_lenient": 0,
+  "over_half": 0,
+  "over_half_lenient": 0,
+  "min_fraction": 1.0
+ }
+}

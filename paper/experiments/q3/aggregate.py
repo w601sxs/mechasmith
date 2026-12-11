@@ -75,7 +75,8 @@ def main():
         for (model, sev), d in by.items():
             label = "none" if model == "clean" else LABEL[model]
             s = "--" if model == "clean" else f"{sev:g}\\,{UNITS[model]}"
-            f = lambda r, k: f"{r[k][0]:.2f}"
+            # mean, with the standard deviation over seeds where it is not zero
+            f = lambda r, k: f"{r[k][0]:.2f}" + (f"\\,{{\\scriptsize$\\pm${r[k][1]:.2f}}}" if r[k][1] >= 0.005 else "")
             lines.append(f"{label} & {s} & {f(d[False], 'on_correct_model_fall_rate')} & "
                          f"{f(d[True], 'on_correct_model_fall_rate')} & {f(d[False], 'on_correct_model_speed_err')} & "
                          f"{f(d[True], 'on_correct_model_speed_err')} \\\\")

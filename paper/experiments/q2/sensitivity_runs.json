@@ -1,0 +1,3836 @@
+[
+{
+"task": "rebuild_so101",
+"condition": "mjcf/basic",
+"seed": 0,
+"turns": 5,
+"input_tokens": 54760,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": false,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "mjcf/basic",
+"seed": 1,
+"turns": 6,
+"input_tokens": 77222,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "mjcf/basic",
+"seed": 2,
+"turns": 4,
+"input_tokens": 33054,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": false,
+"2.0": false,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "mjcf/checker",
+"seed": 0,
+"turns": 5,
+"input_tokens": 55935,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "mjcf/checker",
+"seed": 1,
+"turns": 5,
+"input_tokens": 61983,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "mjcf/checker",
+"seed": 2,
+"turns": 5,
+"input_tokens": 56669,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "codecad/basic",
+"seed": 0,
+"turns": 4,
+"input_tokens": 28940,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "codecad/basic",
+"seed": 1,
+"turns": 7,
+"input_tokens": 91401,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "codecad/basic",
+"seed": 2,
+"turns": 4,
+"input_tokens": 27856,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "codecad/checker",
+"seed": 0,
+"turns": 7,
+"input_tokens": 70973,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "codecad/checker",
+"seed": 1,
+"turns": 5,
+"input_tokens": 47318,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "codecad/checker",
+"seed": 2,
+"turns": 8,
+"input_tokens": 95411,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "mechasmith/basic",
+"seed": 0,
+"turns": 15,
+"input_tokens": 482395,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "mechasmith/basic",
+"seed": 1,
+"turns": 17,
+"input_tokens": 735374,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "mechasmith/basic",
+"seed": 2,
+"turns": 15,
+"input_tokens": 584547,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "mechasmith/checker",
+"seed": 0,
+"turns": 22,
+"input_tokens": 912197,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "mechasmith/checker",
+"seed": 1,
+"turns": 19,
+"input_tokens": 831013,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "mechasmith/checker",
+"seed": 2,
+"turns": 18,
+"input_tokens": 751623,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "mechasmith/report",
+"seed": 0,
+"turns": 10,
+"input_tokens": 294765,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 44.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "mechasmith/report",
+"seed": 1,
+"turns": 13,
+"input_tokens": 477353,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "mechasmith/report",
+"seed": 2,
+"turns": 15,
+"input_tokens": 567624,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "articraft/basic",
+"seed": 0,
+"turns": 15,
+"input_tokens": 599628,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "articraft/basic",
+"seed": 1,
+"turns": 14,
+"input_tokens": 547587,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "articraft/basic",
+"seed": 2,
+"turns": 14,
+"input_tokens": 576341,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "articraft/native",
+"seed": 0,
+"turns": 14,
+"input_tokens": 571622,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "articraft/native",
+"seed": 1,
+"turns": 9,
+"input_tokens": 256410,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so101",
+"condition": "articraft/native",
+"seed": 2,
+"turns": 15,
+"input_tokens": 591850,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "mjcf/basic",
+"seed": 0,
+"turns": 4,
+"input_tokens": 35439,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "mjcf/basic",
+"seed": 1,
+"turns": 4,
+"input_tokens": 33373,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": false,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "mjcf/basic",
+"seed": 2,
+"turns": 5,
+"input_tokens": 57878,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "mjcf/checker",
+"seed": 0,
+"turns": 5,
+"input_tokens": 54613,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "mjcf/checker",
+"seed": 1,
+"turns": 5,
+"input_tokens": 51173,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "mjcf/checker",
+"seed": 2,
+"turns": 5,
+"input_tokens": 53315,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "codecad/basic",
+"seed": 0,
+"turns": 4,
+"input_tokens": 26112,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "codecad/basic",
+"seed": 1,
+"turns": 6,
+"input_tokens": 63918,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": false,
+"2.0": false,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "codecad/basic",
+"seed": 2,
+"turns": 6,
+"input_tokens": 68378,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "codecad/checker",
+"seed": 0,
+"turns": 8,
+"input_tokens": 102138,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "codecad/checker",
+"seed": 1,
+"turns": 8,
+"input_tokens": 106492,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "codecad/checker",
+"seed": 2,
+"turns": 5,
+"input_tokens": 40974,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "mechasmith/basic",
+"seed": 0,
+"turns": 10,
+"input_tokens": 266792,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "mechasmith/basic",
+"seed": 1,
+"turns": 13,
+"input_tokens": 401084,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "mechasmith/basic",
+"seed": 2,
+"turns": 12,
+"input_tokens": 286444,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "mechasmith/checker",
+"seed": 0,
+"turns": 13,
+"input_tokens": 341331,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "mechasmith/checker",
+"seed": 1,
+"turns": 12,
+"input_tokens": 363543,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "mechasmith/checker",
+"seed": 2,
+"turns": 12,
+"input_tokens": 306758,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "mechasmith/report",
+"seed": 0,
+"turns": 10,
+"input_tokens": 290340,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "mechasmith/report",
+"seed": 1,
+"turns": 7,
+"input_tokens": 166863,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 42.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "mechasmith/report",
+"seed": 2,
+"turns": 8,
+"input_tokens": 200639,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "articraft/basic",
+"seed": 0,
+"turns": 12,
+"input_tokens": 396351,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "articraft/basic",
+"seed": 1,
+"turns": 16,
+"input_tokens": 724936,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "articraft/basic",
+"seed": 2,
+"turns": 8,
+"input_tokens": 210926,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": false,
+"2.0": false,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "articraft/native",
+"seed": 0,
+"turns": 13,
+"input_tokens": 517384,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "articraft/native",
+"seed": 1,
+"turns": 15,
+"input_tokens": 646193,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_so_arm100",
+"condition": "articraft/native",
+"seed": 2,
+"turns": 14,
+"input_tokens": 549383,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.03,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "mjcf/basic",
+"seed": 0,
+"turns": 6,
+"input_tokens": 77661,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "mjcf/basic",
+"seed": 1,
+"turns": 5,
+"input_tokens": 45180,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": false,
+"2.0": false,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "mjcf/basic",
+"seed": 2,
+"turns": 5,
+"input_tokens": 46458,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "mjcf/checker",
+"seed": 0,
+"turns": 7,
+"input_tokens": 100074,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "mjcf/checker",
+"seed": 1,
+"turns": 6,
+"input_tokens": 69086,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "mjcf/checker",
+"seed": 2,
+"turns": 5,
+"input_tokens": 67399,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "codecad/basic",
+"seed": 0,
+"turns": 5,
+"input_tokens": 33061,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "codecad/basic",
+"seed": 1,
+"turns": 4,
+"input_tokens": 32784,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": false,
+"2.0": false,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "codecad/basic",
+"seed": 2,
+"turns": 5,
+"input_tokens": 31555,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "codecad/checker",
+"seed": 0,
+"turns": 10,
+"input_tokens": 185614,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "codecad/checker",
+"seed": 1,
+"turns": 9,
+"input_tokens": 142204,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": false
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "codecad/checker",
+"seed": 2,
+"turns": 11,
+"input_tokens": 220927,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": false
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "mechasmith/basic",
+"seed": 0,
+"turns": 14,
+"input_tokens": 582061,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "mechasmith/basic",
+"seed": 1,
+"turns": 21,
+"input_tokens": 1183161,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "mechasmith/basic",
+"seed": 2,
+"turns": 22,
+"input_tokens": 1235057,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": false
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "mechasmith/checker",
+"seed": 0,
+"turns": 8,
+"input_tokens": 247155,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": false
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "mechasmith/checker",
+"seed": 1,
+"turns": 12,
+"input_tokens": 495430,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": false
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "mechasmith/checker",
+"seed": 2,
+"turns": 11,
+"input_tokens": 435961,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "mechasmith/report",
+"seed": 0,
+"turns": 13,
+"input_tokens": 568496,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": false
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "mechasmith/report",
+"seed": 1,
+"turns": 18,
+"input_tokens": 894350,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "mechasmith/report",
+"seed": 2,
+"turns": 14,
+"input_tokens": 542124,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": false
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "articraft/basic",
+"seed": 0,
+"turns": 11,
+"input_tokens": 350931,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "articraft/basic",
+"seed": 1,
+"turns": 14,
+"input_tokens": 582843,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "articraft/basic",
+"seed": 2,
+"turns": 12,
+"input_tokens": 476775,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "articraft/native",
+"seed": 0,
+"turns": 7,
+"input_tokens": 197460,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "articraft/native",
+"seed": 1,
+"turns": 11,
+"input_tokens": 414451,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_robotiq_2f85",
+"condition": "articraft/native",
+"seed": 2,
+"turns": 9,
+"input_tokens": 308504,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 0.0
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "mjcf/basic",
+"seed": 0,
+"turns": 9,
+"input_tokens": 147300,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "mjcf/basic",
+"seed": 1,
+"turns": 7,
+"input_tokens": 104315,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "mjcf/basic",
+"seed": 2,
+"turns": 5,
+"input_tokens": 74954,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": false,
+"2.0": false,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "mjcf/checker",
+"seed": 0,
+"turns": 8,
+"input_tokens": 147300,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "mjcf/checker",
+"seed": 1,
+"turns": 7,
+"input_tokens": 116504,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "mjcf/checker",
+"seed": 2,
+"turns": 8,
+"input_tokens": 176693,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "codecad/basic",
+"seed": 0,
+"turns": 7,
+"input_tokens": 85389,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "codecad/basic",
+"seed": 1,
+"turns": 4,
+"input_tokens": 31732,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "codecad/basic",
+"seed": 2,
+"turns": 4,
+"input_tokens": 29951,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "codecad/checker",
+"seed": 0,
+"turns": 7,
+"input_tokens": 80104,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "codecad/checker",
+"seed": 1,
+"turns": 5,
+"input_tokens": 45516,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "codecad/checker",
+"seed": 2,
+"turns": 5,
+"input_tokens": 45734,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "mechasmith/basic",
+"seed": 0,
+"turns": 18,
+"input_tokens": 835256,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "mechasmith/basic",
+"seed": 1,
+"turns": 18,
+"input_tokens": 746887,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "mechasmith/basic",
+"seed": 2,
+"turns": 15,
+"input_tokens": 602574,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "mechasmith/checker",
+"seed": 0,
+"turns": 21,
+"input_tokens": 934608,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "mechasmith/checker",
+"seed": 1,
+"turns": 23,
+"input_tokens": 946561,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "mechasmith/checker",
+"seed": 2,
+"turns": 19,
+"input_tokens": 824158,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "mechasmith/report",
+"seed": 0,
+"turns": 13,
+"input_tokens": 483170,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "mechasmith/report",
+"seed": 1,
+"turns": 23,
+"input_tokens": 1219455,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "mechasmith/report",
+"seed": 2,
+"turns": 21,
+"input_tokens": 1149192,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "articraft/basic",
+"seed": 0,
+"turns": 6,
+"input_tokens": 130748,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "articraft/basic",
+"seed": 1,
+"turns": 6,
+"input_tokens": 147430,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": false,
+"2.0": false,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "articraft/basic",
+"seed": 2,
+"turns": 5,
+"input_tokens": 103691,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "articraft/native",
+"seed": 0,
+"turns": 7,
+"input_tokens": 153711,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "articraft/native",
+"seed": 1,
+"turns": 6,
+"input_tokens": 132727,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_go2",
+"condition": "articraft/native",
+"seed": 2,
+"turns": 6,
+"input_tokens": 141817,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0,
+"max_line_mm": 0.0,
+"sign_ok": true,
+"mass_err": 1.3152356902246254e-05
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "mjcf/basic",
+"seed": 0,
+"turns": 6,
+"input_tokens": 160773,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": false,
+"2.0": false,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "mjcf/basic",
+"seed": 1,
+"turns": 5,
+"input_tokens": 152248,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "mjcf/basic",
+"seed": 2,
+"turns": 6,
+"input_tokens": 176515,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "mjcf/checker",
+"seed": 0,
+"turns": 11,
+"input_tokens": 492372,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "mjcf/checker",
+"seed": 1,
+"turns": 6,
+"input_tokens": 171188,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "mjcf/checker",
+"seed": 2,
+"turns": 6,
+"input_tokens": 174159,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "codecad/basic",
+"seed": 0,
+"turns": 5,
+"input_tokens": 78238,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": false,
+"2.0": false,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "codecad/basic",
+"seed": 1,
+"turns": 9,
+"input_tokens": 194208,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": false,
+"2.0": false,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "codecad/basic",
+"seed": 2,
+"turns": 8,
+"input_tokens": 163476,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "codecad/checker",
+"seed": 0,
+"turns": 11,
+"input_tokens": 362046,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": false
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "codecad/checker",
+"seed": 1,
+"turns": 14,
+"input_tokens": 407764,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": false
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "codecad/checker",
+"seed": 2,
+"turns": 8,
+"input_tokens": 221755,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": false
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "mechasmith/basic",
+"seed": 0,
+"turns": 19,
+"input_tokens": 934090,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 5.9986023257518895e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "mechasmith/basic",
+"seed": 1,
+"turns": 19,
+"input_tokens": 1104105,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "mechasmith/basic",
+"seed": 2,
+"turns": 28,
+"input_tokens": 1851734,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 5.9986023257518895e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "mechasmith/checker",
+"seed": 0,
+"turns": 14,
+"input_tokens": 569905,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "mechasmith/checker",
+"seed": 1,
+"turns": 16,
+"input_tokens": 771913,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "mechasmith/checker",
+"seed": 2,
+"turns": 20,
+"input_tokens": 1296995,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "mechasmith/report",
+"seed": 0,
+"turns": 17,
+"input_tokens": 1040761,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "mechasmith/report",
+"seed": 1,
+"turns": 25,
+"input_tokens": 1890632,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": false
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 5.9986023257518895e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "mechasmith/report",
+"seed": 2,
+"turns": 15,
+"input_tokens": 908169,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "articraft/basic",
+"seed": 0,
+"turns": 12,
+"input_tokens": 651825,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "articraft/basic",
+"seed": 1,
+"turns": 9,
+"input_tokens": 391476,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "articraft/basic",
+"seed": 2,
+"turns": 15,
+"input_tokens": 936492,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "articraft/native",
+"seed": 0,
+"turns": 8,
+"input_tokens": 285288,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "articraft/native",
+"seed": 1,
+"turns": 12,
+"input_tokens": 539324,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "rebuild_g1",
+"condition": "articraft/native",
+"seed": 2,
+"turns": 15,
+"input_tokens": 949773,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": false,
+"2.0": false,
+"sim": true
+},
+"joints": {
+"missing": 0,
+"max_axis_rad": 0.0001,
+"max_line_mm": 0.05,
+"sign_ok": true,
+"mass_err": 2.9993011627649224e-06
+}
+},
+{
+"task": "specify_arm",
+"condition": "mjcf/basic",
+"seed": 0,
+"turns": 5,
+"input_tokens": 33431,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "mjcf/basic",
+"seed": 1,
+"turns": 4,
+"input_tokens": 21480,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "mjcf/basic",
+"seed": 2,
+"turns": 4,
+"input_tokens": 21799,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "mjcf/checker",
+"seed": 0,
+"turns": 5,
+"input_tokens": 36752,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "mjcf/checker",
+"seed": 1,
+"turns": 5,
+"input_tokens": 33488,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "mjcf/checker",
+"seed": 2,
+"turns": 5,
+"input_tokens": 34078,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "codecad/basic",
+"seed": 0,
+"turns": 4,
+"input_tokens": 17086,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "codecad/basic",
+"seed": 1,
+"turns": 8,
+"input_tokens": 117461,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": false,
+"2.0": false,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "codecad/basic",
+"seed": 2,
+"turns": 10,
+"input_tokens": 127371,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "codecad/checker",
+"seed": 0,
+"turns": 5,
+"input_tokens": 27018,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "codecad/checker",
+"seed": 1,
+"turns": 9,
+"input_tokens": 89470,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "codecad/checker",
+"seed": 2,
+"turns": 5,
+"input_tokens": 29406,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "mechasmith/basic",
+"seed": 0,
+"turns": 24,
+"input_tokens": 1008456,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "mechasmith/basic",
+"seed": 1,
+"turns": 20,
+"input_tokens": 683829,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "mechasmith/basic",
+"seed": 2,
+"turns": 24,
+"input_tokens": 1116146,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "mechasmith/checker",
+"seed": 0,
+"turns": 19,
+"input_tokens": 777060,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "mechasmith/checker",
+"seed": 1,
+"turns": 13,
+"input_tokens": 420228,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "mechasmith/checker",
+"seed": 2,
+"turns": 10,
+"input_tokens": 304737,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "mechasmith/report",
+"seed": 0,
+"turns": 9,
+"input_tokens": 231493,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "mechasmith/report",
+"seed": 1,
+"turns": 18,
+"input_tokens": 668746,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "mechasmith/report",
+"seed": 2,
+"turns": 9,
+"input_tokens": 237693,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "articraft/basic",
+"seed": 0,
+"turns": 7,
+"input_tokens": 169040,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "articraft/basic",
+"seed": 1,
+"turns": 9,
+"input_tokens": 233492,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "articraft/basic",
+"seed": 2,
+"turns": 10,
+"input_tokens": 328620,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "articraft/native",
+"seed": 0,
+"turns": 7,
+"input_tokens": 149170,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "articraft/native",
+"seed": 1,
+"turns": 8,
+"input_tokens": 205540,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_arm",
+"condition": "articraft/native",
+"seed": 2,
+"turns": 10,
+"input_tokens": 402252,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "mjcf/basic",
+"seed": 0,
+"turns": 4,
+"input_tokens": 27117,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "mjcf/basic",
+"seed": 1,
+"turns": 4,
+"input_tokens": 26874,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "mjcf/basic",
+"seed": 2,
+"turns": 4,
+"input_tokens": 27854,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "mjcf/checker",
+"seed": 0,
+"turns": 5,
+"input_tokens": 39636,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "mjcf/checker",
+"seed": 1,
+"turns": 5,
+"input_tokens": 29769,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "mjcf/checker",
+"seed": 2,
+"turns": 4,
+"input_tokens": 26194,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "codecad/basic",
+"seed": 0,
+"turns": 9,
+"input_tokens": 68556,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": false
+},
+{
+"task": "specify_leg",
+"condition": "codecad/basic",
+"seed": 1,
+"turns": 4,
+"input_tokens": 16287,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "codecad/basic",
+"seed": 2,
+"turns": 4,
+"input_tokens": 19450,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "codecad/checker",
+"seed": 0,
+"turns": 5,
+"input_tokens": 26925,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "codecad/checker",
+"seed": 1,
+"turns": 5,
+"input_tokens": 30964,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "codecad/checker",
+"seed": 2,
+"turns": 6,
+"input_tokens": 42576,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": false
+},
+{
+"task": "specify_leg",
+"condition": "mechasmith/basic",
+"seed": 0,
+"turns": 31,
+"input_tokens": 1782225,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "mechasmith/basic",
+"seed": 1,
+"turns": 15,
+"input_tokens": 422602,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": false
+},
+{
+"task": "specify_leg",
+"condition": "mechasmith/basic",
+"seed": 2,
+"turns": 18,
+"input_tokens": 702649,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "mechasmith/checker",
+"seed": 0,
+"turns": 10,
+"input_tokens": 266804,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "mechasmith/checker",
+"seed": 1,
+"turns": 28,
+"input_tokens": 1466733,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": false
+},
+{
+"task": "specify_leg",
+"condition": "mechasmith/checker",
+"seed": 2,
+"turns": 9,
+"input_tokens": 205621,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": false
+},
+{
+"task": "specify_leg",
+"condition": "mechasmith/report",
+"seed": 0,
+"turns": 14,
+"input_tokens": 375386,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": false
+},
+{
+"task": "specify_leg",
+"condition": "mechasmith/report",
+"seed": 1,
+"turns": 21,
+"input_tokens": 835970,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": false
+},
+{
+"task": "specify_leg",
+"condition": "mechasmith/report",
+"seed": 2,
+"turns": 11,
+"input_tokens": 308924,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "articraft/basic",
+"seed": 0,
+"turns": 8,
+"input_tokens": 161899,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "articraft/basic",
+"seed": 1,
+"turns": 7,
+"input_tokens": 126165,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "articraft/basic",
+"seed": 2,
+"turns": 8,
+"input_tokens": 165664,
+"solved_paper": false,
+"loads": true,
+"valid": {
+"0.2": false,
+"1.0": false,
+"2.0": false,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "articraft/native",
+"seed": 0,
+"turns": 7,
+"input_tokens": 131481,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "articraft/native",
+"seed": 1,
+"turns": 7,
+"input_tokens": 127978,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+},
+{
+"task": "specify_leg",
+"condition": "articraft/native",
+"seed": 2,
+"turns": 11,
+"input_tokens": 412206,
+"solved_paper": true,
+"loads": true,
+"valid": {
+"0.2": true,
+"1.0": true,
+"2.0": true,
+"sim": true
+},
+"requirements_ok": true
+}
+]

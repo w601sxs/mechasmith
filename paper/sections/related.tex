@@ -5,12 +5,15 @@
 Closest is Articraft~\citep{zhou2026articraft}: an LLM agent writes one Python program against a
 domain SDK, and a compile-time harness reports disconnected and overlapping parts back to it. It
 targets articulated objects in general (its 10K dataset includes 428 robots), places parts by
-explicit coordinates, checks them at rest, and runs no dynamics in the loop; we audit its robots
-and compare the two interfaces on its prompts (\cref{sec:agents,app:a10k}).
+explicit coordinates, runs its default checks at rest (agents may add their own pose tests), and
+runs no dynamics in the loop; we audit its robots and compare the two interfaces on its prompts
+(\cref{sec:agents,app:a10k}). Artisan~\citep{cai2026artisan}, concurrent with this work, extends
+Articraft with simulation feedback on collision-free motion and stability, which overlaps with our
+joint sweep and class tests.
 RoboForge~\citep{li2026roboforge} produces STEP, STL and URDF for servo robots and scores the
 finished design with pre-fabrication checks, and RobotDesignGPT~\citep{sontakke2026robotdesigngpt}
-has a VLM write MJCF refined from renders. In \ms the checks run inside the agent's loop and the
-most common errors cannot be written at all.
+has a VLM write MJCF refined from renders. In \ms the checks run inside the agent's loop, and a
+detached part cannot be written at all.
 
 \paragraph{Articulated objects, CAD and assemblies.}
 Articulate-Anything~\citep{le2025articulateanything} and Real2Code~\citep{mandi2025real2code} cast
@@ -24,9 +27,14 @@ ArtiCAD~\citep{shui2026articad} aligns connector frames and exports URDF, and
 AssemCAD~\citep{dong2026assemcad} places parts by mates and checks clashes on the B-Rep; neither
 models actuators or mass or runs a simulator, while
 CADEngBench~\citep{singh2026cadengbench}, BesiegeField~\citep{zhang2026besiegefield} and
-LMBuild~\citep{liu2026lmbuild} score agent-built machines. Connection-based placement is not new;
-\ms adds a connection layer whose joints are actuators and whose output is a simulatable robot
-checked dynamically.
+LMBuild~\citep{liu2026lmbuild} score agent-built machines. Connection-based placement is not new:
+build123d~\citep{build123d}, on which \ms is built, has its own joints that connect parts by
+frames, and CadQuery~\citep{cadquery} solves assembly constraints; CAD exporters such as
+onshape-to-robot~\citep{onshapetorobot} and fusion2urdf~\citep{fusion2urdf} derive URDF joint
+frames from assembly mates; and ShapeAssembly~\citep{jones2020shapeassembly} generates shape
+programs whose parts are placed by \code{attach} statements rather than coordinates. \ms adds
+contact checks at every connection, joints that are actuators with datasheet dynamics, and a
+report computed by simulation, all exposed to an agent as error messages and JSON.
 
 \paragraph{Robot design and model error.}
 LLMs mutate robot programs~\citep{lehman2022elm}, modular grammars~\citep{qiu2026robomorph},
@@ -42,7 +50,8 @@ inconsistencies~\citep{tola2024urdf}; we study the discrete authoring faults mod
 (\cref{sec:faults}).
 
 \paragraph{Agents, verifiers and simulation.}
-Agents improve with precise feedback~\citep{jimenez2024swebench,shinn2023reflexion,madaan2023selfrefine,romeraparedes2024funsearch,ma2024eureka}.
+Agents improve with precise feedback, and the interface through which they act shapes what
+feedback they receive~\citep{yang2024sweagent,jimenez2024swebench,shinn2023reflexion,madaan2023selfrefine,romeraparedes2024funsearch,ma2024eureka}.
 Generative simulation creates tasks and assets~\citep{wang2024robogen,wang2024gensim} on GPU
 simulators~\citep{freeman2021brax,makoviychuk2021isaac,rudin2021legged}, and the Embodied First
 Exam~\citep{wang2026efe} scores coding agents controlling 47 given robots. \ms supplies the robot

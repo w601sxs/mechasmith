@@ -31,9 +31,11 @@ Rules:
 | `table_designs.tex`, `results.json` | `scripts/collect_results.py` (`make results`) | builds of every design |
 | `table_calibrate.tex` | `experiments/checker/calibrate.py --table` | MuJoCo Menagerie checkout (not included) |
 | `table_detect.tex`, `detect.json` | `experiments/checker/detect.py` | built designs |
-| `table_mutate.tex`, `mutate.json` | `experiments/checker/mutate.py` | design sources |
+| `table_mutate.tex`, `mutate.json` | `experiments/checker/mutate.py` (`--redo-flips` re-runs only the flips an old version wrote as invalid Python) | design sources |
 | `table_q2.tex`, `table_q2_heldout.tex`, `q2.json` | `experiments/q2/aggregate.py` | `q2/results/*.json` |
 | `table_a10k_audit.tex`, `table_a10k_q2.tex`, `a10k*.json` | `experiments/a10k/aggregate.py` | `a10k/results`, `a10k/published`, `a10k/runs.json` |
+| `table_q2_sensitivity.tex`, `q2_sensitivity.json` | `experiments/q2/sensitivity.py` | `q2/runs_grid` (untracked), else `q2/sensitivity_runs.json` |
+| `a10k_audit_ours.json` | `experiments/a10k/audit_ours.py` | `build/<design>/robot.xml` (build every design first) |
 | `table_q3*.tex`, `q3*.json` | `experiments/q3/aggregate.py` | `q3/results`, `q3/results_go2` |
 | `figures/q4_curves.pdf`, `q4.json` | `experiments/q3/curves.py` | `q3/curves/*.json` |
 | `figures/teaser.pdf`, `figures/q2_examples.pdf` | `scripts/fig_agents.py` | `q2/runs_grid/` (**not in git**) |

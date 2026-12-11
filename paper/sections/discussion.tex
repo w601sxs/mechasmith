@@ -1,21 +1,20 @@
 \section{Limitations and Discussion}
 \label{sec:discussion}
 
-\paragraph{What is not checked.} The report covers connectivity, interference along single-joint
+\paragraph{What is not checked.} Q1 shows that the library, which grew with the designs, can express
+these robots, not that an agent finds them unaided. The report covers connectivity, interference along single-joint
 sweeps from home, mass and a short class test, not multi-joint self-collision over the whole
 configuration space, strength, manufacturability beyond printing infill, or cable routing. Our
-references are public simulation models, themselves approximations of the hardware; unmodelled
-fasteners and wiring explain most remaining mass gaps (Microduck's legs are 10\% light).
+references are themselves approximations of the hardware, and inertias agree less well than masses (Crazyflie roll and pitch $-35\%$, Go2 torso roll $-43\%$, G1 pelvis $+9$ to
+$+57\%$; \code{docs/iterations/}), and we have not cross-evaluated policies between the rebuilt and
+reference models.
 
-\paragraph{Examples and library grew together.} The library was extended while the designs were
-written, so Q1 shows that the language can express these robots, not that an agent finds them
-unaided; that is what Q2 measures.
-
-\paragraph{Construction guarantees have edges.} The independent checker found three faults in our
-G1 that \ms had passed (overlaps inside a generous pin allowance, hands not joined to their wrists,
-invalid solids), each a gap in a library routine and fixed there. Agent runs found another:
-cylinders tangent along a line are one solid to the CAD kernel but come apart once meshed. The
-guarantee holds for what the connection API places; derived geometry needs its own checks.
+\paragraph{Construction guarantees have edges.} The checker found three faults in our G1 that \ms
+had passed (overlaps inside a pin allowance, hands not joined to their wrists, invalid solids), each
+fixed in the library, and agent runs found tangent cylinders that split once meshed. The report does not check generated collision
+proxies, which interpenetrated in one agent's gripper (\cref{tab:sensitivity}).
+The construction property covers what the connection API places, not axes or derived geometry: a
+reversed axis written in source passes every check (\cref{sec:detect}).
 
 \paragraph{Generality.} Designs are limited to rigid bodies with revolute and prismatic joints,
 pins and rotors; tendons and soft parts are future work.

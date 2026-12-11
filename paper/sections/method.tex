@@ -33,25 +33,12 @@ Parts are placed only by connection, root outward:
   servo, cut clear of its swept volume and pocketed for the next one; \code{chain} builds a limb
   from a joint table; \code{rotor} adds thrust and reaction torque.
 \end{itemize}
-Because placement is computed and contact is checked at each call, the robot is a connected graph
-of touching parts by construction. Re-connecting an already placed part must agree with its pose,
-which catches over-constrained mistakes. Stated precisely, let an assembly after $k$ successful
-calls be the graph $G_k=(V_k,E_k)$ whose vertices are the registered parts and whose edges are the
-contacts the calls established (a face-to-face seat for \code{fasten}, a measured contact of at
-most the touch tolerance for \code{attach}, the case--output pair of an actuator for
-\code{joint}, a pin axis passing through both parts for \code{hinge}, and a measured contact at
-home and at both ends of the travel for \code{slide}).
-
-\paragraph{Invariant.} For every $k$, every part in $V_k$ is reachable from the root in $G_k$, and
-every edge of $E_k$ joins two parts whose geometry satisfies that edge's contact condition at the
-home pose. \code{robot()} builds the kinematic tree from $G_k$ alone, so a part outside $V_k$ is
-never exported.
-
-The proof, by induction over calls, is in \cref{app:invariant}: each call first requires one of
-its parts to be placed, and adds a part and an edge only if every check passes. A model with a
-floating part or a detached body therefore cannot be expressed, whereas raw MJCF admits both;
-interference between parts that are \emph{not} connected is checked by the report
-(\cref{sec:report}).
+Because placement is computed and contact is checked at each call, every registered part is
+reachable from the root through connections whose contact condition held at home when they were
+made, and \code{robot()} exports only those parts (a short induction over calls,
+\cref{app:invariant}); re-connecting a placed part must agree with its pose. This property concerns
+reachability only, not whether an axis points where the author meant, interference between parts
+that are not connected (which the report checks), or derived geometry (\cref{sec:discussion}).
 
 \subsection{Derivation}
 \label{sec:derive}

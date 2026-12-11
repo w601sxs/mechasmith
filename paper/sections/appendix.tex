@@ -37,7 +37,7 @@ Go2 & Mirrored hip axes flipped (Unitree keeps both sides' axes); hand-drawn mot
 \code{MotorSpec} and \code{motor} from a datasheet (armature from rotor inertia and gear ratio);
 torque control; a mirror convention that keeps axes; fitted primitive collisions; contact
 sensors; keyframes. &
-12 axes coincident; 14.85\,kg vs.\ 15.21\,kg; no overlaps at home; stands on its PD gains. \\
+12 axes coincident; 14.97\,kg vs.\ 15.21\,kg; no overlaps at home; stands on its PD gains. \\
 \addlinespace
 G1 & Per-joint mirror conventions not expressible (right shoulder pitch 32\textdegree{} off);
 32 overlaps at home where axes cross; masses copied by hand onto drawn parts. &
@@ -57,7 +57,7 @@ the most consequential are that a URDF cannot carry the gripper's loops, that th
 thrust is linear in its control with no motor dynamics, and that the Go2's torso roll inertia is
 43\% below the reference's because its internal layout is not modelled.
 
-\section{Proof of the connection invariant}
+\section{The connection property}
 \label{app:invariant}
 The proof is by induction over calls. $G_0$ holds only the root, which the \code{Assembly}
 constructor places. Each connection call first requires one of its parts to be in $V_k$ (otherwise
@@ -161,6 +161,28 @@ JSON report. Tool output is cut to its last part beyond a fixed length. A run en
 calls \code{done} or stops calling tools, or after 60 turns; the final \code{build.py} or
 \code{design.py} is then built once more, and \code{score.py} scores the MJCF the working
 directory holds, counting a run that leaves none as not valid. Agent code runs on the host machine, outside the scored model.
+The three runs per task and condition are repeated samples at the API's default sampling settings;
+the run index names the working directory and is not passed to the model. A leak scan flags
+submitted Python that names a withheld example or the reference collection; it reads only Python
+files, so it does not apply to the MJCF condition, where withholding the examples is the only
+safeguard against copying.
+
+\paragraph{Scoring sensitivity.} \Cref{tab:sensitivity} rescores every run of the seven main tasks
+(\code{q2/sensitivity.py}) at touch tolerances of 0.2 (the default), 1 and 2\,mm; by the contacts
+MuJoCo computes at the home pose (the model loads and no contact between two robot bodies
+penetrates more than 0.2\,mm; MuJoCo skips parent--child pairs and visual-only geoms, and floating
+visual geometry does not enter); and with the joint-line threshold at 10 and 5\,mm instead of
+50\,mm. The rescoring at the default settings reproduces every run's original verdict.
+
+\begin{table}[h]
+\caption{Runs solved out of 21 on the seven main tasks under each scoring setting, the
+task-stratified exact $p$ of \ms/\code{basic} against MJCF/\code{basic} and MJCF/\code{checker},
+and input tokens per solved run at the default setting. b: \code{basic}; c: \code{checker};
+r: \code{report}; n: \code{native}.}
+\label{tab:sensitivity}
+\centering\small
+\resizebox{\linewidth}{!}{\input{generated/table_q2_sensitivity}}
+\end{table}
 
 \paragraph{Fault injection (Q3).} A fault edits the correct MJX training model through MuJoCo's
 \code{MjSpec} and recompiles it (\code{paper/experiments/q3/faults.py}): an axis tilt rotates the
@@ -245,16 +267,20 @@ non-root parts and is left out).}
 \end{table}
 
 \paragraph{Slips in \ms source.} Mutation sites are drawn inside the design's functions, and each
-mutant is built in a fresh process. A mutant counts as \emph{rejected} if \ms raises,
+mutant is built in a fresh process. A negated direction is written so that it keeps its Python type
+(an earlier version wrote \code{-(t)} for a tuple \code{t}, which Python rejects before \ms sees it,
+and inflated the rejection rate of flips to 72\%). A mutant counts as \emph{rejected} if one of
+\ms's checks raises (an \code{AttachmentError}, or a \code{ValueError} from a constructor's
+validation), \emph{crashed} if anything else raises,
 \emph{flagged by the report} if it builds with a home-pose collision, a blocked sweep or a failed
 stand, hover or arm test, and \emph{unflagged} if it builds clean but differs from the original
 (an axis off by more than 0.5\textdegree, an axis line by more than 0.5\,mm, mass by more than
 0.5\%, or any part's bounding box by more than 0.1\,mm). Mutants identical to the original are
-left out (40 of 231).
+left out (49 of 231).
 
 \begin{table}[h]
-\caption{What happens to random edits of \ms source, over eight designs (191 edits that change
-the robot). Rejected, Report and Unflagged partition the edits. Geometry, Joint metric and Axis
+\caption{What happens to random edits of \ms source, over eight designs (182 edits that change
+the robot). Rejected, Crashed, Report and Unflagged partition the edits. Geometry, Joint metric and Axis
 sign show what the independent checker and a reference model would add: every edit the
 geometry tests flag is also flagged by the report.}
 \label{tab:mutate}
@@ -342,8 +368,16 @@ independent checker and a joint sweep (\code{paper/experiments/a10k}).}
 
 The records are clean at rest by Articraft's own standard (93\% valid under the lenient reading),
 but 47\% have a joint that drives a part into another before its declared limit, and 20\% lose
-more than half of a joint's range this way (\cref{tab:a10k_audit}); Articraft's checks run at the
-rest pose only. By kind, 114 of 271 arms, 40 of 48 grippers, 16 of 51 legs and 28 of 58 drones are
+more than half of a joint's range this way (\cref{tab:a10k_audit}); Articraft's default checks run
+at the rest pose, although its agents may write their own pose tests. A joint blocked before its
+limit is not by itself a defect, since real robots have physical stops, and our own designs fail
+that criterion too: under the same sweep (\code{a10k/audit\_ours.py}) five of our seven designs with
+joints have such a joint under the lenient reading and six under the strict one. The criterion that
+separates the two sets is the loss of more than half a joint's range, which no joint of our designs
+shows under the lenient reading (two passive joints of the gripper's closed loop do under the strict
+one, against 20\% and 30\% of records); we therefore read the 47\% as joints not checked by
+Articraft's default QC, of which the share that are defects rather than intended stops is
+estimated only by the rendered sample below. By kind, 114 of 271 arms, 40 of 48 grippers, 16 of 51 legs and 28 of 58 drones are
 sound under the lenient reading. We rendered randomly chosen blocked joints at the first colliding
 step: an elbow made of two links butted end to end with the hinge at the seam, a link flush on its
 bracket, and a helicopter tail-rotor blade passing through its own mount are real defects, and

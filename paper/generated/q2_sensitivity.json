@@ -1,0 +1,466 @@
+{
+ "settings": {
+  "touch 0.2 mm": {
+   "solved": {
+    "mjcf/basic": 10,
+    "mjcf/checker": 21,
+    "codecad/basic": 12,
+    "codecad/checker": 20,
+    "mechasmith/basic": 20,
+    "mechasmith/checker": 19,
+    "mechasmith/report": 19,
+    "articraft/basic": 18,
+    "articraft/native": 20
+   },
+   "valid": {
+    "mjcf/basic": 10,
+    "mjcf/checker": 21,
+    "codecad/basic": 13,
+    "codecad/checker": 21,
+    "mechasmith/basic": 21,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 21,
+    "articraft/basic": 18,
+    "articraft/native": 20
+   },
+   "runs": {
+    "mjcf/basic": 21,
+    "mjcf/checker": 21,
+    "codecad/basic": 21,
+    "codecad/checker": 21,
+    "mechasmith/basic": 21,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 21,
+    "articraft/basic": 21,
+    "articraft/native": 21
+   },
+   "tests": {
+    "mechasmith/basic vs mjcf/basic": {
+     "p_stratified": 0.0018,
+     "diff_ci95": [
+      0.19,
+      0.714
+     ]
+    },
+    "mechasmith/basic vs codecad/basic": {
+     "p_stratified": 0.0095,
+     "diff_ci95": [
+      0.143,
+      0.619
+     ]
+    },
+    "mechasmith/basic vs mjcf/checker": {
+     "p_stratified": 1.0,
+     "diff_ci95": [
+      -0.143,
+      0.0
+     ]
+    },
+    "mechasmith/basic vs articraft/basic": {
+     "p_stratified": 0.6,
+     "diff_ci95": [
+      0.0,
+      0.19
+     ]
+    },
+    "mjcf/checker vs mjcf/basic": {
+     "p_stratified": 0.0002,
+     "diff_ci95": [
+      0.286,
+      0.762
+     ]
+    }
+   }
+  },
+  "touch 1 mm": {
+   "solved": {
+    "mjcf/basic": 15,
+    "mjcf/checker": 21,
+    "codecad/basic": 15,
+    "codecad/checker": 20,
+    "mechasmith/basic": 20,
+    "mechasmith/checker": 19,
+    "mechasmith/report": 19,
+    "articraft/basic": 18,
+    "articraft/native": 20
+   },
+   "valid": {
+    "mjcf/basic": 15,
+    "mjcf/checker": 21,
+    "codecad/basic": 16,
+    "codecad/checker": 21,
+    "mechasmith/basic": 21,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 21,
+    "articraft/basic": 18,
+    "articraft/native": 20
+   },
+   "runs": {
+    "mjcf/basic": 21,
+    "mjcf/checker": 21,
+    "codecad/basic": 21,
+    "codecad/checker": 21,
+    "mechasmith/basic": 21,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 21,
+    "articraft/basic": 21,
+    "articraft/native": 21
+   },
+   "tests": {
+    "mechasmith/basic vs mjcf/basic": {
+     "p_stratified": 0.1125,
+     "diff_ci95": [
+      0.0,
+      0.429
+     ]
+    },
+    "mechasmith/basic vs codecad/basic": {
+     "p_stratified": 0.1,
+     "diff_ci95": [
+      0.095,
+      0.429
+     ]
+    },
+    "mechasmith/basic vs mjcf/checker": {
+     "p_stratified": 1.0,
+     "diff_ci95": [
+      -0.143,
+      0.0
+     ]
+    },
+    "mechasmith/basic vs articraft/basic": {
+     "p_stratified": 0.6,
+     "diff_ci95": [
+      0.0,
+      0.19
+     ]
+    },
+    "mjcf/checker vs mjcf/basic": {
+     "p_stratified": 0.025,
+     "diff_ci95": [
+      0.143,
+      0.429
+     ]
+    }
+   }
+  },
+  "touch 2 mm": {
+   "solved": {
+    "mjcf/basic": 17,
+    "mjcf/checker": 21,
+    "codecad/basic": 15,
+    "codecad/checker": 20,
+    "mechasmith/basic": 20,
+    "mechasmith/checker": 19,
+    "mechasmith/report": 19,
+    "articraft/basic": 18,
+    "articraft/native": 20
+   },
+   "valid": {
+    "mjcf/basic": 17,
+    "mjcf/checker": 21,
+    "codecad/basic": 16,
+    "codecad/checker": 21,
+    "mechasmith/basic": 21,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 21,
+    "articraft/basic": 18,
+    "articraft/native": 20
+   },
+   "runs": {
+    "mjcf/basic": 21,
+    "mjcf/checker": 21,
+    "codecad/basic": 21,
+    "codecad/checker": 21,
+    "mechasmith/basic": 21,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 21,
+    "articraft/basic": 21,
+    "articraft/native": 21
+   },
+   "tests": {
+    "mechasmith/basic vs mjcf/basic": {
+     "p_stratified": 0.375,
+     "diff_ci95": [
+      -0.048,
+      0.286
+     ]
+    },
+    "mechasmith/basic vs codecad/basic": {
+     "p_stratified": 0.1,
+     "diff_ci95": [
+      0.095,
+      0.429
+     ]
+    },
+    "mechasmith/basic vs mjcf/checker": {
+     "p_stratified": 1.0,
+     "diff_ci95": [
+      -0.143,
+      0.0
+     ]
+    },
+    "mechasmith/basic vs articraft/basic": {
+     "p_stratified": 0.6,
+     "diff_ci95": [
+      0.0,
+      0.19
+     ]
+    },
+    "mjcf/checker vs mjcf/basic": {
+     "p_stratified": 0.125,
+     "diff_ci95": [
+      0.048,
+      0.286
+     ]
+    }
+   }
+  },
+  "sim contacts": {
+   "solved": {
+    "mjcf/basic": 21,
+    "mjcf/checker": 21,
+    "codecad/basic": 20,
+    "codecad/checker": 15,
+    "mechasmith/basic": 19,
+    "mechasmith/checker": 17,
+    "mechasmith/report": 16,
+    "articraft/basic": 21,
+    "articraft/native": 21
+   },
+   "valid": {
+    "mjcf/basic": 21,
+    "mjcf/checker": 21,
+    "codecad/basic": 21,
+    "codecad/checker": 16,
+    "mechasmith/basic": 20,
+    "mechasmith/checker": 19,
+    "mechasmith/report": 18,
+    "articraft/basic": 21,
+    "articraft/native": 21
+   },
+   "runs": {
+    "mjcf/basic": 21,
+    "mjcf/checker": 21,
+    "codecad/basic": 21,
+    "codecad/checker": 21,
+    "mechasmith/basic": 21,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 21,
+    "articraft/basic": 21,
+    "articraft/native": 21
+   },
+   "tests": {
+    "mechasmith/basic vs mjcf/basic": {
+     "p_stratified": 0.5,
+     "diff_ci95": [
+      -0.19,
+      0.0
+     ]
+    },
+    "mechasmith/basic vs codecad/basic": {
+     "p_stratified": 1.0,
+     "diff_ci95": [
+      -0.143,
+      0.0
+     ]
+    },
+    "mechasmith/basic vs mjcf/checker": {
+     "p_stratified": 0.5,
+     "diff_ci95": [
+      -0.19,
+      0.0
+     ]
+    },
+    "mechasmith/basic vs articraft/basic": {
+     "p_stratified": 0.5,
+     "diff_ci95": [
+      -0.19,
+      0.0
+     ]
+    },
+    "mjcf/checker vs mjcf/basic": {
+     "p_stratified": 1.0,
+     "diff_ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "line 10 mm": {
+   "solved": {
+    "mjcf/basic": 10,
+    "mjcf/checker": 21,
+    "codecad/basic": 12,
+    "codecad/checker": 20,
+    "mechasmith/basic": 20,
+    "mechasmith/checker": 19,
+    "mechasmith/report": 17,
+    "articraft/basic": 18,
+    "articraft/native": 20
+   },
+   "valid": {
+    "mjcf/basic": 10,
+    "mjcf/checker": 21,
+    "codecad/basic": 13,
+    "codecad/checker": 21,
+    "mechasmith/basic": 21,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 21,
+    "articraft/basic": 18,
+    "articraft/native": 20
+   },
+   "runs": {
+    "mjcf/basic": 21,
+    "mjcf/checker": 21,
+    "codecad/basic": 21,
+    "codecad/checker": 21,
+    "mechasmith/basic": 21,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 21,
+    "articraft/basic": 21,
+    "articraft/native": 21
+   },
+   "tests": {
+    "mechasmith/basic vs mjcf/basic": {
+     "p_stratified": 0.0018,
+     "diff_ci95": [
+      0.19,
+      0.714
+     ]
+    },
+    "mechasmith/basic vs codecad/basic": {
+     "p_stratified": 0.0095,
+     "diff_ci95": [
+      0.143,
+      0.619
+     ]
+    },
+    "mechasmith/basic vs mjcf/checker": {
+     "p_stratified": 1.0,
+     "diff_ci95": [
+      -0.143,
+      0.0
+     ]
+    },
+    "mechasmith/basic vs articraft/basic": {
+     "p_stratified": 0.6,
+     "diff_ci95": [
+      0.0,
+      0.19
+     ]
+    },
+    "mjcf/checker vs mjcf/basic": {
+     "p_stratified": 0.0002,
+     "diff_ci95": [
+      0.286,
+      0.762
+     ]
+    }
+   }
+  },
+  "line 5 mm": {
+   "solved": {
+    "mjcf/basic": 10,
+    "mjcf/checker": 21,
+    "codecad/basic": 12,
+    "codecad/checker": 20,
+    "mechasmith/basic": 20,
+    "mechasmith/checker": 19,
+    "mechasmith/report": 17,
+    "articraft/basic": 18,
+    "articraft/native": 20
+   },
+   "valid": {
+    "mjcf/basic": 10,
+    "mjcf/checker": 21,
+    "codecad/basic": 13,
+    "codecad/checker": 21,
+    "mechasmith/basic": 21,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 21,
+    "articraft/basic": 18,
+    "articraft/native": 20
+   },
+   "runs": {
+    "mjcf/basic": 21,
+    "mjcf/checker": 21,
+    "codecad/basic": 21,
+    "codecad/checker": 21,
+    "mechasmith/basic": 21,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 21,
+    "articraft/basic": 21,
+    "articraft/native": 21
+   },
+   "tests": {
+    "mechasmith/basic vs mjcf/basic": {
+     "p_stratified": 0.0018,
+     "diff_ci95": [
+      0.19,
+      0.714
+     ]
+    },
+    "mechasmith/basic vs codecad/basic": {
+     "p_stratified": 0.0095,
+     "diff_ci95": [
+      0.143,
+      0.619
+     ]
+    },
+    "mechasmith/basic vs mjcf/checker": {
+     "p_stratified": 1.0,
+     "diff_ci95": [
+      -0.143,
+      0.0
+     ]
+    },
+    "mechasmith/basic vs articraft/basic": {
+     "p_stratified": 0.6,
+     "diff_ci95": [
+      0.0,
+      0.19
+     ]
+    },
+    "mjcf/checker vs mjcf/basic": {
+     "p_stratified": 0.0002,
+     "diff_ci95": [
+      0.286,
+      0.762
+     ]
+    }
+   }
+  }
+ },
+ "mismatch_with_paper": [],
+ "cost": {
+  "mjcf/basic": {
+   "input_tokens_per_solved_M": 0.144
+  },
+  "mjcf/checker": {
+   "input_tokens_per_solved_M": 0.098
+  },
+  "codecad/basic": {
+   "input_tokens_per_solved_M": 0.113
+  },
+  "codecad/checker": {
+   "input_tokens_per_solved_M": 0.121
+  },
+  "mechasmith/basic": {
+   "input_tokens_per_solved_M": 0.877
+  },
+  "mechasmith/checker": {
+   "input_tokens_per_solved_M": 0.709
+  },
+  "mechasmith/report": {
+   "input_tokens_per_solved_M": 0.703
+  },
+  "articraft/basic": {
+   "input_tokens_per_solved_M": 0.445
+  },
+  "articraft/native": {
+   "input_tokens_per_solved_M": 0.384
+  }
+ }
+}
