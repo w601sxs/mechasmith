@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_drone_1",
+ "kind": "prompt",
+ "brief": "A realistic, highly detailed quadcopter drone with a compact central body, four rigid arms, exposed propeller hubs, landing skids, and a believable consumer or prosumer aircraft character. The propellers and any standard underslung camera gimbal articulate naturally, and the assembly should feel like real flight hardware with clean support and proportions.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   0,
+   3
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   4,
+   4
+  ]
+ },
+ "facts": {
+  "floating_base": true
+ },
+ "extraction_note": "4 spinning propellers; optional underslung camera gimbal adds 0-3 revolute axes (yaw/roll/pitch); rigid arms and skids are fixed; free-flying quadcopter",
+ "a10k": {
+  "record": "rec_drone_a0b2fe6ad7d14f75a1c417b5c11148ca",
+  "category": "drone",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

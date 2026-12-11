@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_serial_elbow_arm_1",
+ "kind": "prompt",
+ "brief": "A bench manipulator arm with a stout base yoke, a tapered upper link, a compact elbow cartridge, and a short tool carrier at the nose. The elbow package should read as the dominant articulation between two rigid structural links rather than a decorative bulge. Push the realism with machined journals, side plates, trim covers only where justified, and grounded proportions across the base, links, and elbow hub. The arm uses two serial revolute joints about supported parallel hinge axes. Keep every part mechanically grounded with no floating members, and make sure the articulation paths stay clear so nothing clips through covers, stops, housings, rails, or neighboring links.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   2,
+   2
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Two serial revolute joints on parallel axes: shoulder at the base yoke and elbow at the cartridge; the tool carrier is fixed.",
+ "a10k": {
+  "record": "rec_serial_elbow_arm_91495d296db24c1ab14fa1e5c5fd158e",
+  "category": "serial_elbow_arm",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

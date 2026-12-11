@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_opposed_twinslide_gripper_1",
+ "kind": "prompt",
+ "brief": "An opposed twin-slide gripper. A central body carries left and right jaws on mirrored linear slides with guide rails and a fixed mounting plate at the rear. The two jaws are separate prismatic joints along a common closing axis, each with about 40 mm travel toward the center.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   0,
+   0
+  ],
+  "prismatic": [
+   2,
+   2
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Two separate prismatic jaw slides along a common closing axis; the body and rear mounting plate are fixed, with no hinges or rotors.",
+ "a10k": {
+  "record": "rec_opposed_twinslide_gripper_0003",
+  "category": "opposed_twinslide_gripper",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

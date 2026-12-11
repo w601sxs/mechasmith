@@ -1,0 +1,64 @@
+{
+ "task": "a10k2_drone_1",
+ "condition": "published",
+ "generator": "gpt-5.5-2026-04-23",
+ "score": {
+  "task": "a10k2_drone_1",
+  "loads": true,
+  "valid": false,
+  "mass_g": 10636.7,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 6,
+  "split": 0,
+  "counts": {
+   "revolute": 2,
+   "spinning": 4,
+   "prismatic": 0
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "motor_to_propeller_0": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "motor_to_propeller_1": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "motor_to_propeller_2": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "motor_to_propeller_3": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "airframe_to_gimbal": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "gimbal_to_camera": {
+    "usable_fraction": 0.133,
+    "usable_fraction_lenient": 0.508,
+    "blocked_by": [
+     "yoke_bridge"
+    ]
+   }
+  },
+  "reaches_limits": false,
+  "reaches_limits_lenient": false,
+  "valid_lenient": true,
+  "solved": false,
+  "solved_lenient": false
+ }
+}

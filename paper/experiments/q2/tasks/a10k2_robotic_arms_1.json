@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_robotic_arms_1",
+ "kind": "prompt",
+ "brief": "a cad quality model of a robotic arm\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   7
+  ],
+  "prismatic": [
+   0,
+   2
+  ],
+  "spinning": [
+   0,
+   1
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Unspecified robotic arm on a fixed base: a typical serial chain of 3-7 revolute joints (base yaw, shoulder, elbow, wrist). An optional gripper could add up to 2 prismatic fingers. The base or wrist roll might rotate without limit.",
+ "a10k": {
+  "record": "rec_robotic_arms_889477f5978f4a08a87bb80c115416f1",
+  "category": "robotic_arms",
+  "generator": "gemini-3.1-pro-preview",
+  "rating": 5
+ },
+ "hide": []
+}

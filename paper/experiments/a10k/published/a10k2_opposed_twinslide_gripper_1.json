@@ -1,0 +1,46 @@
+{
+ "task": "a10k2_opposed_twinslide_gripper_1",
+ "condition": "published",
+ "generator": "gpt-5.4",
+ "score": {
+  "task": "a10k2_opposed_twinslide_gripper_1",
+  "loads": true,
+  "valid": false,
+  "mass_g": 2750.0,
+  "floating": 2,
+  "detached": 2,
+  "overlaps": 0,
+  "split": 0,
+  "counts": {
+   "revolute": 0,
+   "spinning": 0,
+   "prismatic": 2
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "body_to_left_jaw": {
+    "usable_fraction": 0.0,
+    "usable_fraction_lenient": 0.167,
+    "blocked_by": [
+     "body_shell"
+    ]
+   },
+   "body_to_right_jaw": {
+    "usable_fraction": 0.0,
+    "usable_fraction_lenient": 0.167,
+    "blocked_by": [
+     "body_shell"
+    ]
+   }
+  },
+  "reaches_limits": false,
+  "reaches_limits_lenient": false,
+  "valid_lenient": true,
+  "solved": false,
+  "solved_lenient": false
+ }
+}

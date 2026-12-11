@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_shoulderelbowwrist_arm_1",
+ "kind": "prompt",
+ "brief": "A side-wall shoulder-elbow-wrist module. A grounded side plate supports a shoulder housing, then an upper arm, then a forearm, then a short wrist member. The side plate grounds the shoulder revolute, the upper arm carries the elbow revolute, and the forearm carries the wrist revolute.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   3
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Three revolutes: shoulder (side plate to shoulder housing/upper arm), elbow (upper arm to forearm), wrist (forearm to wrist member); grounded side plate.",
+ "a10k": {
+  "record": "rec_shoulderelbowwrist_arm_37803f82fe0b40c2bbdcd8616ab2f1eb",
+  "category": "shoulderelbowwrist_arm",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

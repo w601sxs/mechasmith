@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_shoulderelbowwrist_arm_0",
+ "kind": "prompt",
+ "brief": "A machine-tending arm with a stout rotary base, a broad upper arm, a slimmer forearm, and a compact cylindrical wrist nose carrying a square plate. The arm should show a clear hierarchy from heavy grounded base to medium elbow structure to a lighter terminal wrist package. Push the realism with machined shoulders, bearing covers, cable channels integrated into the hard structure, and believable wall thickness throughout the links. The shoulder is a revolute yaw axis at the base, the elbow is a revolute hinge between the links, and the wrist is a revolute roll axis at the forearm tip. Keep every part mechanically grounded with no floating members, and make sure the articulation paths stay clear so nothing clips through covers, stops, housings, rails, or neighboring links.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   3
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Three revolute joints as stated: shoulder yaw at the base, elbow hinge, wrist roll at the forearm tip; the square plate is fixed to the wrist.",
+ "a10k": {
+  "record": "rec_shoulderelbowwrist_arm_b842f08b882b4724aeb49c691f1b7cb3",
+  "category": "shoulderelbowwrist_arm",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

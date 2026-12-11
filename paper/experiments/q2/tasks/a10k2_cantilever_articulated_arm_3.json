@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_cantilever_articulated_arm_3",
+ "kind": "prompt",
+ "brief": "A pedestal cantilever inspection arm. A pedestal base supports a serial arm chain with a deep shoulder link, a slimmer forelink, and a compact wrist block at the tip. The shoulder, elbow, and wrist are successive revolute joints on supported pin axes.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   3
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Three revolute joints: shoulder, elbow, wrist on a fixed pedestal base.",
+ "a10k": {
+  "record": "rec_cantilever_articulated_arm_24c67e93e3fa4c3990061124f78ec3a3",
+  "category": "cantilever_articulated_arm",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

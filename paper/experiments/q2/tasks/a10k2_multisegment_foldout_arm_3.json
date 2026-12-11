@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_multisegment_foldout_arm_3",
+ "kind": "prompt",
+ "brief": "An under-slung multi-segment fold-out arm. A top support bracket carries the first link below it, and the remaining links hang in sequence to a small platform bracket. The articulation comes from four revolute joints about parallel hinge axes.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   4,
+   4
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Four parallel-axis revolute hinges linking the top support bracket, the hanging links and the end platform bracket; mounted, so not floating.",
+ "a10k": {
+  "record": "rec_multisegment_foldout_arm_a92a2161f4a14f91bbc68c61a0030cee",
+  "category": "multisegment_foldout_arm",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

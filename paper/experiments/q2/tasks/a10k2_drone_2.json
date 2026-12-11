@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_drone_2",
+ "kind": "prompt",
+ "brief": "A tilt-rotor bicopter with a long rectangular carbon-fiber body and two wingtip nacelles that tilt on revolute hinges along a spanwise axis. Each nacelle tilts from vertical to horizontal. Each rotor spins continuously.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   2,
+   2
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   2,
+   2
+  ]
+ },
+ "facts": {
+  "floating_base": true
+ },
+ "extraction_note": "2 nacelle tilt hinges (revolute), 2 rotors (spinning), free-flying bicopter body",
+ "a10k": {
+  "record": "rec_drone_e2dd0135ff3a4252aa1f9409146e1331",
+  "category": "drone",
+  "generator": "gpt-5.4",
+  "rating": 4
+ },
+ "hide": []
+}

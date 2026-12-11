@@ -1,0 +1,89 @@
+{
+ "task": "a10k2_drone_0",
+ "condition": "published",
+ "generator": "gpt-5.5-2026-04-23",
+ "score": {
+  "task": "a10k2_drone_0",
+  "loads": true,
+  "valid": false,
+  "mass_g": 8270.8,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 18,
+  "split": 0,
+  "counts": {
+   "revolute": 5,
+   "spinning": 4,
+   "prismatic": 0
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "body_to_front_left_arm": {
+    "usable_fraction": 0.875,
+    "usable_fraction_lenient": 0.958,
+    "blocked_by": [
+     "front_glass",
+     "front_left_arm_hinge_block",
+     "lens_barrel"
+    ]
+   },
+   "front_left_arm_to_rotor": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "body_to_front_right_arm": {
+    "usable_fraction": 0.875,
+    "usable_fraction_lenient": 0.958,
+    "blocked_by": [
+     "front_glass",
+     "front_right_arm_hinge_block",
+     "lens_barrel"
+    ]
+   },
+   "front_right_arm_to_rotor": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "body_to_rear_left_arm": {
+    "usable_fraction": 0.917,
+    "usable_fraction_lenient": 0.958,
+    "blocked_by": [
+     "rear_left_arm_hinge_block"
+    ]
+   },
+   "rear_left_arm_to_rotor": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "body_to_rear_right_arm": {
+    "usable_fraction": 0.917,
+    "usable_fraction_lenient": 0.958,
+    "blocked_by": [
+     "rear_right_arm_hinge_block"
+    ]
+   },
+   "rear_right_arm_to_rotor": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "body_to_camera": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   }
+  },
+  "reaches_limits": false,
+  "reaches_limits_lenient": false,
+  "valid_lenient": true,
+  "solved": false,
+  "solved_lenient": false
+ }
+}

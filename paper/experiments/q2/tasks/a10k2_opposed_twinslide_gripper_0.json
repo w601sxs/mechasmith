@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_opposed_twinslide_gripper_0",
+ "kind": "prompt",
+ "brief": "A bridge-backed parallel gripper. A rear frame supports a short center housing and two outward guideways leading to mirrored jaw carriages. The jaw carriages are separate prismatic joints along the grip axis.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   0,
+   0
+  ],
+  "prismatic": [
+   2,
+   2
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Two mirrored jaw carriages, each a separate prismatic joint on its guideway; the frame and housing are fixed.",
+ "a10k": {
+  "record": "rec_opposed_twinslide_gripper_e2a5c112a6404bac8494e6a711d6c590",
+  "category": "opposed_twinslide_gripper",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

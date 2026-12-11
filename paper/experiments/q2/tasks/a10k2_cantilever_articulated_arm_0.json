@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_cantilever_articulated_arm_0",
+ "kind": "prompt",
+ "brief": "A machine-tending arm with a short pedestal base, a tall shoulder fork, a deep first link, a slimmer second link, and a compact cylindrical wrist nose. The arm should clearly show which parts are fixed supports and which parts are moving links, with no ambiguity at the joint roots. Aim for believable industrial realism with machined trunnion cheeks, inspection covers, flange rings, and carefully proportioned link thicknesses. The shoulder and elbow are serial revolute joints about parallel cross-axes, and the wrist is an independent revolute joint about the local tool axis. Keep every part mechanically grounded with no floating members, and make sure the articulation paths stay clear so nothing clips through covers, stops, housings, rails, or neighboring links.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   4
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Counted three named revolute joints: the shoulder pitch at the fork, the elbow pitch on a parallel cross-axis, and the wrist roll about the tool axis. The max of 4 allows an optional base yaw under the shoulder fork.",
+ "a10k": {
+  "record": "rec_cantilever_articulated_arm_26c6aa540ca042789d78350fdd907a52",
+  "category": "cantilever_articulated_arm",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

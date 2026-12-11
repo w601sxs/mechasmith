@@ -1,0 +1,56 @@
+{
+ "task": "a10k2_multisegment_foldout_arm_1",
+ "condition": "published",
+ "generator": "gpt-5.5-2026-04-23",
+ "score": {
+  "task": "a10k2_multisegment_foldout_arm_1",
+  "loads": true,
+  "valid": false,
+  "mass_g": 2023.4,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 7,
+  "split": 0,
+  "counts": {
+   "revolute": 4,
+   "spinning": 0,
+   "prismatic": 0
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "side_to_link_0": {
+    "usable_fraction": 0.167,
+    "usable_fraction_lenient": 0.667,
+    "blocked_by": [
+     "hinge_standoff"
+    ]
+   },
+   "link_0_to_link_1": {
+    "usable_fraction": 0.917,
+    "usable_fraction_lenient": 0.917,
+    "blocked_by": [
+     "wall_plate"
+    ]
+   },
+   "link_1_to_link_2": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "link_2_to_link_3": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   }
+  },
+  "reaches_limits": false,
+  "reaches_limits_lenient": false,
+  "valid_lenient": true,
+  "solved": false,
+  "solved_lenient": false
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "task": "a10k2_serial_elbow_arm_3",
+ "condition": "published",
+ "generator": "gpt-5.5-2026-04-23",
+ "score": {
+  "task": "a10k2_serial_elbow_arm_3",
+  "loads": true,
+  "valid": false,
+  "mass_g": 78526.5,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 3,
+  "split": 0,
+  "counts": {
+   "revolute": 2,
+   "spinning": 0,
+   "prismatic": 0
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "root_joint": {
+    "usable_fraction": 0.203,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": [
+     "root_bearing"
+    ]
+   },
+   "elbow_joint": {
+    "usable_fraction": 0.511,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": [
+     "elbow_lug_high",
+     "elbow_lug_low"
+    ]
+   }
+  },
+  "reaches_limits": false,
+  "reaches_limits_lenient": true,
+  "valid_lenient": true,
+  "solved": false,
+  "solved_lenient": true
+ }
+}

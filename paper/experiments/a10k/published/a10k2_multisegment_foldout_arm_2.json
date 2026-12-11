@@ -1,0 +1,70 @@
+{
+ "task": "a10k2_multisegment_foldout_arm_2",
+ "condition": "published",
+ "generator": "gpt-5.4",
+ "score": {
+  "task": "a10k2_multisegment_foldout_arm_2",
+  "loads": true,
+  "valid": false,
+  "mass_g": 13110.0,
+  "floating": 6,
+  "detached": 0,
+  "overlaps": 5,
+  "split": 7,
+  "counts": {
+   "revolute": 6,
+   "spinning": 0,
+   "prismatic": 0
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "base_to_latch": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "base_to_toggle": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "base_to_primary": {
+    "usable_fraction": 0.0,
+    "usable_fraction_lenient": 0.0,
+    "blocked_by": [
+     "frame_shell"
+    ]
+   },
+   "primary_to_secondary": {
+    "usable_fraction": 0.0,
+    "usable_fraction_lenient": 0.0,
+    "blocked_by": [
+     "frame_shell"
+    ]
+   },
+   "secondary_to_tertiary": {
+    "usable_fraction": 0.026,
+    "usable_fraction_lenient": 0.987,
+    "blocked_by": [
+     "frame_shell"
+    ]
+   },
+   "tertiary_to_fork": {
+    "usable_fraction": 0.167,
+    "usable_fraction_lenient": 0.25,
+    "blocked_by": [
+     "frame_shell"
+    ]
+   }
+  },
+  "reaches_limits": false,
+  "reaches_limits_lenient": false,
+  "valid_lenient": false,
+  "solved": false,
+  "solved_lenient": false
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_multisegment_foldout_arm_2",
+ "kind": "prompt",
+ "brief": "Design a realistic, highly detailed multi-segment fold-out arm as a standalone mechanical study assembly for the sdk_hybrid pipeline, with a compact nested arm package that unfolds into several rigid linked sections. The deployed and stowed motion should be legible from sequential hinge barrels and over-center linkage geometry. Emphasize rigid brackets, exposed hinge hardware, removable access covers, and disciplined machined-or-fabricated hard-surface geometry, plus packing latches, stop tabs, and stacked side plates. Keep it as a pure mechanical assembly with explicit joints, guides, bearings, brackets, and support structure. Avoid product styling, decorative housings, or recognizable household or device forms.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   6
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Counted one sequential hinge barrel per joint between the 'several' rigid fold-out sections of the arm (3-6 revolute). Latches, stop tabs, covers and over-center linkage geometry are treated as fixed detail, not separate joints.",
+ "a10k": {
+  "record": "rec_multisegment_foldout_arm_0003",
+  "category": "multisegment_foldout_arm",
+  "generator": "gpt-5.4",
+  "rating": 4
+ },
+ "hide": []
+}

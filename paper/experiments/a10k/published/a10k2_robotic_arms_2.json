@@ -1,0 +1,50 @@
+{
+ "task": "a10k2_robotic_arms_2",
+ "condition": "published",
+ "generator": "gpt-5.4",
+ "score": {
+  "task": "a10k2_robotic_arms_2",
+  "loads": true,
+  "valid": true,
+  "mass_g": 68300.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "counts": {
+   "revolute": 2,
+   "spinning": 1,
+   "prismatic": 0
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "pedestal_to_shoulder": {
+    "usable_fraction": 0.0,
+    "usable_fraction_lenient": 0.0,
+    "blocked_by": [
+     "left_cheek",
+     "right_cheek"
+    ]
+   },
+   "shoulder_to_forearm": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "forearm_to_wrist": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   }
+  },
+  "reaches_limits": false,
+  "reaches_limits_lenient": false,
+  "valid_lenient": true,
+  "solved": false,
+  "solved_lenient": false
+ }
+}

@@ -5,6 +5,8 @@
     python run_q3.py --all [--steps 3e8]          # every run in turn
     python run_q3.py --smoke --index 1            # CPU-sized check of the whole path
     python run_q3.py --robot go2 ...              # the Go2 grid (results_go2/; 4 models x 3 seeds, no DR)
+    python run_q3.py --robot microduck_b ...      # review follow-ups (results_b/): parameter slips, kinematic DR
+    python run_q3.py --robot go2_b ...            # review follow-ups (results_go2_b/): agent-written Go2s, seeds 3-5
 
 A run is (model, seed, domain randomisation on/off), where model is the correct duck or one
 fault from faults.MICRODUCK_GRID (or faults.GO2_GRID). Each run writes results/<run>.json
@@ -25,13 +27,40 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE))
 from faults import GO2_GRID, MICRODUCK_GRID, Fault, inject  # noqa: E402
+from dataclasses import dataclass  # noqa: E402
 
 SEEDS = (0, 1, 2)
+
+
+@dataclass(frozen=True)
+class Prebuilt:
+    """A training model made elsewhere (models_b.py): a parameter slip or an agent-written robot."""
+    tag: str
+    path: str      # relative to this directory
+
+
+def _pre(robot, tag):
+    return Prebuilt(tag, f"models_b/{robot}/{tag}.xml")
+
+
+# Review follow-ups. Microduck: two mechasmith parameter slips (DR off and on), and kinematic DR on the
+# correct duck and on the faults that broke it. Go2: four agent-written models from Q2, and three more
+# seeds of the original Go2 grid.
+_BROKE = [Fault("anchor_shift", "left_knee_link", 20), Fault("axis_tilt", "left_knee", 180),
+          Fault("foot_offset", "left_sole_collision", 10), Fault("foot_offset", "left_sole_collision", 20)]
+MICRODUCK_B = ([{"fault": _pre("microduck", t), "seed": s, "dr": dr} for dr in (False, True)
+                for t in ("slip-foot_forward-16.8", "slip-knee_drop-40") for s in SEEDS]
+               + [{"fault": f, "seed": s, "dr": "kin"} for f in (None, *_BROKE) for s in SEEDS])
+GO2_B = ([{"fault": _pre("go2", t), "seed": s, "dr": False} for t in
+          ("agent-mjcf_basic-s0", "agent-mjcf_basic-s2", "agent-articraft_basic-s1", "agent-mjcf_checker-s0") for s in SEEDS]
+         + [{"fault": f, "seed": s, "dr": False} for f in (None, *GO2_GRID) for s in (3, 4, 5)])
 # per robot: example directory, correct model, fault grid, DR settings, and the suffix of the
 # results/models/policies/logs directories (none for the duck, so its grid is unchanged)
 ROBOTS = {
     "microduck": dict(example="rl_microduck", xml="duck_mjx.xml", grid=MICRODUCK_GRID, dr=(False, True), suffix=""),
     "go2": dict(example="rl_go2", xml="go2_mjx.xml", grid=GO2_GRID, dr=(False,), suffix="_go2"),
+    "microduck_b": dict(example="rl_microduck", xml="duck_mjx.xml", runs=MICRODUCK_B, suffix="_b"),
+    "go2_b": dict(example="rl_go2", xml="go2_mjx.xml", runs=GO2_B, suffix="_go2_b"),
 }
 ROBOT = "microduck"
 EXAMPLE = ROOT / "examples" / "rl_microduck"
@@ -50,17 +79,22 @@ def sub(workdir: Path, kind: str) -> Path:
 
 
 def runs() -> list[dict]:
+    if "runs" in ROBOTS[ROBOT]:
+        return ROBOTS[ROBOT]["runs"]
     models = [None, *ROBOTS[ROBOT]["grid"]]
     return [{"fault": f, "seed": s, "dr": dr} for dr in ROBOTS[ROBOT]["dr"] for f in models for s in SEEDS]
 
 
 def name(r: dict) -> str:
-    return f"{'clean' if r['fault'] is None else r['fault'].tag}-s{r['seed']}{'-dr' if r['dr'] else ''}"
+    dr = {False: "", True: "-dr", "kin": "-kdr"}[r["dr"]]
+    return f"{'clean' if r['fault'] is None else r['fault'].tag}-s{r['seed']}{dr}"
 
 
 def model_xml(fault: Fault | None, workdir: Path) -> Path:
     if fault is None:
         return CLEAN
+    if isinstance(fault, Prebuilt):
+        return HERE / fault.path
     path = sub(workdir, "models") / f"{fault.tag}.xml"
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -81,7 +115,7 @@ def execute(r: dict, steps: int, envs: int, smoke: bool, workdir: Path) -> Path:
     policy.parent.mkdir(parents=True, exist_ok=True)
     cmd = [sys.executable, "train.py", "--xml", str(xml), "--out", str(policy), "--seed", str(r["seed"])]
     cmd += ["--smoke"] if smoke else ["--steps", str(steps), "--envs", str(envs)]
-    cmd += ["--dr"] if r["dr"] else []
+    cmd += {False: [], True: ["--dr"], "kin": ["--kdr"]}[r["dr"]]
     t0 = time.time()
     log = sub(workdir, "logs") / f"{name(r)}.log"
     log.parent.mkdir(parents=True, exist_ok=True)
@@ -92,10 +126,10 @@ def execute(r: dict, steps: int, envs: int, smoke: bool, workdir: Path) -> Path:
     res = {
         "run": name(r),
         "fault": None if r["fault"] is None else vars(r["fault"]),
-        **({} if ROBOT == "microduck" else {"robot": ROBOT}),
+        **({} if ROBOT == "microduck" else {"robot": ROBOT.removesuffix("_b")}), **({"model": vars(r["fault"])} if isinstance(r["fault"], Prebuilt) else {}),
         "seed": r["seed"], "dr": r["dr"], "steps": None if smoke else steps, "train_minutes": round(minutes, 1),
-        "on_train_model": evaluate(str(policy), str(xml), episodes, seconds, seed=r["seed"], robot=ROBOT),
-        "on_correct_model": evaluate(str(policy), str(CLEAN), episodes, seconds, seed=r["seed"], robot=ROBOT),
+        "on_train_model": evaluate(str(policy), str(xml), episodes, seconds, seed=r["seed"], robot=ROBOT.removesuffix("_b")),
+        "on_correct_model": evaluate(str(policy), str(CLEAN), episodes, seconds, seed=r["seed"], robot=ROBOT.removesuffix("_b")),
     }
     out.write_text(json.dumps(res, indent=2) + "\n")
     print(name(r), json.dumps({k: res[k]["summary"] for k in ("on_train_model", "on_correct_model")}), flush=True)

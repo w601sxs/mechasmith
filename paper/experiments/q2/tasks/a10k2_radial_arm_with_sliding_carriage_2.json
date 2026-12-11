@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_radial_arm_with_sliding_carriage_2",
+ "kind": "prompt",
+ "brief": "A wall-backed radial arm fixture. A rigid back support carries a vertical rotary boss and a straight arm with a carriage near its front half. The rotary boss is a revolute joint and the carriage is a prismatic joint on the arm-supported guide.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   1,
+   1
+  ],
+  "prismatic": [
+   1,
+   1
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Revolute: the vertical rotary boss swinging the arm. Prismatic: the carriage sliding on the arm-supported guide. Mounted on a wall-backed support, so not floating.",
+ "a10k": {
+  "record": "rec_radial_arm_with_sliding_carriage_a93d67284768418bba0417bb2093f75f",
+  "category": "radial_arm_with_sliding_carriage",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

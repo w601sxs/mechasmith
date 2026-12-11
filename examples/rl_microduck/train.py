@@ -1,10 +1,11 @@
 """Train the duck to walk on command with Brax PPO on MJX.
 
 usage: python3 train.py [--steps 150000000] [--envs 8192] [--smoke]
-                        [--xml duck_mjx.xml] [--out policy.pkl] [--seed 0] [--dr]
+                        [--xml duck_mjx.xml] [--out policy.pkl] [--seed 0] [--dr | --kdr]
 --smoke runs a tiny CPU-sized job to check that everything wires up.
 --xml trains on another model of the duck (the paper's fault-injection study trains on faulty ones);
---dr randomises body masses, centres of mass and friction per environment (duck_env.domain_randomize).
+--dr randomises body masses, centres of mass and friction per environment (duck_env.domain_randomize);
+--kdr adds kinematic noise: joint anchors, hinge axes and collision geoms (domain_randomize_kinematic).
 Writes policy.pkl (Brax params) and reports progress and the policy through train_report
 when it runs on Scale Train.
 """
@@ -20,7 +21,7 @@ import numpy as np
 from brax.training.agents.ppo import networks as ppo_networks
 from brax.training.agents.ppo import train as ppo
 
-from duck_env import DuckJoystick, XML, domain_randomize
+from duck_env import DuckJoystick, XML, domain_randomize, domain_randomize_kinematic
 
 try:
     from train_report import report
@@ -36,13 +37,14 @@ ap.add_argument("--xml", default=str(XML))
 ap.add_argument("--out", default="policy.pkl")
 ap.add_argument("--seed", type=int, default=0)
 ap.add_argument("--dr", action="store_true")
+ap.add_argument("--kdr", action="store_true", help="--dr plus kinematic noise (duck_env.domain_randomize_kinematic)")
 a = ap.parse_args()
 if a.smoke:
     a.steps, a.envs = 20_000, 32
 
 print("devices", jax.devices(), flush=True)
 report("start", {"devices": str(jax.devices()), "steps": a.steps, "envs": a.envs, "xml": a.xml,
-                 "seed": a.seed, "dr": a.dr})
+                 "seed": a.seed, "dr": a.dr, "kdr": a.kdr})
 env = DuckJoystick(xml=a.xml)
 t0 = time.time()
 
@@ -86,7 +88,7 @@ make_policy, params, _ = ppo.train(
     normalize_observations=True, action_repeat=1, unroll_length=20, num_minibatches=4 if a.smoke else 32,
     num_updates_per_batch=4, discounting=0.97, learning_rate=3e-4, entropy_cost=1e-2, num_envs=a.envs,
     batch_size=16 if a.smoke else 256, max_grad_norm=1.0, network_factory=make_networks, seed=a.seed,
-    randomization_fn=domain_randomize if a.dr else None,
+    randomization_fn=domain_randomize_kinematic if a.kdr else domain_randomize if a.dr else None,
     progress_fn=progress, policy_params_fn=snapshot, log_training_metrics=True, training_metrics_steps=5_000_000, num_eval_envs=8 if a.smoke else 128)
 
 with open(a.out, "wb") as f:

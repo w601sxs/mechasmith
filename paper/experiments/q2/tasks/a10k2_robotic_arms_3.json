@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_robotic_arms_3",
+ "kind": "prompt",
+ "brief": "Generate a compact apartment/desktop version of Robotic arms. Keep footprint and envelope efficient while preserving full functional articulation from a base pedestal feeding a shoulder-elbow-wrist chain with clear joint cartridges. Emphasize fold-flat or stow-friendly behavior where relevant, plus safe clearances around moving parts. Make axis order and joint offsets readable so motion paths are unambiguous. Ensure a single coherent assembly graph with zero floaters. No floating parts.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   6
+  ],
+  "prismatic": [
+   0,
+   2
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Desktop arm on a fixed pedestal: optional base yaw plus shoulder and elbow pitch, and a wrist with 1-3 axes (pitch/yaw/roll), all revolute; no gripper is specified, so 0-2 prismatic jaws are allowed; nothing spins without limit.",
+ "a10k": {
+  "record": "rec_robotic_arms_93f17f5328c645538abd10f2e4f092df",
+  "category": "robotic_arms",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}

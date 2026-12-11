@@ -1,0 +1,72 @@
+{
+ "task": "a10k2_robotic_arms_0",
+ "condition": "published",
+ "generator": "gpt-5.5-2026-04-23",
+ "score": {
+  "task": "a10k2_robotic_arms_0",
+  "loads": true,
+  "valid": false,
+  "mass_g": 150931.8,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 2,
+  "split": 0,
+  "counts": {
+   "revolute": 3,
+   "spinning": 3,
+   "prismatic": 0
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "base_yaw": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "shoulder_roll": {
+    "usable_fraction": 0.75,
+    "usable_fraction_lenient": 0.75,
+    "blocked_by": [
+     "hydraulic_line_0",
+     "hydraulic_line_1"
+    ]
+   },
+   "elbow_pitch": {
+    "usable_fraction": 0.167,
+    "usable_fraction_lenient": 0.167,
+    "blocked_by": [
+     "safety_band_2",
+     "tapered_body"
+    ]
+   },
+   "wrist_roll": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "wrist_pitch": {
+    "usable_fraction": 0.083,
+    "usable_fraction_lenient": 0.167,
+    "blocked_by": [
+     "roll_motor"
+    ]
+   },
+   "wrist_yaw": {
+    "usable_fraction": 0.0,
+    "usable_fraction_lenient": 0.0,
+    "blocked_by": [
+     "pitch_motor_case"
+    ]
+   }
+  },
+  "reaches_limits": false,
+  "reaches_limits_lenient": false,
+  "valid_lenient": true,
+  "solved": false,
+  "solved_lenient": false
+ }
+}

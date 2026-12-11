@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_opposed_twinslide_gripper_3",
+ "kind": "prompt",
+ "brief": "A realistic opposed twin-slide gripper with a rigid central body, two symmetrical sliding jaws, visible guide rails, and a compact industrial end-effector appearance. The jaws articulate naturally on opposing linear axes, and the mechanism should feel like real automation hardware with precise support and clean hard-surface construction.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   0,
+   0
+  ],
+  "prismatic": [
+   2,
+   2
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Two opposed sliding jaws on linear guide rails, one prismatic joint each; the central body is fixed with no rotating parts.",
+ "a10k": {
+  "record": "rec_opposed_twinslide_gripper_7476e636a6534b20bff83e02e535cf0f",
+  "category": "opposed_twinslide_gripper",
+  "generator": "gemini-3.1-pro-preview",
+  "rating": 5
+ },
+ "hide": []
+}

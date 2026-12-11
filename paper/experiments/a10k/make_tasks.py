@@ -7,6 +7,10 @@ both interfaces are told. The joints the prompt asks for are extracted once by C
 every condition is scored against the same numbers.
 
     python make_tasks.py            # writes ../q2/tasks/a10k_*.json (needs the smig key, see q2/README)
+    python make_tasks.py --fresh    # 45 more prompts, none used before: ../q2/tasks/a10k2_*.json
+
+The fresh set (2026-12-11) tests mechasmith with the library frozen after the first set: it is drawn
+with random.Random(1) from the same pool minus the first set's records.
 """
 from __future__ import annotations
 
@@ -53,16 +57,22 @@ def extract(prompt: str) -> dict:
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--fresh", action="store_true")
+    fresh = ap.parse_args().fresh
     from audit import ROBOT_CATEGORIES
     recs = json.loads((HERE / "records.json").read_text())
     res = {p.stem: json.loads(p.read_text()) for p in (HERE / "results").glob("*.json")}
-    rng = random.Random(0)
+    used = {json.loads(p.read_text())["a10k"]["record"] for p in TASKS.glob("a10k_*.json")} if fresh else set()
+    rng = random.Random(1 if fresh else 0)
     for cat in sorted(ROBOT_CATEGORIES):
         pool = sorted((r for r in recs if r["cat"] == cat and r["rating"] >= 4 and r["id"] in res
-                       and not res[r["id"]]["compile"].get("exported_without_checks")), key=lambda r: r["id"])
+                       and not res[r["id"]]["compile"].get("exported_without_checks") and r["id"] not in used),
+                      key=lambda r: r["id"])
         for k, r in enumerate(rng.sample(pool, PER_CATEGORY)):
             prompt = (DATA / r["prompt"]).read_text().strip()
-            tid = f"a10k_{cat}_{k}"
+            tid = f"a10k{'2' if fresh else ''}_{cat}_{k}"
             out = TASKS / f"{tid}.json"
             if out.exists():
                 continue

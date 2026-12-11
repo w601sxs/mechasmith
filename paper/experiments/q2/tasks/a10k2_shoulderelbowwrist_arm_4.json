@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_shoulderelbowwrist_arm_4",
+ "kind": "prompt",
+ "brief": "A fork-root three-joint arm. A grounded fork captures the first arm link, followed by a forearm and a short wrist flange. The arm has shoulder, elbow, and wrist revolute joints in sequence.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   3
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Three revolute joints: shoulder (fork to first link), elbow (to forearm), wrist (to flange); grounded fork base.",
+ "a10k": {
+  "record": "rec_shoulderelbowwrist_arm_404cd420b2444db79da04943b14c0592",
+  "category": "shoulderelbowwrist_arm",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

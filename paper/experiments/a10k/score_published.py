@@ -1,4 +1,4 @@
-"""Score the published Articraft-10K asset behind each a10k_* Q2 task exactly as Q2 scores an agent's.
+"""Score the published Articraft-10K asset behind each a10k_* and a10k2_* Q2 task exactly as Q2 scores an agent's.
 
 The record is compiled with Articraft (its checks run, allowances recorded), converted with the
 Q2 `articraft` interface's own urdf_to_mjcf, and scored by q2/score.py. Writes published/<task>.json.
@@ -27,7 +27,7 @@ def main():
     recs = {r["id"]: r for r in json.loads((HERE / "records.json").read_text())}
     out = HERE / "published"
     out.mkdir(exist_ok=True)
-    for tp in sorted((Q2 / "tasks").glob("a10k_*.json")):
+    for tp in sorted((Q2 / "tasks").glob("a10k*_*.json")):
         task = json.loads(tp.read_text())
         o = out / f"{task['id']}.json"
         if o.exists():

@@ -1,0 +1,45 @@
+{
+ "task": "a10k2_radial_arm_with_sliding_carriage_2",
+ "condition": "published",
+ "generator": "gpt-5.5-2026-04-23",
+ "score": {
+  "task": "a10k2_radial_arm_with_sliding_carriage_2",
+  "loads": true,
+  "valid": true,
+  "mass_g": 25815.7,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "counts": {
+   "revolute": 1,
+   "spinning": 0,
+   "prismatic": 1
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "back_to_boss": {
+    "usable_fraction": 0.25,
+    "usable_fraction_lenient": 0.333,
+    "blocked_by": [
+     "yoke_cheek_0",
+     "yoke_cheek_1"
+    ]
+   },
+   "arm_to_carriage": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   }
+  },
+  "reaches_limits": false,
+  "reaches_limits_lenient": false,
+  "valid_lenient": true,
+  "solved": false,
+  "solved_lenient": false
+ }
+}

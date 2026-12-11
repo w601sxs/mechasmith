@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_cantilever_articulated_arm_2",
+ "kind": "prompt",
+ "brief": "A cantilever articulated arm for bench tooling. A grounded column carries a shoulder link, an elbow link, and a short wrist tool plate, with the whole arm projecting to one side of the support. The shoulder and elbow are revolute joints about parallel horizontal axes, and the wrist is a third revolute joint at the tool end.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   3
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Three revolute joints: shoulder, elbow, and wrist tool plate; grounded column so fixed base.",
+ "a10k": {
+  "record": "rec_cantilever_articulated_arm_53eb02010d80465abf4bd189075c6435",
+  "category": "cantilever_articulated_arm",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

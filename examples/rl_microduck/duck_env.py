@@ -238,3 +238,32 @@ def domain_randomize(sys, rng):
     in_axes = in_axes.tree_replace({"body_mass": 0, "body_ipos": 0, "geom_friction": 0})
     sys = sys.tree_replace({"body_mass": mass, "body_ipos": ipos, "geom_friction": friction})
     return sys, in_axes
+
+
+def domain_randomize_kinematic(sys, rng, pos_m=0.005, axis_deg=5.0):
+    """domain_randomize plus kinematic noise, per environment: every body below the trunk moves by
+    up to `pos_m` per axis relative to its parent (so every joint anchor moves), every hinge axis
+    tilts by up to about `axis_deg` degrees, and every collision geom moves by up to `pos_m` per
+    axis on its body (feet included). This is the kinematic randomisation the paper's Q3 baseline
+    asks about: whether noise of this size absorbs a misplaced joint or foot."""
+    keys = jax.vmap(lambda r: jax.random.split(r, 2))(rng)   # rng holds one key per environment
+    sys0 = sys
+    sys, in_axes = domain_randomize(sys, keys[:, 0])
+    n = sys.body_pos.shape[0]
+    movable = jp.arange(n) >= 2          # world (0) and trunk (1, free joint) stay put
+    hinge = jp.array(sys0.mj_model.jnt_type != 0)   # leave the free joint's axis alone
+    on_robot = jp.array(sys0.mj_model.geom_bodyid != 0)   # the floor stays put
+    tilt = jp.sin(jp.radians(axis_deg))
+
+    @jax.vmap
+    def draw(key):
+        a, b, c = jax.random.split(key, 3)
+        pos = sys0.body_pos + movable[:, None] * jax.random.uniform(a, sys0.body_pos.shape, minval=-pos_m, maxval=pos_m)
+        ax = sys0.jnt_axis + hinge[:, None] * jax.random.uniform(b, sys0.jnt_axis.shape, minval=-tilt, maxval=tilt)
+        ax = ax / jp.linalg.norm(ax, axis=1, keepdims=True)
+        gpos = sys0.geom_pos + on_robot[:, None] * jax.random.uniform(c, sys0.geom_pos.shape, minval=-pos_m, maxval=pos_m)
+        return pos, ax, gpos
+    pos, ax, gpos = draw(keys[:, 1])
+    in_axes = in_axes.tree_replace({"body_pos": 0, "jnt_axis": 0, "geom_pos": 0})
+    sys = sys.tree_replace({"body_pos": pos, "jnt_axis": ax, "geom_pos": gpos})
+    return sys, in_axes

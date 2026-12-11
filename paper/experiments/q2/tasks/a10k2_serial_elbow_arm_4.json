@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_serial_elbow_arm_4",
+ "kind": "prompt",
+ "brief": "A pedestal two-link elbow arm. A fixed pedestal supports two rigid arm links in series, with the distal link ending in a small rectangular tool face. The arm uses two serial revolute joints about supported parallel axes.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   2,
+   2
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Two serial revolute joints (shoulder and elbow) on parallel axes linking the two arm links to the fixed pedestal; the tool face is rigid.",
+ "a10k": {
+  "record": "rec_serial_elbow_arm_0c99ac188d8746fbb453e13c48b0b0be",
+  "category": "serial_elbow_arm",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

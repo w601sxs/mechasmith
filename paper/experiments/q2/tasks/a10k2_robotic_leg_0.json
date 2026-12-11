@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_robotic_leg_0",
+ "kind": "prompt",
+ "brief": "A robotic leg module for a walking machine. An upper leg housing carries a thigh link, shank link, and compact ankle-foot section. Joints: hip revolute about a lateral axis, knee revolute about a lateral axis, ankle revolute about a lateral axis. Use fewer, larger structural pieces with broad simple profiles.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   3,
+   3
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Three lateral-axis revolutes: hip (housing-thigh), knee (thigh-shank), ankle (shank-foot); module is mounted via the upper housing.",
+ "a10k": {
+  "record": "rec_robotic_leg_e49225a5c1c74727bb202ddd6d5862e1",
+  "category": "robotic_leg",
+  "generator": "gpt-5.4",
+  "rating": 4
+ },
+ "hide": []
+}

@@ -17,6 +17,9 @@ Conditions are an interface and a feedback level:
               report      mechasmith only: `run` returns mechasmith's own report (sweeps, tests)
               native      articraft only: `run` returns Articraft's own compile signals (its QC for
                           floating groups, disconnected islands and overlaps, and run_tests())
+              sweep       articraft only: native, plus the joint sweep that scores the Articraft-10K
+                          prompt tasks (../a10k/audit.py), so Articraft gets the feedback mechasmith's
+                          report gives (added 2026-12-11 for the equal-feedback comparison)
 
 Every condition gets the same tools otherwise (write_file, read_file, list_files, run, done), the
 same turn budget and examples of the same robots in its own format where possible, and is scored
@@ -47,7 +50,7 @@ sys.path.insert(0, str(HERE.parent / "checker"))
 INTERFACES = {"mjcf": "robot.xml", "codecad": "build.py", "mechasmith": "design.py", "articraft": "model.py"}
 CONDITIONS = ["mjcf/basic", "mjcf/checker", "codecad/basic", "codecad/checker",
               "mechasmith/basic", "mechasmith/checker", "mechasmith/report",
-              "articraft/basic", "articraft/native"]
+              "articraft/basic", "articraft/native", "articraft/sweep"]
 # Articraft checkout (https://github.com/mattzh72/articraft, commit 959f145) with its own uv env.
 ARTICRAFT_ROOT = Path(os.environ.get("ARTICRAFT_ROOT", ROOT.parent / "articraft"))
 TASK: dict = {}
@@ -83,6 +86,9 @@ HOW = {
                  "(see core-types.md); a part without one gets its mass from its collision geometry "
                  "at 1000 kg/m^3.",
 }
+SWEEP = (" With this setup `run` also sweeps every joint over its declared range (the others at rest) "
+         "and reports, per joint, the range it can reach before a part in its subtree newly overlaps "
+         "another part (`usable`, `usable_fraction`) and which parts block it.")
 CHECK = (", check", " `check` runs an independent checker on the exported MJCF: floating parts, "
                     "detached bodies, overlapping parts and parts split in pieces.")
 
@@ -178,7 +184,7 @@ def tool_run(ws: Path, interface: str, feedback: str) -> str:
             return "model.py does not exist yet"
         (ws / "robot.xml").unlink(missing_ok=True)
         cmd = ["uv", "run", "-q", "--project", str(ARTICRAFT_ROOT), "python", str(HERE / "articraft_compile.py"),
-               "model.py", "out", "native" if feedback == "native" else "basic"]
+               "model.py", "out", "native" if feedback in ("native", "sweep") else "basic"]
         p = subprocess.run(cmd, cwd=ws, capture_output=True, text=True, timeout=TIMEOUT,
                            env={**env, "ARTICRAFT_ROOT": str(ARTICRAFT_ROOT), "VIRTUAL_ENV": ""})
         head = _tail(p.stdout + (p.stderr if p.returncode else "")) + "\n"
@@ -188,6 +194,8 @@ def tool_run(ws: Path, interface: str, feedback: str) -> str:
             x = urdf_to_mjcf(ws, TASK)
         except Exception as e:
             return head + f"converting the URDF to MJCF failed: {type(e).__name__}: {e}"
+        if feedback == "sweep":
+            return head + _load_summary(x) + "\n" + _sweep_summary(ws, x)
         return head + _load_summary(x)
     if not (ws / "design.py").exists():
         return "design.py does not exist yet"
@@ -203,6 +211,21 @@ def tool_run(ws: Path, interface: str, feedback: str) -> str:
             rep.pop(k, None)
         return "built out/robot.xml\n" + _tail(json.dumps(rep, indent=1))
     return "built out/robot.xml\n" + _load_summary(ws / "out" / "robot.xml")
+
+
+def _sweep_summary(ws: Path, xml: Path) -> str:
+    """The joint sweep the prompt tasks are scored with: each joint's reachable range before a part in
+    its subtree newly overlaps another part, and what stops it."""
+    sys.path.insert(0, str(HERE.parent / "a10k"))
+    import mujoco
+    from audit import sweep, urdf_names
+    m = mujoco.MjModel.from_xml_path(str(xml))
+    allow = json.loads((ws / "out" / "allowances.json").read_text()) if (ws / "out" / "allowances.json").exists() else {}
+    names = urdf_names(ws / "out" / "robot.urdf", m) if (ws / "out" / "robot.urdf").exists() else {}
+    sw = sweep(xml, allow, names)
+    rows = {k: {kk: v[kk] for kk in ("range", "usable", "usable_fraction", "blocked_by")} for k, v in sw.items()
+            if "usable_fraction" in v}
+    return "joint sweep (each joint moved over its range, others at rest):\n" + json.dumps(rows, indent=1)
 
 
 def urdf_to_mjcf(ws: Path, task: dict) -> Path:
@@ -298,7 +321,7 @@ def agent(ws: Path, interface: str, feedback: str, brief: str, a) -> dict:
     import anthropic
     client = anthropic.Anthropic()
     chk = CHECK if feedback == "checker" else ("", "")
-    system = SYSTEM.format(check=chk[0], how=HOW[interface] + chk[1])
+    system = SYSTEM.format(check=chk[0], how=HOW[interface] + chk[1] + (SWEEP if feedback == "sweep" else ""))
     messages = [{"role": "user", "content": brief}]
     log = {"turns": 0, "input_tokens": 0, "output_tokens": 0, "served_by": [], "stop": None, "tool_calls": {}}
     transcript = ws.parent / "transcript.jsonl"

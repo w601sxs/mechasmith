@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_drone_3",
+ "kind": "prompt",
+ "brief": "A folding-arm hexarotor with a hexagonal center plate and six radial arms each folding inward at the plate rim on a revolute hinge at the arm root, and a two-blade propeller on each arm tip on a revolute axle.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   6,
+   6
+  ],
+  "prismatic": [
+   0,
+   0
+  ],
+  "spinning": [
+   6,
+   6
+  ]
+ },
+ "facts": {
+  "floating_base": true
+ },
+ "extraction_note": "6 arm-root fold hinges (revolute); 6 two-blade propellers counted as spinning despite the 'revolute axle' wording; free-flying hexarotor",
+ "a10k": {
+  "record": "rec_drone_6f0ab275499c4d118553b0376bc35588",
+  "category": "drone",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

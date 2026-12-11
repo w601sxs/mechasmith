@@ -1,0 +1,69 @@
+{
+ "task": "a10k2_robotic_arms_1",
+ "condition": "published",
+ "generator": "gemini-3.1-pro-preview",
+ "score": {
+  "task": "a10k2_robotic_arms_1",
+  "loads": true,
+  "valid": true,
+  "mass_g": 13708.6,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "counts": {
+   "revolute": 3,
+   "spinning": 2,
+   "prismatic": 2
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "base_to_shoulder": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "shoulder_to_upper_arm": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "upper_arm_to_forearm": {
+    "usable_fraction": 0.25,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": [
+     "geom2"
+    ]
+   },
+   "forearm_to_wrist_pitch": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "wrist_pitch_to_gripper_base": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "gripper_base_to_left_jaw": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "gripper_base_to_right_jaw": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   }
+  },
+  "reaches_limits": false,
+  "reaches_limits_lenient": true,
+  "valid_lenient": true,
+  "solved": false,
+  "solved_lenient": true
+ }
+}

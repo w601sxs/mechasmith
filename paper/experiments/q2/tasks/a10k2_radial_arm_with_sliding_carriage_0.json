@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_radial_arm_with_sliding_carriage_0",
+ "kind": "prompt",
+ "brief": "A shop radial-arm carriage assembly. A grounded pedestal supports a shoulder housing and a horizontal beam, while a smaller carriage is captured on the beam with a simple end plate. The beam yaws on a revolute joint at the pedestal and the carriage translates on a prismatic joint along the beam.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   1,
+   1
+  ],
+  "prismatic": [
+   1,
+   1
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Revolute: beam yaw at the pedestal. Prismatic: carriage sliding along the beam. Pedestal is grounded; end plate is fixed.",
+ "a10k": {
+  "record": "rec_radial_arm_with_sliding_carriage_f3c5aa592e5e45258283f863fe6d11ae",
+  "category": "radial_arm_with_sliding_carriage",
+  "generator": "gpt-5.5-2026-04-23",
+  "rating": 5
+ },
+ "hide": []
+}

@@ -1,0 +1,30 @@
+{
+ "id": "a10k2_opposed_twinslide_gripper_4",
+ "kind": "prompt",
+ "brief": "A heavy block gripper with a rectangular center housing, wide slide rails, and two stepped jaw fingers that approach each other symmetrically. The jaw carriages should look like guided blocks rather than floating fingers, with visible bearing overlap on each side of the center body. Use realistic detail such as wear strips, fastener patterns, carriage caps, and believable wall thickness around the fixed housing and moving jaws. Each jaw is an independent prismatic joint along the shared closing direction. Keep every part mechanically grounded with no floating members, and make sure the articulation paths stay clear so nothing clips through covers, stops, housings, rails, or neighboring links.\n\nYour model is scored on: it loads in MuJoCo; every part is connected to the robot and no two parts overlap at the zero pose; every joint can move over its whole declared range without parts colliding; and it has the joints the description asks for (a revolute joint has limits; a propeller or wheel that spins continuously may be a continuous joint or a thrust actuator).",
+ "requires": {
+  "revolute": [
+   0,
+   0
+  ],
+  "prismatic": [
+   2,
+   2
+  ],
+  "spinning": [
+   0,
+   0
+  ]
+ },
+ "facts": {
+  "floating_base": false
+ },
+ "extraction_note": "Two independent prismatic jaw carriages sliding along the shared closing axis; the center housing and rails are fixed, with no hinges or rotors.",
+ "a10k": {
+  "record": "rec_opposed_twinslide_gripper_6b9c764e9c104324970826e88fd26038",
+  "category": "opposed_twinslide_gripper",
+  "generator": "gpt-5.4",
+  "rating": 5
+ },
+ "hide": []
+}
