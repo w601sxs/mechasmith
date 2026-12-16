@@ -28,7 +28,14 @@ since the pod is discarded.
 - Use `--priority high` (or `normal`). The `low` grid jobs were preempted repeatedly; each restart
   reran the job's whole slice, and four failed mid-run. The 20 missing runs were rerun as six
   high-priority jobs.
-- Runs do not checkpoint, so keep borrowing off.
+- Submit with `--priority high --allow-borrowing` (the team's guidance, December 2026; all the
+  `scale_train*.sh` scripts do this). Runs do not checkpoint, so a borrowed GPU that is reclaimed
+  restarts its job's whole slice: keep slices to a few runs per job (3 for the group B gap fill,
+  4 for the main grid). Each finished run posts its result as soon as it ends, so results from
+  before a restart are kept even though the restarted pod reruns the slice from its first run;
+  `scale_train_b.sh missing` resubmits only the runs with no collected result.
+- The first group B submission (8 jobs, no borrowing) was canceled from outside at 14:58 ET on
+  2026-12-11 with 24 of 51 runs done; the remaining 27 were resubmitted with `missing` as 9 borrowed jobs (`q3b_missing_job_ids.txt`).
 - Cost: about 27 min per Microduck run at 3e8 steps on one H100; the 96-run grid is about 43
   GPU-hours.
 - If a job fails within a minute, its logs are only in Datadog.

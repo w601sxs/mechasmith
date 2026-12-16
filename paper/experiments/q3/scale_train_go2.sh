@@ -10,7 +10,7 @@
 # front-left leg, 3 seeds, no DR. The pilot checks that the correct model learns to walk before the
 # rest is submitted. Each job ships paper/experiments/q3 and examples/rl_{microduck,go2} (evaluate.py
 # imports both) and posts each result back with train_report (payload type q3go2:<run>).
-# Priority high (low gets preempted); no borrowing (runs do not checkpoint).
+# Priority high (low gets preempted) with borrowing; runs do not checkpoint, so keep slices small.
 set -euo pipefail
 TJ=${TJ:-$HOME/.claude/skills/scale-train-gpu-job/scripts/train_job.py}
 TEAM=${TEAM:-egp}
@@ -34,7 +34,7 @@ stage() {   # the code bundle, source only
 submit() {   # submit <name> <first> <last> <steps> <deadline> [extra args]
   local name=$1 a=$2 b=$3 steps=$4 deadline=$5; shift 5
   python3 -I "$TJ" submit --name "$name" --team "$TEAM" --code-dir "$CODE" --deadline "$deadline" \
-    --priority high --product mechasmith-paper --tag exp=q3-go2 --tag runs="$a-$b" \
+    --priority high --allow-borrowing --product mechasmith-paper --tag exp=q3-go2 --tag runs="$a-$b" \
     --cmd "cd paper/experiments/q3 && ROBOT=go2 bash run_q3_job.sh $a $b $steps" "$@"
 }
 

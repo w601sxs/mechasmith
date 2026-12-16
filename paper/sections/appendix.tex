@@ -344,6 +344,66 @@ domain randomization.}
   \label{fig:curves}
 \end{figure}
 
+\section{Follow-up fault studies: parameter slips, kinematic randomization and agent-written models}
+\label{app:q3b}
+Three further questions about Q3 were tested in 51 training runs with the setup of
+\cref{sec:faults,app:go2} (\cref{tab:q3b}; \code{paper/experiments/q3/run\_q3.py --robot
+microduck\_b|go2\_b}, models from \code{models\_b.py}).
+
+\paragraph{Slips \ms admits.} The faults of \cref{tab:faults} are injected into the exported model
+on one side only, whereas a slip in a design's own parameters reaches both legs through mirroring
+and passes every construction check. We built \code{microduck} with \code{foot\_forward} 10\,mm
+larger and with \code{knee\_drop} 18\,mm larger (its declared range stops short of the planned
+20\,mm); both build with no collision at home. A policy trained on the first falls in 97\% of
+episodes on the correct duck (59\% with DR), and one trained on the second in 15\% (none with DR).
+A value inside a parameter's declared range can therefore produce a model on which a policy learns
+to walk and which still describes a different robot, which the construction property does not
+claim to prevent.
+
+\paragraph{Kinematic randomization.} To test whether randomizing the kinematics covers the faults
+that mass and friction randomization did not, we added to the DR of \cref{sec:faults} a per-episode
+perturbation of every joint anchor below the trunk and every robot collision geometry by up to
+$\pm5$\,mm and of every hinge axis by up to $\pm5$\textdegree{} (\code{domain\_randomize\_kinematic}
+in \code{examples/rl\_microduck/duck\_env.py}), and trained on the correct duck and the four faults
+that made it fall. It removes the falls from the 20\,mm knee shift (0.65 without DR, 0.33 with
+standard DR, 0.00 with kinematic DR) and the 10\,mm foot offset (0.63, 0.63, 0.00), both larger than
+its perturbation range, but not those from the flipped axis (0.81) or the 20\,mm foot offset
+(0.79). The cost is tracking accuracy and its consistency: the speed error of the correct duck's own
+policy rises from 0.01 to 0.02--0.03\,m/s in two seeds and to 0.16\,m/s in the third (mean 0.07),
+and the 10\,mm foot policies range from 0.03 to 0.16\,m/s. Kinematic randomization
+therefore trades accuracy for tolerance to small kinematic faults, while a sign error or a large
+contact offset still needs to be caught in the model.
+
+\paragraph{Agent-written models.} The failures connectivity feedback removes in Q2 are sub-millimetre
+gaps and overlaps in visual geometry. To test whether such a model trains a worse policy, we took
+four Go2 models written by agents in Q2: three that the checker rejects at 0.2\,mm (MJCF with
+\code{basic} feedback, two seeds; the Articraft SDK with \code{basic} feedback) and one it accepts
+(MJCF with the checker). Their joints match the reference exactly, so each was transplanted onto
+\ms's Go2 MJX model: body poses, inertials, joint axes and ranges and the foot spheres, with the
+keyframe height adjusted to the new feet, whose lowest points sit 5 to 8\,mm below the reference's. Policies trained on each (three seeds) walk on \ms's Go2 without falling,
+with speed errors of 0.07 to 0.08\,m/s (vs.\ 0.10\,m/s for policies trained on \ms's Go2 itself),
+and the valid and invalid models are indistinguishable. Since the training model collides the
+robot only with the floor, overlaps between links cannot reach the policy, and the gaps that make
+these models invalid do not change what it learns; the validity Q2 measures matters for the model
+as an artifact (rendering, collision-aware planning, exporting to other simulators) rather than for
+a floor-contact training model.
+
+\paragraph{Go2 over six seeds.} With three more seeds (3 to 5) the Go2 results of
+\cref{tab:faults_go2} hold: no fault makes the quadruped fall, the flipped knee leaves it standing
+(speed error 0.59\,m/s against a mean command of 0.60\,m/s), and the 20\,mm knee shift and foot
+offset change the speed error little (0.10 and 0.15\,m/s vs.\ 0.10\,m/s for the correct model).
+
+\begin{table}[h]
+\caption{Follow-up fault studies: means (standard deviation where not zero) over three seeds, six
+for the last panel, of the fall rate and forward-speed error on the training model and on the
+correct one. DR: none, standard (masses, centres of mass, friction) or kinematic (standard plus
+joint anchors and collision geometry $\pm5$\,mm and hinge axes $\pm5$\textdegree). The Go2 agent
+models are evaluated on \ms's Go2.}
+\label{tab:q3b}
+\centering\small
+\input{generated/table_q3_b}
+\end{table}
+
 \section{Audit of the Articraft-10K robot records}
 \label{app:a10k}
 Articraft-10K holds 10{,}787 generated assets in 244 categories; 428 records in nine categories are
@@ -383,6 +443,44 @@ step: an elbow made of two links butted end to end with the hinge at the seam, a
 bracket, and a helicopter tail-rotor blade passing through its own mount are real defects, and
 declared bolt-through-plate overlaps are correctly excused. Only 37\% of records give every link
 an inertial.
+
+\section{Fresh Articraft-10K prompts with the library frozen}
+\label{app:a10k2}
+The first set of Articraft-10K prompts (\cref{tab:a10k}) led us to add \code{slide} to the library
+(before it, \ms solved 2 of the 20 slide runs; after it, 20 of 20, none copying the added example by
+more than 39\% textual similarity), so a second set guards against fitting the library to the benchmark and against unequal feedback.
+We drew 45 further robot prompts with the same rule (five per category, rated 4 or 5, none used
+before; ten need a prismatic joint) and ran four conditions twice per prompt with the library
+frozen at the first set's version (360 runs; \code{experiments/a10k/make\_tasks.py --fresh},
+\code{q2/grid\_a10k2.sh}): \ms with its report and with \code{basic} feedback, the Articraft SDK
+with its own compile signals, and the Articraft SDK with the same joint sweep that the \ms report
+contains appended to each compile (range, usable range and the blocking parts per joint). The
+sweep condition is included so that the comparison does not credit the library with feedback that
+only it was given.
+
+\begin{table}[h]
+\caption{Fresh Articraft-10K prompts, two runs per prompt, library frozen. Valid and reach use the
+lenient reading; joints: has the joint types and counts the prompt asks for; solved: all three,
+under the strict and the lenient reading.}
+\label{tab:a10k2}
+\centering\small
+\resizebox{\columnwidth}{!}{\input{generated/table_a10k2_q2}}
+\end{table}
+
+\ms with its report solves 87 of 90 runs under the strict reading (88 lenient), the same as on the
+first set (87 of 90), so the first set's result does not depend on the library change it prompted
+(\cref{tab:a10k2}). With its native signals the Articraft SDK solves 79 of 90 strict (89 lenient):
+ten of its runs leave a joint that a sub-tolerance overlap blocks before its limit, which
+Articraft's tolerances and declared allowances excuse. Given the sweep, it solves 84 of 90 strict
+(89 lenient), statistically indistinguishable from \ms with its report (Fisher $p = 0.50$) and from
+itself without the sweep ($p = 0.31$); the gap between \ms and the native SDK ($p = 0.048$
+unadjusted) does not survive a Holm correction over the five comparisons we report. Under the
+lenient reading every condition solves 88 or 89 of 90. The clearest difference is cost: \ms with its
+report uses a median of 0.11\,M tokens per run (vs.\ 0.18\,M for the SDK with the sweep, 0.19\,M
+without it, and 0.23\,M for \ms with \code{basic} feedback), so the report, rather than the
+construction rule alone, accounts for the lower cost. The dataset's own assets for these prompts
+solve 9 (strict) and 19 (lenient) of 45, again because a joint drives a part into another before its
+limit (26 of 45 under the lenient reading).
 
 \section{Reproducibility}
 All numbers in \cref{tab:designs} are produced by \code{paper/scripts/collect\_results.py

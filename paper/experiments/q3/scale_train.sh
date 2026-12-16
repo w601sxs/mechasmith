@@ -31,16 +31,17 @@ case "$MODE" in
     CODE=$(stage)
     # index 3 is a faulty duck; 2e7 steps checks install, training, evaluation and reporting on a GPU
     python3 -I "$TJ" submit --name q3-smoke --team "$TEAM" --code-dir "$CODE" --deadline 2700 \
-      --product mechasmith-paper --tag exp=q3 \
+      --priority high --allow-borrowing --product mechasmith-paper --tag exp=q3 \
       --cmd "cd paper/experiments/q3 && bash run_q3_job.sh 3 3 20000000" "$@"
     ;;
   grid)
     CODE=$(stage)
-    # 8 runs per job at ~27 min each: ~3.6 h, deadline 6 h. No borrowing: runs do not checkpoint.
-    for k in $(seq 0 11); do
-      a=$((k * 8)); b=$((a + 7))
-      python3 -I "$TJ" submit --name "q3-grid-$a-$b" --team "$TEAM" --code-dir "$CODE" --deadline 21600 \
-        --product mechasmith-paper --tag exp=q3 --tag runs="$a-$b" \
+    # Borrowed GPUs can be reclaimed and runs do not checkpoint, so a reclaimed job restarts its slice:
+    # 4 runs per job at ~27 min each (~1.8 h), deadline 4 h.
+    for k in $(seq 0 23); do
+      a=$((k * 4)); b=$((a + 3))
+      python3 -I "$TJ" submit --name "q3-grid-$a-$b" --team "$TEAM" --code-dir "$CODE" --deadline 14400 \
+        --priority high --allow-borrowing --product mechasmith-paper --tag exp=q3 --tag runs="$a-$b" \
         --cmd "cd paper/experiments/q3 && bash run_q3_job.sh $a $b" "$@"
     done
     ;;

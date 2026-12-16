@@ -34,10 +34,10 @@ checked connections and every joint frame is derived, with a report that turns p
 into feedback; (2) six real robots rebuilt from public references, including closed loops,
 thrust-vectoring rotors and torque-controlled legs, each matching its reference's joint axes,
 whose models train walking policies unedited (\cref{sec:fidelity,sec:rl}); (3) 270 coding-agent
-runs and 180 on Articraft-10K prompts, scored by an independent checker, showing that validity
+runs and 540 on Articraft-10K prompts, scored by an independent checker, showing that validity
 follows from connectivity feedback by any route (20--21 of 21 runs, against 10--12 for raw
 interfaces without it), how far this depends on the contact tolerance, and what each route costs
-in tokens (\cref{sec:agents}); and (4) 108 training runs on a biped and a quadruped showing that a
+in tokens (\cref{sec:agents}); and (4) 159 training runs on a biped and a quadruped showing that a
 flipped axis, a moved joint or a misplaced foot contact gives policies that walk on the faulty
 model and fail on the correct one, faults of intent that construction checks cannot catch
 (\cref{sec:faults}).

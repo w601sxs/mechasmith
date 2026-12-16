@@ -7,6 +7,7 @@
 # ROBOT=go2 runs the Go2 grid instead (12 runs: 4 models x 3 seeds, results_go2/, payload q3go2:<run>).
 # ROBOT=microduck_b (27 runs, results_b/, q3b:) and ROBOT=go2_b (24 runs, results_go2_b/, q3go2_b:) are
 # the review follow-ups (run_q3.py).
+# INDICES="3 9 14" runs exactly those indices instead of first..last (used to fill gaps).
 set -euo pipefail
 FIRST=${1:?first index}
 LAST=${2:-$FIRST}
@@ -23,7 +24,7 @@ python3 -m venv /tmp/venv
 PY=/tmp/venv/bin/python
 $PY -m pip install -q "jax[cuda12]==0.7.2" "brax==0.14.2" "mujoco==3.17.0" "mujoco-mjx==3.17.0"
 $PY -c "import jax; print(jax.devices())"
-for i in $(seq "$FIRST" "$LAST"); do
+for i in ${INDICES:-$(seq "$FIRST" "$LAST")}; do
   $PY run_q3.py --robot "$ROBOT" --index "$i" --steps "$STEPS"
   # On Scale Train the pod is discarded at the end: post each result back to the Train API.
   if [ -n "${SCALETRAIN_JOB_ID:-}" ] && [ -f /tmp/code/train_report.py ]; then

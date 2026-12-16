@@ -1,0 +1,102 @@
+{
+ "mechasmith_report": {
+  "n": 90,
+  "loads": 90,
+  "valid": 88,
+  "valid_lenient": 90,
+  "requirements": 88,
+  "reaches_limits": 90,
+  "reaches_limits_lenient": 90,
+  "solved": 87,
+  "solved_lenient": 88,
+  "median_tokens": 114315,
+  "failed_by": {
+   "loads": 0,
+   "valid_lenient": 0,
+   "requirements": 2,
+   "reaches_limits_lenient": 0
+  }
+ },
+ "mechasmith_basic": {
+  "n": 90,
+  "loads": 90,
+  "valid": 89,
+  "valid_lenient": 90,
+  "requirements": 89,
+  "reaches_limits": 89,
+  "reaches_limits_lenient": 90,
+  "solved": 87,
+  "solved_lenient": 89,
+  "median_tokens": 233282,
+  "failed_by": {
+   "loads": 0,
+   "valid_lenient": 0,
+   "requirements": 1,
+   "reaches_limits_lenient": 0
+  }
+ },
+ "articraft_sweep": {
+  "n": 90,
+  "loads": 90,
+  "valid": 85,
+  "valid_lenient": 90,
+  "requirements": 89,
+  "reaches_limits": 90,
+  "reaches_limits_lenient": 90,
+  "solved": 84,
+  "solved_lenient": 89,
+  "median_tokens": 181705,
+  "failed_by": {
+   "loads": 0,
+   "valid_lenient": 0,
+   "requirements": 1,
+   "reaches_limits_lenient": 0
+  }
+ },
+ "articraft_native": {
+  "n": 90,
+  "loads": 90,
+  "valid": 87,
+  "valid_lenient": 90,
+  "requirements": 90,
+  "reaches_limits": 80,
+  "reaches_limits_lenient": 89,
+  "solved": 79,
+  "solved_lenient": 89,
+  "median_tokens": 188111,
+  "failed_by": {
+   "loads": 0,
+   "valid_lenient": 0,
+   "requirements": 0,
+   "reaches_limits_lenient": 1
+  }
+ },
+ "published": {
+  "n": 45,
+  "loads": 45,
+  "valid": 25,
+  "valid_lenient": 42,
+  "requirements": 45,
+  "reaches_limits": 12,
+  "reaches_limits_lenient": 19,
+  "solved": 9,
+  "solved_lenient": 19,
+  "median_tokens": null,
+  "failed_by": {
+   "loads": 0,
+   "valid_lenient": 3,
+   "requirements": 0,
+   "reaches_limits_lenient": 26
+  }
+ },
+ "fisher_p_solved_mechasmith_report_vs_articraft_sweep": 0.4965,
+ "fisher_p_solved_lenient_mechasmith_report_vs_articraft_sweep": 1.0,
+ "fisher_p_solved_mechasmith_basic_vs_articraft_native": 0.048,
+ "fisher_p_solved_lenient_mechasmith_basic_vs_articraft_native": 1.0,
+ "fisher_p_solved_mechasmith_report_vs_articraft_native": 0.048,
+ "fisher_p_solved_lenient_mechasmith_report_vs_articraft_native": 1.0,
+ "fisher_p_solved_articraft_sweep_vs_articraft_native": 0.3081,
+ "fisher_p_solved_lenient_articraft_sweep_vs_articraft_native": 1.0,
+ "fisher_p_solved_mechasmith_report_vs_mechasmith_basic": 1.0,
+ "fisher_p_solved_lenient_mechasmith_report_vs_mechasmith_basic": 1.0
+}

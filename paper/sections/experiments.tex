@@ -139,7 +139,7 @@ line that split once meshed), so recall does not explain the rebuild results.
 every joint reaches its declared limits in a sweep) out of two per prompt, and the dataset's own
 asset for each prompt. Strict: the independent checker; lenient: Articraft's overlap tolerances
 and the overlaps and isolated parts its program declares allowed. \ms's slide runs are after
-\code{slide} was added (before it: 2 of 20).}
+\code{slide} was added.}
 \label{tab:a10k}
 \centering\small
 \resizebox{\columnwidth}{!}{\input{generated/table_a10k_q2}}
@@ -152,10 +152,9 @@ the Articraft SDK with its own signals twice per prompt (180 runs; \cref{tab:a10
 no prismatic joint and solved 2 of 20 runs on the ten prompts that need one (vs.\ 20 of 20): the
 agent declared each slide as a hinge and left the carriage touching nothing. After we added
 \code{slide} (the part must touch its rail at home and at both ends of its travel) with one example
-and reran only those 20 runs, all 20 solve without copying the example (at most 39\% textual
-similarity), and the interfaces are indistinguishable (87 vs.\ 84 of 90 strict, $p = 0.50$; 88 vs.\
-90 lenient), with \ms the cheaper here (median 0.12 vs.\ 0.19\,M tokens without a slide), since its
-report answers the stated requirements directly. The dataset's own assets for these prompts solve
+and reran only those 20 runs, all 20 solve without copying the example, and the interfaces are indistinguishable (87 vs.\ 84 of 90 strict, $p = 0.50$; 88 vs.\
+90 lenient). On 45 fresh prompts with the library frozen, \ms again solves 87 of 90 and the SDK
+given the same joint sweep 84, at a median of 0.11 vs.\ 0.18\,M tokens (\cref{app:a10k2}). The dataset's own assets for these prompts solve
 17 (strict) and 26 (lenient) of 45, mostly because a joint drives a part into another before its
 limit; across all 428 robot records (\cref{app:a10k}), 20\% that pass Articraft's checks have a
 joint that loses more than half its range this way, which none of our own designs does.
@@ -166,7 +165,7 @@ by connection supplies it at authoring time, as an external checker or Articraft
 do afterwards. \ms does not improve on a raw interface given a checker, which costs about a ninth of
 the tokens, or on the Articraft SDK; the rebuild tasks are near saturation under those conditions,
 since their briefs list every anchor, axis and mass. The failures connectivity feedback removes
-are millimetre gaps in visual geometry, which we have not shown to change a trained policy, while
+are millimetre gaps in visual geometry, which did not change a trained policy (\cref{app:q3b}), while
 the faults of \cref{sec:faults} that do are of another kind. A missing joint type reintroduced the
 fault the library exists to prevent until the library gained it. The study uses one model, three
 samples per cell and public robots for five tasks, and the cost gap reflects a library the model
@@ -179,9 +178,8 @@ We test which authoring faults change the policy a standard pipeline trains, wit
 feedback removes but consistent models of the wrong robot, which \ms admits as parameter values or
 source slips (\cref{sec:detect}). Five kinds of fault are injected on one side
 only, as a slip would be, at three severities each (\cref{tab:faults}): the left knee axis tilted
-by 5 or 15\textdegree{} or flipped, the left knee joint moved along its link by 3, 10 or 20\,mm,
-the head's centre of mass moved by 5, 15 or 30\,mm, the trunk's mass and inertia scaled by 0.75,
-1.25 or 1.5, and the left foot's contact geometry moved by 3, 10 or 20\,mm. On each of the 15
+or flipped, the left knee joint moved along its link, the head's centre of mass moved, the trunk's
+mass and inertia scaled, and the left foot's contact geometry moved. On each of the 15
 faulty models and the correct one we train PPO~\citep{freeman2021brax,schulman2017ppo} for
 $3\times10^8$ steps with three seeds, with and without domain
 randomization~\citep{peng2018dynrand} of masses, centres of mass and friction (96 runs). Each
@@ -211,14 +209,14 @@ construction. The other faults are
 absorbed: a tilted knee axis, a trunk mass scaled by 0.75 to 1.5, a head centre of mass moved by up
 to 15\,mm and a 3\,mm knee shift leave the fall rate at zero even without DR. DR removes the falls
 from a 30\,mm head offset (0.32 to 0.00) and a 3\,mm foot offset (0.11 to 0.00) but not those from
-the flipped axis or a foot contact moved by 10\,mm or more: randomizing masses, centres of mass and friction
-covers faults that resemble those perturbations, while a wrong axis sign or a misplaced contact
-changes the kinematics, which our randomization does not sample; whether kinematic randomization
-would cover the smaller of these faults is untested.
+the flipped axis or a foot contact moved by 10\,mm or more, which change the kinematics that DR
+does not sample. Kinematic randomization (\cref{app:q3b}) removes the falls from the 20\,mm knee
+shift and 10\,mm foot offset but not from the flipped axis (0.81) or 20\,mm foot offset (0.79).
 
 On \ms's 15\,kg Go2 (\cref{app:go2}) a flipped knee is again the worst fault (the quadruped
-stands still in all three seeds), whereas a 20\,mm knee shift has no measurable effect, so the
-effect of a misplaced joint or contact depends on the robot's scale.
+stands still in all six seeds), whereas a 20\,mm knee shift has no measurable effect. A slip \ms
+admits also matters (both feet 10\,mm forward: 97\% of episodes fall), while Go2 models agents wrote
+in Q2, three invalid at 0.2\,mm, train policies that walk on \ms's Go2 without falling (\cref{app:q3b}).
 
 \subsection{Q4: Training on generated models}
 \label{sec:rl}
