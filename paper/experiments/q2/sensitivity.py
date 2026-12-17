@@ -41,7 +41,7 @@ TOUCH = (0.2, 1.0, 2.0)
 LINE_MM = (50.0, 10.0, 5.0)
 COMPARE = [("mechasmith/basic", "mjcf/basic"), ("mechasmith/basic", "codecad/basic"),
            ("mechasmith/basic", "mjcf/checker"), ("mechasmith/basic", "articraft/basic"),
-           ("mjcf/checker", "mjcf/basic")]
+           ("mjcf/checker", "mjcf/basic"), ("articraft/basic", "mjcf/basic"), ("articraft/native", "mjcf/basic")]
 
 
 def _deliverable(run: Path) -> Path:

@@ -12,7 +12,8 @@ reference models.
 \paragraph{Construction guarantees have edges.} The checker found three faults in our G1 that \ms
 had passed (overlaps inside a pin allowance, hands not joined to their wrists, invalid solids), each
 fixed in the library, and agent runs found tangent cylinders that split once meshed. The report does not check generated collision
-proxies, which interpenetrated in one agent's gripper (\cref{tab:sensitivity}).
+proxies, which interpenetrated at home in 6 of the 63 \ms agent runs, all but one in the
+Robotiq gripper's closed loop (\cref{tab:sensitivity}).
 The construction property covers what the connection API places, not axes or derived geometry: a
 reversed axis written in source passes every check (\cref{sec:detect}).
 

@@ -14,6 +14,14 @@
 \newcommand{\theHalgorithm}{\arabic{algorithm}}
 
 \usepackage{icml2026} % STYLE: icml2027 (add [accepted] for the camera-ready)
+% tectonic (XeTeX): the style's \RequirePackage{times} has no effect on body text there, so set
+% Times (TeX Gyre Termes) explicitly. pdfLaTeX builds are unaffected.
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,
+    ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\fi
 
 \usepackage{amsmath}
 \usepackage{amssymb}
@@ -32,7 +40,7 @@
 \newcommand{\planned}[1]{\todo[inline,color=orange!25,caption={planned}]{PLANNED: #1}}
 \newcommand{\note}[1]{\todo[color=blue!15,caption={note}]{#1}}
 
-\icmltitlerunning{Robots as Code for Coding Agents}
+\icmltitlerunning{Connectivity Feedback for Coding Agents that Write Robots}
 
 \begin{document}
 

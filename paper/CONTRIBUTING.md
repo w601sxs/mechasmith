@@ -68,9 +68,10 @@ authors.
   appendix are free. The main text currently ends on the last line of page 8, so anything added
   to it needs an equal cut elsewhere. Put details, full tables and secondary results in
   `sections/appendix.tex` and leave a sentence and a `\cref` in the main text.
-- **Checking the length.** Build, then check that the impact statement starts on page 9:
-  `pdftotext -f 9 -l 9 main.pdf - | grep -c "Impact Statement"` must print 1, and the same
-  command with `-f 8 -l 8` must print 0.
+- **Checking the length.** Build, then check that the impact statement starts on page 8 or 9
+  (it follows the main text directly): `pdftotext -f 10 -l 10 main.pdf - | grep -c "Impact Statement"`
+  and the same for pages 1-7 must print 0. The tectonic build sets Times (TeX Gyre Termes) in
+  `main.tex`; without it the body falls back to Latin Modern, which is wider and gives a wrong page count.
 - **Draft markers.** Use `\planned{...}` for a claim whose experiment has not run and `\note{...}`
   for a reviewer note. `make check` fails while any remain; none may be left at submission.
 - **Claims.** Stay within the positioning table in [README.md](README.md): no "first" claims it

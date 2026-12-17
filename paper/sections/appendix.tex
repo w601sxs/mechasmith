@@ -226,7 +226,7 @@ the Robotiq, Go2 and G1 are solved. Our SO-101 follows the older calibration of 
 whose zero pose differs from Menagerie's, so it is not an answer to that task.
 
 \paragraph{Results in detail.} Against MJCF with \code{basic} feedback, the Articraft SDK's 18 and
-20 of 21 give $p = 0.020$ and $p = 0.0014$; it uses 0.37--0.38\,M input tokens per run. Its other
+20 of 21 give stratified $p = 0.021$ and $p = 0.002$; it uses 0.37--0.38\,M input tokens per run. Its other
 failures without checks are 4 floating parts on one SO-ARM100 and one overlap on the leg; its one
 failure with its own signals is an overlap on the G1. The SO-101 is not solved in any of its six
 \code{basic} runs in either raw interface. The \ms failures on the leg, and the one code-CAD
@@ -374,8 +374,9 @@ and the 10\,mm foot policies range from 0.03 to 0.16\,m/s. Kinematic randomizati
 therefore trades accuracy for tolerance to small kinematic faults, while a sign error or a large
 contact offset still needs to be caught in the model.
 
-\paragraph{Agent-written models.} The failures connectivity feedback removes in Q2 are sub-millimetre
-gaps and overlaps in visual geometry. To test whether such a model trains a worse policy, we took
+\paragraph{Agent-written models.} The failures connectivity feedback removes in Q2 are gaps and overlaps in
+visual geometry, from 0.2\,mm to several millimetres (4 of the 11 raw-MJCF failures persist at 2\,mm;
+\cref{tab:sensitivity}). To test whether such a model trains a worse policy, we took
 four Go2 models written by agents in Q2: three that the checker rejects at 0.2\,mm (MJCF with
 \code{basic} feedback, two seeds; the Articraft SDK with \code{basic} feedback) and one it accepts
 (MJCF with the checker). Their joints match the reference exactly, so each was transplanted onto

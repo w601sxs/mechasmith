@@ -74,6 +74,8 @@ def main():
                       "final_reward_sd": round(float(final.std(ddof=1)), 1),
                       "final_episode_length_mean": round(float(length[:, -1].mean()), 1),
                       "steps_to_90pct_mstep": reach,
+                      "steps_to_length_950_mstep": [float(steps[np.argmax(r >= 950)]) if (r >= 950).any() else None
+                                                    for r in length],
                       "train_minutes": [r["train_minutes"] for r in runs],
                       "eval_sps_mean": round(float(np.mean([r["points"][-1]["eval/sps"] for r in runs])))}
     axes[0].set_ylabel("eval. episode reward")

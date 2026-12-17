@@ -69,6 +69,20 @@
       0.286,
       0.762
      ]
+    },
+    "articraft/basic vs mjcf/basic": {
+     "p_stratified": 0.0205,
+     "diff_ci95": [
+      0.143,
+      0.619
+     ]
+    },
+    "articraft/native vs mjcf/basic": {
+     "p_stratified": 0.0018,
+     "diff_ci95": [
+      0.19,
+      0.714
+     ]
     }
    }
   },
@@ -139,6 +153,20 @@
      "p_stratified": 0.025,
      "diff_ci95": [
       0.143,
+      0.429
+     ]
+    },
+    "articraft/basic vs mjcf/basic": {
+     "p_stratified": 0.472,
+     "diff_ci95": [
+      -0.095,
+      0.381
+     ]
+    },
+    "articraft/native vs mjcf/basic": {
+     "p_stratified": 0.1,
+     "diff_ci95": [
+      0.095,
       0.429
      ]
     }
@@ -213,6 +241,20 @@
       0.048,
       0.286
      ]
+    },
+    "articraft/basic vs mjcf/basic": {
+     "p_stratified": 1.0,
+     "diff_ci95": [
+      -0.143,
+      0.238
+     ]
+    },
+    "articraft/native vs mjcf/basic": {
+     "p_stratified": 0.35,
+     "diff_ci95": [
+      0.048,
+      0.286
+     ]
     }
    }
   },
@@ -280,6 +322,20 @@
      ]
     },
     "mjcf/checker vs mjcf/basic": {
+     "p_stratified": 1.0,
+     "diff_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "articraft/basic vs mjcf/basic": {
+     "p_stratified": 1.0,
+     "diff_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "articraft/native vs mjcf/basic": {
      "p_stratified": 1.0,
      "diff_ci95": [
       0.0,
@@ -357,6 +413,20 @@
       0.286,
       0.762
      ]
+    },
+    "articraft/basic vs mjcf/basic": {
+     "p_stratified": 0.0205,
+     "diff_ci95": [
+      0.143,
+      0.619
+     ]
+    },
+    "articraft/native vs mjcf/basic": {
+     "p_stratified": 0.0018,
+     "diff_ci95": [
+      0.19,
+      0.714
+     ]
     }
    }
   },
@@ -428,6 +498,20 @@
      "diff_ci95": [
       0.286,
       0.762
+     ]
+    },
+    "articraft/basic vs mjcf/basic": {
+     "p_stratified": 0.0205,
+     "diff_ci95": [
+      0.143,
+      0.619
+     ]
+    },
+    "articraft/native vs mjcf/basic": {
+     "p_stratified": 0.0018,
+     "diff_ci95": [
+      0.19,
+      0.714
      ]
     }
    }

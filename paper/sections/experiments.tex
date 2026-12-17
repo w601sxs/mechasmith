@@ -60,8 +60,8 @@ these exact edits cannot be made; the corresponding slips are edits to the desig
 mutate each design at random sites: a direction vector tilted by 5 or 15\textdegree{} or negated,
 or a coordinate changed by 1, 3 or 10\,mm (182 mutants that change the robot; \cref{tab:mutate}).
 \ms's checks reject 25\% of negated directions and 13--15\% of tilts at build time and the report
-flags another 25--33\%, but 85--91\% of changed numbers build clean and raise no flag, as do 8 of
-the 20 negated directions, which reverse a joint's axis (3--6\% of number changes break the program
+flags another 25--33\%, but 85--91\% of changed numbers build clean and raise no flag, as do 10 of
+the 20 negated directions, 8 of which reverse a joint's axis (3--6\% of number changes break the program
 rather than the robot and are counted apart). None of these slips leaves a model inconsistent: all
 11 mutants the independent geometry tests flagged were already flagged by \ms's report. What remains is a consistent robot that is not the intended one, such as a link
 3\,mm longer or a knee that bends the other way, which only a reference or a written specification
@@ -123,8 +123,9 @@ solved run, since \ms runs spend 14.5--18.5 turns reading the library's document
 G1; \cref{fig:teaser,fig:q2examples}), which loading in MuJoCo does not reveal ($p = 0.002$ and
 $0.010$ against \ms). This gap depends on how contact is read (\cref{tab:sensitivity}): raw MJCF
 solves 15 of 21 at a 1\,mm tolerance ($p = 0.11$) and 17 at 2\,mm ($p = 0.38$), and judged by the
-contacts MuJoCo computes at home, where a floating visual part has no effect, it solves 21 and \ms
-19 (one \ms gripper's collision proxies interpenetrate across its closed loop). Tightening the
+contacts MuJoCo computes at home, where a floating visual part has no effect, it solves 21, \ms 16--19
+and code CAD with the checker 15: the collision proxies of CAD-built models interpenetrate in 7
+Robotiq grippers (across the closed loop) and 4 G1s. Tightening the
 joint-line threshold to 10\,mm changes only \ms with its report (19 to 17, two runs at 37 and
 44\,mm median line error); every raw-MJCF joint lies within 2\,mm. \ms's report does not improve on
 \code{basic} (19 vs.\ 20), and the Articraft SDK solves 20 of 21 with its own signals at about half
@@ -211,17 +212,18 @@ to 15\,mm and a 3\,mm knee shift leave the fall rate at zero even without DR. DR
 from a 30\,mm head offset (0.32 to 0.00) and a 3\,mm foot offset (0.11 to 0.00) but not those from
 the flipped axis or a foot contact moved by 10\,mm or more, which change the kinematics that DR
 does not sample. Kinematic randomization (\cref{app:q3b}) removes the falls from the 20\,mm knee
-shift and 10\,mm foot offset but not from the flipped axis (0.81) or 20\,mm foot offset (0.79).
+shift and 10\,mm foot offset but not from the flipped axis (0.81) or 20\,mm foot offset (0.79). A
+slip that passes every \ms check also matters: both Microduck feet 10\,mm forward through the
+design's own parameter makes 97\% of episodes fall.
 
 On \ms's 15\,kg Go2 (\cref{app:go2}) a flipped knee is again the worst fault (the quadruped
-stands still in all six seeds), whereas a 20\,mm knee shift has no measurable effect. A slip \ms
-admits also matters (both feet 10\,mm forward: 97\% of episodes fall), while Go2 models agents wrote
+stands still in all six seeds), whereas a 20\,mm knee shift has no measurable effect. Go2 models agents wrote
 in Q2, three invalid at 0.2\,mm, train policies that walk on \ms's Go2 without falling (\cref{app:q3b}).
 
 \subsection{Q4: Training on generated models}
 \label{sec:rl}
 The MJX export of \code{microduck} trains with Brax PPO~\citep{freeman2021brax,schulman2017ppo}
 from the build output unedited: the six reference runs of \cref{sec:faults} (27\,min each on one
-H100) exceed a mean episode length of 950 of 1000 steps by $1.7\times10^8$ steps, with final reward
+H100) reach a mean episode length of 950 of 1000 steps after $0.6$--$1.5\times10^8$ steps, with final reward
 $145.2\pm4.7$ without DR and $139.2\pm5.1$ with it (\cref{fig:curves}); a \code{microduck\_jetpack}
 policy trained the same way walks, hops, flies and lands (\code{examples/rl\_jetpack}).
