@@ -1,0 +1,45 @@
+{
+  "id": "intent_cart",
+  "kind": "specify",
+  "brief": "Design a small two-wheeled differential-drive robot with a floating base: a chassis about 150 x 120 mm, two driven wheels 65 mm in diameter on joints named `left_wheel` and `right_wheel` (continuous rotation, velocity control), and a passive ball caster at the back, which may be a fixed sphere. Put a site `left_contact` and a site `right_contact` where each wheel touches the ground. At the zero pose the robot rests on flat ground with the chassis level, and both wheels and the caster touch the ground. The same positive velocity on both wheel joints must drive the robot straight forward. Conventions: x forward, y left, z up, millimetres. No two parts may overlap at the zero pose, and every part must be connected to the one it hangs from.",
+  "requires": {
+    "floating": true,
+    "axes": {
+      "left_wheel": [
+        0,
+        1,
+        0
+      ],
+      "right_wheel": [
+        0,
+        1,
+        0
+      ]
+    },
+    "coaxial": [
+      [
+        "left_wheel",
+        "right_wheel"
+      ]
+    ],
+    "axle_centred": [
+      "left_wheel",
+      "right_wheel"
+    ],
+    "continuous": [
+      "left_wheel",
+      "right_wheel"
+    ],
+    "ground_sites": [
+      "left_contact",
+      "right_contact"
+    ],
+    "mirror": [
+      [
+        "left_wheel",
+        "right_wheel"
+      ]
+    ]
+  },
+  "hide": []
+}

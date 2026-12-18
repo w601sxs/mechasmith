@@ -1,0 +1,200 @@
+{
+ "columns": {
+  "q2:MJCF": {
+   "without": {
+    "n": 30,
+    "floating": 13,
+    "split": 0,
+    "overlap": 0,
+    "blocked": 0,
+    "foot": 0,
+    "line": 0,
+    "axis": 0,
+    "mass": 0,
+    "spec": 0,
+    "noload": 0
+   },
+   "with": {
+    "n": 30,
+    "floating": 0,
+    "split": 0,
+    "overlap": 0,
+    "blocked": 0,
+    "foot": 0,
+    "line": 0,
+    "axis": 0,
+    "mass": 0,
+    "spec": 0,
+    "noload": 0
+   }
+  },
+  "q2:Code CAD": {
+   "without": {
+    "n": 30,
+    "floating": 7,
+    "split": 3,
+    "overlap": 1,
+    "blocked": 0,
+    "foot": 0,
+    "line": 0,
+    "axis": 0,
+    "mass": 0,
+    "spec": 0,
+    "noload": 0
+   },
+   "with": {
+    "n": 30,
+    "floating": 0,
+    "split": 0,
+    "overlap": 0,
+    "blocked": 0,
+    "foot": 0,
+    "line": 0,
+    "axis": 0,
+    "mass": 0,
+    "spec": 0,
+    "noload": 0
+   }
+  },
+  "q2:Articraft": {
+   "without": {
+    "n": 30,
+    "floating": 2,
+    "split": 0,
+    "overlap": 1,
+    "blocked": 0,
+    "foot": 0,
+    "line": 0,
+    "axis": 0,
+    "mass": 0,
+    "spec": 0,
+    "noload": 0
+   },
+   "with": {
+    "n": 30,
+    "floating": 0,
+    "split": 0,
+    "overlap": 1,
+    "blocked": 0,
+    "foot": 0,
+    "line": 0,
+    "axis": 0,
+    "mass": 0,
+    "spec": 0,
+    "noload": 0
+   }
+  },
+  "q2:\\ms": {
+   "without": {
+    "n": 0,
+    "floating": 0,
+    "split": 0,
+    "overlap": 0,
+    "blocked": 0,
+    "foot": 0,
+    "line": 0,
+    "axis": 0,
+    "mass": 0,
+    "spec": 0,
+    "noload": 0
+   },
+   "with": {
+    "n": 90,
+    "floating": 2,
+    "split": 2,
+    "overlap": 0,
+    "blocked": 0,
+    "foot": 2,
+    "line": 0,
+    "axis": 0,
+    "mass": 0,
+    "spec": 0,
+    "noload": 0
+   }
+  },
+  "a10k:Articraft": {
+   "without": {
+    "n": 0,
+    "floating": 0,
+    "split": 0,
+    "overlap": 0,
+    "blocked": 0,
+    "foot": 0,
+    "line": 0,
+    "axis": 0,
+    "mass": 0,
+    "spec": 0,
+    "noload": 0
+   },
+   "with": {
+    "n": 270,
+    "floating": 0,
+    "split": 0,
+    "overlap": 10,
+    "blocked": 15,
+    "foot": 0,
+    "line": 0,
+    "axis": 0,
+    "mass": 0,
+    "spec": 1,
+    "noload": 0
+   }
+  },
+  "a10k:\\ms": {
+   "without": {
+    "n": 0,
+    "floating": 0,
+    "split": 0,
+    "overlap": 0,
+    "blocked": 0,
+    "foot": 0,
+    "line": 0,
+    "axis": 0,
+    "mass": 0,
+    "spec": 0,
+    "noload": 0
+   },
+   "with": {
+    "n": 270,
+    "floating": 2,
+    "split": 6,
+    "overlap": 0,
+    "blocked": 1,
+    "foot": 0,
+    "line": 0,
+    "axis": 0,
+    "mass": 0,
+    "spec": 3,
+    "noload": 0
+   }
+  }
+ },
+ "foot_offsets_failing_mm": {
+  "mechasmith/basic/s1": 6.0,
+  "mechasmith/report/s1": 7.0
+ },
+ "q3_fall_rate": {
+  "foot": {
+   "3": 0.11,
+   "10": 0.63,
+   "20": 1.0
+  },
+  "line": {
+   "3": 0.0,
+   "10": 0.15,
+   "20": 0.65
+  },
+  "axis": {
+   "flipped": 1.0,
+   "15deg": 0.0
+  },
+  "mass": {
+   "x1.5": 0.0
+  }
+ },
+ "thresholds": {
+  "foot_mm": 1.0,
+  "line_mm": 10.0,
+  "axis_deg": 5.0
+ }
+}

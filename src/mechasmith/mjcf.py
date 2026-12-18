@@ -19,8 +19,16 @@ VISUAL_GROUP, COLLISION_GROUP = 2, 3
 EQ_SOLREF, EQ_SOLIMP = [0.005, 1.0], [0.95, 0.99, 0.001, 0.5, 2.0]   # stiff loop and coupling constraints
 
 
+def _unmeshed(shape) -> list:
+    """Faces the last tessellation left without triangles (export_stl skips them silently, which
+    leaves a hole in the mesh and, downstream, pieces that look apart)."""
+    from OCP.BRep import BRep_Tool
+    from OCP.TopLoc import TopLoc_Location
+    return [f for f in shape.faces() if BRep_Tool.Triangulation_s(f.wrapped, TopLoc_Location()) is None]
+
+
 def _export_part_mesh(part, origin_mm, path: Path):
-    from build123d import Pos
+    from build123d import Pos, Shape
     cached = getattr(part.shape, "_mesh", None)
     if cached is not None:                          # a cover: write its exact mesh
         import trimesh
@@ -28,6 +36,20 @@ def _export_part_mesh(part, origin_mm, path: Path):
         return
     shape = Pos(*(-origin_mm)) * part.shape
     export_stl(shape, str(path), tolerance=0.05, angular_tolerance=0.15)
+    bad = _unmeshed(shape)
+    if bad:                                         # try OCCT's shape healing once, then refuse
+        from OCP.ShapeFix import ShapeFix_Shape
+        fix = ShapeFix_Shape(shape.wrapped)
+        fix.Perform()
+        shape = Shape.cast(fix.Shape())
+        export_stl(shape, str(path), tolerance=0.05, angular_tolerance=0.15)
+        bad = _unmeshed(shape)
+    if bad:
+        from .assembly import AttachmentError
+        c = np.mean([np.array(tuple(f.center())) for f in bad], axis=0) + origin_mm
+        raise AttachmentError(f"part {part.name}: {len(bad)} face(s) near {np.round(c, 1).tolist()} mm cannot be "
+                              f"meshed, so its mesh would have holes and come apart. Shapes that meet edge-on or "
+                              f"at a tangent cause this: move them so they overlap by a clear margin, or apart.")
 
 
 def _primitive(part, origin_mm):

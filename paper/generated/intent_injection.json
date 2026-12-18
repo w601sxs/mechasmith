@@ -1,0 +1,132 @@
+{
+ "injected": 12,
+ "caught": 12,
+ "unchanged_models_pass": true,
+ "cases": [
+  {
+   "task": "intent_leg",
+   "fault": "unchanged",
+   "caught": false,
+   "failed_checks": []
+  },
+  {
+   "task": "intent_leg",
+   "fault": "knee axis flipped",
+   "caught": true,
+   "failed_checks": [
+    "bends_back"
+   ]
+  },
+  {
+   "task": "intent_leg",
+   "fault": "hip roll tilted 10 deg",
+   "caught": true,
+   "failed_checks": [
+    "axis_hip_roll"
+   ]
+  },
+  {
+   "task": "intent_leg",
+   "fault": "foot site 5 mm up",
+   "caught": true,
+   "failed_checks": [
+    "ground_sites"
+   ]
+  },
+  {
+   "task": "intent_leg",
+   "fault": "knee 15 mm forward",
+   "caught": true,
+   "failed_checks": [
+    "vertical_line"
+   ]
+  },
+  {
+   "task": "intent_arm",
+   "fault": "unchanged",
+   "caught": false,
+   "failed_checks": []
+  },
+  {
+   "task": "intent_arm",
+   "fault": "elbow tilted 10 deg",
+   "caught": true,
+   "failed_checks": [
+    "parallel",
+    "horizontal"
+   ]
+  },
+  {
+   "task": "intent_arm",
+   "fault": "tool site 20 mm down",
+   "caught": true,
+   "failed_checks": [
+    "reach",
+    "tip_site"
+   ]
+  },
+  {
+   "task": "intent_quadruped",
+   "fault": "unchanged",
+   "caught": false,
+   "failed_checks": []
+  },
+  {
+   "task": "intent_quadruped",
+   "fault": "FL knee flipped",
+   "caught": true,
+   "failed_checks": [
+    "bends_back"
+   ]
+  },
+  {
+   "task": "intent_quadruped",
+   "fault": "FR hip 10 mm forward",
+   "caught": true,
+   "failed_checks": [
+    "mirror"
+   ]
+  },
+  {
+   "task": "intent_quadruped",
+   "fault": "RL foot site 4 mm up",
+   "caught": true,
+   "failed_checks": [
+    "ground_sites"
+   ]
+  },
+  {
+   "task": "intent_cart",
+   "fault": "unchanged",
+   "caught": false,
+   "failed_checks": []
+  },
+  {
+   "task": "intent_cart",
+   "fault": "right wheel axis flipped",
+   "caught": true,
+   "failed_checks": [
+    "axis_right_wheel"
+   ]
+  },
+  {
+   "task": "intent_cart",
+   "fault": "left axle 3 mm off",
+   "caught": true,
+   "failed_checks": [
+    "mirror",
+    "coaxial_left_wheel_right_wheel",
+    "axle_centred"
+   ]
+  },
+  {
+   "task": "intent_cart",
+   "fault": "left wheel tilted 5 deg",
+   "caught": true,
+   "failed_checks": [
+    "mirror",
+    "coaxial_left_wheel_right_wheel"
+   ]
+  }
+ ]
+}

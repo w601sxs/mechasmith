@@ -1,8 +1,6 @@
 % mechasmith: ICML 2027 submission draft.
 %
-% ICML 2027's author kit is not published yet. The ICML 2026 style files are vendored here as a
-% stand-in. When the 2027 kit is out: drop icml2027.sty/.bst into this folder and change the two
-% lines marked STYLE below. Nothing else should need to change.
+% Style: the official ICML 2027 author kit (icml2027.sty/.bst), vendored unchanged.
 \documentclass{article}
 
 \usepackage{microtype}
@@ -13,7 +11,7 @@
 
 \newcommand{\theHalgorithm}{\arabic{algorithm}}
 
-\usepackage{icml2026} % STYLE: icml2027 (add [accepted] for the camera-ready)
+\usepackage{icml2027} % add [accepted] for the camera-ready
 % tectonic (XeTeX): the style's \RequirePackage{times} has no effect on body text there, so set
 % Times (TeX Gyre Termes) explicitly. pdfLaTeX builds are unaffected.
 \usepackage{iftex}
@@ -40,13 +38,13 @@
 \newcommand{\planned}[1]{\todo[inline,color=orange!25,caption={planned}]{PLANNED: #1}}
 \newcommand{\note}[1]{\todo[color=blue!15,caption={note}]{#1}}
 
-\icmltitlerunning{Connectivity Feedback for Coding Agents that Write Robots}
+\icmltitlerunning{Which Errors in Agent-Written Robot Models Matter?}
 
 \begin{document}
 
 \twocolumn[
-  \icmltitle{Connect, Don't Place: Connectivity Feedback by Construction\\
-    for Coding Agents that Write Robot Models}
+  \icmltitle{Which Errors in Agent-Written Robot Models\\
+    Matter for Robot Learning?}
 
   \begin{icmlauthorlist}
     \icmlauthor{Anonymous Author(s)}{anon}
@@ -68,10 +66,11 @@
 \input{sections/method}
 \input{sections/experiments}
 \input{sections/discussion}
+\input{sections/ai_use}
 \input{sections/impact}
 
 \bibliography{refs}
-\bibliographystyle{icml2026} % STYLE: icml2027
+\bibliographystyle{icml2027}
 
 \newpage
 \appendix

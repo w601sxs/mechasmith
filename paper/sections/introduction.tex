@@ -6,38 +6,48 @@ an MJCF for MuJoCo~\citep{todorov2012mujoco}, a URDF for ROS~\citep{quigley2009r
 Isaac~\citep{makoviychuk2021isaac}. Writing one is slow, expert work, and curated collections such
 as MuJoCo Menagerie~\citep{zakka2022menagerie} exist because good models are scarce. Language
 models have been proposed as robot designers~\citep{stella2023llmdesign} and used to evolve
-morphologies~\citep{ringel2025text2robot,qiu2026robomorph}, but over restricted, hand-built
-parameterisations, and agentic asset generators such as Articraft~\citep{zhou2026articraft} run their default checks at
-rest, and a fifth of its published robots have a joint that loses more than half its declared range
-to a collision (\cref{app:a10k}). A general coding agent asked to write a new model meets the
-problem directly: the formats encode every body as a pose relative to its parent, so one wrong
-offset gives a part that floats, a joint about the wrong axis, or links that overlap at rest, and
-nothing in the file reports it. The agent, otherwise good at fixing what a tool says is
-wrong~\citep{shinn2023reflexion,madaan2023selfrefine,jimenez2024swebench}, has nothing to read
-(\cref{fig:teaser}a), and the interface it writes through determines what it is told, as
-SWE-agent showed for software~\citep{yang2024sweagent}.
+morphologies~\citep{ringel2025text2robot,qiu2026robomorph}, and agents now write articulated assets
+as programs against a domain SDK~\citep{zhou2026articraft}. A model can be wrong in ways that
+loading it does not reveal: the formats encode every body as a pose relative to its parent, so one
+wrong offset gives a part that floats, links that overlap at rest, a joint in the wrong place or an
+axis that points the other way, and nothing in the file reports it (\cref{fig:teaser}).
 
-We take the view that an agent writing a robot needs feedback about connectivity and articulation
-at the point where it makes an error, and we build an interface that supplies it by construction.
-\ms makes three commitments. \textbf{Connect, don't place}: no call takes a part's pose directly;
-a part enters the robot only fastened face to face to a part already placed, attached with a
-checked contact (a shape drawn in world coordinates is admitted only if it touches its base), or as
-the moving side of a joint, and a shape that does not touch what it is attached to raises an
-\code{AttachmentError} naming the gap (\cref{sec:connect}).
-\textbf{Everything derived}: joint anchors, axes, body frames, inertias and actuator limits are
-computed from the connections, the solids and datasheets (\cref{sec:derive}). \textbf{A report,
-not a picture}: a build emits MJCF, URDF and a JSON report of mass, collisions, the usable range of
-each joint with what ends it, and a test matched to the robot class (\cref{sec:report}).
+These errors are of two kinds. A \emph{connectivity} fault makes a model inconsistent: a part
+touches nothing, or two parts occupy the same space. An \emph{intent} fault leaves a consistent
+model of the wrong robot: a knee axis reversed, a joint 20\,mm down its link, a foot contact
+off the sole. Tools for agent-written assets check the first kind: Articraft's harness reports
+floating and overlapping parts to its agent, and connection-based CAD rules them out by
+construction. Benchmarks for generated articulated objects score the second kind with a joint
+metric that folds the axis angle into $[0,\pi/2]$ and accepts 50\,mm of offset~\citep{le2025articulateanything}.
+Whether either check targets the errors that matter for robot learning has not been measured.
 
-Our contributions are as follows: (1) \ms, an authoring library in which parts enter only through
-checked connections and every joint frame is derived, with a report that turns physical validity
-into feedback; (2) six real robots rebuilt from public references, including closed loops,
-thrust-vectoring rotors and torque-controlled legs, each matching its reference's joint axes,
-whose models train walking policies unedited (\cref{sec:fidelity,sec:rl}); (3) 270 coding-agent
-runs and 540 on Articraft-10K prompts, scored by an independent checker, showing that validity
-follows from connectivity feedback by any route (20--21 of 21 runs valid, against 10--13 for raw
-interfaces without it), how far this depends on the contact tolerance, and what each route costs
-in tokens (\cref{sec:agents}); and (4) 159 training runs on a biped and a quadruped showing that a
-flipped axis, a moved joint or a misplaced foot contact gives policies that walk on the faulty
-model and fail on the correct one, faults of intent that construction checks cannot catch
-(\cref{sec:faults}).
+We measure it with three questions. \textbf{Which errors do agents make?} We run a coding agent
+906 times on robot-authoring tasks through four interfaces (raw MJCF, code CAD, the Articraft
+SDK~\citep{zhou2026articraft}, and \ms, a library we built in which a part enters a robot only
+through a contact-checked connection and every joint frame is derived), crossed with four kinds of
+feedback, and score every final model with an independent checker; 96 of the runs use briefs that
+say what each joint does but leave its axis, anchor and direction to the agent (\cref{sec:agents}).
+\textbf{Which checks see them?} We inject 315 faults into exported models and 182 slips into
+design source, and record what loading, the standard joint metric, construction checks and the
+checker catch (\cref{sec:detect}). \textbf{Which change a learned policy?} We train 159 PPO
+policies on faulty biped and quadruped models, with and without dynamics and kinematic
+randomization, and evaluate each on the correct robot (\cref{sec:faults}).
+
+The answers do not line up. Connectivity faults are the errors agents make, and connectivity feedback
+removes almost all of them, an external checker at the lowest cost; yet they do not change a policy trained with
+floor contact only. Intent faults break policies (a flipped knee makes every episode fall on the
+correct robot) and pass loading, the standard joint metric and construction checks, but agents
+almost never make them, even when the brief leaves the geometry to them: three foot sites
+6--7\,mm off in 366 runs, all from \ms, which rules out the harmless kind of error by construction
+(in its CAD solids) and not the harmful one.
+
+Our contributions are: (1) a taxonomy of the faults agents leave in robot models, measured over 906
+runs, with the cost of removing each kind by each feedback channel (\cref{tab:taxonomy,tab:intent});
+(2) evidence from 159 training runs that connectivity faults leave floor-contact policies unchanged
+while intent faults of 10--20\,mm or a reversed axis make them fail, beyond what dynamics or
+kinematic randomization absorbs; (3) evidence that loading, the standard joint metric and
+construction checks pass intent faults, together with a specification check (axis directions,
+bending direction, coplanar and mirrored joint axes, wheel axles, contact and tool sites) that
+catches all 12 faults we inject; and (4) \ms and the checker, released with six robots rebuilt with every joint axis within
+0.7\,mm of a public reference, whose exported models train walking policies unedited
+(\cref{sec:fidelity}).

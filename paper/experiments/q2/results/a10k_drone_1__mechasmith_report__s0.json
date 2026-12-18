@@ -1,0 +1,75 @@
+{
+ "task": "a10k_drone_1",
+ "condition": "mechasmith/report",
+ "seed": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "oracle": false,
+ "wall_s": 185.4,
+ "leak": false,
+ "turns": 12,
+ "input_tokens": 281711,
+ "output_tokens": 18416,
+ "served_by": [
+  "claude-opus-5-5"
+ ],
+ "stop": "end_turn",
+ "tool_calls": {
+  "read_file": 8,
+  "list_files": 1,
+  "write_file": 5,
+  "run": 5
+ },
+ "score": {
+  "task": "a10k_drone_1",
+  "loads": true,
+  "valid": true,
+  "mass_g": 436.7,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "counts": {
+   "revolute": 1,
+   "spinning": 4,
+   "prismatic": 0
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "prop_fl_joint": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "prop_fr_joint": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "prop_bl_joint": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "prop_br_joint": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "camera_tilt": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   }
+  },
+  "reaches_limits": true,
+  "reaches_limits_lenient": true,
+  "valid_lenient": true,
+  "solved": true,
+  "solved_lenient": true
+ }
+}

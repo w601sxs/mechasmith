@@ -100,6 +100,29 @@ The references fail validity, not the joint or mass scores: report those separat
   model after the robot). All 26 flags in the grid are of that kind.
 - Pilot runs (old harness, before the cut-off and paging rules) are in the untracked `runs/`.
 
+## Rescoring and under-specified briefs (2026-12-18, review round 3)
+
+- `rescore.py` rescores every rebuild, specify, held-out and intent run from its workspace. Three
+  scoring fixes: the foot test uses exact mesh vertices (a mesh's bounding box overshot its lowest
+  point and failed five leg runs that were right); joint lines are also measured after the one
+  translation that best aligns a model with its reference (`line_err_mm`; the raw value is
+  `line_err_raw_mm`), because mechasmith lifts a fixed base so it rests on the floor; and the
+  checker ignores zero-area slivers a tessellation can leave inside a hollow part.
+- `make_intent_tasks.py` writes four under-specified briefs (`tasks/intent_*.json`: leg, arm,
+  quadruped, cart) that name each joint and what it does but give no axis, anchor or site.
+  `score.py` checks axis direction (sign only for the wheels), bending direction, coplanar pitch
+  axes, mirrored axis lines, axle centring and site placement (`intent_checks`). `grid_intent.sh` runs 4 conditions x 6 seeds
+  (96 runs); `aggregate_intent.py` writes `table_intent.tex`. Result: 94 of 96 solved; one intent
+  fault (a mechasmith foot site 7 mm above the sole). Articraft is not in this grid.
+- Two mechasmith runs (heldout_hexapod and heldout_gripper3, mechasmith/report s2) had a part whose
+  STL had a hole: OCCT could not mesh one face and `export_stl` skipped it silently. mechasmith's
+  export now refuses such a part with an `AttachmentError`, and the root part and faceted covers
+  are now checked to be in one piece. In a10k_robotic_leg_2 (report s0, s1) and
+  a10k2_shoulderelbowwrist_arm_0 (basic s0) the checker finds a part in pieces the library holds to
+  be one; in the pedestal the loose piece is an internal cavity's open wall.
+- `inject_intent.py` injects 12 known faults into solved intent models: all 12 fail the check
+  (`paper/generated/intent_injection.json`).
+
 ## Not done
 
 - Condition C (the Articraft SDK) is not wired in.

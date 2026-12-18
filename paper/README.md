@@ -14,10 +14,13 @@ make check      # fails while any \planned{...} or \note{...} is left in the tex
 On a headless machine `make results` needs an X server for the renders:
 `MUJOCO_GL=glfw xvfb-run -a -s "-screen 0 1280x1024x24" make results`.
 
-**Style files.** ICML 2027's author kit is not published yet, so the ICML 2026 files are vendored
-here as a stand-in. When the 2027 kit appears, add `icml2027.sty`/`icml2027.bst`, change the two
-lines marked `STYLE` in `main.tex`, and re-read the 2027 call for papers (page limit, impact
-statement, checklist) before submitting. Check the official deadline on icml.cc.
+**Style files.** The official ICML 2027 author kit is vendored unchanged (`icml2027.sty`/`.bst`,
+from `https://media.icml.cc/Conferences/ICML2027/styles/icml2027.zip`, sha256 `d0160e57...823905`).
+ICML 2027 rules: 8 pages of main text (auto-reject above), double-blind review, and two required
+unnumbered sections before the references that do not count toward the limit: an **AI Use
+Statement** (`sections/ai_use.tex`) and an **Impact Statement** (`sections/impact.tex`).
+Deadlines (AoE): abstract 2027-01-14, full paper 2027-01-22; OpenReview opens 2027-01-08. Check
+icml.cc for changes.
 
 ## Contributing
 
@@ -101,6 +104,6 @@ The protocol was scaled down from the first plan. What the paper did instead, an
 - [x] Cut the main text to 8 pages.
 - [ ] Confirm Articraft's NeurIPS 2026 track and proceedings (one source only), and the other
       single-source venues named at the top of `refs.bib`.
-- [ ] Switch to the ICML 2027 style files when they are published (see Build).
+- [x] Switch to the ICML 2027 style files; add the required AI Use Statement (check its wording).
 - [ ] Decide whether "mechasmith", public on PyPI and GitHub, needs renaming for double-blind review.
 - [ ] Optional, for reviewers: a second agent model on Q2; Repair tasks.

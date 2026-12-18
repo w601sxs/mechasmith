@@ -1,0 +1,57 @@
+{
+  "task": "intent_cart",
+  "condition": "mjcf/basic",
+  "seed": 0,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "oracle": false,
+  "wall_s": 39.1,
+  "leak": false,
+  "turns": 4,
+  "input_tokens": 29316,
+  "output_tokens": 3446,
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "stop": "done",
+  "tool_calls": {
+    "list_files": 1,
+    "read_file": 2,
+    "write_file": 1,
+    "run": 1,
+    "done": 1
+  },
+  "score": {
+    "task": "intent_cart",
+    "loads": true,
+    "valid": true,
+    "mass_g": 630.0,
+    "floating": 0,
+    "detached": 0,
+    "overlaps": 0,
+    "split": 0,
+    "ground_site_offsets_mm": {
+      "left_contact": 0.0,
+      "right_contact": 0.0
+    },
+    "mirror_err_mm": [
+      0.0
+    ],
+    "axle_offsets_mm": {
+      "left_wheel": 0.0,
+      "right_wheel": 0.0
+    },
+    "requirements": {
+      "axis_left_wheel": true,
+      "axis_right_wheel": true,
+      "floating": true,
+      "ground_sites": true,
+      "mirror": true,
+      "coaxial_left_wheel_right_wheel": true,
+      "axle_centred": true,
+      "continuous": true
+    },
+    "solved": true
+  },
+  "rescored": "2026-12-18: exact-vertex foot test; joint lines aligned for placement"
+}

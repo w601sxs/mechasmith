@@ -1,0 +1,48 @@
+{
+  "task": "intent_arm",
+  "condition": "codecad/checker",
+  "seed": 0,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "oracle": false,
+  "wall_s": 115.0,
+  "leak": false,
+  "turns": 8,
+  "input_tokens": 69731,
+  "output_tokens": 9205,
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "stop": "done",
+  "tool_calls": {
+    "list_files": 1,
+    "read_file": 4,
+    "write_file": 2,
+    "run": 1,
+    "check": 1,
+    "done": 1
+  },
+  "score": {
+    "task": "intent_arm",
+    "loads": true,
+    "valid": true,
+    "mass_g": 479.0,
+    "floating": 0,
+    "detached": 0,
+    "overlaps": 0,
+    "split": 0,
+    "reach_mm": 288.8,
+    "tip_offset_mm": -0.0,
+    "requirements": {
+      "fixed_base": true,
+      "hinges": true,
+      "reach": true,
+      "axis_base_yaw": true,
+      "parallel": true,
+      "horizontal": true,
+      "tip_site": true
+    },
+    "solved": true
+  },
+  "rescored": "2026-12-18: exact-vertex foot test; joint lines aligned for placement"
+}

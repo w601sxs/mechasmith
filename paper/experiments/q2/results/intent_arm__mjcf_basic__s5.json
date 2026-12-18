@@ -1,0 +1,47 @@
+{
+  "task": "intent_arm",
+  "condition": "mjcf/basic",
+  "seed": 5,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "oracle": false,
+  "wall_s": 74.4,
+  "leak": false,
+  "turns": 4,
+  "input_tokens": 21277,
+  "output_tokens": 7517,
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "stop": "done",
+  "tool_calls": {
+    "list_files": 1,
+    "read_file": 2,
+    "write_file": 1,
+    "run": 1,
+    "done": 1
+  },
+  "score": {
+    "task": "intent_arm",
+    "loads": true,
+    "valid": true,
+    "mass_g": 161.1,
+    "floating": 0,
+    "detached": 0,
+    "overlaps": 0,
+    "split": 0,
+    "reach_mm": 279.1,
+    "tip_offset_mm": 0.0,
+    "requirements": {
+      "fixed_base": true,
+      "hinges": true,
+      "reach": true,
+      "axis_base_yaw": true,
+      "parallel": true,
+      "horizontal": true,
+      "tip_site": true
+    },
+    "solved": true
+  },
+  "rescored": "2026-12-18: exact-vertex foot test; joint lines aligned for placement"
+}

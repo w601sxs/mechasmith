@@ -1,10 +1,28 @@
-\section{\ms}
+\section{Faults, checks and interfaces}
 \label{sec:method}
 
-A design is one Python file exposing a \code{build(p)} function decorated with \code{@design},
-which declares typed parameters with ranges and named poses. It returns a \code{Robot}. All units
-are millimetres and radians in one world frame at the home pose (x forward, y left, z up).
-\Cref{fig:gallery} shows the bundled designs.
+\paragraph{Fault kinds.} We sort what can be wrong with a robot model by what it would take to see
+it. \emph{Connectivity} faults make the model inconsistent and are visible in the model alone: a
+part or body that touches nothing it is attached to, a solid split into pieces, two parts
+overlapping at rest. \emph{Articulation} faults are visible by moving it: a joint driven into
+another part before its declared limit. \emph{Intent} faults are consistent models of the wrong
+robot and are visible only against a reference or specification: an axis reversed or tilted, a
+joint or contact in the wrong place, a wrong mass. \emph{Specification} faults omit something the
+brief asks for, such as a joint type.
+
+\paragraph{The independent checker.} An independent checker (\cref{app:checker}) reads only an
+exported MJCF, uses exact mesh geometry, shares no code with \ms, and was fixed before the agent
+runs except for one later correction that ignores zero-area slivers (\cref{app:intent}). Two parts are connected if their surfaces lie within 0.2\,mm in the same or a parent body, or a
+hinge axis passes within 3\,mm of both; it reports floating parts (not connected to the root),
+detached bodies, split bodies and overlaps over 1\,mm$^3$, sweeps each joint over its range, and
+compares joints with a reference by the joint metric of~\citet{le2025articulateanything} plus axis
+sign. It raises no flag on our eight designs and flags 5 of 6 MuJoCo Menagerie references, for small
+overlaps and, in the G1, floating visual parts (\cref{tab:calibrate}).
+
+\paragraph{\ms.} The fourth interface is a library we built to rule out connectivity faults by
+construction. A design is one Python file whose \code{build(p)} declares typed parameters with
+ranges and returns a robot; units are millimetres and radians in one world frame at the home pose
+(\cref{fig:gallery} shows the bundled designs).
 
 \begin{figure*}[t]
   \centering
@@ -14,57 +32,25 @@ are millimetres and radians in one world frame at the home pose (x forward, y le
   \label{fig:gallery}
 \end{figure*}
 
-\subsection{Connections}
-\label{sec:connect}
-A \emph{connector} is a frame on a part's surface whose $z$ axis is the outward normal and $x$ the
-reference direction. Its position is checked to lie on the part's surface when it is declared.
-Parts are placed only by connection, root outward:
-\begin{itemize}
-\item \code{fasten(a, b, spin, at)} places $b$ so that its connector faces $a$'s, with
-  normals opposed; \code{spin} fixes the free rotation about the normal and \code{at} slides
-  the contact along $a$'s face (checked to stay on it).
-\item \code{attach(base, part)} admits a shape drawn in world coordinates (a shell, a cover) only
-  if it touches \code{base}; otherwise it raises an error reporting the gap.
-\item \code{joint(name, actuator, range)} makes a placed servo or motor the joint between its
-  case and its output; \code{hinge} adds an unactuated pin whose axis must pass through both
-  parts, and a hinge between parts already connected closes a kinematic loop; \code{slide} adds a
-  prismatic joint whose part must touch its rail at home and at both ends of its travel.
-\item Higher-level constructors are built from these: \code{link} draws a printed link around a
-  servo, cut clear of its swept volume and pocketed for the next one; \code{chain} builds a limb
-  from a joint table; \code{rotor} adds thrust and reaction torque.
-\end{itemize}
-Because placement is computed and contact is checked at each call, every registered part is
-reachable from the root through connections whose contact condition held at home when they were
-made, and \code{robot()} exports only those parts (a short induction over calls,
-\cref{app:invariant}); re-connecting a placed part must agree with its pose. This property concerns
-reachability only, not whether an axis points where the author meant, interference between parts
-that are not connected (which the report checks), or derived geometry (\cref{sec:discussion}).
+\paragraph{Connections.}\label{sec:connect} No call takes a part's pose. A part enters the robot
+only by \code{fasten} (its connector, a frame on its surface, placed face to face with one on a part
+already placed), by \code{attach} (a shape drawn in world coordinates, admitted only if it touches
+its base; otherwise an \code{AttachmentError} reports the gap), or as the moving side of a
+\code{joint} (a placed servo or motor), \code{hinge} (a pin whose axis must pass through both parts;
+between parts already connected it closes a loop) or \code{slide} (whose part must touch its rail
+across its travel). \code{link}, \code{chain} and \code{rotor} build printed links, limbs from a
+joint table, and thrusters from these. Every exported part is therefore reachable from the root
+through connections whose contact held when they were made (\cref{app:invariant}); this says
+nothing about whether an axis or a placement is the intended one.
 
-\subsection{Derivation}
-\label{sec:derive}
-\code{robot()} contracts rigidly connected parts into links and splits them at joints, giving the
-kinematic tree. Joint anchors and axes come from the actuator frames; inertias from the solids at a
-material density and, for printed parts, an infill model fitted to measured masses; actuator gains,
-armature and limits from datasheets (armature $=$ rotor inertia $\times$ (gear ratio)$^2$).
-\code{mirror} with prefixes \code{left\_} and \code{right\_} produces the other side under an explicit axis convention,
-since vendors differ in whether mirrored joints keep or flip their axes.
-
-\subsection{The build report}
-\label{sec:report}
-A build writes MJCF, URDF, an MJX variant with primitive collisions, renders and a JSON report:
-\begin{itemize}
-\item \textbf{Mass} per body and total.
-\item \textbf{Interference}: overlapping part pairs at home, and for every joint a sweep over its
-  declared range reporting the usable interval and the first colliding pair at each end.
-\item \textbf{Class test}: floating-base robots must hold \code{home} for 3\,s on actuator PD alone
-  (reporting settled pitch, the weakest actuator and a stiffness ratio); rotorcraft are trimmed,
-  disturbed by $10^\circ$ and must recover in closed loop; fixed-base arms report actuator load at
-  full reach with a payload.
-\end{itemize}
-Every parameter override is validated against its declared range before building.
-\Cref{fig:loop} shows both kinds of feedback on the smallest bundled design: an error at the
-call that places a part wrongly, and a report entry for a part that is placed correctly but is too
-small for its joint's range.
+\paragraph{Derivation and report.}\label{sec:derive}\label{sec:report} Joint anchors and axes come
+from the actuator frames, inertias from the solids (with an infill model for printed parts), and
+actuator gains, armature and limits from datasheets; \code{mirror} builds the other side under an
+explicit axis convention. A build writes MJCF, URDF, an MJX variant with primitive collisions,
+renders and a JSON report: mass per body, overlapping parts at home, for every joint the usable
+part of its declared range and the first colliding pair at each end, and a class test (a floating
+base must stand on actuator PD for 3\,s, a rotorcraft must recover from a $10^\circ$ disturbance, an
+arm reports actuator load at full reach). \Cref{fig:loop} shows both kinds of feedback.
 
 \begin{figure}[t]
 \centering

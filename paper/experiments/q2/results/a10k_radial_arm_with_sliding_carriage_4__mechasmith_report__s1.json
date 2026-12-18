@@ -1,0 +1,61 @@
+{
+ "task": "a10k_radial_arm_with_sliding_carriage_4",
+ "condition": "mechasmith/report",
+ "seed": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "oracle": false,
+ "wall_s": 40.2,
+ "leak": false,
+ "turns": 5,
+ "input_tokens": 57396,
+ "output_tokens": 2864,
+ "served_by": [
+  "claude-opus-5-5"
+ ],
+ "stop": "done",
+ "tool_calls": {
+  "read_file": 5,
+  "list_files": 1,
+  "write_file": 1,
+  "run": 1,
+  "done": 1
+ },
+ "score": {
+  "task": "a10k_radial_arm_with_sliding_carriage_4",
+  "loads": true,
+  "valid": true,
+  "mass_g": 10974.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "counts": {
+   "revolute": 1,
+   "spinning": 0,
+   "prismatic": 1
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "arm_swing": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "carriage_slide": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   }
+  },
+  "reaches_limits": true,
+  "reaches_limits_lenient": true,
+  "valid_lenient": true,
+  "solved": true,
+  "solved_lenient": true
+ }
+}

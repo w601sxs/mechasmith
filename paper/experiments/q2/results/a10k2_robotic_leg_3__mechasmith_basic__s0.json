@@ -1,0 +1,66 @@
+{
+  "task": "a10k2_robotic_leg_3",
+  "condition": "mechasmith/basic",
+  "seed": 0,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "oracle": false,
+  "wall_s": 157.4,
+  "leak": false,
+  "turns": 12,
+  "input_tokens": 215012,
+  "output_tokens": 10776,
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "stop": "done",
+  "tool_calls": {
+    "read_file": 9,
+    "list_files": 2,
+    "write_file": 4,
+    "run": 3,
+    "done": 1
+  },
+  "score": {
+    "task": "a10k2_robotic_leg_3",
+    "loads": true,
+    "valid": true,
+    "mass_g": 107.1,
+    "floating": 0,
+    "detached": 0,
+    "overlaps": 0,
+    "split": 0,
+    "counts": {
+      "revolute": 3,
+      "spinning": 0,
+      "prismatic": 0
+    },
+    "requirements": {
+      "rotary": true,
+      "spinning": true,
+      "prismatic": true
+    },
+    "sweep": {
+      "hip": {
+        "usable_fraction": 1.0,
+        "usable_fraction_lenient": 1.0,
+        "blocked_by": []
+      },
+      "knee": {
+        "usable_fraction": 1.0,
+        "usable_fraction_lenient": 1.0,
+        "blocked_by": []
+      },
+      "ankle": {
+        "usable_fraction": 1.0,
+        "usable_fraction_lenient": 1.0,
+        "blocked_by": []
+      }
+    },
+    "reaches_limits": true,
+    "reaches_limits_lenient": true,
+    "valid_lenient": true,
+    "solved": true,
+    "solved_lenient": true
+  }
+}

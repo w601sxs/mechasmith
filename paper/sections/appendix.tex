@@ -1,3 +1,35 @@
+\section{The bundled designs and the Articraft-10K comparison}
+\label{app:figs}
+
+\begin{table*}[t]
+  \centering
+  \caption{The bundled designs, from their build reports. LoC: non-blank, non-comment lines of the
+  design file. $\Delta m$: total mass against the reference model (omitted where there is no
+  independent reference; the G1's link masses are taken from its reference as budgets). Ref.\
+  lines: non-blank lines of the reference MJCF (robot files only). Axis line: largest distance
+  between a joint's axis line and the reference's, at the zero pose. Coll.:
+  overlapping part pairs at home. Full range: joints whose sweep reaches both declared limits;
+  the limits found are physical self-contacts (gripper pads meeting at closure, left and right
+  feet meeting at full abduction, the SO-101 elbow stopping at 2.36\,rad as the reference's
+  does). Test: the class test of \cref{sec:report}; Microduck's reference model also fails the
+  actuator-only stand test at its real mass.}
+  \label{tab:designs}
+  \small\setlength{\tabcolsep}{4pt}
+  \input{generated/table_designs}
+\end{table*}
+
+\begin{table}[t]
+\caption{Prompts from Articraft-10K: runs solved (valid, has the joints the prompt asks for, and
+every joint reaches its declared limits in a sweep) out of two per prompt, and the dataset's own
+asset for each prompt. Strict: the independent checker; lenient: Articraft's overlap tolerances
+and the overlaps and isolated parts its program declares allowed. \ms's slide runs are after
+\code{slide} was added.}
+\label{tab:a10k}
+\centering\small
+\input{generated/table_a10k_q2}
+\end{table}
+
+\clearpage
 \section{Per-robot iteration records}
 \label{app:iterations}
 Four of the designs were built in two rounds: a first version written with the library as it
@@ -68,7 +100,16 @@ therefore adds at most one vertex, joined by a checked edge to a vertex already 
 root, and a failed call leaves $G_k$ unchanged. Higher-level constructors (\code{link},
 \code{chain}, \code{rotor}) are compositions of these calls and inherit the invariant. As a
 consequence, a model with a floating part or with a body detached from its parent cannot be
-expressed, whereas a raw MJCF file admits both without complaint. Interference between parts that are \emph{not}
+expressed, whereas a raw MJCF file admits both without complaint. The invariant is over the CAD solids; the
+exported mesh must keep it, and in two agent runs it did not, because the CAD kernel left one face
+of a part unmeshed and the mesh writer skipped it silently, opening a hole that splits the mesh.
+The export now checks that every face is meshed, tries the kernel's shape healing once, and
+otherwise raises \code{AttachmentError} naming the part; the bundled designs build unchanged. The
+root part and faceted covers are now also checked to be in one piece. In three Articraft-10K runs
+the checker still finds a \ms part in pieces that the library holds to be one; in the one we
+inspected the loose piece is the open wall of an internal cavity, which the checker's cavity rule
+misses.
+Interference between parts that are \emph{not}
 connected is a separate property, which the build report checks (\cref{sec:report}) rather than
 the construction ruling it out.
 
@@ -189,7 +230,7 @@ r: \code{report}; n: \code{native}.}
 joint axis about a fixed perpendicular (180\textdegree{} negates it), an anchor shift moves the
 child body and its subtree along the link, a centre-of-mass shift moves the body's inertial frame
 forward, a mass scale multiplies mass and inertia, and a foot offset moves the sole's collision
-geometry forward. Each faulty model trains the PPO configuration of \cref{sec:rl} (four hidden
+geometry forward. Each faulty model trains one PPO configuration (four hidden
 layers of 128 units, discount 0.97, learning rate $3\times10^{-4}$, 8192 environments,
 $3\times10^8$ steps, 1000-step episodes with a random push of up to 0.05\,m/s every 150 steps) for seeds 0--2, once without
 and once with domain randomization (per environment: every body's mass scaled by
@@ -229,9 +270,10 @@ whose zero pose differs from Menagerie's, so it is not an answer to that task.
 20 of 21 give stratified $p = 0.021$ and $p = 0.002$; it uses 0.37--0.38\,M input tokens per run. Its other
 failures without checks are 4 floating parts on one SO-ARM100 and one overlap on the leg; its one
 failure with its own signals is an overlap on the G1. The SO-101 is not solved in any of its six
-\code{basic} runs in either raw interface. The \ms failures on the leg, and the one code-CAD
-failure with the checker, put the \code{foot} site at the middle of the sole's thickness,
-1.5--15.7\,mm above its lowest point. On the held-out robots, the raw MJCF failures have 8
+\code{basic} runs in either raw interface. The two \ms failures on the leg put the \code{foot}
+site 6.0 and 7.0\,mm above the sole's lowest point. Scored with exact mesh vertices: an earlier
+version of our scorer took a mesh's lowest point from its bounding box, which overshoots, and
+failed five more leg runs. On the held-out robots, the raw MJCF failures have 8
 floating parts on one arm and 12 on one gripper, and every run gets every joint right; briefs that
 list every anchor and mass of a robot made of simple shapes are too easy to separate the
 interfaces. The held-out hexapod's legs leave the body at 35, 90 and 145\textdegree, and the
@@ -246,6 +288,40 @@ tokens. Conditions as in \cref{tab:agents}.}
 \centering\small
 \input{generated/table_q2_heldout}
 \end{table}
+
+\section{Under-specified briefs}
+\label{app:intent}
+The four briefs (\code{paper/experiments/q2/make\_intent\_tasks.py}) give the frame convention
+(x forward, y left, z up), the servo or wheel sizes, the joint names and what each joint does, and
+nothing about axes, anchors or site positions. The \emph{leg} hangs five joints from a fixed
+pelvis block (\code{hip\_yaw}, \code{hip\_roll}, \code{hip\_pitch}, \code{knee},
+\code{ankle\_pitch}; ``the knee must bend the way a human knee does''; straight and vertical at
+zero; a \code{foot} site at the centre of the sole's underside). The \emph{arm} has four joints
+(\code{base\_yaw} and three pitch joints), points straight up at zero and reaches 250\,mm with a
+\code{tool} site at the fingertip. The \emph{quadruped} has a floating base, three joints per leg
+(abduction, flexion, and a knee ``so that the foot moves backward as the knee flexes''), a foot site
+per leg, and mirrored sides standing on flat ground. The \emph{cart} has two continuous wheel joints
+on which ``the same positive velocity must drive the robot straight forward'', contact sites under
+the wheels, and a caster.
+
+\paragraph{Checks.} At the zero pose, from the exported MJCF and nothing from \ms: each named axis
+along its intended world direction within 5\textdegree{} (signed for the wheels, either sign
+elsewhere); pitch axes parallel and horizontal; flexing a knee to its larger range limit moves its
+foot site backward by at least 10\,mm; the leg's three pitch axes in one vertical plane (within
+5\,mm in x); left and right axis lines mirror images within 2\,mm (in the trunk frame for a
+floating base); the wheel axes collinear (2\textdegree, 1\,mm) and through the centre of their wheel's
+geometry within 0.5\,mm; continuous wheel joints; contact and foot sites within 1\,mm of the model's
+lowest point (exact mesh vertices); the tool site within 5\,mm of the highest point. Injected into
+solved models (\code{inject\_intent.py}, \code{generated/intent\_injection.json}), all 12 faults fail
+the check: a flipped knee on the leg and the quadruped, a 10\textdegree{} hip-roll or elbow tilt, a
+4--5\,mm foot-site offset on each, a 20\,mm tool-site offset, a 15\,mm knee and a 10\,mm hip shift, a
+flipped wheel axis, a 3\,mm axle offset and a 5\textdegree{} wheel tilt; the unchanged models pass.
+
+\paragraph{Results.} Of 96 runs, 94 are solved. The two failures are a raw-MJCF cart with two
+floating parts (\code{basic} feedback) and a \ms leg whose \code{foot} site is 7.0\,mm above the
+sole. Five \ms quadrupeds were first scored invalid because their hollow trunk's mesh carried
+zero-area slivers from tessellation, which our checker counted as loose pieces; the checker now
+drops patches of zero area, which changed no other run. The Articraft SDK is not in this grid.
 
 \section{Fault detection details}
 \label{app:detect}

@@ -1,0 +1,106 @@
+{
+ "runs": {
+  "codecad/checker": 24,
+  "mechasmith/report": 24,
+  "mjcf/basic": 24,
+  "mjcf/checker": 24
+ },
+ "counts": {
+  "codecad/checker": {
+   "intent": 0
+  },
+  "mechasmith/report": {
+   "intent": 1,
+   "site": 1
+  },
+  "mjcf/basic": {
+   "intent": 0,
+   "connect": 1
+  },
+  "mjcf/checker": {
+   "intent": 0
+  }
+ },
+ "solved": {
+  "codecad/checker": 24,
+  "mechasmith/report": 23,
+  "mjcf/basic": 23,
+  "mjcf/checker": 24
+ },
+ "per_task": {
+  "intent_arm": {
+   "codecad/checker": "6/6",
+   "mechasmith/report": "6/6",
+   "mjcf/basic": "6/6",
+   "mjcf/checker": "6/6"
+  },
+  "intent_cart": {
+   "codecad/checker": "6/6",
+   "mechasmith/report": "6/6",
+   "mjcf/basic": "5/6",
+   "mjcf/checker": "6/6"
+  },
+  "intent_leg": {
+   "codecad/checker": "6/6",
+   "mechasmith/report": "5/6",
+   "mjcf/basic": "6/6",
+   "mjcf/checker": "6/6"
+  },
+  "intent_quadruped": {
+   "codecad/checker": "6/6",
+   "mechasmith/report": "6/6",
+   "mjcf/basic": "6/6",
+   "mjcf/checker": "6/6"
+  }
+ },
+ "requirement_failures": {
+  "intent_arm": {
+   "fixed_base": 0,
+   "hinges": 0,
+   "reach": 0,
+   "axis_base_yaw": 0,
+   "parallel": 0,
+   "horizontal": 0,
+   "tip_site": 0
+  },
+  "intent_cart": {
+   "axis_left_wheel": 0,
+   "axis_right_wheel": 0,
+   "floating": 0,
+   "ground_sites": 0,
+   "mirror": 0,
+   "coaxial_left_wheel_right_wheel": 0,
+   "axle_centred": 0,
+   "continuous": 0
+  },
+  "intent_leg": {
+   "fixed_base": 0,
+   "axis_hip_yaw": 0,
+   "axis_hip_roll": 0,
+   "axis_hip_pitch": 0,
+   "axis_knee": 0,
+   "axis_ankle_pitch": 0,
+   "ground_sites": 1,
+   "bends_back": 0,
+   "vertical_line": 0
+  },
+  "intent_quadruped": {
+   "floating": 0,
+   "axis_FL_hip_abduct": 0,
+   "axis_FR_hip_abduct": 0,
+   "axis_RL_hip_abduct": 0,
+   "axis_RR_hip_abduct": 0,
+   "axis_FL_hip_flex": 0,
+   "axis_FR_hip_flex": 0,
+   "axis_RL_hip_flex": 0,
+   "axis_RR_hip_flex": 0,
+   "axis_FL_knee": 0,
+   "axis_FR_knee": 0,
+   "axis_RL_knee": 0,
+   "axis_RR_knee": 0,
+   "ground_sites": 0,
+   "bends_back": 0,
+   "mirror": 0
+  }
+ }
+}

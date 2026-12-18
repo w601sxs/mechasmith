@@ -1,106 +1,45 @@
 \section{Experiments}
 \label{sec:experiments}
 
-We ask four questions. \textbf{Q1}: can the language express real robots faithfully
-(\cref{sec:fidelity})? \textbf{Q2}: what do coding agents need to build valid robots, and how does
-construction by connection compare with an external checker (\cref{sec:agents})? \textbf{Q3}:
-which authoring faults matter for learning (\cref{sec:faults})? \textbf{Q4}: are its models usable for learning without editing
-(\cref{sec:rl})?
-
-\subsection{Q1: Rebuilding real robots}
-\label{sec:fidelity}
-Each of the six reference designs was built by matching a public reference model through rounds of
-implement, critique, improve and rebuild; when a robot needed something the API could not express
-(closed loops for the gripper, thrust for the quadrotor, torque motors for the quadruped), the
-library was extended rather than the design worked around (\cref{app:iterations}).
-\Cref{tab:designs} is generated from the build reports.
-
-\begin{table*}[t]
-  \centering
-  \caption{The bundled designs, from their build reports. LoC: non-blank, non-comment lines of the
-  design file. $\Delta m$: total mass against the reference model (omitted where there is no
-  independent reference; the G1's link masses are taken from its reference as budgets). Ref.\
-  lines: non-blank lines of the reference MJCF (robot files only). Axis line: largest distance
-  between a joint's axis line and the reference's, at the zero pose. Coll.:
-  overlapping part pairs at home. Full range: joints whose sweep reaches both declared limits;
-  the limits found are physical self-contacts (gripper pads meeting at closure, left and right
-  feet meeting at full abduction, the SO-101 elbow stopping at 2.36\,rad as the reference's
-  does). Test: the class test of \cref{sec:report}; Microduck's reference model also fails the
-  actuator-only stand test at its real mass.}
-  \label{tab:designs}
-  \small\setlength{\tabcolsep}{4pt}
-  \input{generated/table_designs}
-\end{table*}
-
-Every joint of the six rebuilt designs lies on its reference's axis: the largest distance between
-an axis line and the reference's is 0.7\,mm (Microduck's head roll), the axis angles agree to
-within 0.05\textdegree{} and no axis has its sign flipped (\code{scripts/compare\_joints.py};
-floating bases are first aligned by the one translation that best fits the axis lines, since a
-root frame is a convention). Mass agrees to within 6.2\% for the five designs with an independent
-reference. The design files take 62--244 lines (vs.\ 124--331 lines of reference MJCF, which
-leaves the geometry to meshes).
-
-\subsection{Which checks see authoring faults?}
-\label{sec:detect}
-An independent checker (\cref{app:checker}) reads only the exported MJCF, uses exact mesh
-geometry, shares no code with \ms, and was fixed before the runs below; it raises no flag on our
-eight designs (\cref{tab:calibrate}). We ask what catches a fault in a raw MJCF model, and what
-catches the same kinds of slip made in \ms source (\cref{app:detect} has the tables).
-
-\paragraph{Faults in the model.} We move a part off its mount, move a joint with its subtree, or
-tilt or flip a joint axis in each design's exported model (315 faulty models). MuJoCo compiles all
-of them. The joint metric used for generated articulated objects~\citep{le2025articulateanything},
-which folds the axis angle into $[0,\pi/2]$ and accepts 50\,mm of axis offset, catches every
-15\textdegree{} tilt and nothing else: it passes every flipped axis, every 5\textdegree{} tilt and
-every joint moved by up to 10\,mm. The checker's geometry tests catch 60--77\% of moved joints and
-40--57\% of moved parts; the rest move within clearance or into a part of the same body.
-
-\paragraph{Slips in \ms source.} In \ms a pose, anchor or axis is derived rather than written, so
-these exact edits cannot be made; the corresponding slips are edits to the design's Python. We
-mutate each design at random sites: a direction vector tilted by 5 or 15\textdegree{} or negated,
-or a coordinate changed by 1, 3 or 10\,mm (182 mutants that change the robot; \cref{tab:mutate}).
-\ms's checks reject 25\% of negated directions and 13--15\% of tilts at build time and the report
-flags another 25--33\%, but 85--91\% of changed numbers build clean and raise no flag, as do 10 of
-the 20 negated directions, 8 of which reverse a joint's axis (3--6\% of number changes break the program
-rather than the robot and are counted apart). None of these slips leaves a model inconsistent: all
-11 mutants the independent geometry tests flagged were already flagged by \ms's report. What remains is a consistent robot that is not the intended one, such as a link
-3\,mm longer or a knee that bends the other way, which only a reference or a written specification
-can expose, and which is how Q2 scores agents; \ms thus turns consistency faults into intent
-faults, and a reversed axis, the most harmful fault in \cref{sec:faults}, is among them.
-
-\subsection{Q2: Coding agents designing robots}
+\subsection{Which errors do agents make?}
 \label{sec:agents}
 \input{sections/fig_q2}
+
 \paragraph{Tasks.} Five \emph{rebuild} tasks give a reference's published numbers, read from its
 Menagerie model (joint names, types, axes, anchors and ranges, actuators, link masses and overall
 extent), but not its file or meshes: SO-101, SO-ARM100, Robotiq 2F-85, Go2, G1. Two
 \emph{specify} tasks have no public answer: a 4-DoF arm with reach and mass limits, and a 5-DoF
-leg with named joint axes and a foot site. Three \emph{held-out} rebuild tasks use robots written
-for this study that exist nowhere public, so recall cannot help: an 18-DoF hexapod with most pitch
-axes off the coordinate axes, a 6-DoF arm on a base tilted by 20\textdegree, and a three-finger
-gripper.
+leg whose \code{foot} site must be the lowest point of its sole. Three \emph{held-out} rebuild tasks
+use robots written for this study that exist nowhere public (an 18-DoF hexapod, a 6-DoF arm on a
+tilted base, a three-finger gripper). We also take 45 robot prompts from
+Articraft-10K~\citep{zhou2026articraft}, which state requirements in words, and 45 fresh ones with
+our library frozen (\cref{app:a10k2}). Four \emph{under-specified} tasks (a biped leg, a desk
+arm, a quadruped, a two-wheeled cart) name each joint and say what it must do (``the knee must
+bend the way a human knee does'', ``the same positive velocity on both wheel joints must drive the
+robot straight forward'') but give no axis, anchor or site position (\cref{app:intent}).
 
 \paragraph{Conditions.} One model (Claude Opus 5.5), prompt scaffold, tool set and budget (60
-turns), with four interfaces crossed with feedback. The agent writes raw MJCF, code CAD (build123d
-parts and a hand-written MJCF), a \ms design, or a program against the Articraft
-SDK~\citep{zhou2026articraft}. It gets a \code{run} tool that says whether the deliverable builds
-and loads (\code{basic}), that plus the independent checker as a tool (\code{checker}), or the
-interface's own checks: \ms's report (\code{report}) or Articraft's compile signals for floating
-groups, disconnected pieces and overlaps (\code{native}), as Articraft gives its own agent.
-Comparing interfaces at equal feedback separates the value of construction by connection from
-that of the checks. Examples of the robot being rebuilt are withheld; each of the 9 conditions
-is sampled three times per task (270 runs; protocol and prompt in \cref{app:protocol}). Since
-\ms's \code{basic} build already raises \code{AttachmentError} with the gap size, its like-for-like
-comparison is a raw interface with \code{checker}.
+turns). The agent writes raw MJCF, code CAD (build123d parts and a hand-written MJCF), a \ms
+design, or a program against the Articraft SDK. It gets a \code{run} tool that says whether the
+deliverable builds and loads (\code{basic}), that plus the checker as a tool (\code{checker}), or
+the interface's own signals: \ms's report (\code{report}) or Articraft's compile signals for floating
+groups, disconnected pieces and overlaps (\code{native}). \ms's \code{basic} build already raises
+\code{AttachmentError}, so it supplies connectivity feedback by construction. Each of the 9
+conditions is sampled three times per task (270 runs); on Articraft-10K prompts, \ms and the SDK run
+twice per prompt with their own signals, and on the fresh set also with \code{basic} feedback and
+with \ms's joint sweep added to the SDK (540 runs; \cref{app:protocol}). The under-specified tasks
+run raw MJCF with \code{basic} and \code{checker} feedback, code CAD with the checker and \ms with
+its report, six times each (96 runs).
 
-\paragraph{Metrics.} The independent checker scores the MJCF every run ends with: valid (loads; no
-floating part, detached body, split body or overlap among the visual geometry, at a 0.2\,mm touch
-tolerance; \cref{app:checker}), the joint metric of~\citet{le2025articulateanything} plus axis
-sign, mass error, and the specify tasks' requirements. A rebuild is solved if the model is valid,
-every reference joint succeeds with the right sign, and the mass is within 10\%. We also rescore
-every run at 1 and 2\,mm, by MuJoCo's own contacts at home, and at 10 and 5\,mm joint-line
-thresholds (\cref{tab:sensitivity}); tests are exact and stratified by task, with task-cluster
-bootstrap intervals.
+\paragraph{Scoring.} The checker scores the MJCF every run ends with. A rebuild is \emph{solved} if
+the model is valid, every reference joint succeeds with the right sign, and the mass is within
+10\%; a specify or prompt task if it is valid and meets its requirements, and for prompts if every
+joint also reaches its declared limits; an under-specified task if it is valid and its joints'
+axes, signs, bending directions, lines, symmetry and sites are what the brief describes. Joint
+lines are compared after the one translation that best aligns a model with its reference, since
+where a fixed base stands is arbitrary. We rescore every run at 1 and 2\,mm, by the contacts MuJoCo
+computes at home, and at 10 and 5\,mm joint-line thresholds (\cref{tab:sensitivity}). Tests are
+exact and stratified by task.
 
 \begin{table*}[t]
 \caption{Agent study: runs solved out of three per task and condition, and per condition the runs
@@ -113,86 +52,107 @@ signals. Claude Opus 5.5, 60 turns.}
 \input{generated/table_q2}
 \end{table*}
 
-\paragraph{Results.} Every condition with connectivity feedback solves 19--21 of 21 runs and the
-Articraft SDK without its checks 18, while raw MJCF and code CAD without the checker solve 10 and 12
-(\cref{tab:agents}). Raw MJCF with the checker solves 21 and \ms with build feedback alone 20
-(stratified $p = 1.0$; difference $-0.05$, 95\% CI $[-0.14, 0]$), at 0.10 vs.\ 0.88\,M input tokens per
-solved run, since \ms runs spend 14.5--18.5 turns reading the library's documentation and examples
-(vs.\ 5.1--7.4). Without the checker, raw interfaces fail on validity rather than on joints or mass:
-18 of their 19 invalid models have floating or detached parts (up to 41 floating geometries on one
-G1; \cref{fig:teaser,fig:q2examples}), which loading in MuJoCo does not reveal ($p = 0.002$ and
-$0.010$ against \ms). This gap depends on how contact is read (\cref{tab:sensitivity}): raw MJCF
-solves 15 of 21 at a 1\,mm tolerance ($p = 0.11$) and 17 at 2\,mm ($p = 0.38$), and judged by the
-contacts MuJoCo computes at home, where a floating visual part has no effect, it solves 21, \ms 16--19
-and code CAD with the checker 15: the collision proxies of CAD-built models interpenetrate in 7
-Robotiq grippers (across the closed loop) and 4 G1s. Tightening the
-joint-line threshold to 10\,mm changes only \ms with its report (19 to 17, two runs at 37 and
-44\,mm median line error); every raw-MJCF joint lies within 2\,mm. \ms's report does not improve on
-\code{basic} (19 vs.\ 20), and the Articraft SDK solves 20 of 21 with its own signals at about half
-\ms's tokens per solved run, failing without them in the raw interfaces' way (20 floating parts on
-one Go2). \ms's remaining failure puts the leg's \code{foot} site inside the sole. On the held-out
-robots (\cref{tab:heldout}) raw MJCF with \code{basic} feedback solves 7 of 9, failing on floating
-parts, and every other condition 9 of 9 except \ms with its report (7 of 9, cylinders tangent along a
-line that split once meshed), so recall does not explain the rebuild results.
+\begin{table*}[t]
+\caption{The faults left in the final models of the 810 agent runs on fully specified briefs, by interface. In the agent
+study each cell gives runs without connectivity feedback (\code{basic}) / with it (\code{checker} or
+\code{native}); every \ms condition has it by construction. Articraft-10K columns pool the SDK with
+its own signals and with \ms's sweep, and \ms with \code{basic} feedback and its report. A run can
+have several faults; \cref{tab:agents} gives solve rates. Last column: fall rate on the correct
+Microduck of policies trained on a model with the matching injected fault (3/10/20\,mm where three
+values; \cref{sec:faults}). $^a$Training collides the robot only with the floor; agent-written Go2
+models that fail the check train policies that walk without falling (\cref{app:q3b}). $^b$Knee axis
+flipped; a 15\textdegree{} tilt gives 0.00. $^c$Q3 moves the sole's collision geometry; the agents
+misplaced the foot site (6--7\,mm), which matters where a controller or reward reads it.}
+\label{tab:taxonomy}
+\centering\small\setlength{\tabcolsep}{4.5pt}
+\input{generated/table_taxonomy}
+\end{table*}
+
+\paragraph{Connectivity faults are common without feedback and removed by any feedback.}
+Without connectivity feedback, raw MJCF and code CAD solve 10 and 13 of 21 runs on the seven main
+tasks, failing on validity rather than on joints or mass: 13 of 30 MJCF models and 7 of 30 code-CAD
+models have a floating or detached part (\cref{tab:taxonomy}; up to 41 of 43 parts on one G1,
+\cref{fig:teaser,fig:q2examples}), which loading does not reveal. Every condition with connectivity
+feedback solves 20 or 21 (\cref{tab:agents}), and the faults left with feedback are one
+overlap (Articraft SDK) and two \ms parts split by an export bug, below. Raw MJCF with the checker solves 21 and \ms with
+build feedback 20 (stratified $p = 1.0$) at 0.10 vs.\ 0.64--0.88\,M input tokens per solved run across \ms's conditions, since
+\ms runs take 14.5--18.5 turns (vs.\ 5.1--7.4), much of them reading the library's documentation
+and examples; the Articraft SDK with its own signals solves 20 at about half \ms's tokens. On
+Articraft-10K prompts the two SDKs solve 87 and 84 of 90 with their own signals ($p = 0.50$) and
+87 and 84 on the fresh set when both get the joint sweep (\cref{tab:a10k}); without the sweep, 15 of
+the SDK's 180 runs end with a joint blocked before its limit. The gap over raw MJCF shrinks at
+looser tolerances (15 and 17 of 21 at 1 and 2\,mm), and reverses when validity is read from the
+contacts MuJoCo computes, which ignore floating visual geometry: raw MJCF without feedback then
+solves 21, code CAD with the checker 16 and \ms 17--19, whose generated collision proxies
+sometimes interpenetrate. Two \ms runs had a part whose exported mesh had holes, because the CAD
+kernel could not mesh one face and the export skipped it; the export now refuses such a part
+(\cref{app:invariant}).
 
 \begin{table}[t]
-\caption{Prompts from Articraft-10K: runs solved (valid, has the joints the prompt asks for, and
-every joint reaches its declared limits in a sweep) out of two per prompt, and the dataset's own
-asset for each prompt. Strict: the independent checker; lenient: Articraft's overlap tolerances
-and the overlaps and isolated parts its program declares allowed. \ms's slide runs are after
-\code{slide} was added.}
-\label{tab:a10k}
-\centering\small
-\resizebox{\columnwidth}{!}{\input{generated/table_a10k_q2}}
+\caption{Under-specified briefs: runs out of 24 per condition whose final model has each fault,
+and runs solved per task out of six. The briefs say what each joint does but give no axis, anchor
+or site; the specification check catches all 12 faults we inject into solved models
+(\cref{app:intent}).}
+\label{tab:intent}
+\centering\small\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{\input{generated/table_intent}}
 \end{table}
 
-\paragraph{Prompts from Articraft-10K.} To test briefs that state requirements rather than anchors
-and masses, on Articraft's own ground, we take 45 robot prompts from Articraft-10K~\citep{zhou2026articraft}
-(five per category, rated 4 or 5), list the joints each asks for, and run \ms with its report and
-the Articraft SDK with its own signals twice per prompt (180 runs; \cref{tab:a10k}). \ms first had
-no prismatic joint and solved 2 of 20 runs on the ten prompts that need one (vs.\ 20 of 20): the
-agent declared each slide as a hinge and left the carriage touching nothing. After we added
-\code{slide} (the part must touch its rail at home and at both ends of its travel) with one example
-and reran only those 20 runs, all 20 solve without copying the example, and the interfaces are indistinguishable (87 vs.\ 84 of 90 strict, $p = 0.50$; 88 vs.\
-90 lenient). On 45 fresh prompts with the library frozen, \ms again solves 87 of 90 and the SDK
-given the same joint sweep 84, at a median of 0.11 vs.\ 0.18\,M tokens (\cref{app:a10k2}). The dataset's own assets for these prompts solve
-17 (strict) and 26 (lenient) of 45, mostly because a joint drives a part into another before its
-limit; across all 428 robot records (\cref{app:a10k}), 20\% that pass Articraft's checks have a
-joint that loses more than half its range this way, which none of our own designs does.
+\paragraph{Agents almost never make intent faults, even when the brief leaves the geometry to
+them.} No agent in any of the 366 runs scored against an intended geometry reversed or tilted an
+axis, bent a joint the wrong way or dropped a joint, and none of the 270 on fully specified briefs
+missed a mass or placed a joint line more than 10\,mm from the reference's. On the rebuild tasks this could be transcription, since the briefs state every axis,
+anchor and mass. The under-specified briefs remove that explanation: from joint names and a frame
+convention, every condition gets every axis direction (and the wheels' signs), every knee's
+bending direction, every leg's pitch axes in one vertical plane, every hip and wheel axis mirrored
+within 2\,mm and every wheel axle through its wheel's centre
+(\cref{tab:intent}). The intent faults that remain are three \code{foot} sites 6--7\,mm above the
+sole, two on the specify leg and one on the under-specified leg, all written with \ms, which places a
+site at a named point of a part and leaves its choice to the agent. These are the faults whose
+injected counterparts move policies (\cref{sec:faults}): a site, unlike a contact, changes a policy
+only where a controller or reward reads it. On the held-out robots (\cref{tab:heldout}) raw MJCF
+with \code{basic} feedback solves 7 of 9, failing on floating parts, and every other condition 9 of
+9 except \ms with its report (7 of 9, both export holes), so recall of public models does
+not explain these results.
 
-\paragraph{Interpretation.} These results indicate that the bottleneck for an agent writing a robot
-model is feedback about connectivity and articulation rather than the format, and that construction
-by connection supplies it at authoring time, as an external checker or Articraft's compile signals
-do afterwards. \ms does not improve on a raw interface given a checker, which costs about a ninth of
-the tokens, or on the Articraft SDK; the rebuild tasks are near saturation under those conditions,
-since their briefs list every anchor, axis and mass. The failures connectivity feedback removes
-are millimetre gaps in visual geometry, which did not change a trained policy (\cref{app:q3b}), while
-the faults of \cref{sec:faults} that do are of another kind. A missing joint type reintroduced the
-fault the library exists to prevent until the library gained it. The study uses one model, three
-samples per cell and public robots for five tasks, and the cost gap reflects a library the model
-has not seen in training.
+\subsection{Which checks see authoring faults?}
+\label{sec:detect}
 
-\subsection{Q3: Do authoring faults matter for learned policies?}
+\paragraph{Faults in the model.} We move a part off its mount, move a joint with its subtree, or
+tilt or flip a joint axis in each design's exported model (315 faulty models). MuJoCo compiles all
+of them. The joint metric used for generated articulated objects~\citep{le2025articulateanything}
+catches every 15\textdegree{} tilt and nothing else: it passes every flipped axis, every
+5\textdegree{} tilt and every joint moved by up to 10\,mm. The checker's geometry tests catch
+60--77\% of moved joints and 40--57\% of moved parts; the rest move within clearance or into a part
+of the same body (\cref{app:detect}).
+
+\paragraph{Slips in \ms source.} In \ms a pose, anchor or axis is derived, so the corresponding
+slips are edits to a design's Python. We mutate each design at random sites: a direction vector
+tilted by 5 or 15\textdegree{} or negated, or a coordinate changed by 1, 3 or 10\,mm (182 mutants;
+\cref{tab:mutate}). \ms's checks reject 25\% of negated directions and 13--15\% of tilts at build
+time and its report flags another 25--33\%, but 85--91\% of changed numbers build clean and raise
+no flag, as do 10 of the 20 negated directions, 8 of which reverse a joint's axis. None leaves a
+model inconsistent: all 11 mutants the checker's geometry tests flagged were already flagged by the
+report. Construction thus removes connectivity faults and leaves intent faults, including the
+reversed axis, which only a reference or written specification exposes.
+
+\subsection{Which errors change a learned policy?}
 \label{sec:faults}
-We test which authoring faults change the policy a standard pipeline trains, with the
-\code{microduck} MJX model as the correct reference. These are not the faults connectivity
-feedback removes but consistent models of the wrong robot, which \ms admits as parameter values or
-source slips (\cref{sec:detect}). Five kinds of fault are injected on one side
-only, as a slip would be, at three severities each (\cref{tab:faults}): the left knee axis tilted
-or flipped, the left knee joint moved along its link, the head's centre of mass moved, the trunk's
-mass and inertia scaled, and the left foot's contact geometry moved. On each of the 15
-faulty models and the correct one we train PPO~\citep{freeman2021brax,schulman2017ppo} for
-$3\times10^8$ steps with three seeds, with and without domain
-randomization~\citep{peng2018dynrand} of masses, centres of mass and friction (96 runs). Each
-policy is evaluated on its training model and on the correct model over 64 episodes of 10\,s for
-each of three velocity commands (\cref{app:protocol}). Prior robustness studies perturb parameters
-smoothly~\citep{exarchos2021kinematic,campanaro2024erfi}; these are the discrete faults found in
-real model files~\citep{tola2024urdf}.
+We take the \code{microduck} MJX model as the correct robot and inject five kinds of fault on one
+side only, as a slip would be, at three severities each (\cref{tab:faults}): the left knee axis
+tilted or flipped, the left knee joint moved along its link, the head's centre of mass moved, the
+trunk's mass scaled, and the left foot's contact geometry moved. On each of the 15 faulty models
+and the correct one we train PPO~\citep{freeman2021brax,schulman2017ppo} for $3\times10^8$ steps
+with three seeds, with and without domain randomization~\citep{peng2018dynrand} of masses, centres
+of mass and friction (96 runs), and evaluate each policy on its training model and on the correct
+model over 64 episodes of 10\,s for each of three velocity commands (\cref{app:protocol}). Prior
+robustness studies perturb parameters smoothly~\citep{exarchos2021kinematic,campanaro2024erfi};
+these are the discrete faults found in real model files~\citep{tola2024urdf}.
 
 \begin{table}[t]
 \caption{Policies trained on a faulty \code{microduck} model, evaluated on the correct model: means
-(with the standard deviation where it is not zero) over three seeds of the fall rate and forward-speed error, over 64 episodes of 10\,s for each of
-three velocity commands, trained without and with domain randomization (DR). On the model each was
+(with the standard deviation where it is not zero) over three seeds of the fall rate and
+forward-speed error, trained without and with domain randomization (DR). On the model each was
 trained on, every policy has fall rate 0.00 and mean speed error at most 0.01\,m/s
 (\cref{tab:faults_full}).}
 \label{tab:faults}
@@ -200,30 +160,37 @@ trained on, every policy has fall rate 0.00 and mean speed error at most 0.01\,m
 \resizebox{\columnwidth}{!}{\input{generated/table_q3_compact}}
 \end{table}
 
-No fault is visible during training: all 96 policies walk without falling on the model they were
-trained on, with a mean forward-speed error of at most 0.01\,m/s (\cref{tab:faults}). On the correct
-model, four kinds of fault produce policies that fall. The flipped knee axis makes every policy
-fall in every episode, with or without DR; moving the foot contact by 20\,mm does the same and by
-10\,mm makes 63\% of episodes fall; moving the knee joint by 20\,mm makes 65\% fall (33\% with DR),
-and by 10\,mm already 15\%. These are faults the joint metric of \cref{sec:detect} passes by
-construction. The other faults are
-absorbed: a tilted knee axis, a trunk mass scaled by 0.75 to 1.5, a head centre of mass moved by up
-to 15\,mm and a 3\,mm knee shift leave the fall rate at zero even without DR. DR removes the falls
-from a 30\,mm head offset (0.32 to 0.00) and a 3\,mm foot offset (0.11 to 0.00) but not those from
-the flipped axis or a foot contact moved by 10\,mm or more, which change the kinematics that DR
-does not sample. Kinematic randomization (\cref{app:q3b}) removes the falls from the 20\,mm knee
-shift and 10\,mm foot offset but not from the flipped axis (0.81) or 20\,mm foot offset (0.79). A
-slip that passes every \ms check also matters: both Microduck feet 10\,mm forward through the
-design's own parameter makes 97\% of episodes fall.
+No fault is visible during training: all 96 policies walk on the model they were trained on
+(\cref{tab:faults}). On the correct model, the flipped knee axis makes every policy fall in every
+episode, with or without DR; moving the foot contact by 20\,mm does the same and by 10\,mm makes
+63\% of episodes fall; moving the knee joint by 20\,mm makes 65\% fall (33\% with DR), and by 10\,mm
+15\%. A tilted knee axis, a trunk mass scaled by 0.75 to 1.5, a head centre of mass moved by up to
+15\,mm and a 3\,mm knee shift leave the fall rate at zero even without DR. DR absorbs a 30\,mm head
+offset and a 3\,mm foot offset but not the flipped axis or a foot contact moved by 10\,mm or more,
+which change the kinematics DR does not sample. Randomizing joint anchors, contact geometry and
+axes during training (\cref{app:q3b}) absorbs the 20\,mm knee shift and the 10\,mm foot offset, at
+some cost in speed tracking, but not the flipped axis (0.81) or the 20\,mm foot offset (0.79). A
+slip \ms admits as a legal parameter value matters as much: both feet 10\,mm forward makes 97\% of
+episodes fall. On \ms's 15\,kg Go2 (\cref{app:go2}) a flipped knee is again the worst fault (the
+quadruped stands still in all six seeds), while a 20\,mm knee shift has no measurable effect.
 
-On \ms's 15\,kg Go2 (\cref{app:go2}) a flipped knee is again the worst fault (the quadruped
-stands still in all six seeds), whereas a 20\,mm knee shift has no measurable effect. Go2 models agents wrote
-in Q2, three invalid at 0.2\,mm, train policies that walk on \ms's Go2 without falling (\cref{app:q3b}).
+Connectivity faults, by contrast, did not change a policy. We transplanted four Go2 models agents
+wrote in the agent study, three that the checker rejects for floating or detached parts and one it
+accepts, onto the training pipeline: policies trained on each walk on \ms's Go2 without falling,
+with speed errors of 0.07--0.08\,m/s for all four (\cref{app:q3b}). This holds by construction of
+the pipeline: training collides the robot only with the floor and the transplant keeps collision
+geometry, so floating visual parts cannot act; pipelines that render the robot or collide its
+visual geometry may differ. The 10--20\,mm severities that matter come from the Microduck; on the
+heavier Go2 only the flipped axis did.
 
-\subsection{Q4: Training on generated models}
+\subsection{Can the library express real robots?}
+\label{sec:fidelity}
 \label{sec:rl}
-The MJX export of \code{microduck} trains with Brax PPO~\citep{freeman2021brax,schulman2017ppo}
-from the build output unedited: the six reference runs of \cref{sec:faults} (27\,min each on one
-H100) reach a mean episode length of 950 of 1000 steps after $0.6$--$1.5\times10^8$ steps, with final reward
-$145.2\pm4.7$ without DR and $139.2\pm5.1$ with it (\cref{fig:curves}); a \code{microduck\_jetpack}
-policy trained the same way walks, hops, flies and lands (\code{examples/rl\_jetpack}).
+Six robots were rebuilt in \ms from public references (\cref{fig:gallery,tab:designs}), extending
+the library where a robot needed it (closed loops, thrust, torque motors; \cref{app:iterations}).
+Every joint lies on its reference's axis line to within 0.7\,mm, axis angles agree to within
+0.05\textdegree{}, no sign is flipped, and mass agrees to within 6.2\% where an independent
+reference exists; the design files take 62--244 lines against 124--331 of reference MJCF. The MJX
+export of \code{microduck} trains unedited: the six clean runs above reach a mean episode length of
+950 of 1000 steps after $0.6$--$1.5\times10^8$ steps, with final reward $145.2\pm4.7$ without DR and
+$139.2\pm5.1$ with it (\cref{fig:curves}).

@@ -35,6 +35,8 @@ Rules:
 | `table_q2.tex`, `table_q2_heldout.tex`, `q2.json` | `experiments/q2/aggregate.py` | `q2/results/*.json` |
 | `table_a10k_audit.tex`, `table_a10k_q2.tex`, `a10k*.json` | `experiments/a10k/aggregate.py` | `a10k/results`, `a10k/published`, `a10k/runs.json` |
 | `table_q2_sensitivity.tex`, `q2_sensitivity.json` | `experiments/q2/sensitivity.py` | `q2/runs_grid` (untracked), else `q2/sensitivity_runs.json` |
+| `table_intent.tex`, `intent.json` | `experiments/q2/aggregate_intent.py` | `q2/results/intent_*.json` (refreshed from `q2/runs_grid` when present) |
+| `table_taxonomy.tex`, `taxonomy.json` | `experiments/taxonomy/taxonomy.py` | `q2/results`, `a10k/runs.json`, `taxonomy/foot_offsets.json`, `generated/q3.json` |
 | `a10k_audit_ours.json` | `experiments/a10k/audit_ours.py` | `build/<design>/robot.xml` (build every design first) |
 | `table_q3*.tex`, `q3*.json` | `experiments/q3/aggregate.py` | `q3/results`, `q3/results_go2` |
 | `figures/q4_curves.pdf`, `q4.json` | `experiments/q3/curves.py` | `q3/curves/*.json` |
@@ -64,14 +66,16 @@ authors.
 
 ## Writing a section
 
-- **Page budget.** ICML allows 8 pages of main text; references, the impact statement and the
-  appendix are free. The main text currently ends on the last line of page 8, so anything added
+- **Page budget.** ICML allows 8 pages of main text; references, the AI Use and Impact statements
+  and the appendix are free. The main text currently ends on the last line of page 8, so anything added
   to it needs an equal cut elsewhere. Put details, full tables and secondary results in
   `sections/appendix.tex` and leave a sentence and a `\cref` in the main text.
-- **Checking the length.** Build, then check that the impact statement starts on page 8 or 9
-  (it follows the main text directly): `pdftotext -f 10 -l 10 main.pdf - | grep -c "Impact Statement"`
-  and the same for pages 1-7 must print 0. The tectonic build sets Times (TeX Gyre Termes) in
-  `main.tex`; without it the body falls back to Latin Modern, which is wider and gives a wrong page count.
+- **Checking the length.** The main text is followed directly by the AI Use Statement, then the
+  Impact Statement (neither counts). Build, then check that the AI Use Statement starts on page 8 or
+  9: `pdftotext -f 10 -l 10 main.pdf - | grep -c "AI Use Statement"` must print 0, and so must
+  pages 1-7. The tectonic build sets Times (TeX Gyre Termes) in `main.tex`; without it the body
+  falls back to Latin Modern, which is wider and gives a wrong page count. ICML 2027 auto-rejects
+  papers whose main text runs past 8 pages.
 - **Draft markers.** Use `\planned{...}` for a claim whose experiment has not run and `\note{...}`
   for a reviewer note. `make check` fails while any remain; none may be left at submission.
 - **Claims.** Stay within the positioning table in [README.md](README.md): no "first" claims it

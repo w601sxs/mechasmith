@@ -1,0 +1,50 @@
+{
+ "task": "a10k_drone_0",
+ "condition": "mechasmith/report",
+ "seed": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "oracle": false,
+ "wall_s": 45.0,
+ "leak": false,
+ "turns": 4,
+ "input_tokens": 30361,
+ "output_tokens": 3292,
+ "served_by": [
+  "claude-opus-5-5"
+ ],
+ "stop": "done",
+ "tool_calls": {
+  "read_file": 4,
+  "list_files": 1,
+  "write_file": 1,
+  "run": 1,
+  "done": 1
+ },
+ "score": {
+  "task": "a10k_drone_0",
+  "loads": true,
+  "valid": true,
+  "mass_g": 1266.7,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "counts": {
+   "revolute": 0,
+   "spinning": 6,
+   "prismatic": 0
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {},
+  "reaches_limits": true,
+  "reaches_limits_lenient": true,
+  "valid_lenient": true,
+  "solved": true,
+  "solved_lenient": true
+ }
+}

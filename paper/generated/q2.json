@@ -238,11 +238,11 @@
     3
    ],
    "codecad/basic": [
-    2,
+    3,
     3
    ],
    "codecad/checker": [
-    2,
+    3,
     3
    ],
    "mechasmith/basic": [
@@ -250,11 +250,11 @@
     3
    ],
    "mechasmith/checker": [
-    1,
+    3,
     3
    ],
    "mechasmith/report": [
-    1,
+    2,
     3
    ],
    "articraft/basic": [
@@ -296,7 +296,7 @@
   },
   "codecad/basic": {
    "runs": 21,
-   "solved": 12,
+   "solved": 13,
    "valid": 13,
    "joint_success": 1.0,
    "turns": 5.761904761904762,
@@ -309,7 +309,7 @@
   },
   "codecad/checker": {
    "runs": 21,
-   "solved": 20,
+   "solved": 21,
    "valid": 21,
    "joint_success": 1.0,
    "turns": 7.428571428571429,
@@ -335,7 +335,7 @@
   },
   "mechasmith/checker": {
    "runs": 21,
-   "solved": 19,
+   "solved": 21,
    "valid": 21,
    "joint_success": 1.0,
    "turns": 15.666666666666666,
@@ -348,7 +348,7 @@
   },
   "mechasmith/report": {
    "runs": 21,
-   "solved": 19,
+   "solved": 20,
    "valid": 21,
    "joint_success": 1.0,
    "turns": 14.476190476190476,
@@ -388,15 +388,15 @@
  },
  "fisher_p": {
   "mjcf/checker vs mjcf/basic": 0.0001647989452867502,
-  "codecad/basic vs mjcf/basic": 0.7578617967687006,
-  "codecad/checker vs mjcf/basic": 0.0013928168924235013,
+  "codecad/basic vs mjcf/basic": 0.5359017771400092,
+  "codecad/checker vs mjcf/basic": 0.0001647989452867502,
   "mechasmith/basic vs mjcf/basic": 0.0013928168924235013,
-  "mechasmith/checker vs mjcf/basic": 0.0063048886809705055,
-  "mechasmith/report vs mjcf/basic": 0.0063048886809705055,
+  "mechasmith/checker vs mjcf/basic": 0.0001647989452867502,
+  "mechasmith/report vs mjcf/basic": 0.0013928168924235013,
   "articraft/basic vs mjcf/basic": 0.020250655712822346,
   "articraft/native vs mjcf/basic": 0.0013928168924235013,
-  "mechasmith/checker vs mjcf/checker": 0.4878048780487804,
-  "mechasmith/basic vs codecad/basic": 0.00886917960088692,
+  "mechasmith/checker vs mjcf/checker": 1.0,
+  "mechasmith/basic vs codecad/basic": 0.02048577658333756,
   "mechasmith/basic vs mjcf/checker": 1.0,
   "mechasmith/basic vs articraft/basic": 0.6060037523452158,
   "mechasmith/basic vs articraft/native": 1.0,

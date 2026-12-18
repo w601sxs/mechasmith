@@ -126,7 +126,7 @@ def _pieces(mesh: trimesh.Trimesh, tol: float) -> list[trimesh.Trimesh]:
     """A triangle mesh's pieces more than `tol` (m) apart. Edge-connected patches come first; CAD
     tessellations do not always share vertices along seams, so patches that touch (within tol)
     are merged. A closed patch with negative volume is the wall of a cavity inside a solid (a
-    hollow part), not a piece, and is left out."""
+    hollow part), not a piece, and is left out, as are zero-area slivers a tessellation can leave."""
     from scipy.sparse import coo_matrix
     from scipy.sparse.csgraph import connected_components
     n = len(mesh.faces)
@@ -139,6 +139,7 @@ def _pieces(mesh: trimesh.Trimesh, tol: float) -> list[trimesh.Trimesh]:
         return [mesh]
     patches = [mesh.submesh([np.flatnonzero(label == i)], append=True) for i in range(k)]
     patches = [p for p in patches if not (p.is_watertight and p.volume < 0)]
+    patches = [p for p in patches if p.area > 1e-12]   # degenerate triangles: no surface, not a piece
     k = len(patches)
     parent = list(range(k))
     find = lambda i: i if parent[i] == i else find(parent[i])
@@ -333,8 +334,34 @@ def joint_lines(m: mujoco.MjModel, d: mujoco.MjData) -> dict:
     return out
 
 
+def _line_dist(to, ao, po, tr, ar, pr) -> float:
+    if to == SLIDE or tr == SLIDE:
+        return float(np.linalg.norm(po - pr))
+    n = np.cross(ao, ar)   # distance between the two axis lines
+    w = pr - po
+    return float(abs(np.dot(w, n)) / np.linalg.norm(n)) if np.linalg.norm(n) > 1e-6 \
+        else float(np.linalg.norm(np.cross(w, ao)))
+
+
+def placement_shift(ours: dict, ref: dict, mapping: dict) -> np.ndarray:
+    """The one translation of all our joints that best matches the reference's joint lines (least
+    squares). Where a model stands in its frame is arbitrary (an exporter may lift a fixed base so it
+    rests on the floor), so the aligned error measures joints placed wrongly relative to each other."""
+    A, b = np.zeros((3, 3)), np.zeros(3)
+    for jo, (to, ao, po) in ours.items():
+        jr = mapping.get(jo, jo)
+        if jr not in ref:
+            continue
+        tr, ar, pr = ref[jr]
+        P = np.eye(3) if (to == SLIDE or tr == SLIDE) else np.eye(3) - np.outer(ar, ar)
+        A += P
+        b += P @ (pr - po)
+    return np.linalg.lstsq(A, b, rcond=None)[0] if A.any() else np.zeros(3)
+
+
 def joint_errors(ours: dict, ref: dict, mapping: dict) -> dict:
     res, ok = {}, []
+    t = placement_shift(ours, ref, mapping)
     for jo, (to, ao, po) in ours.items():
         jr = mapping.get(jo, jo)
         if jr not in ref:
@@ -343,22 +370,19 @@ def joint_errors(ours: dict, ref: dict, mapping: dict) -> dict:
         cos = float(np.clip(np.dot(ao, ar), -1, 1))
         ang = float(np.arccos(cos))
         axis_err = min(ang, np.pi - ang)
-        if to == SLIDE or tr == SLIDE:
-            origin = float(np.linalg.norm(po - pr))
-        else:   # distance between the two axis lines
-            n = np.cross(ao, ar)
-            w = pr - po
-            origin = float(abs(np.dot(w, n)) / np.linalg.norm(n)) if np.linalg.norm(n) > 1e-6 \
-                else float(np.linalg.norm(np.cross(w, ao)))
+        origin = _line_dist(to, ao, po, tr, ar, pr)
+        aligned = _line_dist(to, ao, po + t, tr, ar, pr)
         success = axis_err < 0.25 and origin < 0.05
         ok.append(success)
         res[jo] = {"reference": jr, "axis_err_rad": round(axis_err, 4), "same_sign": cos > 0,
-                   "origin_err_mm": round(origin * 1000, 2), "type_match": to == tr, "success": success}
+                   "origin_err_mm": round(origin * 1000, 2), "origin_err_aligned_mm": round(aligned * 1000, 2),
+                   "type_match": to == tr, "success": success}
     mapped = {mapping.get(o, o) for o in ours}
     missing = [j for j in ref if j not in mapped]
     # Joints the reference has and we lack count as failures.
     rate = float(np.sum(ok) / (len(ok) + len(missing))) if ok or missing else None
-    return {"matched": len(res), "missing_in_ours": missing, "success_rate": rate, "per_joint": res}
+    return {"matched": len(res), "missing_in_ours": missing, "success_rate": rate, "per_joint": res,
+            "placement_shift_mm": [round(float(x) * 1000, 2) for x in t]}
 
 
 # ---------------------------------------------------------------- stand test

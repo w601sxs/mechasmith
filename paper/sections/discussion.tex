@@ -1,21 +1,28 @@
-\section{Limitations and Discussion}
+\section{Discussion}
 \label{sec:discussion}
 
-\paragraph{What is not checked.} Q1 shows that the library, which grew with the designs, can express
-these robots, not that an agent finds them unaided. The report covers connectivity, interference along single-joint
-sweeps from home, mass and a short class test, not multi-joint self-collision over the whole
-configuration space, strength, manufacturability beyond printing infill, or cable routing. Our
-references are themselves approximations of the hardware, and inertias agree less well than masses (Crazyflie roll and pitch $-35\%$, Go2 torso roll $-43\%$, G1 pelvis $+9$ to
-$+57\%$; \code{docs/iterations/}), and we have not cross-evaluated policies between the rebuilt and
-reference models.
+\paragraph{What to check.} For an agent writing a robot model today, the errors to expect are
+connectivity faults, and connectivity feedback from any source removes almost all of them; an external checker
+given to a raw-format agent costs the fewest tokens. Those faults leave a floor-contact policy
+unchanged. The errors that do change a trained policy are consistent models of the wrong robot,
+and the checks in common use pass them: loading, the joint metric used for generated articulated
+objects (which folds axis sign away and accepts 50\,mm offsets), construction by connection, and
+randomization. Current agents rarely make them, even from briefs that leave axes and anchors to
+them, so this is a gap in coverage rather than an observed failure; but a reversed knee costs every
+episode, and the check that catches it is cheap. We suggest that evaluations of agent-written
+robots score axis direction and sign, bending direction, joint lines to within a few millimetres,
+symmetry and the placement of contacts and sites against the specification, as our rebuild and
+under-specified tasks together do, and that briefs state the conventions these checks need.
 
-\paragraph{Construction guarantees have edges.} The checker found three faults in our G1 that \ms
-had passed (overlaps inside a pin allowance, hands not joined to their wrists, invalid solids), each
-fixed in the library, and agent runs found tangent cylinders that split once meshed. The report does not check generated collision
-proxies, which interpenetrated at home in 6 of the 63 \ms agent runs, all but one in the
-Robotiq gripper's closed loop (\cref{tab:sensitivity}).
-The construction property covers what the connection API places, not axes or derived geometry: a
-reversed axis written in source passes every check (\cref{sec:detect}).
-
-\paragraph{Generality.} Designs are limited to rigid bodies with revolute and prismatic joints,
-pins and rotors; tendons and soft parts are future work.
+\paragraph{Limitations.} The agent study uses one model, three samples per cell (six on the
+under-specified briefs), and robots of hobby scale; harder robots, other models or longer briefs
+may produce the intent faults we did not see. Our specification checks use 5\textdegree{} and 2--5\,mm
+tolerances, take an axis's sign as free where the brief does not fix it, and do not test where a
+joint sits along its link, which the under-specified briefs leave open. The foot faults agents
+made are misplaced sites, while Q3 moved contact geometry. Q3 injects one fault at a time on two
+robots, and its connectivity result rests on a training pipeline that collides the robot only with
+the floor; pipelines that render or collide visual geometry may differ. The checker's 0.2\,mm
+tolerance is strict: 5 of 6 Menagerie references fail it. \ms covers rigid bodies with revolute and
+prismatic joints, pins and rotors; its report does not check generated collision proxies, which
+interpenetrated at home in 6 of its 63 agent runs (\cref{tab:sensitivity}), or multi-joint
+self-collision, and inertias agree less well than masses (\code{docs/iterations/}).

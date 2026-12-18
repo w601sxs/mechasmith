@@ -1,0 +1,65 @@
+{
+ "task": "a10k_robotic_arms_3",
+ "condition": "articraft/native",
+ "seed": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "oracle": false,
+ "wall_s": 171.2,
+ "leak": false,
+ "turns": 9,
+ "input_tokens": 238164,
+ "output_tokens": 18379,
+ "served_by": [
+  "claude-opus-5-5"
+ ],
+ "stop": "end_turn",
+ "tool_calls": {
+  "read_file": 9,
+  "list_files": 1,
+  "write_file": 3,
+  "run": 2
+ },
+ "score": {
+  "task": "a10k_robotic_arms_3",
+  "loads": true,
+  "valid": false,
+  "mass_g": 47300.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 1,
+  "split": 0,
+  "counts": {
+   "revolute": 2,
+   "spinning": 1,
+   "prismatic": 0
+  },
+  "requirements": {
+   "rotary": true,
+   "spinning": true,
+   "prismatic": true
+  },
+  "sweep": {
+   "shoulder_yaw": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "elbow_pitch": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   },
+   "wrist_roll": {
+    "usable_fraction": 1.0,
+    "usable_fraction_lenient": 1.0,
+    "blocked_by": []
+   }
+  },
+  "reaches_limits": true,
+  "reaches_limits_lenient": true,
+  "valid_lenient": true,
+  "solved": false,
+  "solved_lenient": true
+ }
+}

@@ -8,7 +8,7 @@ and once by what the simulator sees: the model loads and, at the home pose, MuJo
 detection finds no contact penetrating more than 0.2 mm between two robot bodies (MuJoCo skips
 parent-child and same-body pairs, and visual-only geoms; contacts with the world body are ignored).
 Floating or detached visual geometry does not enter this reading. Rebuild tasks are also scored with the joint-line threshold tightened from 50 mm to
-10 mm and 5 mm (axis threshold unchanged). Specify requirements do not depend on these settings and
+10 mm and 5 mm (axis threshold unchanged), measured after the one translation that best aligns the model with the reference (an exporter may lift a fixed base). Specify requirements do not depend on these settings and
 are taken from each run's result.json.
 
 Per condition: runs solved under each setting; per comparison: a two-sided exact conditional test
@@ -83,7 +83,8 @@ def rescore(job: tuple[str, str, str]) -> dict:
             per = c["joints"]["per_joint"].values()
             row["joints"] = {"missing": len(c["joints"]["missing_in_ours"]),
                              "max_axis_rad": max((v["axis_err_rad"] for v in per), default=None),
-                             "max_line_mm": max((v["origin_err_mm"] for v in per), default=None),
+                             "max_line_mm": max((v["origin_err_aligned_mm"] for v in per), default=None),
+                             "max_line_raw_mm": max((v["origin_err_mm"] for v in per), default=None),
                              "sign_ok": bool(per) and all(v["same_sign"] for v in per),
                              "mass_err": abs(c["mass_kg"] / c["reference_mass_kg"] - 1)}
     row["valid"]["sim"] = sim_contacts_ok(xml)

@@ -1,0 +1,53 @@
+{
+  "id": "intent_leg",
+  "kind": "specify",
+  "brief": "Design one 5-DoF leg for a small humanoid biped, hanging from a fixed block that stands in for the pelvis, built from hobby servos of 34 x 20 x 26 mm (output shaft on a 20 x 26 face, 18 g, 0.6 N*m stall). Name the joints `hip_yaw`, `hip_roll`, `hip_pitch`, `knee` and `ankle_pitch`, from the pelvis down. Each joint must do what its name says for a leg standing upright and facing forward, and the knee must bend the way a human knee does. At the zero pose the leg is straight and vertical. End the leg in a flat sole about 70 x 35 mm with a site named `foot` at the centre of its underside. Conventions: x forward, y left, z up, millimetres. No two parts may overlap at the zero pose, and every part must be connected to the one it hangs from.",
+  "requires": {
+    "fixed_base": true,
+    "axes_abs": {
+      "hip_yaw": [
+        0,
+        0,
+        1
+      ],
+      "hip_roll": [
+        1,
+        0,
+        0
+      ],
+      "hip_pitch": [
+        0,
+        1,
+        0
+      ],
+      "knee": [
+        0,
+        1,
+        0
+      ],
+      "ankle_pitch": [
+        0,
+        1,
+        0
+      ]
+    },
+    "ground_sites": [
+      "foot"
+    ],
+    "bends_back": {
+      "knee": "foot"
+    },
+    "vertical_line": {
+      "joints": [
+        "hip_pitch",
+        "knee",
+        "ankle_pitch"
+      ]
+    }
+  },
+  "hide": [
+    "duck_leg",
+    "microduck",
+    "microduck_jetpack"
+  ]
+}

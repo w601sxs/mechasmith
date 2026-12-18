@@ -1,21 +1,20 @@
 \begin{abstract}
-Coding agents can write and debug substantial software, yet a robot model one writes for
-simulation can be wrong in ways that loading it does not reveal: parts float millimetres from their
-mounts or links interpenetrate, and nothing in an MJCF or URDF file reports it. We study what an
-agent needs in order to write a valid model, and show that the deciding factor is feedback about
-connectivity, which can come from an external checker or from the interface itself. We present
-\ms, a Python library in which a part enters the robot only through a checked connection to a part
-already in it, which derives every pose, joint anchor and axis from those connections and returns
-a report of mass, collisions, usable joint ranges and a physical test. Six robots, from a
-closed-loop gripper to a 29-DoF humanoid, were rebuilt from public references with every joint
-axis within 0.7\,mm of the reference's. In 270 runs of a coding agent, agents writing \ms with only
-build-and-load feedback solve 20 of 21 runs on the main tasks (vs.\ 10 of 21 writing MJCF,
-task-stratified $p = 0.002$), while raw MJCF given an independent checker solves 21 of 21 at about
-a ninth of the input tokens per solved run. The gap over raw MJCF narrows at looser contact
-tolerances (15 and 17 of 21 at 1 and 2\,mm) and vanishes when validity is read from the contacts
-the simulator computes, and the Articraft SDK matches \ms on its own prompts (84 vs.\ 87 of 90
-runs). Over 159 training runs, the faults that do change a trained policy (a flipped axis, a
-misplaced foot contact) are consistent models of the wrong robot that no construction check rules
-out. These results indicate that connectivity feedback belongs in any agent's robot-authoring
-loop, and that construction by connection supplies it by default at a higher cost in context.
+Coding agents are starting to write the robot models that robot learning runs on, and a model can
+be wrong in ways that loading it does not reveal. We ask which errors agents make, which checks find
+them, and which change a policy trained on the model. Across 906 agent runs with four authoring
+interfaces (raw MJCF, code CAD, the Articraft SDK, and \ms, a library we release in which a part
+enters a robot only through a contact-checked connection) under four kinds of feedback, scored by an
+independent checker, the errors agents make are \emph{connectivity} faults: parts left floating
+millimetres from their mounts (41 of 43 in one humanoid) or overlapping. Connectivity feedback
+removes almost all of them: raw MJCF goes from 10 to 21 of 21 runs solved when given a checker, at a
+sixth to a ninth of the tokens \ms uses for 20 or 21. They also do not matter for training that collides the robot only with the
+floor: Go2 models agents wrote that fail the check train policies that walk as well as one that
+passes. The errors that matter are \emph{intent} faults, consistent models of the wrong robot. Over
+159 PPO runs, a flipped knee axis makes every episode fall on the correct robot, a knee joint moved
+20\,mm 65\% and a foot contact moved 10\,mm 63\%, and randomization does not absorb the larger
+faults; loading, the standard articulation metric and construction checks pass them all. Yet agents
+almost never make them: in the 366 runs we can score against the intended geometry, 96 of them on
+briefs that say what each joint does but give no axis or anchor, the only intent faults are three
+foot sites 6--7\,mm above the sole. The checks agent pipelines use target the errors agents make;
+the errors that would matter need checks against a specification, which current agents rarely fail.
 \end{abstract}

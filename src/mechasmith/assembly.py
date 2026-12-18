@@ -106,8 +106,19 @@ class Conn:
 
 def _apart(shape: Shape) -> int:
     """How many groups of a shape's solids are more than TOUCH_MM from each other."""
-    if getattr(shape, "_mesh", None) is not None:
-        return 1
+    if getattr(shape, "_mesh", None) is not None:   # a faceted cover: count the pieces of its mesh
+        from .shells import _to_manifold
+        pieces = _to_manifold(shape).decompose()
+        if len(pieces) < 2:
+            return 1
+        parent = list(range(len(pieces)))
+        find = lambda i: i if parent[i] == i else find(parent[i])
+        for i in range(len(pieces)):
+            for j in range(i + 1, len(pieces)):
+                if find(i) != find(j) and ((pieces[i] ^ pieces[j]).volume() > 1e-3
+                                           or pieces[i].min_gap(pieces[j], 10 * TOUCH_MM) <= TOUCH_MM):
+                    parent[find(i)] = find(j)
+        return len({find(i) for i in range(len(pieces))})
     solids = shape.solids()
     if len(solids) < 2:
         return 1
@@ -304,6 +315,10 @@ class Assembly:
     def __init__(self, name: str, root: Component, floating: bool = True, root_link: str = "trunk"):
         if root.pose is None:
             root.pose = np.eye(4)
+        n = _apart(root.world_shape)
+        if n > 1:
+            raise AttachmentError(f"{root.name} (the root) is in {n} pieces that do not touch each other; join them "
+                                  f"(each piece must reach the next)")
         self.name, self.root, self.floating, self.root_link = name, root, floating, root_link
         self.components: dict[str, Component] = {root.name: root}
         self.edges: list[_Edge] = []

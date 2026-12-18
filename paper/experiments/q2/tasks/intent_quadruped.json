@@ -1,0 +1,111 @@
+{
+  "id": "intent_quadruped",
+  "kind": "specify",
+  "brief": "Design a small quadruped, about 300 mm long, with a floating base, built from hobby servos of 34 x 20 x 26 mm (output shaft on a 20 x 26 face, 18 g, 0.6 N*m stall). Its legs are `FL`, `FR`, `RL` and `RR` (front/rear, left/right), each with three joints: `<leg>_hip_abduct` swings the leg out to the side, `<leg>_hip_flex` swings it forward and back, and `<leg>_knee` bends it so that the foot moves backward as the knee flexes. Put a site `<leg>_foot` at the bottom of each foot. At the zero pose the robot stands with the trunk level and all four feet on flat ground, and its left and right sides mirror each other. Conventions: x forward, y left, z up, millimetres. No two parts may overlap at the zero pose, and every part must be connected to the one it hangs from.",
+  "requires": {
+    "floating": true,
+    "axes_abs": {
+      "FL_hip_abduct": [
+        1,
+        0,
+        0
+      ],
+      "FR_hip_abduct": [
+        1,
+        0,
+        0
+      ],
+      "RL_hip_abduct": [
+        1,
+        0,
+        0
+      ],
+      "RR_hip_abduct": [
+        1,
+        0,
+        0
+      ],
+      "FL_hip_flex": [
+        0,
+        1,
+        0
+      ],
+      "FR_hip_flex": [
+        0,
+        1,
+        0
+      ],
+      "RL_hip_flex": [
+        0,
+        1,
+        0
+      ],
+      "RR_hip_flex": [
+        0,
+        1,
+        0
+      ],
+      "FL_knee": [
+        0,
+        1,
+        0
+      ],
+      "FR_knee": [
+        0,
+        1,
+        0
+      ],
+      "RL_knee": [
+        0,
+        1,
+        0
+      ],
+      "RR_knee": [
+        0,
+        1,
+        0
+      ]
+    },
+    "ground_sites": [
+      "FL_foot",
+      "FR_foot",
+      "RL_foot",
+      "RR_foot"
+    ],
+    "bends_back": {
+      "FL_knee": "FL_foot",
+      "FR_knee": "FR_foot",
+      "RL_knee": "RL_foot",
+      "RR_knee": "RR_foot"
+    },
+    "mirror": [
+      [
+        "FL_hip_abduct",
+        "FR_hip_abduct"
+      ],
+      [
+        "FL_hip_flex",
+        "FR_hip_flex"
+      ],
+      [
+        "FL_knee",
+        "FR_knee"
+      ],
+      [
+        "RL_hip_abduct",
+        "RR_hip_abduct"
+      ],
+      [
+        "RL_hip_flex",
+        "RR_hip_flex"
+      ],
+      [
+        "RL_knee",
+        "RR_knee"
+      ]
+    ]
+  },
+  "hide": [
+    "go2"
+  ]
+}

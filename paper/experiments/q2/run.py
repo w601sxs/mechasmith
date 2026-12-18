@@ -239,11 +239,11 @@ def urdf_to_mjcf(ws: Path, task: dict) -> Path:
     spec = mujoco.MjSpec.from_string(u)
     spec.meshdir = str(ws)
     root = spec.worldbody.first_body()
-    if task.get("facts", {}).get("floating_base") and root is not None and \
+    req = task.get("requires", {})
+    if (task.get("facts", {}).get("floating_base") or req.get("floating")) and root is not None and \
             not any(j.type == mujoco.mjtJoint.mjJNT_FREE for j in root.joints):
         root.add_freejoint()
-    req = task.get("requires", {})
-    for site in (req.get("tool_site"), req.get("foot_site")):
+    for site in (req.get("tool_site"), req.get("foot_site"), req.get("tip_site"), *req.get("ground_sites", [])):
         b = spec.body(site) if site else None
         if b is not None:
             b.add_site(name=site, size=[0.003, 0, 0])

@@ -1,0 +1,73 @@
+{
+  "task": "intent_quadruped",
+  "condition": "mechasmith/report",
+  "seed": 1,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "oracle": false,
+  "wall_s": 278.7,
+  "leak": false,
+  "turns": 15,
+  "input_tokens": 521560,
+  "output_tokens": 25192,
+  "served_by": [
+    "claude-opus-5-5"
+  ],
+  "stop": "end_turn",
+  "tool_calls": {
+    "list_files": 2,
+    "read_file": 9,
+    "write_file": 6,
+    "run": 6
+  },
+  "score": {
+    "task": "intent_quadruped",
+    "loads": true,
+    "valid": true,
+    "mass_g": 479.8,
+    "floating": 0,
+    "detached": 0,
+    "overlaps": 0,
+    "split": 0,
+    "ground_site_offsets_mm": {
+      "FL_foot": -0.0,
+      "FR_foot": -0.0,
+      "RL_foot": -0.0,
+      "RR_foot": -0.0
+    },
+    "flex_dx_mm": {
+      "FL_knee": -50.5,
+      "FR_knee": -50.5,
+      "RL_knee": -50.5,
+      "RR_knee": -50.5
+    },
+    "mirror_err_mm": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "requirements": {
+      "floating": true,
+      "axis_FL_hip_abduct": true,
+      "axis_FR_hip_abduct": true,
+      "axis_RL_hip_abduct": true,
+      "axis_RR_hip_abduct": true,
+      "axis_FL_hip_flex": true,
+      "axis_FR_hip_flex": true,
+      "axis_RL_hip_flex": true,
+      "axis_RR_hip_flex": true,
+      "axis_FL_knee": true,
+      "axis_FR_knee": true,
+      "axis_RL_knee": true,
+      "axis_RR_knee": true,
+      "ground_sites": true,
+      "bends_back": true,
+      "mirror": true
+    },
+    "solved": true
+  },
+  "rescored": "2026-12-18: exact-vertex foot test; joint lines aligned for placement"
+}

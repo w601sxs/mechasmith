@@ -4,11 +4,11 @@
    "solved": {
     "mjcf/basic": 10,
     "mjcf/checker": 21,
-    "codecad/basic": 12,
-    "codecad/checker": 20,
+    "codecad/basic": 13,
+    "codecad/checker": 21,
     "mechasmith/basic": 20,
-    "mechasmith/checker": 19,
-    "mechasmith/report": 19,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 20,
     "articraft/basic": 18,
     "articraft/native": 20
    },
@@ -43,9 +43,9 @@
      ]
     },
     "mechasmith/basic vs codecad/basic": {
-     "p_stratified": 0.0095,
+     "p_stratified": 0.0213,
      "diff_ci95": [
-      0.143,
+      0.048,
       0.619
      ]
     },
@@ -90,11 +90,11 @@
    "solved": {
     "mjcf/basic": 15,
     "mjcf/checker": 21,
-    "codecad/basic": 15,
-    "codecad/checker": 20,
+    "codecad/basic": 16,
+    "codecad/checker": 21,
     "mechasmith/basic": 20,
-    "mechasmith/checker": 19,
-    "mechasmith/report": 19,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 20,
     "articraft/basic": 18,
     "articraft/native": 20
    },
@@ -129,9 +129,9 @@
      ]
     },
     "mechasmith/basic vs codecad/basic": {
-     "p_stratified": 0.1,
+     "p_stratified": 0.2,
      "diff_ci95": [
-      0.095,
+      -0.048,
       0.429
      ]
     },
@@ -176,11 +176,11 @@
    "solved": {
     "mjcf/basic": 17,
     "mjcf/checker": 21,
-    "codecad/basic": 15,
-    "codecad/checker": 20,
+    "codecad/basic": 16,
+    "codecad/checker": 21,
     "mechasmith/basic": 20,
-    "mechasmith/checker": 19,
-    "mechasmith/report": 19,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 20,
     "articraft/basic": 18,
     "articraft/native": 20
    },
@@ -215,9 +215,9 @@
      ]
     },
     "mechasmith/basic vs codecad/basic": {
-     "p_stratified": 0.1,
+     "p_stratified": 0.2,
      "diff_ci95": [
-      0.095,
+      -0.048,
       0.429
      ]
     },
@@ -262,11 +262,11 @@
    "solved": {
     "mjcf/basic": 21,
     "mjcf/checker": 21,
-    "codecad/basic": 20,
-    "codecad/checker": 15,
+    "codecad/basic": 21,
+    "codecad/checker": 16,
     "mechasmith/basic": 19,
-    "mechasmith/checker": 17,
-    "mechasmith/report": 16,
+    "mechasmith/checker": 19,
+    "mechasmith/report": 17,
     "articraft/basic": 21,
     "articraft/native": 21
    },
@@ -301,9 +301,9 @@
      ]
     },
     "mechasmith/basic vs codecad/basic": {
-     "p_stratified": 1.0,
+     "p_stratified": 0.5,
      "diff_ci95": [
-      -0.143,
+      -0.19,
       0.0
      ]
     },
@@ -348,11 +348,11 @@
    "solved": {
     "mjcf/basic": 10,
     "mjcf/checker": 21,
-    "codecad/basic": 12,
-    "codecad/checker": 20,
+    "codecad/basic": 13,
+    "codecad/checker": 21,
     "mechasmith/basic": 20,
-    "mechasmith/checker": 19,
-    "mechasmith/report": 17,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 20,
     "articraft/basic": 18,
     "articraft/native": 20
    },
@@ -387,9 +387,9 @@
      ]
     },
     "mechasmith/basic vs codecad/basic": {
-     "p_stratified": 0.0095,
+     "p_stratified": 0.0213,
      "diff_ci95": [
-      0.143,
+      0.048,
       0.619
      ]
     },
@@ -434,11 +434,11 @@
    "solved": {
     "mjcf/basic": 10,
     "mjcf/checker": 21,
-    "codecad/basic": 12,
-    "codecad/checker": 20,
+    "codecad/basic": 13,
+    "codecad/checker": 21,
     "mechasmith/basic": 20,
-    "mechasmith/checker": 19,
-    "mechasmith/report": 17,
+    "mechasmith/checker": 21,
+    "mechasmith/report": 20,
     "articraft/basic": 18,
     "articraft/native": 20
    },
@@ -473,9 +473,9 @@
      ]
     },
     "mechasmith/basic vs codecad/basic": {
-     "p_stratified": 0.0095,
+     "p_stratified": 0.0213,
      "diff_ci95": [
-      0.143,
+      0.048,
       0.619
      ]
     },
@@ -526,19 +526,19 @@
    "input_tokens_per_solved_M": 0.098
   },
   "codecad/basic": {
-   "input_tokens_per_solved_M": 0.113
+   "input_tokens_per_solved_M": 0.104
   },
   "codecad/checker": {
-   "input_tokens_per_solved_M": 0.121
+   "input_tokens_per_solved_M": 0.115
   },
   "mechasmith/basic": {
    "input_tokens_per_solved_M": 0.877
   },
   "mechasmith/checker": {
-   "input_tokens_per_solved_M": 0.709
+   "input_tokens_per_solved_M": 0.641
   },
   "mechasmith/report": {
-   "input_tokens_per_solved_M": 0.703
+   "input_tokens_per_solved_M": 0.668
   },
   "articraft/basic": {
    "input_tokens_per_solved_M": 0.445
