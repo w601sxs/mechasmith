@@ -1,6 +1,94 @@
 \section{Experiments}
 \label{sec:experiments}
 
+\subsection{Which errors change a learned policy?}
+\label{sec:faults}
+We take the \code{microduck} MJX model as the correct robot and inject five kinds of fault on one
+side only, as a slip would be, at three severities each (\cref{tab:faults}): the left knee axis
+tilted or flipped, the left knee joint moved along its link, the head's centre of mass moved, the
+trunk's mass scaled, and the left foot's contact geometry moved. On each of the 15 faulty models
+and the correct one we train PPO~\citep{freeman2021brax,schulman2017ppo} for $3\times10^8$ steps
+with three seeds, with and without domain randomization~\citep{peng2018dynrand} of masses, centres
+of mass and friction (96 runs), and evaluate each policy on its training model and on the correct
+model over 64 episodes of 10\,s for each of three velocity commands (\cref{app:protocol}). Prior
+robustness studies perturb parameters smoothly~\citep{exarchos2021kinematic,campanaro2024erfi};
+these are the discrete faults found in real model files~\citep{tola2024urdf}.
+
+\begin{table}[t]
+\caption{Policies trained on a faulty \code{microduck} model, evaluated on the correct model: means
+(with the standard deviation where it is not zero) over three seeds of the fall rate and
+forward-speed error, trained without and with domain randomization (DR). On the model each was
+trained on, every policy has fall rate 0.00 and mean speed error at most 0.01\,m/s
+(\cref{tab:faults_full}).}
+\label{tab:faults}
+\centering\small
+\resizebox{\columnwidth}{!}{\input{generated/table_q3_compact}}
+\end{table}
+
+No fault is visible during training: all 96 policies walk on the model they were trained on
+(\cref{tab:faults}). On the correct model, the flipped knee axis makes every policy fall in every
+episode, with or without DR; moving the foot contact by 20\,mm does the same and by 10\,mm makes
+63\% of episodes fall; moving the knee joint by 20\,mm makes 65\% fall (33\% with DR), and by 10\,mm
+15\%. A tilted knee axis, a trunk mass scaled by 0.75 to 1.5, a head centre of mass moved by up to
+15\,mm and a 3\,mm knee shift leave the fall rate at zero even without DR. DR absorbs a 30\,mm head
+offset and a 3\,mm foot offset but not the flipped axis or a foot contact moved by 10\,mm or more,
+which change the kinematics DR does not sample. Five seeds give the same picture (all four
+kinematic faults $p \le 0.02$; \cref{tab:q3c}), and randomizing joint anchors, contact geometry and
+axes during training absorbs the 20\,mm knee shift and the 10\,mm foot offset but not the flipped
+axis (0.81) or the 20\,mm foot offset (0.79; \cref{app:q3b}).
+
+\paragraph{The same faults on an arm and a quadruped.} On the SO-101 arm we train a reaching policy
+(PPO, five seeds) that reads the tool tip's position and evaluate it on the correct arm
+(\cref{tab:q3c}). A flipped wrist axis halves success within 2\,cm (0.98 to 0.50, tip error 4 to
+26\,mm, $p < 10^{-9}$). A 15\textdegree{} elbow tilt, a 20\,mm elbow shift and a tool site 10 or
+20\,mm off do not change success significantly: the policy closes the loop on the tip it observes,
+so offsets that walking cannot correct, a reaching policy partly can. On \ms's 15\,kg Go2 a flipped
+knee is again the worst fault (the quadruped stands still in all six seeds), while a 20\,mm knee
+shift has no measurable effect (\cref{app:go2}). Across three robots and two tasks, a reversed axis
+is the one fault that breaks every policy.
+
+\paragraph{Connectivity faults matter only where the pipeline collides the robot with itself.}
+Most locomotion pipelines collide the robot only with the floor. In such a pipeline, Go2 models
+that agents wrote with floating or detached parts train policies that walk on \ms's Go2 without
+falling, with speed errors of 0.07--0.08\,m/s (\cref{app:q3b}). We therefore retrain the Go2 with
+self-collision on (five seeds), adding either a part that overlaps the trunk by 2, 5 or 10\,mm or
+a plate floating 10 or 30\,mm below it. No policy falls. A floating plate changes nothing
+(speed error 0.10\,m/s, as on the correct model). An overlap changes tracking only at 10\,mm
+(0.30\,m/s, $p = 0.02$; 5\,mm: 0.25, $p = 0.13$), presumably because the overlap is a contact force at
+every step that the correct model lacks. A floating part acts only if it collides, and an overlap
+acts only if it is large.
+
+\subsection{Which checks see authoring faults?}
+\label{sec:detect}
+
+\paragraph{Faults in the model.} We move a part off its mount, move a joint with its subtree, or
+tilt or flip a joint axis in each design's exported model (315 faulty models). MuJoCo compiles all
+of them. The joint metric used for generated articulated objects~\citep{le2025articulateanything}
+catches every 15\textdegree{} tilt and nothing else: it passes every flipped axis, every
+5\textdegree{} tilt and every joint moved by up to 10\,mm. The checker's geometry tests catch
+60--77\% of moved joints and 40--57\% of moved parts; the rest move within clearance or into a part
+of the same body (\cref{app:detect}).
+
+\paragraph{Slips in \ms source.} In \ms a pose, anchor or axis is derived, so the corresponding
+slips are edits to a design's Python. We mutate each design at random sites: a direction vector
+tilted by 5 or 15\textdegree{} or negated, or a coordinate changed by 1, 3 or 10\,mm (182 mutants;
+\cref{tab:mutate}). \ms's checks reject 25\% of negated directions and 13--15\% of tilts at build
+time and its report flags another 25--33\%, but 85--91\% of changed numbers build clean and raise
+no flag, as do 10 of the 20 negated directions, 8 of which reverse a joint's axis. None leaves a
+model inconsistent: all 11 mutants the checker's geometry tests flagged were already flagged by the
+report. Construction thus removes connectivity faults and leaves intent faults, including the
+reversed axis, which only a reference or written specification exposes.
+
+\paragraph{Once told to look, agents repair intent faults.} We inject one intent fault into a
+solved model for each of 19 briefs (a flipped knee, elbow, femur or shoulder, a tilted axis, a
+moved pivot, axle, joint or site, a tilted carriage; \cref{app:repair}) and give an agent the brief,
+the faulty model and the note that it may have errors. The specification check catches all 19.
+With only a \code{run} tool, Claude Opus 5.5 returns a correct model in 55 of 57 runs and GPT-6.2
+Sol in 48 of 57; with the connectivity checker or the specification check, both return 57 of 57.
+Of the 11 failures, 10 fixed the intent fault and broke connectivity while doing so, and one left
+the fault in. An intent fault is easy to fix once someone looks for it. The difficulty is noticing
+it, because the joint metric and the connectivity check both pass it.
+
 \subsection{Which errors do agents make?}
 \label{sec:agents}
 \input{sections/fig_q2}
@@ -73,19 +161,13 @@ Without connectivity feedback, raw MJCF and code CAD solve 10 and 13 of 21 runs 
 tasks, failing on validity rather than on joints or mass: 13 of 30 MJCF models and 7 of 30 code-CAD
 models have a floating or detached part (\cref{tab:taxonomy}; up to 41 of 43 parts on one G1,
 \cref{fig:teaser,fig:q2examples}), which loading does not reveal. Every condition with connectivity
-feedback solves 20 or 21 (\cref{tab:agents}), and the faults left with feedback are one
-overlap (Articraft SDK) and two \ms parts split by an export bug, below. Raw MJCF with the checker solves 21 and \ms with
-build feedback 20 (stratified $p = 1.0$) at 0.10 vs.\ 0.64--0.88\,M input tokens per solved run across \ms's conditions, since
-\ms runs take 14.5--18.5 turns (vs.\ 5.1--7.4), much of them reading the library's documentation
-and examples; the Articraft SDK with its own signals solves 20 at about half \ms's tokens. On
-Articraft-10K prompts the two SDKs solve 87 and 84 of 90 with their own signals ($p = 0.50$) and
-87 and 84 on the fresh set when both get the joint sweep (\cref{tab:a10k}); without the sweep, 15 of
-the SDK's 180 runs end with a joint blocked before its limit. The gap over raw MJCF shrinks at
-looser tolerances (15 and 17 of 21 at 1 and 2\,mm), and reverses when validity is read from the
-contacts MuJoCo computes, which ignore floating visual geometry: raw MJCF without feedback then
-solves 21, code CAD with the checker 16 and \ms 17--19, whose generated collision proxies
-sometimes interpenetrate. Two \ms runs had a part whose exported mesh had holes, because the CAD
-kernel could not mesh one face and the export skipped it; the export now refuses such a part
+feedback solves 20 or 21 (\cref{tab:agents}); raw MJCF with the checker does so at 0.10\,M input
+tokens per solved run against 0.64--0.88\,M for \ms, whose runs spend their turns reading its
+documentation. On Articraft-10K prompts the Articraft SDK and \ms solve 87 and 84 of 90
+($p = 0.50$; \cref{tab:a10k}). The gap over raw MJCF shrinks at looser tolerances (15 and 17 of 21
+at 1 and 2\,mm) and reverses when validity is read from MuJoCo's contacts, which ignore floating
+visual geometry (raw MJCF 21, \ms 17--19, whose generated collision proxies sometimes
+interpenetrate; \cref{tab:sensitivity}). Two \ms parts were split by an export bug, since fixed
 (\cref{app:invariant}).
 
 \begin{table}[t]
@@ -98,8 +180,8 @@ or site; the specification check catches all 12 faults we inject into solved mod
 \resizebox{\columnwidth}{!}{\input{generated/table_intent}}
 \end{table}
 
-\paragraph{Agents almost never make intent faults, even when the brief leaves the geometry to
-them.} No agent in any of the 366 runs scored against an intended geometry reversed or tilted an
+\paragraph{Claude Opus 5.5 almost never makes intent faults, even when the brief leaves the
+geometry to it.} No agent in any of the 366 runs scored against an intended geometry reversed or tilted an
 axis, bent a joint the wrong way or dropped a joint, and none of the 270 on fully specified briefs
 missed a mass or placed a joint line more than 10\,mm from the reference's. On the rebuild tasks this could be transcription, since the briefs state every axis,
 anchor and mass. The under-specified briefs remove that explanation: from joint names and a frame
@@ -115,73 +197,27 @@ with \code{basic} feedback solves 7 of 9, failing on floating parts, and every o
 9 except \ms with its report (7 of 9, both export holes), so recall of public models does
 not explain these results.
 
-\subsection{Which checks see authoring faults?}
-\label{sec:detect}
-
-\paragraph{Faults in the model.} We move a part off its mount, move a joint with its subtree, or
-tilt or flip a joint axis in each design's exported model (315 faulty models). MuJoCo compiles all
-of them. The joint metric used for generated articulated objects~\citep{le2025articulateanything}
-catches every 15\textdegree{} tilt and nothing else: it passes every flipped axis, every
-5\textdegree{} tilt and every joint moved by up to 10\,mm. The checker's geometry tests catch
-60--77\% of moved joints and 40--57\% of moved parts; the rest move within clearance or into a part
-of the same body (\cref{app:detect}).
-
-\paragraph{Slips in \ms source.} In \ms a pose, anchor or axis is derived, so the corresponding
-slips are edits to a design's Python. We mutate each design at random sites: a direction vector
-tilted by 5 or 15\textdegree{} or negated, or a coordinate changed by 1, 3 or 10\,mm (182 mutants;
-\cref{tab:mutate}). \ms's checks reject 25\% of negated directions and 13--15\% of tilts at build
-time and its report flags another 25--33\%, but 85--91\% of changed numbers build clean and raise
-no flag, as do 10 of the 20 negated directions, 8 of which reverse a joint's axis. None leaves a
-model inconsistent: all 11 mutants the checker's geometry tests flagged were already flagged by the
-report. Construction thus removes connectivity faults and leaves intent faults, including the
-reversed axis, which only a reference or written specification exposes.
-
-\subsection{Which errors change a learned policy?}
-\label{sec:faults}
-We take the \code{microduck} MJX model as the correct robot and inject five kinds of fault on one
-side only, as a slip would be, at three severities each (\cref{tab:faults}): the left knee axis
-tilted or flipped, the left knee joint moved along its link, the head's centre of mass moved, the
-trunk's mass scaled, and the left foot's contact geometry moved. On each of the 15 faulty models
-and the correct one we train PPO~\citep{freeman2021brax,schulman2017ppo} for $3\times10^8$ steps
-with three seeds, with and without domain randomization~\citep{peng2018dynrand} of masses, centres
-of mass and friction (96 runs), and evaluate each policy on its training model and on the correct
-model over 64 episodes of 10\,s for each of three velocity commands (\cref{app:protocol}). Prior
-robustness studies perturb parameters smoothly~\citep{exarchos2021kinematic,campanaro2024erfi};
-these are the discrete faults found in real model files~\citep{tola2024urdf}.
-
 \begin{table}[t]
-\caption{Policies trained on a faulty \code{microduck} model, evaluated on the correct model: means
-(with the standard deviation where it is not zero) over three seeds of the fall rate and
-forward-speed error, trained without and with domain randomization (DR). On the model each was
-trained on, every policy has fall rate 0.00 and mean speed error at most 0.01\,m/s
-(\cref{tab:faults_full}).}
-\label{tab:faults}
-\centering\small
-\resizebox{\columnwidth}{!}{\input{generated/table_q3_compact}}
+\caption{Agent models compared: percent of runs whose final model has a connectivity fault (conn.)
+or an intent fault, and runs solved, pooled over raw MJCF with and without the checker, code CAD
+with the checker and \ms with its report (\cref{app:models}). Hard: closed chains, off-axis joints,
+18--21-DoF robots (\cref{app:hard}).}
+\label{tab:models}
+\centering\small\setlength{\tabcolsep}{2.5pt}
+\resizebox{\columnwidth}{!}{\input{generated/table_models}}
 \end{table}
 
-No fault is visible during training: all 96 policies walk on the model they were trained on
-(\cref{tab:faults}). On the correct model, the flipped knee axis makes every policy fall in every
-episode, with or without DR; moving the foot contact by 20\,mm does the same and by 10\,mm makes
-63\% of episodes fall; moving the knee joint by 20\,mm makes 65\% fall (33\% with DR), and by 10\,mm
-15\%. A tilted knee axis, a trunk mass scaled by 0.75 to 1.5, a head centre of mass moved by up to
-15\,mm and a 3\,mm knee shift leave the fall rate at zero even without DR. DR absorbs a 30\,mm head
-offset and a 3\,mm foot offset but not the flipped axis or a foot contact moved by 10\,mm or more,
-which change the kinematics DR does not sample. Randomizing joint anchors, contact geometry and
-axes during training (\cref{app:q3b}) absorbs the 20\,mm knee shift and the 10\,mm foot offset, at
-some cost in speed tracking, but not the flipped axis (0.81) or the 20\,mm foot offset (0.79). A
-slip \ms admits as a legal parameter value matters as much: both feet 10\,mm forward makes 97\% of
-episodes fall. On \ms's 15\,kg Go2 (\cref{app:go2}) a flipped knee is again the worst fault (the
-quadruped stands still in all six seeds), while a 20\,mm knee shift has no measurable effect.
-
-Connectivity faults, by contrast, did not change a policy. We transplanted four Go2 models agents
-wrote in the agent study, three that the checker rejects for floating or detached parts and one it
-accepts, onto the training pipeline: policies trained on each walk on \ms's Go2 without falling,
-with speed errors of 0.07--0.08\,m/s for all four (\cref{app:q3b}). This holds by construction of
-the pipeline: training collides the robot only with the floor and the transplant keeps collision
-geometry, so floating visual parts cannot act; pipelines that render the robot or collide its
-visual geometry may differ. The 10--20\,mm severities that matter come from the Microduck; on the
-heavier Go2 only the flipped axis did.
+\paragraph{Weaker models make intent faults often.} We repeat the under-specified and held-out
+briefs, and seven harder ones (a four-bar, a delta, a lead screw, a spherical wrist, a leg with a
+tilted hip axis, an 18-DoF hexapod and a 21-DoF humanoid; \cref{app:hard}), with GPT-6.2 Sol,
+DeepSeek V4 Pro and Claude Haiku 5.5, and run Opus on the hard ones (588 runs; \cref{tab:models}).
+Opus and GPT-6.2 Sol leave no intent fault on the under-specified or held-out briefs and four
+misplaced sites in 168 hard runs; they solve 75 and 76 of 84 hard runs. DeepSeek V4 Pro leaves an
+intent fault in 56\% of under-specified and 64\% of hard runs (95\% CI 54--74\%): joints that bend
+or turn the wrong way (25 hard runs), closed chains that do not close or move as specified (19),
+misplaced sites (23) and tilted axes (10). Haiku 5.5 does in 10\% and 18\%. The models that make
+these faults also make more connectivity faults (\cref{tab:hard}), but only the specification check
+sees the intent ones, and it is what a pipeline needs before it can trust a cheaper model.
 
 \subsection{Can the library express real robots?}
 \label{sec:fidelity}

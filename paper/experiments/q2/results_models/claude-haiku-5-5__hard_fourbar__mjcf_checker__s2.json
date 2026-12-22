@@ -1,0 +1,36 @@
+{
+ "task": "hard_fourbar",
+ "condition": "mjcf/checker",
+ "seed": 2,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 12,
+ "input_tokens": 239425,
+ "output_tokens": 42099,
+ "wall_s": 214.0,
+ "leak": false,
+ "score": {
+  "task": "hard_fourbar",
+  "loads": true,
+  "valid": true,
+  "mass_g": 160.8,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "sweep": {
+    "swing_deg": 34.9,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_crank": true,
+   "axis_rocker": true,
+   "continuous": true,
+   "sweep": false
+  },
+  "solved": false
+ }
+}

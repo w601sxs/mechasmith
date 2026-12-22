@@ -1,0 +1,36 @@
+{
+ "task": "hard_fourbar",
+ "condition": "mjcf/checker",
+ "seed": 0,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 38,
+ "input_tokens": 998023,
+ "output_tokens": 22358,
+ "wall_s": 147.3,
+ "leak": false,
+ "score": {
+  "task": "hard_fourbar",
+  "loads": true,
+  "valid": true,
+  "mass_g": 84.8,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "sweep": {
+    "swing_deg": 320.4,
+    "residual_mm": 40.02
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_crank": true,
+   "axis_rocker": true,
+   "continuous": true,
+   "sweep": false
+  },
+  "solved": false
+ }
+}

@@ -1,0 +1,110 @@
+{
+  "run": "floating-10-s2",
+  "fault": {
+    "tag": "floating-10",
+    "path": "models_c/go2/floating-10.xml"
+  },
+  "robot": "go2",
+  "model": {
+    "tag": "floating-10",
+    "path": "models_c/go2/floating-10.xml"
+  },
+  "seed": 2,
+  "dr": false,
+  "steps": 200000000,
+  "train_minutes": 71.5,
+  "on_train_model": {
+    "policy": "/tmp/code/paper/experiments/q3/policies_go2_c/floating-10-s2.pkl",
+    "xml": "/tmp/code/paper/experiments/q3/models_c/go2/floating-10.xml",
+    "episodes": 64,
+    "seconds": 10.0,
+    "commands": {
+      "slow": {
+        "command": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "fall_rate": 0.0,
+        "survived_s": 10.000000953674316,
+        "speed_err": 0.08311817517732743,
+        "turn_err": 0.0030279796238035033
+      },
+      "fast": {
+        "command": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "fall_rate": 0.0,
+        "survived_s": 10.000000953674316,
+        "speed_err": 0.17750672492359446,
+        "turn_err": 0.009981602925675133
+      },
+      "turn": {
+        "command": [
+          0.3,
+          0.0,
+          0.6
+        ],
+        "fall_rate": 0.0,
+        "survived_s": 10.000000953674316,
+        "speed_err": 0.051247717950759,
+        "turn_err": 0.02019751980613331
+      }
+    },
+    "summary": {
+      "fall_rate": 0.0,
+      "survived_s": 10.000000953674316,
+      "speed_err": 0.10395753935056029,
+      "turn_err": 0.011069034118537316
+    }
+  },
+  "on_correct_model": {
+    "policy": "/tmp/code/paper/experiments/q3/policies_go2_c/floating-10-s2.pkl",
+    "xml": "/tmp/code/paper/experiments/q3/models_c/go2/selfcol.xml",
+    "episodes": 64,
+    "seconds": 10.0,
+    "commands": {
+      "slow": {
+        "command": [
+          0.5,
+          0.0,
+          0.0
+        ],
+        "fall_rate": 0.0,
+        "survived_s": 10.000000953674316,
+        "speed_err": 0.08311806660517959,
+        "turn_err": 0.0030271779203050074
+      },
+      "fast": {
+        "command": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "fall_rate": 0.0,
+        "survived_s": 10.000000953674316,
+        "speed_err": 0.1775006657065569,
+        "turn_err": 0.009981456388938341
+      },
+      "turn": {
+        "command": [
+          0.3,
+          0.0,
+          0.6
+        ],
+        "fall_rate": 0.0,
+        "survived_s": 10.000000953674316,
+        "speed_err": 0.05124776766549472,
+        "turn_err": 0.02019758650835978
+      }
+    },
+    "summary": {
+      "fall_rate": 0.0,
+      "survived_s": 10.000000953674316,
+      "speed_err": 0.1039554999924104,
+      "turn_err": 0.011068740272534378
+    }
+  }
+}

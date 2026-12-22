@@ -1,0 +1,37 @@
+{
+  "run": "axis_tilt-elbow_flex-15-s3",
+  "fault": {
+    "kind": "axis_tilt",
+    "target": "elbow_flex",
+    "severity": 15
+  },
+  "robot": "so101",
+  "seed": 3,
+  "dr": false,
+  "steps": 50000000,
+  "train_minutes": 4.8,
+  "on_train_model": {
+    "policy": "/tmp/code/paper/experiments/q3/policies_so101/axis_tilt-elbow_flex-15-s3.pkl",
+    "xml": "/tmp/code/paper/experiments/q3/models_so101/axis_tilt-elbow_flex-15.xml",
+    "episodes": 256,
+    "seconds": 3.0,
+    "summary": {
+      "final_dist_mm": 3.222813844680786,
+      "median_dist_mm": 2.4359352588653564,
+      "success_1cm": 0.96875,
+      "success_2cm": 0.9765625
+    }
+  },
+  "on_correct_model": {
+    "policy": "/tmp/code/paper/experiments/q3/policies_so101/axis_tilt-elbow_flex-15-s3.pkl",
+    "xml": "/tmp/code/examples/rl_so101/so101_mjx.xml",
+    "episodes": 256,
+    "seconds": 3.0,
+    "summary": {
+      "final_dist_mm": 5.5499091148376465,
+      "median_dist_mm": 2.8381707668304443,
+      "success_1cm": 0.9375,
+      "success_2cm": 0.9609375
+    }
+  }
+}

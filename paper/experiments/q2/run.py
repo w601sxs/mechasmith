@@ -50,7 +50,7 @@ sys.path.insert(0, str(HERE.parent / "checker"))
 INTERFACES = {"mjcf": "robot.xml", "codecad": "build.py", "mechasmith": "design.py", "articraft": "model.py"}
 CONDITIONS = ["mjcf/basic", "mjcf/checker", "codecad/basic", "codecad/checker",
               "mechasmith/basic", "mechasmith/checker", "mechasmith/report",
-              "articraft/basic", "articraft/native", "articraft/sweep"]
+              "articraft/basic", "articraft/native", "articraft/sweep", "mjcf/spec"]
 # Articraft checkout (https://github.com/mattzh72/articraft, commit 959f145) with its own uv env.
 ARTICRAFT_ROOT = Path(os.environ.get("ARTICRAFT_ROOT", ROOT.parent / "articraft"))
 TASK: dict = {}
@@ -91,12 +91,19 @@ SWEEP = (" With this setup `run` also sweeps every joint over its declared range
          "another part (`usable`, `usable_fraction`) and which parts block it.")
 CHECK = (", check", " `check` runs an independent checker on the exported MJCF: floating parts, "
                     "detached bodies, overlapping parts and parts split in pieces.")
+# mjcf/spec (2026-12-21, repair loop): the checker plus every requirement of the brief, measured on the
+# model by score.py, each pass or fail with its measurement
+SPEC = (", check", " `check` runs an independent checker on robot.xml: floating parts, detached bodies, "
+                   "overlapping parts and parts split in pieces, and every requirement of the brief measured "
+                   "on the model (joint axes and signs, joint lines, sites, closed loops), each pass or fail.")
 
 
 # ---------------------------------------------------------------- workspace
 
 def setup(ws: Path, interface: str, task: dict):
     hide = set(task.get("hide", []))
+    if task.get("start_from"):              # repair tasks: the model to fix, with its meshes
+        shutil.copytree(HERE / task["start_from"], ws, dirs_exist_ok=True)
     ex = ws / "examples"
     ex.mkdir(parents=True)
     # Articraft-10K prompts: mechasmith's slide example too (Articraft's own examples include an
@@ -259,11 +266,17 @@ def urdf_to_mjcf(ws: Path, task: dict) -> Path:
     return x
 
 
-def tool_check(ws: Path, interface: str) -> str:
+def tool_check(ws: Path, interface: str, feedback: str = "checker") -> str:
     from checker import check
     x = deliverable(ws, interface)
     if not x.exists():
         return f"{x.relative_to(ws)} does not exist yet: call run first"
+    if feedback == "spec":
+        from score import score
+        r = score(x, TASK, None)
+        r.pop("task", None)
+        r.pop("solved", None)
+        return _tail(json.dumps(r, indent=1))
     r = check(str(x))
     r.pop("model", None)
     return _tail(json.dumps(r, indent=1))
@@ -285,8 +298,9 @@ def tools_for(feedback: str) -> list[dict]:
         {"name": "done", "description": "Finish: the current deliverable is your answer.",
          "input_schema": {"type": "object", "properties": {}, "additionalProperties": False}, "strict": True},
     ]
-    if feedback == "checker":
-        t.insert(4, {"name": "check", "description": "Run the independent checker on the exported MJCF.",
+    if feedback in ("checker", "spec"):
+        t.insert(4, {"name": "check", "description": "Run the independent checker on the exported MJCF." +
+                     (" It also measures each requirement of the brief." if feedback == "spec" else ""),
                      "input_schema": {"type": "object", "properties": {}, "additionalProperties": False},
                      "strict": True})
     return t
@@ -306,8 +320,8 @@ def execute(ws: Path, interface: str, feedback: str, name: str, args: dict) -> t
                              if p.is_file() and "meshes" not in p.parts and "out" not in p.parts[:1]), False
         if name == "run":
             return tool_run(ws, interface, feedback), False
-        if name == "check" and feedback == "checker":
-            return tool_check(ws, interface), False
+        if name == "check" and feedback in ("checker", "spec"):
+            return tool_check(ws, interface, feedback), False
         return f"unknown tool {name}", True
     except subprocess.TimeoutExpired:
         return f"{name} timed out after {TIMEOUT} s", True
@@ -317,10 +331,98 @@ def execute(ws: Path, interface: str, feedback: str, name: str, args: dict) -> t
 
 # ---------------------------------------------------------------- agent loop
 
+def is_openai(model: str) -> bool:
+    """Non-Claude models are called through the gateway's OpenAI-format endpoint: provider/model ids."""
+    return "/" in model and not model.startswith("anthropic/")
+
+
+def agent_openai(ws: Path, interface: str, feedback: str, brief: str, a) -> dict:
+    """The same loop, tools and budget as agent(), over chat completions (GPT, DeepSeek, Qwen, ...).
+    Reasoning effort is passed to models that take it; the rest run at their default."""
+    import openai
+    base = os.environ.get("ANTHROPIC_BASE_URL", "").removesuffix("/anthropic").rstrip("/")
+    client = openai.OpenAI(base_url=base + "/v1", api_key=os.environ["ANTHROPIC_API_KEY"], timeout=900)
+    chk = CHECK if feedback == "checker" else SPEC if feedback == "spec" else ("", "")
+    system = SYSTEM.format(check=chk[0], how=HOW[interface] + chk[1] + (SWEEP if feedback == "sweep" else ""))
+    tools = [{"type": "function", "function": {"name": t["name"], "description": t["description"],
+                                               "parameters": t["input_schema"]}} for t in tools_for(feedback)]
+    messages = [{"role": "system", "content": system}, {"role": "user", "content": brief}]
+    log = {"turns": 0, "input_tokens": 0, "output_tokens": 0, "served_by": [], "stop": None, "tool_calls": {}}
+    transcript = ws.parent / "transcript.jsonl"
+    extra = {"reasoning_effort": a.effort if a.effort in ("low", "medium", "high") else "high"} \
+        if "gpt" in a.model else {}
+    while log["turns"] < a.max_turns:
+        r = None
+        for attempt in range(6):
+            try:
+                r = client.chat.completions.create(model=a.model, max_completion_tokens=32000, tools=tools,
+                                                   messages=messages, **extra)
+                break
+            except openai.BadRequestError as e:
+                if "flagged" not in str(e):      # the provider's usage-policy filter is a refusal
+                    raise
+                log["refusal_message"] = str(e)[:300]
+                break
+            except (openai.APIConnectionError, openai.RateLimitError, openai.InternalServerError) as e:
+                if attempt == 5:
+                    raise
+                time.sleep(20 * (attempt + 1))
+        if r is None:
+            log["stop"] = "refusal"
+            break
+        log["turns"] += 1
+        log["input_tokens"] += r.usage.prompt_tokens
+        log["output_tokens"] += r.usage.completion_tokens
+        if r.model not in log["served_by"]:
+            log["served_by"].append(r.model)
+        ch = r.choices[0]
+        msg = ch.message
+        calls = msg.tool_calls or []
+        with transcript.open("a") as fh:
+            fh.write(json.dumps({"turn": log["turns"], "stop": ch.finish_reason, "text": msg.content,
+                                 "tool_calls": [{"name": c.function.name, "arguments": c.function.arguments}
+                                                for c in calls]}) + "\n")
+        if ch.finish_reason == "length":
+            log["cut_off"] = log.get("cut_off", 0) + 1
+            messages.append({"role": "user", "content": CUT_OFF})
+            continue
+        am = {"role": "assistant", "content": msg.content or ""}
+        if calls:
+            am["tool_calls"] = [{"id": c.id, "type": "function",
+                                 "function": {"name": c.function.name, "arguments": c.function.arguments}}
+                                for c in calls]
+        messages.append(am)
+        if not calls:
+            log["stop"] = "refusal" if ch.finish_reason == "content_filter" else "end_turn"
+            break
+        finished = False
+        for c in calls:
+            name = c.function.name
+            log["tool_calls"][name] = log["tool_calls"].get(name, 0) + 1
+            if name == "done":
+                finished = True
+                out = "ok"
+            else:
+                try:
+                    args = json.loads(c.function.arguments or "{}")
+                    out, _ = execute(ws, interface, feedback, name, args)
+                except json.JSONDecodeError as e:
+                    out = f"arguments are not valid JSON: {e}"
+            messages.append({"role": "tool", "tool_call_id": c.id, "content": out})
+        if finished:
+            log["stop"] = "done"
+            break
+    else:
+        log["stop"] = "turn_budget"
+    return log
+
+
 def agent(ws: Path, interface: str, feedback: str, brief: str, a) -> dict:
+    if is_openai(a.model):
+        return agent_openai(ws, interface, feedback, brief, a)
     import anthropic
     client = anthropic.Anthropic()
-    chk = CHECK if feedback == "checker" else ("", "")
+    chk = CHECK if feedback == "checker" else SPEC if feedback == "spec" else ("", "")
     system = SYSTEM.format(check=chk[0], how=HOW[interface] + chk[1] + (SWEEP if feedback == "sweep" else ""))
     messages = [{"role": "user", "content": brief}]
     log = {"turns": 0, "input_tokens": 0, "output_tokens": 0, "served_by": [], "stop": None, "tool_calls": {}}

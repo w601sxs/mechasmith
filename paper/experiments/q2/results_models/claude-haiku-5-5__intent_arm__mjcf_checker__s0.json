@@ -1,0 +1,34 @@
+{
+ "task": "intent_arm",
+ "condition": "mjcf/checker",
+ "seed": 0,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 10,
+ "input_tokens": 236926,
+ "output_tokens": 50844,
+ "wall_s": 245.7,
+ "leak": false,
+ "score": {
+  "task": "intent_arm",
+  "loads": true,
+  "valid": true,
+  "mass_g": 259.5,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "reach_mm": 410.6,
+  "tip_offset_mm": -4.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "reach": true,
+   "axis_base_yaw": true,
+   "parallel": true,
+   "horizontal": true,
+   "tip_site": true
+  },
+  "solved": true
+ }
+}

@@ -1,4 +1,4 @@
-% mechasmith: ICML 2027 submission draft.
+% ICML 2027 submission.
 %
 % Style: the official ICML 2027 author kit (icml2027.sty/.bst), vendored unchanged.
 \documentclass{article}
@@ -27,16 +27,14 @@
 \usepackage{amsthm}
 \usepackage[capitalize,noabbrev]{cleveref}
 \usepackage{xspace}
-\usepackage[textsize=tiny]{todonotes}
 
 \graphicspath{{figures/}}
 
-\newcommand{\ms}{\textsc{mechasmith}\xspace}
+% Double-blind: the library is named AnonLib in the submission. \anonfalse restores its name
+% (and set LIB_NAME=mechasmith when regenerating the figures).
+\newif\ifanon\anontrue
+\ifanon\newcommand{\ms}{\textsc{AnonLib}\xspace}\else\newcommand{\ms}{\textsc{mechasmith}\xspace}\fi
 \newcommand{\code}[1]{\texttt{#1}}
-% Draft markers. \planned marks a claim whose experiment has not been run yet; none may remain at
-% submission (grep for them).
-\newcommand{\planned}[1]{\todo[inline,color=orange!25,caption={planned}]{PLANNED: #1}}
-\newcommand{\note}[1]{\todo[color=blue!15,caption={note}]{#1}}
 
 \icmltitlerunning{Which Errors in Agent-Written Robot Models Matter?}
 

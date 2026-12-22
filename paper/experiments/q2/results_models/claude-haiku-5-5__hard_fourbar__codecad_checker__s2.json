@@ -1,0 +1,36 @@
+{
+ "task": "hard_fourbar",
+ "condition": "codecad/checker",
+ "seed": 2,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 15,
+ "input_tokens": 376431,
+ "output_tokens": 48190,
+ "wall_s": 236.0,
+ "leak": false,
+ "score": {
+  "task": "hard_fourbar",
+  "loads": true,
+  "valid": true,
+  "mass_g": 151.7,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "sweep": {
+    "swing_deg": 45.8,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_crank": true,
+   "axis_rocker": true,
+   "continuous": true,
+   "sweep": true
+  },
+  "solved": true
+ }
+}

@@ -1,0 +1,141 @@
+<mujoco model="servo_quadruped">
+  <compiler angle="radian"/>
+
+  <default>
+    <joint armature="0.002" damping="0.05" frictionloss="0.005" limited="true"/>
+    <geom friction="1 0.01 0.001"/>
+    <default class="servo">
+      <geom size="0.01 0.017 0.013" type="box" rgba="0.15 0.15 0.17 1"/>
+    </default>
+    <default class="servo_x">
+      <geom size="0.017 0.01 0.013" type="box" rgba="0.15 0.15 0.17 1"/>
+    </default>
+    <default class="horn">
+      <geom size="0.01 0 0" type="cylinder" rgba="0.8 0.8 0.82 1"/>
+    </default>
+    <default class="bracket">
+      <geom type="box" rgba="0.9 0.55 0.15 1"/>
+    </default>
+    <default class="foot">
+      <geom size="0.008 0 0" friction="1.2" rgba="0.1 0.1 0.1 1"/>
+    </default>
+    <default class="hip_abduct">
+      <joint range="-0.6 0.6" axis="1 0 0"/>
+    </default>
+    <default class="hip_abduct_r">
+      <joint range="-0.6 0.6" axis="-1 0 0"/>
+    </default>
+    <default class="hip_flex">
+      <joint range="-1.2 1.2" axis="0 1 0"/>
+    </default>
+    <default class="knee">
+      <joint range="-0.2 2.4" axis="0 1 0"/>
+    </default>
+    <default class="act">
+      <general forcelimited="true" forcerange="-0.6 0.6" input="pos" biastype="affine" gainprm="6" biasprm="0 -6 -0.05"/>
+    </default>
+  </default>
+
+  <worldbody>
+    <body name="trunk" pos="0 0 0.168">
+      <joint name="root" type="free" armature="0" damping="0" frictionloss="0"/>
+      <geom name="trunk_box" size="0.085 0.03 0.02" type="box" rgba="0.3 0.45 0.7 1" mass="0.35"/>
+      <geom name="FL_abduct_servo" class="servo_x" pos="0.102 0.02 0" mass="0.018"/>
+      <geom name="FR_abduct_servo" class="servo_x" pos="0.102 -0.02 0" mass="0.018"/>
+      <geom name="RL_abduct_servo" class="servo_x" pos="-0.102 0.02 0" mass="0.018"/>
+      <geom name="RR_abduct_servo" class="servo_x" pos="-0.102 -0.02 0" mass="0.018"/>
+      <site name="imu" pos="0 0 0.02"/>
+      <body name="FL_hip" pos="0.119 0.02 0">
+        <joint name="FL_hip_abduct" class="hip_abduct"/>
+        <geom name="FL_abduct_horn" class="horn" size="0.01 0.0015" pos="0.0015 0 0" quat="0.707107 0 -0.707107 0" mass="0.002"/>
+        <geom name="FL_hip_bracket" class="bracket" size="0.0015 0.027 0.013" pos="0.0045 0.017 0" mass="0.005"/>
+        <geom name="FL_flex_servo" class="servo" pos="0.016 0.027 0" mass="0.018"/>
+        <body name="FL_thigh" pos="0.016 0.044 0">
+          <joint name="FL_hip_flex" class="hip_flex"/>
+          <geom name="FL_flex_horn" class="horn" size="0.01 0.0015" pos="0 0.0015 0" quat="0.707107 0.707107 0 0" mass="0.002"/>
+          <geom name="FL_thigh_plate" class="bracket" size="0.01 0.0015 0.0515" pos="0 0.0045 -0.0415" mass="0.005"/>
+          <geom name="FL_knee_servo" class="servo" pos="0 -0.014 -0.08" mass="0.018"/>
+          <body name="FL_shank" pos="0 -0.031 -0.08">
+            <joint name="FL_knee" class="knee" axis="0 -1 0"/>
+            <geom name="FL_knee_horn" class="horn" size="0.01 0.0015" pos="0 -0.0015 0" quat="0.707107 -0.707107 0 0" mass="0.002"/>
+            <geom name="FL_shank_plate" class="bracket" size="0.007 0.0015 0.0425" pos="0 -0.0045 -0.0325" mass="0.005"/>
+            <geom name="FL_foot_geom" class="foot" pos="0 -0.0045 -0.08" mass="0.003"/>
+            <site name="FL_foot" size="0.003" pos="0 -0.0045 -0.088"/>
+          </body>
+        </body>
+      </body>
+      <body name="FR_hip" pos="0.119 -0.02 0">
+        <joint name="FR_hip_abduct" class="hip_abduct_r"/>
+        <geom name="FR_abduct_horn" class="horn" size="0.01 0.0015" pos="0.0015 0 0" quat="0.707107 0 -0.707107 0" mass="0.002"/>
+        <geom name="FR_hip_bracket" class="bracket" size="0.0015 0.027 0.013" pos="0.0045 -0.017 0" mass="0.005"/>
+        <geom name="FR_flex_servo" class="servo" pos="0.016 -0.027 0" mass="0.018"/>
+        <body name="FR_thigh" pos="0.016 -0.044 0">
+          <joint name="FR_hip_flex" class="hip_flex"/>
+          <geom name="FR_flex_horn" class="horn" size="0.01 0.0015" pos="0 -0.0015 0" quat="0.707107 -0.707107 0 0" mass="0.002"/>
+          <geom name="FR_thigh_plate" class="bracket" size="0.01 0.0015 0.0515" pos="0 -0.0045 -0.0415" mass="0.005"/>
+          <geom name="FR_knee_servo" class="servo" pos="0 0.014 -0.08" mass="0.018"/>
+          <body name="FR_shank" pos="0 0.031 -0.08">
+            <joint name="FR_knee" class="knee"/>
+            <geom name="FR_knee_horn" class="horn" size="0.01 0.0015" pos="0 0.0015 0" quat="0.707107 0.707107 0 0" mass="0.002"/>
+            <geom name="FR_shank_plate" class="bracket" size="0.007 0.0015 0.0425" pos="0 0.0045 -0.0325" mass="0.005"/>
+            <geom name="FR_foot_geom" class="foot" pos="0 0.0045 -0.08" mass="0.003"/>
+            <site name="FR_foot" size="0.003" pos="0 0.0045 -0.088"/>
+          </body>
+        </body>
+      </body>
+      <body name="RL_hip" pos="-0.119 0.02 0">
+        <joint name="RL_hip_abduct" class="hip_abduct"/>
+        <geom name="RL_abduct_horn" class="horn" size="0.01 0.0015" pos="-0.0015 0 0" quat="0.707107 0 0.707107 0" mass="0.002"/>
+        <geom name="RL_hip_bracket" class="bracket" size="0.0015 0.027 0.013" pos="-0.0045 0.017 0" mass="0.005"/>
+        <geom name="RL_flex_servo" class="servo" pos="-0.016 0.027 0" mass="0.018"/>
+        <body name="RL_thigh" pos="-0.016 0.044 0">
+          <joint name="RL_hip_flex" class="hip_flex"/>
+          <geom name="RL_flex_horn" class="horn" size="0.01 0.0015" pos="0 0.0015 0" quat="0.707107 0.707107 0 0" mass="0.002"/>
+          <geom name="RL_thigh_plate" class="bracket" size="0.01 0.0015 0.0515" pos="0 0.0045 -0.0415" mass="0.005"/>
+          <geom name="RL_knee_servo" class="servo" pos="0 -0.014 -0.08" mass="0.018"/>
+          <body name="RL_shank" pos="0 -0.031 -0.08">
+            <joint name="RL_knee" class="knee"/>
+            <geom name="RL_knee_horn" class="horn" size="0.01 0.0015" pos="0 -0.0015 0" quat="0.707107 -0.707107 0 0" mass="0.002"/>
+            <geom name="RL_shank_plate" class="bracket" size="0.007 0.0015 0.0425" pos="0 -0.0045 -0.0325" mass="0.005"/>
+            <geom name="RL_foot_geom" class="foot" pos="0 -0.0045 -0.08" mass="0.003"/>
+            <site name="RL_foot" size="0.003" pos="0 -0.0045 -0.088"/>
+          </body>
+        </body>
+      </body>
+      <body name="RR_hip" pos="-0.119 -0.02 0">
+        <joint name="RR_hip_abduct" class="hip_abduct_r"/>
+        <geom name="RR_abduct_horn" class="horn" size="0.01 0.0015" pos="-0.0015 0 0" quat="0.707107 0 0.707107 0" mass="0.002"/>
+        <geom name="RR_hip_bracket" class="bracket" size="0.0015 0.027 0.013" pos="-0.0045 -0.017 0" mass="0.005"/>
+        <geom name="RR_flex_servo" class="servo" pos="-0.016 -0.027 0" mass="0.018"/>
+        <body name="RR_thigh" pos="-0.016 -0.044 0">
+          <joint name="RR_hip_flex" class="hip_flex"/>
+          <geom name="RR_flex_horn" class="horn" size="0.01 0.0015" pos="0 -0.0015 0" quat="0.707107 -0.707107 0 0" mass="0.002"/>
+          <geom name="RR_thigh_plate" class="bracket" size="0.01 0.0015 0.0515" pos="0 -0.0045 -0.0415" mass="0.005"/>
+          <geom name="RR_knee_servo" class="servo" pos="0 0.014 -0.08" mass="0.018"/>
+          <body name="RR_shank" pos="0 0.031 -0.08">
+            <joint name="RR_knee" class="knee"/>
+            <geom name="RR_knee_horn" class="horn" size="0.01 0.0015" pos="0 0.0015 0" quat="0.707107 0.707107 0 0" mass="0.002"/>
+            <geom name="RR_shank_plate" class="bracket" size="0.007 0.0015 0.0425" pos="0 0.0045 -0.0325" mass="0.005"/>
+            <geom name="RR_foot_geom" class="foot" pos="0 0.0045 -0.08" mass="0.003"/>
+            <site name="RR_foot" size="0.003" pos="0 0.0045 -0.088"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <general name="FL_hip_abduct" class="act" joint="FL_hip_abduct" ctrlrange="-0.6 0.6"/>
+    <general name="FL_hip_flex" class="act" joint="FL_hip_flex" ctrlrange="-1.2 1.2"/>
+    <general name="FL_knee" class="act" joint="FL_knee" ctrlrange="-0.2 2.4"/>
+    <general name="FR_hip_abduct" class="act" joint="FR_hip_abduct" ctrlrange="-0.6 0.6"/>
+    <general name="FR_hip_flex" class="act" joint="FR_hip_flex" ctrlrange="-1.2 1.2"/>
+    <general name="FR_knee" class="act" joint="FR_knee" ctrlrange="-0.2 2.4"/>
+    <general name="RL_hip_abduct" class="act" joint="RL_hip_abduct" ctrlrange="-0.6 0.6"/>
+    <general name="RL_hip_flex" class="act" joint="RL_hip_flex" ctrlrange="-1.2 1.2"/>
+    <general name="RL_knee" class="act" joint="RL_knee" ctrlrange="-0.2 2.4"/>
+    <general name="RR_hip_abduct" class="act" joint="RR_hip_abduct" ctrlrange="-0.6 0.6"/>
+    <general name="RR_hip_flex" class="act" joint="RR_hip_flex" ctrlrange="-1.2 1.2"/>
+    <general name="RR_knee" class="act" joint="RR_knee" ctrlrange="-0.2 2.4"/>
+  </actuator>
+</mujoco>

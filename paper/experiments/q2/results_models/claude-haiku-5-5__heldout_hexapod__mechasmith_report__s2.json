@@ -1,0 +1,35 @@
+{
+ "task": "heldout_hexapod",
+ "condition": "mechasmith/report",
+ "seed": 2,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 16,
+ "input_tokens": 815655,
+ "output_tokens": 59089,
+ "wall_s": 319.3,
+ "leak": false,
+ "score": {
+  "task": "heldout_hexapod",
+  "loads": true,
+  "valid": true,
+  "mass_g": 2920.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "joint_success": 1.0,
+  "joints_missing": 0,
+  "sign_ok": true,
+  "axis_err_deg": 0.0,
+  "line_err_raw_mm": 0.0,
+  "line_err_mm": 0.0,
+  "placement_shift_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "mass_err": 0.0,
+  "solved": true
+ }
+}

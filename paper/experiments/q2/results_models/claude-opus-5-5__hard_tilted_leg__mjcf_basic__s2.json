@@ -1,0 +1,41 @@
+{
+ "task": "hard_tilted_leg",
+ "condition": "mjcf/basic",
+ "seed": 2,
+ "model": "claude-opus-5-5",
+ "stop": "done",
+ "turns": 4,
+ "input_tokens": 29144,
+ "output_tokens": 14591,
+ "wall_s": 146.0,
+ "leak": false,
+ "score": {
+  "task": "hard_tilted_leg",
+  "loads": true,
+  "valid": true,
+  "mass_g": 381.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": -0.0
+  },
+  "flex_dx_mm": {
+   "knee": -43.3
+  },
+  "moves_mm": {
+   "hip_abduct": 51.7
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_abduct": true,
+   "axis_hip_flex": true,
+   "axis_knee": true,
+   "ground_sites": true,
+   "bends_back": true,
+   "moves": true
+  },
+  "solved": true
+ }
+}

@@ -9,6 +9,8 @@ home pose with small joint noise and holds one command, with no pushes:
   fast     forward 0.30 m/s
   turn     forward 0.10 m/s while turning 0.6 rad/s
 For the Go2 (--robot go2) the commands are 0.5 m/s, 1.0 m/s, and 0.3 m/s while turning 0.6 rad/s.
+For the SO-101 (--robot so101) it is a reaching test instead (evaluate_reach): 256 targets of the
+correct arm, the tip's final error and the share of targets reached within 1 and 2 cm.
 Reported per command: fall rate, mean time survived, and the mean absolute error between the
 commanded and measured forward speed and turn rate (over the steps before a fall).
 Runs on CPU or GPU; all episodes of a command run in parallel.
@@ -83,8 +85,41 @@ def rollout_fn(env, act, command, steps: int):
     return jax.jit(jax.vmap(episode))
 
 
+def evaluate_reach(policy_path: str, xml: str, episodes: int = 256, seconds: float = 3.0, seed: int = 0) -> dict:
+    """SO-101: reach `episodes` targets of the correct arm (a seed of their own, not the training draw)
+    with the arm in `xml`; the tip's error over the last 0.5 s, and the share within 1 and 2 cm."""
+    sys.path.insert(0, str(EXAMPLES / "rl_so101"))
+    from reach_env import SO101Reach, reach_targets
+    env = SO101Reach(xml=xml)
+    act = load_policy(policy_path, env)
+    steps = int(round(seconds / env.dt))
+    targets = jp.array(reach_targets(n=episodes, seed=1000 + seed))
+
+    def episode(key, target):
+        state = env.reset(key)
+        state = state.replace(info=dict(state.info, target=target))
+        state = state.replace(obs=env._obs(state.pipeline_state, state.info))
+
+        def body(state, _):
+            action, _ = act(state.obs, key)
+            nxt = env.step(state, action)
+            nxt = nxt.replace(info=dict(nxt.info, target=target, step=jp.zeros((), jp.int32)))
+            return nxt, nxt.metrics["distance"]
+        _, dist = jax.lax.scan(body, state, None, length=steps)
+        return dist
+
+    keys = jax.random.split(jax.random.PRNGKey(seed), episodes)
+    dist = np.asarray(jax.device_get(jax.jit(jax.vmap(episode))(keys, targets)))      # (episodes, steps)
+    final = dist[:, -int(round(0.5 / env.dt)):].mean(axis=1)
+    summary = {"final_dist_mm": float(final.mean() * 1000), "median_dist_mm": float(np.median(final) * 1000),
+               "success_1cm": float(np.mean(final < 0.01)), "success_2cm": float(np.mean(final < 0.02))}
+    return {"policy": policy_path, "xml": xml, "episodes": episodes, "seconds": seconds, "summary": summary}
+
+
 def evaluate(policy_path: str, xml: str, episodes: int = 32, seconds: float = 10.0, seed: int = 0,
              robot: str = "microduck") -> dict:
+    if robot == "so101":
+        return evaluate_reach(policy_path, xml, episodes, seconds, seed)
     env, commands = robot_env(robot, xml)
     act = load_policy(policy_path, env)
     steps = int(round(seconds / env.dt))
@@ -113,7 +148,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("policy")
     ap.add_argument("--xml", required=True)
-    ap.add_argument("--robot", default="microduck", choices=("microduck", "go2"))
+    ap.add_argument("--robot", default="microduck", choices=("microduck", "go2", "so101"))
     ap.add_argument("--episodes", type=int, default=32)
     ap.add_argument("--seconds", type=float, default=10.0)
     ap.add_argument("--seed", type=int, default=0)

@@ -1,0 +1,41 @@
+{
+ "task": "hard_delta",
+ "condition": "codecad/checker",
+ "seed": 0,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 57,
+ "input_tokens": 3199618,
+ "output_tokens": 87114,
+ "wall_s": 601.6,
+ "leak": false,
+ "score": {
+  "task": "hard_delta",
+  "loads": true,
+  "valid": true,
+  "mass_g": 131.6,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "lower": {
+    "d_mm": [
+     -2.4,
+     0.0,
+     -24.9
+    ],
+    "tilt_deg": 11.07,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_shoulder_1": true,
+   "axis_shoulder_2": true,
+   "axis_shoulder_3": true,
+   "drive_lower": false
+  },
+  "solved": false
+ }
+}

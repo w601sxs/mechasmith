@@ -1,0 +1,37 @@
+{
+  "run": "anchor_shift-lower_arm-20-s3",
+  "fault": {
+    "kind": "anchor_shift",
+    "target": "lower_arm",
+    "severity": 20
+  },
+  "robot": "so101",
+  "seed": 3,
+  "dr": false,
+  "steps": 50000000,
+  "train_minutes": 4.8,
+  "on_train_model": {
+    "policy": "/tmp/code/paper/experiments/q3/policies_so101/anchor_shift-lower_arm-20-s3.pkl",
+    "xml": "/tmp/code/paper/experiments/q3/models_so101/anchor_shift-lower_arm-20.xml",
+    "episodes": 256,
+    "seconds": 3.0,
+    "summary": {
+      "final_dist_mm": 4.748710632324219,
+      "median_dist_mm": 2.242480516433716,
+      "success_1cm": 0.953125,
+      "success_2cm": 0.9609375
+    }
+  },
+  "on_correct_model": {
+    "policy": "/tmp/code/paper/experiments/q3/policies_so101/anchor_shift-lower_arm-20-s3.pkl",
+    "xml": "/tmp/code/examples/rl_so101/so101_mjx.xml",
+    "episodes": 256,
+    "seconds": 3.0,
+    "summary": {
+      "final_dist_mm": 5.303344249725342,
+      "median_dist_mm": 2.928325891494751,
+      "success_1cm": 0.953125,
+      "success_2cm": 0.96484375
+    }
+  }
+}

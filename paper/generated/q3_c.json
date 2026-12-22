@@ -1,0 +1,1279 @@
+{
+ "go2_selfcol": {
+  "clean": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.1,
+    0.0052
+   ],
+   "on_train_model_speed_err_values": [
+    0.0983,
+    0.1046,
+    0.0999,
+    0.106,
+    0.0914
+   ],
+   "on_correct_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_correct_model_speed_err": [
+    0.1,
+    0.0052
+   ],
+   "on_correct_model_speed_err_values": [
+    0.0983,
+    0.1046,
+    0.0999,
+    0.106,
+    0.0914
+   ]
+  },
+  "floating-10": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.1007,
+    0.0053
+   ],
+   "on_train_model_speed_err_values": [
+    0.1048,
+    0.0996,
+    0.104,
+    0.1043,
+    0.0907
+   ],
+   "on_correct_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_correct_model_speed_err": [
+    0.1007,
+    0.0053
+   ],
+   "on_correct_model_speed_err_values": [
+    0.1048,
+    0.0996,
+    0.104,
+    0.1043,
+    0.0907
+   ]
+  },
+  "floating-30": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0962,
+    0.0039
+   ],
+   "on_train_model_speed_err_values": [
+    0.1008,
+    0.0939,
+    0.1003,
+    0.0907,
+    0.095
+   ],
+   "on_correct_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_correct_model_speed_err": [
+    0.0962,
+    0.0039
+   ],
+   "on_correct_model_speed_err_values": [
+    0.1008,
+    0.0939,
+    0.1003,
+    0.0907,
+    0.095
+   ]
+  },
+  "overlap-10": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0979,
+    0.0073
+   ],
+   "on_train_model_speed_err_values": [
+    0.1041,
+    0.0843,
+    0.0971,
+    0.1042,
+    0.0999
+   ],
+   "on_correct_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_correct_model_speed_err": [
+    0.3038,
+    0.1148
+   ],
+   "on_correct_model_speed_err_values": [
+    0.5058,
+    0.2599,
+    0.2207,
+    0.1845,
+    0.3483
+   ]
+  },
+  "overlap-2": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.101,
+    0.0084
+   ],
+   "on_train_model_speed_err_values": [
+    0.0911,
+    0.1042,
+    0.0996,
+    0.1154,
+    0.0947
+   ],
+   "on_correct_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_correct_model_speed_err": [
+    0.1143,
+    0.0152
+   ],
+   "on_correct_model_speed_err_values": [
+    0.0909,
+    0.1125,
+    0.1229,
+    0.1366,
+    0.1087
+   ]
+  },
+  "overlap-5": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0941,
+    0.009
+   ],
+   "on_train_model_speed_err_values": [
+    0.0849,
+    0.0896,
+    0.0881,
+    0.0978,
+    0.11
+   ],
+   "on_correct_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_correct_model_speed_err": [
+    0.249,
+    0.1545
+   ],
+   "on_correct_model_speed_err_values": [
+    0.5369,
+    0.1413,
+    0.0947,
+    0.216,
+    0.2561
+   ]
+  }
+ },
+ "microduck_five_seeds": {
+  "anchor_shift-left_knee_link-20|True": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.009,
+    0.0006
+   ],
+   "on_train_model_speed_err_values": [
+    0.0085,
+    0.0103,
+    0.0089,
+    0.0087,
+    0.0088
+   ],
+   "on_correct_model_fall_rate": [
+    0.3896,
+    0.2065
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.0677,
+    0.6094,
+    0.3177,
+    0.3333,
+    0.6198
+   ],
+   "on_correct_model_speed_err": [
+    0.1057,
+    0.0155
+   ],
+   "on_correct_model_speed_err_values": [
+    0.0935,
+    0.1121,
+    0.0818,
+    0.1185,
+    0.1223
+   ]
+  },
+  "anchor_shift-left_knee_link-20|False": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0087,
+    0.0005
+   ],
+   "on_train_model_speed_err_values": [
+    0.0083,
+    0.0094,
+    0.0083,
+    0.0091,
+    0.0086
+   ],
+   "on_correct_model_fall_rate": [
+    0.6625,
+    0.0619
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.5469,
+    0.7292,
+    0.6667,
+    0.6719,
+    0.6979
+   ],
+   "on_correct_model_speed_err": [
+    0.1332,
+    0.0227
+   ],
+   "on_correct_model_speed_err_values": [
+    0.1188,
+    0.1169,
+    0.109,
+    0.1629,
+    0.1584
+   ]
+  },
+  "axis_tilt-left_knee-180|True": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0101,
+    0.0004
+   ],
+   "on_train_model_speed_err_values": [
+    0.0102,
+    0.0108,
+    0.0099,
+    0.01,
+    0.0094
+   ],
+   "on_correct_model_fall_rate": [
+    1.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "on_correct_model_speed_err": [
+    0.1519,
+    0.0188
+   ],
+   "on_correct_model_speed_err_values": [
+    0.173,
+    0.1462,
+    0.1461,
+    0.1716,
+    0.1223
+   ]
+  },
+  "axis_tilt-left_knee-180|False": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0097,
+    0.0007
+   ],
+   "on_train_model_speed_err_values": [
+    0.0105,
+    0.0085,
+    0.0102,
+    0.0096,
+    0.01
+   ],
+   "on_correct_model_fall_rate": [
+    1.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "on_correct_model_speed_err": [
+    0.1513,
+    0.0232
+   ],
+   "on_correct_model_speed_err_values": [
+    0.1869,
+    0.1531,
+    0.1619,
+    0.1186,
+    0.1361
+   ]
+  },
+  "clean|True": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0108,
+    0.0015
+   ],
+   "on_train_model_speed_err_values": [
+    0.0107,
+    0.0094,
+    0.0137,
+    0.0099,
+    0.0102
+   ],
+   "on_correct_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_correct_model_speed_err": [
+    0.0108,
+    0.0015
+   ],
+   "on_correct_model_speed_err_values": [
+    0.0107,
+    0.0094,
+    0.0137,
+    0.0099,
+    0.0102
+   ]
+  },
+  "clean|False": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0102,
+    0.0006
+   ],
+   "on_train_model_speed_err_values": [
+    0.0092,
+    0.0101,
+    0.0102,
+    0.0101,
+    0.011
+   ],
+   "on_correct_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_correct_model_speed_err": [
+    0.0101,
+    0.0006
+   ],
+   "on_correct_model_speed_err_values": [
+    0.0092,
+    0.0102,
+    0.0102,
+    0.0101,
+    0.011
+   ]
+  },
+  "foot_offset-left_sole_collision-10|True": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0105,
+    0.0009
+   ],
+   "on_train_model_speed_err_values": [
+    0.0111,
+    0.0099,
+    0.01,
+    0.0119,
+    0.0096
+   ],
+   "on_correct_model_fall_rate": [
+    0.5125,
+    0.2583
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.5781,
+    0.6667,
+    0.651,
+    0.6667,
+    0.0
+   ],
+   "on_correct_model_speed_err": [
+    0.0577,
+    0.0234
+   ],
+   "on_correct_model_speed_err_values": [
+    0.0675,
+    0.0627,
+    0.0688,
+    0.0776,
+    0.0119
+   ]
+  },
+  "foot_offset-left_sole_collision-10|False": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0098,
+    0.0006
+   ],
+   "on_train_model_speed_err_values": [
+    0.0089,
+    0.0101,
+    0.01,
+    0.0106,
+    0.0092
+   ],
+   "on_correct_model_fall_rate": [
+    0.6458,
+    0.0417
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.6667,
+    0.6667,
+    0.5625,
+    0.6667,
+    0.6667
+   ],
+   "on_correct_model_speed_err": [
+    0.0733,
+    0.0069
+   ],
+   "on_correct_model_speed_err_values": [
+    0.0781,
+    0.0659,
+    0.0639,
+    0.0793,
+    0.079
+   ]
+  },
+  "foot_offset-left_sole_collision-20|True": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0116,
+    0.002
+   ],
+   "on_train_model_speed_err_values": [
+    0.0093,
+    0.0145,
+    0.0129,
+    0.0093,
+    0.012
+   ],
+   "on_correct_model_fall_rate": [
+    0.8667,
+    0.2667
+   ],
+   "on_correct_model_fall_rate_values": [
+    1.0,
+    1.0,
+    1.0,
+    0.3333,
+    1.0
+   ],
+   "on_correct_model_speed_err": [
+    0.1111,
+    0.0296
+   ],
+   "on_correct_model_speed_err_values": [
+    0.1431,
+    0.116,
+    0.1011,
+    0.0597,
+    0.1355
+   ]
+  },
+  "foot_offset-left_sole_collision-20|False": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0104,
+    0.0008
+   ],
+   "on_train_model_speed_err_values": [
+    0.0092,
+    0.0102,
+    0.0114,
+    0.0102,
+    0.0108
+   ],
+   "on_correct_model_fall_rate": [
+    1.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "on_correct_model_speed_err": [
+    0.1097,
+    0.0115
+   ],
+   "on_correct_model_speed_err_values": [
+    0.0917,
+    0.1267,
+    0.1156,
+    0.107,
+    0.1076
+   ]
+  }
+ },
+ "so101": {
+  "anchor_shift-lower_arm-20": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_final_dist_mm": [
+    7.9747,
+    6.3127
+   ],
+   "on_train_model_final_dist_mm_values": [
+    4.4202,
+    5.2974,
+    4.8196,
+    4.7487,
+    20.5878
+   ],
+   "on_train_model_success_2cm": [
+    0.9367,
+    0.0525
+   ],
+   "on_train_model_success_2cm_values": [
+    0.9688,
+    0.9648,
+    0.957,
+    0.9609,
+    0.832
+   ],
+   "on_correct_model_final_dist_mm": [
+    9.572,
+    9.0211
+   ],
+   "on_correct_model_final_dist_mm_values": [
+    4.6878,
+    5.2379,
+    5.0221,
+    5.3033,
+    27.6091
+   ],
+   "on_correct_model_success_2cm": [
+    0.9375,
+    0.0725
+   ],
+   "on_correct_model_success_2cm_values": [
+    0.9844,
+    0.9727,
+    0.9727,
+    0.9648,
+    0.793
+   ]
+  },
+  "axis_tilt-elbow_flex-15": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_final_dist_mm": [
+    3.1133,
+    0.3136
+   ],
+   "on_train_model_final_dist_mm_values": [
+    2.8015,
+    3.4394,
+    3.4178,
+    3.2228,
+    2.6849
+   ],
+   "on_train_model_success_2cm": [
+    0.9922,
+    0.0078
+   ],
+   "on_train_model_success_2cm_values": [
+    0.9961,
+    0.9961,
+    0.9961,
+    0.9766,
+    0.9961
+   ],
+   "on_correct_model_final_dist_mm": [
+    3.8807,
+    1.1001
+   ],
+   "on_correct_model_final_dist_mm_values": [
+    3.1709,
+    2.4886,
+    4.7009,
+    5.5499,
+    3.4933
+   ],
+   "on_correct_model_success_2cm": [
+    0.9859,
+    0.0132
+   ],
+   "on_correct_model_success_2cm_values": [
+    0.9922,
+    0.9961,
+    0.9844,
+    0.9609,
+    0.9961
+   ]
+  },
+  "axis_tilt-wrist_flex-180": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_final_dist_mm": [
+    6.0752,
+    2.3808
+   ],
+   "on_train_model_final_dist_mm_values": [
+    3.0729,
+    5.189,
+    6.0909,
+    10.3614,
+    5.6617
+   ],
+   "on_train_model_success_2cm": [
+    0.9539,
+    0.0246
+   ],
+   "on_train_model_success_2cm_values": [
+    0.9961,
+    0.9531,
+    0.9336,
+    0.9258,
+    0.9609
+   ],
+   "on_correct_model_final_dist_mm": [
+    26.1148,
+    0.9539
+   ],
+   "on_correct_model_final_dist_mm_values": [
+    25.5267,
+    25.4013,
+    25.3575,
+    27.8519,
+    26.4367
+   ],
+   "on_correct_model_success_2cm": [
+    0.4984,
+    0.104
+   ],
+   "on_correct_model_success_2cm_values": [
+    0.4258,
+    0.543,
+    0.6641,
+    0.5,
+    0.3594
+   ]
+  },
+  "clean": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_final_dist_mm": [
+    3.7426,
+    0.8079
+   ],
+   "on_train_model_final_dist_mm_values": [
+    3.5366,
+    2.8824,
+    5.278,
+    3.5891,
+    3.4267
+   ],
+   "on_train_model_success_2cm": [
+    0.982,
+    0.0058
+   ],
+   "on_train_model_success_2cm_values": [
+    0.9883,
+    0.9883,
+    0.9727,
+    0.9805,
+    0.9805
+   ],
+   "on_correct_model_final_dist_mm": [
+    3.7426,
+    0.8079
+   ],
+   "on_correct_model_final_dist_mm_values": [
+    3.5366,
+    2.8824,
+    5.278,
+    3.5891,
+    3.4267
+   ],
+   "on_correct_model_success_2cm": [
+    0.982,
+    0.0058
+   ],
+   "on_correct_model_success_2cm_values": [
+    0.9883,
+    0.9883,
+    0.9727,
+    0.9805,
+    0.9805
+   ]
+  },
+  "site_offset-gripper-10": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_final_dist_mm": [
+    11.3522,
+    11.0859
+   ],
+   "on_train_model_final_dist_mm_values": [
+    5.5407,
+    3.623,
+    10.0672,
+    4.4574,
+    33.0727
+   ],
+   "on_train_model_success_2cm": [
+    0.8883,
+    0.1033
+   ],
+   "on_train_model_success_2cm_values": [
+    0.9531,
+    0.9688,
+    0.8555,
+    0.9648,
+    0.6992
+   ],
+   "on_correct_model_final_dist_mm": [
+    13.8538,
+    14.1031
+   ],
+   "on_correct_model_final_dist_mm_values": [
+    5.8663,
+    3.6921,
+    13.7704,
+    4.7874,
+    41.1525
+   ],
+   "on_correct_model_success_2cm": [
+    0.8695,
+    0.1301
+   ],
+   "on_correct_model_success_2cm_values": [
+    0.9688,
+    0.9766,
+    0.7852,
+    0.9648,
+    0.6523
+   ]
+  },
+  "site_offset-gripper-20": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_final_dist_mm": [
+    10.495,
+    11.0719
+   ],
+   "on_train_model_final_dist_mm_values": [
+    7.2416,
+    4.5892,
+    2.8918,
+    5.2901,
+    32.4624
+   ],
+   "on_train_model_success_2cm": [
+    0.9211,
+    0.0756
+   ],
+   "on_train_model_success_2cm_values": [
+    0.9297,
+    0.9492,
+    1.0,
+    0.9492,
+    0.7773
+   ],
+   "on_correct_model_final_dist_mm": [
+    15.4187,
+    18.0762
+   ],
+   "on_correct_model_final_dist_mm_values": [
+    12.2911,
+    4.3939,
+    2.8704,
+    6.5374,
+    51.0008
+   ],
+   "on_correct_model_success_2cm": [
+    0.8664,
+    0.1449
+   ],
+   "on_correct_model_success_2cm_values": [
+    0.8242,
+    0.9609,
+    1.0,
+    0.9453,
+    0.6016
+   ]
+  }
+ },
+ "p_values": {
+  "anchor_shift-left_knee_link-20|True": 0.019558517756862258,
+  "anchor_shift-left_knee_link-20|False": 2.820373864763674e-05,
+  "axis_tilt-left_knee-180|True": 0.0,
+  "axis_tilt-left_knee-180|False": 0.0,
+  "foot_offset-left_sole_collision-10|True": 0.016571311277255633,
+  "foot_offset-left_sole_collision-10|False": 6.45922004780062e-06,
+  "foot_offset-left_sole_collision-20|True": 0.0028906258435379027,
+  "foot_offset-left_sole_collision-20|False": 0.0,
+  "go2c:floating-10": 0.8674691904844942,
+  "go2c:floating-30": 0.264701079933262,
+  "go2c:overlap-10": 0.02367804483604574,
+  "go2c:overlap-2": 0.136207451605191,
+  "go2c:overlap-5": 0.12615796997760864,
+  "so101:anchor_shift-lower_arm-20": 0.26642272495284813,
+  "so101:axis_tilt-elbow_flex-15": 0.8450569277242682,
+  "so101:axis_tilt-wrist_flex-180": 6.344448685047171e-10,
+  "so101:site_offset-gripper-10": 0.22508494353496197,
+  "so101:site_offset-gripper-20": 0.26613471146360934
+ },
+ "models_c": {
+  "selfcol": {
+   "excluded_pairs": [],
+   "home_contacts": []
+  },
+  "thigh_trunk_gap_mm": 46.0,
+  "overlap-2": {
+   "home_contacts": [
+    [
+     "base_collision",
+     "FL_thigh_cover_collision",
+     2.0
+    ],
+    [
+     "base_collision",
+     "FL_thigh_cover_collision",
+     2.0
+    ],
+    [
+     "base_collision",
+     "FL_thigh_cover_collision",
+     2.0
+    ],
+    [
+     "base_collision",
+     "FL_thigh_cover_collision",
+     2.0
+    ]
+   ]
+  },
+  "overlap-5": {
+   "home_contacts": [
+    [
+     "base_collision",
+     "FL_thigh_cover_collision",
+     5.0
+    ],
+    [
+     "base_collision",
+     "FL_thigh_cover_collision",
+     5.0
+    ],
+    [
+     "base_collision",
+     "FL_thigh_cover_collision",
+     5.0
+    ],
+    [
+     "base_collision",
+     "FL_thigh_cover_collision",
+     5.0
+    ]
+   ]
+  },
+  "overlap-10": {
+   "home_contacts": [
+    [
+     "base_collision",
+     "FL_thigh_cover_collision",
+     10.0
+    ],
+    [
+     "base_collision",
+     "FL_thigh_cover_collision",
+     10.0
+    ],
+    [
+     "base_collision",
+     "FL_thigh_cover_collision",
+     10.0
+    ],
+    [
+     "base_collision",
+     "FL_thigh_cover_collision",
+     10.0
+    ]
+   ]
+  },
+  "floating-10": {
+   "home_contacts": []
+  },
+  "floating-30": {
+   "home_contacts": []
+  }
+ }
+}

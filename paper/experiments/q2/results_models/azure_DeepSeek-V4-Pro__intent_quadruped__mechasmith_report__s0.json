@@ -1,0 +1,67 @@
+{
+ "task": "intent_quadruped",
+ "condition": "mechasmith/report",
+ "seed": 0,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "turn_budget",
+ "turns": 60,
+ "input_tokens": 3943499,
+ "output_tokens": 79689,
+ "wall_s": 572.7,
+ "leak": false,
+ "score": {
+  "task": "intent_quadruped",
+  "loads": true,
+  "valid": false,
+  "mass_g": 767.3,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 14,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "FL_foot": 18.7,
+   "FR_foot": 18.7,
+   "RL_foot": 18.7,
+   "RR_foot": 18.7
+  },
+  "bends_back_symmetric": [
+   "FL_knee",
+   "FR_knee",
+   "RL_knee",
+   "RR_knee"
+  ],
+  "flex_dx_mm": {
+   "FL_knee": -36.7,
+   "FR_knee": -36.7,
+   "RL_knee": -36.7,
+   "RR_knee": -36.7
+  },
+  "mirror_err_mm": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "requirements": {
+   "floating": true,
+   "axis_FL_hip_abduct": true,
+   "axis_FR_hip_abduct": true,
+   "axis_RL_hip_abduct": true,
+   "axis_RR_hip_abduct": true,
+   "axis_FL_hip_flex": true,
+   "axis_FR_hip_flex": true,
+   "axis_RL_hip_flex": true,
+   "axis_RR_hip_flex": true,
+   "axis_FL_knee": false,
+   "axis_FR_knee": false,
+   "axis_RL_knee": false,
+   "axis_RR_knee": false,
+   "ground_sites": false,
+   "bends_back": true,
+   "mirror": true
+  },
+  "solved": false
+ }
+}

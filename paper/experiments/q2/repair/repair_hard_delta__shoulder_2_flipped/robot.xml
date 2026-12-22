@@ -1,0 +1,139 @@
+<mujoco model="delta_robot">
+  <compiler angle="radian"/>
+
+  <option timestep="0.001" integrator="implicitfast"/>
+
+  <default>
+    <joint armature="0.0001" damping="0.002"/>
+    <geom rgba="0.7 0.7 0.75 1" density="1200"/>
+    <default class="rod">
+      <geom size="0.0025 0 0" type="capsule" rgba="0.85 0.85 0.85 1"/>
+    </default>
+    <default class="rodjoint">
+      <joint damping="0.001"/>
+    </default>
+    <default class="mount">
+      <geom rgba="0.2 0.2 0.2 1"/>
+    </default>
+    <default class="arm">
+      <geom rgba="0.9 0.4 0.1 1"/>
+    </default>
+  </default>
+
+  <asset>
+    <mesh name="base_plate" vertex="0.068 0.117779 0.008 -0.136 0 0.008 0.068 -0.117779 0.008 0.068 0.117779 0.014 -0.136 0 0.014 0.068 -0.117779 0.014"/>
+    <mesh name="platform_plate" vertex="0.025 0.0433013 -0.009 -0.05 0 -0.009 0.025 -0.0433013 -0.009 0.025 0.0433013 -0.003 -0.05 0 -0.003 0.025 -0.0433013 -0.003"/>
+  </asset>
+
+  <worldbody>
+    <geom name="floor" size="0.5 0.5 0.01" type="plane" rgba="0.3 0.3 0.3 1"/>
+    <light pos="0 0 1.5"/>
+    <body name="base" pos="0 0 0.4">
+      <geom name="base_plate" quat="1 0 0 0" type="mesh" rgba="0.3 0.3 0.35 1" mesh="base_plate"/>
+      <body name="mount_1" childclass="mount" pos="0.06 0 0">
+        <geom name="m1_house_l" size="0.007 0.00425" pos="0 0.00975 0" quat="0.707107 0.707107 0 0" type="cylinder"/>
+        <geom name="m1_house_r" size="0.007 0.00425" pos="0 -0.00975 0" quat="0.707107 -0.707107 0 0" type="cylinder"/>
+        <geom name="m1_block_l" size="0.006 0.00425 0.0035" pos="0 0.00975 0.0045" type="box"/>
+        <geom name="m1_block_r" size="0.006 0.00425 0.0035" pos="0 -0.00975 0.0045" type="box"/>
+        <geom name="m1_bridge" size="0.006 0.014 0.00075" pos="0 0 0.00725" type="box"/>
+        <body name="upper_arm_1" childclass="arm">
+          <joint name="shoulder_1" range="-0.6 1.2" damping="0.01" axis="0 1 0"/>
+          <geom name="ua1_hub" size="0.006 0.005" quat="0.707107 0.707107 0 0" type="cylinder"/>
+          <geom name="ua1_beam" size="0.037 0.004 0.004" pos="0.043 0 0" type="box"/>
+          <geom name="ua1_cross" size="0.004 0.017" pos="0.08 0 0" quat="0.707107 0.707107 0 0" type="cylinder"/>
+          <body name="rod_1a" pos="0.08 0.02 0">
+            <joint name="rod_1a_u1" class="rodjoint" axis="0 1 0"/>
+            <joint name="rod_1a_u2" class="rodjoint" axis="0.695259 0 -0.718759"/>
+            <geom name="rod_1a" class="rod" size="0.0025 0.08" pos="-0.0575 0 -0.0556215" quat="0.920671 0 0.39034 0"/>
+            <body name="platform" pos="-0.115 0 -0.111243">
+              <joint name="platform_s1" class="rodjoint" axis="0 1 0"/>
+              <joint name="platform_s2" class="rodjoint" axis="0.695259 0 -0.718759"/>
+              <joint name="platform_s3" class="rodjoint" axis="-0.718759 0 -0.695259"/>
+              <geom name="platform_plate" pos="-0.025 -0.02 0" quat="1 0 0 0" type="mesh" rgba="0.2 0.5 0.9 1" mesh="platform_plate"/>
+              <geom name="pf_bar1" size="0.003 0.017" pos="0 -0.02 0" quat="0.707107 0.707107 0 0" type="cylinder" rgba="0.2 0.5 0.9 1"/>
+              <geom name="pf_bar2" size="0.003 0.0169996" pos="-0.0375 0.001651 0" quat="0.707107 -0.353561 0.612368 0" type="cylinder" rgba="0.2 0.5 0.9 1"/>
+              <geom name="pf_bar3" size="0.003 0.0169996" pos="-0.0375 -0.041651 0" quat="0.707107 -0.353561 -0.612368 0" type="cylinder" rgba="0.2 0.5 0.9 1"/>
+              <site name="effector" size="0.003" pos="-0.025 -0.02 -0.009" rgba="1 0 0 1"/>
+            </body>
+          </body>
+          <body name="rod_1b" pos="0.08 -0.02 0">
+            <joint name="rod_1b_u1" class="rodjoint" axis="0 1 0"/>
+            <joint name="rod_1b_u2" class="rodjoint" axis="0.695259 0 -0.718759"/>
+            <geom name="rod_1b" class="rod" size="0.0025 0.08" pos="-0.0575 0 -0.0556215" quat="0.920671 0 0.39034 0"/>
+          </body>
+        </body>
+      </body>
+      <body name="mount_2" childclass="mount" pos="-0.03 0.0519615 0" quat="0.5 0 0 0.866025">
+        <geom name="m2_house_l" size="0.007 0.00425" pos="0 0.00975 0" quat="0.707107 0.707107 0 0" type="cylinder"/>
+        <geom name="m2_house_r" size="0.007 0.00425" pos="0 -0.00975 0" quat="0.707107 -0.707107 0 0" type="cylinder"/>
+        <geom name="m2_block_l" size="0.006 0.00425 0.0035" pos="0 0.00975 0.0045" type="box"/>
+        <geom name="m2_block_r" size="0.006 0.00425 0.0035" pos="0 -0.00975 0.0045" type="box"/>
+        <geom name="m2_bridge" size="0.006 0.014 0.00075" pos="0 0 0.00725" type="box"/>
+        <body name="upper_arm_2" childclass="arm">
+          <joint name="shoulder_2" range="-0.6 1.2" damping="0.01" axis="0 -1 0"/>
+          <geom name="ua2_hub" size="0.006 0.005" quat="0.707107 0.707107 0 0" type="cylinder"/>
+          <geom name="ua2_beam" size="0.037 0.004 0.004" pos="0.043 0 0" type="box"/>
+          <geom name="ua2_cross" size="0.004 0.017" pos="0.08 0 0" quat="0.707107 0.707107 0 0" type="cylinder"/>
+          <body name="rod_2a" pos="0.08 0.02 0">
+            <joint name="rod_2a_u1" class="rodjoint" axis="0 1 0"/>
+            <joint name="rod_2a_u2" class="rodjoint" axis="0.695259 0 -0.718759"/>
+            <geom name="rod_2a" class="rod" size="0.0025 0.08" pos="-0.0575 0 -0.0556215" quat="0.920671 0 0.39034 0"/>
+          </body>
+          <body name="rod_2b" pos="0.08 -0.02 0">
+            <joint name="rod_2b_u1" class="rodjoint" axis="0 1 0"/>
+            <joint name="rod_2b_u2" class="rodjoint" axis="0.695259 0 -0.718759"/>
+            <geom name="rod_2b" class="rod" size="0.0025 0.08" pos="-0.0575 0 -0.0556215" quat="0.920671 0 0.39034 0"/>
+          </body>
+        </body>
+      </body>
+      <body name="mount_3" childclass="mount" pos="-0.03 -0.0519615 0" quat="-0.5 0 0 0.866025">
+        <geom name="m3_house_l" size="0.007 0.00425" pos="0 0.00975 0" quat="0.707107 0.707107 0 0" type="cylinder"/>
+        <geom name="m3_house_r" size="0.007 0.00425" pos="0 -0.00975 0" quat="0.707107 -0.707107 0 0" type="cylinder"/>
+        <geom name="m3_block_l" size="0.006 0.00425 0.0035" pos="0 0.00975 0.0045" type="box"/>
+        <geom name="m3_block_r" size="0.006 0.00425 0.0035" pos="0 -0.00975 0.0045" type="box"/>
+        <geom name="m3_bridge" size="0.006 0.014 0.00075" pos="0 0 0.00725" type="box"/>
+        <body name="upper_arm_3" childclass="arm">
+          <joint name="shoulder_3" range="-0.6 1.2" damping="0.01" axis="0 1 0"/>
+          <geom name="ua3_hub" size="0.006 0.005" quat="0.707107 0.707107 0 0" type="cylinder"/>
+          <geom name="ua3_beam" size="0.037 0.004 0.004" pos="0.043 0 0" type="box"/>
+          <geom name="ua3_cross" size="0.004 0.017" pos="0.08 0 0" quat="0.707107 0.707107 0 0" type="cylinder"/>
+          <body name="rod_3a" pos="0.08 0.02 0">
+            <joint name="rod_3a_u1" class="rodjoint" axis="0 1 0"/>
+            <joint name="rod_3a_u2" class="rodjoint" axis="0.695259 0 -0.718759"/>
+            <geom name="rod_3a" class="rod" size="0.0025 0.08" pos="-0.0575 0 -0.0556215" quat="0.920671 0 0.39034 0"/>
+          </body>
+          <body name="rod_3b" pos="0.08 -0.02 0">
+            <joint name="rod_3b_u1" class="rodjoint" axis="0 1 0"/>
+            <joint name="rod_3b_u2" class="rodjoint" axis="0.695259 0 -0.718759"/>
+            <geom name="rod_3b" class="rod" size="0.0025 0.08" pos="-0.0575 0 -0.0556215" quat="0.920671 0 0.39034 0"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <contact>
+    <exclude body1="platform" body2="rod_1b"/>
+    <exclude body1="platform" body2="rod_2a"/>
+    <exclude body1="platform" body2="rod_2b"/>
+    <exclude body1="platform" body2="rod_3a"/>
+    <exclude body1="platform" body2="rod_3b"/>
+    <exclude body1="base" body2="upper_arm_1"/>
+    <exclude body1="base" body2="upper_arm_2"/>
+    <exclude body1="base" body2="upper_arm_3"/>
+  </contact>
+
+  <equality>
+    <connect name="close_1b" body1="rod_1b" body2="platform" anchor="-0.115 0 -0.111243"/>
+    <connect name="close_2a" body1="rod_2a" body2="platform" anchor="-0.115 0 -0.111243"/>
+    <connect name="close_2b" body1="rod_2b" body2="platform" anchor="-0.115 0 -0.111243"/>
+    <connect name="close_3a" body1="rod_3a" body2="platform" anchor="-0.115 0 -0.111243"/>
+    <connect name="close_3b" body1="rod_3b" body2="platform" anchor="-0.115 0 -0.111243"/>
+  </equality>
+
+  <actuator>
+    <general name="shoulder_1" joint="shoulder_1" ctrlrange="-0.6 1.2" input="pos" biastype="affine" gainprm="20" biasprm="0 -20 -0.2"/>
+    <general name="shoulder_2" joint="shoulder_2" ctrlrange="-0.6 1.2" input="pos" biastype="affine" gainprm="20" biasprm="0 -20 -0.2"/>
+    <general name="shoulder_3" joint="shoulder_3" ctrlrange="-0.6 1.2" input="pos" biastype="affine" gainprm="20" biasprm="0 -20 -0.2"/>
+  </actuator>
+</mujoco>

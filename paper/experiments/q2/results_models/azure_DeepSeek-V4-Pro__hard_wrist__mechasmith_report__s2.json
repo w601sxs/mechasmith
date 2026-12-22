@@ -1,0 +1,36 @@
+{
+ "task": "hard_wrist",
+ "condition": "mechasmith/report",
+ "seed": 2,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 47,
+ "input_tokens": 2302834,
+ "output_tokens": 39318,
+ "wall_s": 397.9,
+ "leak": false,
+ "score": {
+  "task": "hard_wrist",
+  "loads": true,
+  "valid": true,
+  "mass_g": 162.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "intersect_err_mm": 0.1,
+  "tip_offset_mm": 14.5,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "axis_base_yaw": true,
+   "axis_wrist_roll": true,
+   "axis_tool_roll": true,
+   "parallel": true,
+   "horizontal": true,
+   "intersect": true,
+   "tip_site": false
+  },
+  "solved": false
+ }
+}

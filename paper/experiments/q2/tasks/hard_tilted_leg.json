@@ -1,0 +1,45 @@
+{
+  "id": "hard_tilted_leg",
+  "kind": "specify",
+  "brief": "Design one 3-DoF quadruped leg (the front left one) hanging from a fixed block that stands in for the trunk, built from hobby servos of 34 x 20 x 26 mm (output shaft on a 20 x 26 face, 18 g, 0.6 N*m stall). The joints are `hip_abduct`, `hip_flex` and `knee`. The hip_abduct axis is not level: it lies in the x-z plane and points forward and 20 degrees down from horizontal. A positive hip_abduct angle swings the foot out to the left (+y). hip_flex swings the leg forward and back and the knee bends so the foot moves backward as it flexes; both their axes are along y. At the zero pose the leg hangs straight down. Put a site `foot` at the bottom of the foot. Conventions: x forward, y left, z up, millimetres. No two parts may overlap at the zero pose, and every part must be connected to the one it hangs from.",
+  "requires": {
+    "fixed_base": true,
+    "axes_abs": {
+      "hip_abduct": [
+        0.9397,
+        0,
+        -0.342
+      ],
+      "hip_flex": [
+        0,
+        1,
+        0
+      ],
+      "knee": [
+        0,
+        1,
+        0
+      ]
+    },
+    "ground_sites": [
+      "foot"
+    ],
+    "bends_back": {
+      "knee": "foot"
+    },
+    "moves": {
+      "hip_abduct": {
+        "site": "foot",
+        "dir": [
+          0,
+          1,
+          0
+        ],
+        "min_mm": 2
+      }
+    }
+  },
+  "hide": [
+    "go2"
+  ]
+}

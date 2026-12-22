@@ -1,0 +1,41 @@
+{
+ "task": "intent_leg",
+ "condition": "codecad/checker",
+ "seed": 1,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 39,
+ "input_tokens": 1982843,
+ "output_tokens": 78701,
+ "wall_s": 504.4,
+ "leak": false,
+ "score": {
+  "task": "intent_leg",
+  "loads": true,
+  "valid": true,
+  "mass_g": 250.4,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": -0.0
+  },
+  "flex_dx_mm": {
+   "knee": 53.6
+  },
+  "pitch_axes_x_spread_mm": 0.0,
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_yaw": true,
+   "axis_hip_roll": true,
+   "axis_hip_pitch": true,
+   "axis_knee": true,
+   "axis_ankle_pitch": true,
+   "ground_sites": true,
+   "bends_back": false,
+   "vertical_line": true
+  },
+  "solved": false
+ }
+}

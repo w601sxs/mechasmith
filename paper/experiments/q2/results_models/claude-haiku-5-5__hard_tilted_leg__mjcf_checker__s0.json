@@ -1,0 +1,41 @@
+{
+ "task": "hard_tilted_leg",
+ "condition": "mjcf/checker",
+ "seed": 0,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 7,
+ "input_tokens": 115295,
+ "output_tokens": 46327,
+ "wall_s": 237.7,
+ "leak": false,
+ "score": {
+  "task": "hard_tilted_leg",
+  "loads": true,
+  "valid": true,
+  "mass_g": 346.2,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": 0.0
+  },
+  "flex_dx_mm": {
+   "knee": -66.5
+  },
+  "moves_mm": {
+   "hip_abduct": 76.7
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_abduct": true,
+   "axis_hip_flex": true,
+   "axis_knee": true,
+   "ground_sites": true,
+   "bends_back": true,
+   "moves": true
+  },
+  "solved": true
+ }
+}

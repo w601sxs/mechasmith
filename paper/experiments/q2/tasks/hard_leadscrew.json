@@ -1,0 +1,46 @@
+{
+  "id": "hard_leadscrew",
+  "kind": "specify",
+  "brief": "Design a linear axis on a fixed frame: a motor turns a lead screw (joint `screw`, continuous rotation, velocity control) that drives a carriage (slide joint `carriage`, passive) along x. The screw advances the carriage 8 mm per turn, and a positive screw rotation moves the carriage forward (+x). The carriage travels 0 to 200 mm from its zero position. Model the screw-to-carriage coupling so that turning the screw moves the carriage. Put a site `carriage_top` on top of the carriage. Conventions: x forward, y left, z up, millimetres. No two parts may overlap at the zero pose, and every part must be connected to the one it hangs from.",
+  "requires": {
+    "fixed_base": true,
+    "slide_axes": {
+      "carriage": [
+        1,
+        0,
+        0
+      ]
+    },
+    "continuous": [
+      "screw"
+    ],
+    "drive": {
+      "tests": [
+        {
+          "name": "three_turns",
+          "set": {
+            "screw": 18.849556
+          },
+          "site": "carriage_top",
+          "expect": {
+            "dx_mm": [
+              23.0,
+              25.0
+            ],
+            "dy_mm": [
+              -1,
+              1
+            ],
+            "dz_mm": [
+              -1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "hide": [
+    "twin_slide_gripper"
+  ]
+}

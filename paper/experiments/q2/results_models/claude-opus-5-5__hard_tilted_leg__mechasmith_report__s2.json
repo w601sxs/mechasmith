@@ -1,0 +1,41 @@
+{
+ "task": "hard_tilted_leg",
+ "condition": "mechasmith/report",
+ "seed": 2,
+ "model": "claude-opus-5-5",
+ "stop": "end_turn",
+ "turns": 12,
+ "input_tokens": 354665,
+ "output_tokens": 36420,
+ "wall_s": 404.5,
+ "leak": false,
+ "score": {
+  "task": "hard_tilted_leg",
+  "loads": true,
+  "valid": true,
+  "mass_g": 225.8,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": 2.0
+  },
+  "flex_dx_mm": {
+   "knee": -60.6
+  },
+  "moves_mm": {
+   "hip_abduct": 50.5
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_abduct": true,
+   "axis_hip_flex": true,
+   "axis_knee": true,
+   "ground_sites": false,
+   "bends_back": true,
+   "moves": true
+  },
+  "solved": false
+ }
+}

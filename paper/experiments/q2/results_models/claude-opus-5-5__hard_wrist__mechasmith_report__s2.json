@@ -1,0 +1,36 @@
+{
+ "task": "hard_wrist",
+ "condition": "mechasmith/report",
+ "seed": 2,
+ "model": "claude-opus-5-5",
+ "stop": "end_turn",
+ "turns": 11,
+ "input_tokens": 323293,
+ "output_tokens": 17613,
+ "wall_s": 187.3,
+ "leak": false,
+ "score": {
+  "task": "hard_wrist",
+  "loads": true,
+  "valid": true,
+  "mass_g": 171.8,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "intersect_err_mm": 0.0,
+  "tip_offset_mm": -0.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "axis_base_yaw": true,
+   "axis_wrist_roll": true,
+   "axis_tool_roll": true,
+   "parallel": true,
+   "horizontal": true,
+   "intersect": true,
+   "tip_site": true
+  },
+  "solved": true
+ }
+}

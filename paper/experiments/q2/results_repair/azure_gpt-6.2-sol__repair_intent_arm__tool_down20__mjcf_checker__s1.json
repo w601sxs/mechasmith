@@ -1,0 +1,32 @@
+{
+ "task": "repair_intent_arm__tool_down20",
+ "condition": "mjcf/checker",
+ "seed": 1,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "done",
+ "turns": 6,
+ "input_tokens": 39745,
+ "output_tokens": 5044,
+ "score": {
+  "task": "repair_intent_arm__tool_down20",
+  "loads": true,
+  "valid": true,
+  "mass_g": 269.6,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "reach_mm": 273.2,
+  "tip_offset_mm": 0.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "reach": true,
+   "axis_base_yaw": true,
+   "parallel": true,
+   "horizontal": true,
+   "tip_site": true
+  },
+  "solved": true
+ }
+}

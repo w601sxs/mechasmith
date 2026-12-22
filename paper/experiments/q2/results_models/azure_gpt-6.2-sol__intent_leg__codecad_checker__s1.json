@@ -1,0 +1,41 @@
+{
+ "task": "intent_leg",
+ "condition": "codecad/checker",
+ "seed": 1,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "done",
+ "turns": 9,
+ "input_tokens": 65216,
+ "output_tokens": 14348,
+ "wall_s": 153.0,
+ "leak": false,
+ "score": {
+  "task": "intent_leg",
+  "loads": true,
+  "valid": true,
+  "mass_g": 211.1,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": 0.0
+  },
+  "flex_dx_mm": {
+   "knee": -100.5
+  },
+  "pitch_axes_x_spread_mm": 0.0,
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_yaw": true,
+   "axis_hip_roll": true,
+   "axis_hip_pitch": true,
+   "axis_knee": true,
+   "axis_ankle_pitch": true,
+   "ground_sites": true,
+   "bends_back": true,
+   "vertical_line": true
+  },
+  "solved": true
+ }
+}

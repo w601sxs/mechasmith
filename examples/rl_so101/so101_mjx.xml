@@ -1,0 +1,59 @@
+<mujoco model="so101">
+  <compiler angle="radian" meshdir="meshes"/>
+
+  <option timestep="0.004" iterations="4" ls_iterations="8"/>
+
+  <size nkey="4"/>
+
+  <worldbody>
+    <geom name="floor" size="10 10 0.1" type="plane" contype="0" rgba="0.8 0.8 0.82 1"/>
+    <light pos="0 0 3"/>
+    <body name="base">
+      <inertial pos="0.0208 0.00429405 0.0637626" quat="0.675567 0.737299 0 0" mass="0.131396" diaginertia="0.00012845 0.000110334 8.2612e-05"/>
+      <geom name="base_collision" size="0.059 0.0505 0.03375" pos="0.0208 0.0024 0.06375" type="box" conaffinity="0" rgba="1 0.819608 0.121569 1" density="0"/>
+      <body name="shoulder" pos="0.0208 -0.0231 0.0755">
+        <inertial pos="-3.05001e-07 -0.029752 0.0387888" quat="0.99996 0.00893467 6.38195e-06 2.24312e-05" mass="0.0949576" diaginertia="0.000108204 0.00010463 2.55073e-05"/>
+        <joint name="shoulder_pan" range="-1.92 1.92" armature="0.028" damping="0.6" frictionloss="0.052" axis="0 0 -1" limited="true"/>
+        <body name="upper_arm" pos="0 -0.0304 0.0736">
+          <inertial pos="0.000931336 -0.0893729 -0.00853201" quat="0.469457 0.546621 -0.544455 0.4294" mass="0.0969713" diaginertia="0.000130661 0.000129537 2.80216e-05"/>
+          <joint name="shoulder_lift" range="-3.316 0.175" armature="0.028" damping="0.6" frictionloss="0.052" axis="1 0 0" limited="true"/>
+          <body name="lower_arm" pos="0 -0.1125 -0.028">
+            <inertial pos="-0.00034549 -0.0942629 0.00425645" quat="0.502785 0.495899 -0.485709 0.515149" mass="0.0975949" diaginertia="0.000166048 0.000156073 2.02983e-05"/>
+            <joint name="elbow_flex" range="-0.175 3.142" armature="0.028" damping="0.6" frictionloss="0.052" axis="1 0 0" limited="true"/>
+            <body name="wrist" pos="0 -0.1349 0.0052">
+              <inertial pos="0.00933963 -0.0384655 -1.43994e-08" quat="0.210022 0.675197 -0.210021 0.675197" mass="0.0807782" diaginertia="3.95306e-05 2.77227e-05 2.33956e-05"/>
+              <joint name="wrist_flex" range="-1.658 1.658" armature="0.028" damping="0.6" frictionloss="0.052" axis="1 0 0" limited="true"/>
+              <body name="gripper" pos="0 -0.0431 0">
+                <inertial pos="0.000105662 -0.0438545 0.00209181" quat="0.949667 -0.313178 0.00534861 0.00490338" mass="0.0847448" diaginertia="4.39479e-05 3.76896e-05 2.36267e-05"/>
+                <joint name="wrist_roll" range="-2.793 2.793" armature="0.028" damping="0.6" frictionloss="0.052" axis="0 1 0" limited="true"/>
+                <geom name="gripper_body_collision" size="0.02 0.05125 0.03335" pos="-5e-11 -0.07215 -0.00045" type="box" conaffinity="0" rgba="1 0.819608 0.121569 1" density="0"/>
+                <site name="gripper" pos="0 -0.116 -0.0078" group="3"/>
+                <body name="moving_jaw" pos="0 -0.0414 0.0202">
+                  <inertial pos="-0.00244128 -0.0259331 -0.00328811" quat="0.339931 0.622169 -0.403359 0.578494" mass="0.0131377" diaginertia="7.27959e-06 5.01242e-06 2.9364e-06"/>
+                  <joint name="gripper" range="-0.175 1.745" armature="0.028" damping="0.6" frictionloss="0.052" axis="-1 0 0" limited="true"/>
+                  <geom name="moving_jaw_collision" size="0.02485 0.0460007 0.0120099" pos="-5e-05 -0.0359993 -0.002" type="box" conaffinity="0" rgba="1 0.819608 0.121569 1" density="0"/>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <general name="shoulder_pan" joint="shoulder_pan" ctrlrange="-1.92 1.92" ctrllimited="true" forcelimited="true" forcerange="-3.35 3.35" input="pos" biastype="affine" gainprm="17.8" biasprm="0 -17.8"/>
+    <general name="shoulder_lift" joint="shoulder_lift" ctrlrange="-3.316 0.175" ctrllimited="true" forcelimited="true" forcerange="-3.35 3.35" input="pos" biastype="affine" gainprm="17.8" biasprm="0 -17.8"/>
+    <general name="elbow_flex" joint="elbow_flex" ctrlrange="-0.175 3.142" ctrllimited="true" forcelimited="true" forcerange="-3.35 3.35" input="pos" biastype="affine" gainprm="17.8" biasprm="0 -17.8"/>
+    <general name="wrist_flex" joint="wrist_flex" ctrlrange="-1.658 1.658" ctrllimited="true" forcelimited="true" forcerange="-3.35 3.35" input="pos" biastype="affine" gainprm="17.8" biasprm="0 -17.8"/>
+    <general name="wrist_roll" joint="wrist_roll" ctrlrange="-2.793 2.793" ctrllimited="true" forcelimited="true" forcerange="-3.35 3.35" input="pos" biastype="affine" gainprm="17.8" biasprm="0 -17.8"/>
+    <general name="gripper" joint="gripper" ctrlrange="-0.175 1.745" ctrllimited="true" forcelimited="true" forcerange="-3.35 3.35" input="pos" biastype="affine" gainprm="17.8" biasprm="0 -17.8"/>
+  </actuator>
+
+  <keyframe>
+    <key name="home"/>
+    <key name="rest" qpos="0 -1.75 1.6 0.6 0 0" ctrl="0 -1.75 1.6 0.6 0 0"/>
+    <key name="reach_up" qpos="0 -2.6 0.9 -0.3 1 0" ctrl="0 -2.6 0.9 -0.3 1 0"/>
+    <key name="open" qpos="0 0 0 0 0 1.2" ctrl="0 0 0 0 0 1.2"/>
+  </keyframe>
+</mujoco>

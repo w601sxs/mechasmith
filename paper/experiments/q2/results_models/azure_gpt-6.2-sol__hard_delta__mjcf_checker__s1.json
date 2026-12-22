@@ -1,0 +1,41 @@
+{
+ "task": "hard_delta",
+ "condition": "mjcf/checker",
+ "seed": 1,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "done",
+ "turns": 5,
+ "input_tokens": 40238,
+ "output_tokens": 9525,
+ "wall_s": 88.9,
+ "leak": false,
+ "score": {
+  "task": "hard_delta",
+  "loads": true,
+  "valid": true,
+  "mass_g": 417.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "lower": {
+    "d_mm": [
+     0.0,
+     -0.0,
+     -27.2
+    ],
+    "tilt_deg": 0.0,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_shoulder_1": true,
+   "axis_shoulder_2": true,
+   "axis_shoulder_3": true,
+   "drive_lower": true
+  },
+  "solved": true
+ }
+}

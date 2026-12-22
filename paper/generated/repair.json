@@ -1,0 +1,232 @@
+{
+ "azure/gpt-6.2-sol": {
+  "mjcf/basic": {
+   "fixed": 48,
+   "n": 57,
+   "invalid": 8
+  },
+  "mjcf/checker": {
+   "fixed": 57,
+   "n": 57,
+   "invalid": 0
+  },
+  "mjcf/spec": {
+   "fixed": 57,
+   "n": 57,
+   "invalid": 0
+  }
+ },
+ "claude-opus-5-5": {
+  "mjcf/basic": {
+   "fixed": 55,
+   "n": 57,
+   "invalid": 2
+  },
+  "mjcf/checker": {
+   "fixed": 57,
+   "n": 57,
+   "invalid": 0
+  },
+  "mjcf/spec": {
+   "fixed": 57,
+   "n": 57,
+   "invalid": 0
+  }
+ },
+ "per_fault": {
+  "azure/gpt-6.2-sol": {
+   "repair_hard_delta__shoulder_2_flipped": {
+    "mjcf/basic": "0/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_hard_fourbar__rocker_pivot_off10": {
+    "mjcf/basic": "1/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_hard_hexapod__R2_femur_flipped": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_hard_humanoid__right_elbow_flipped": {
+    "mjcf/basic": "2/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_hard_leadscrew__carriage_tilt10": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_hard_tilted_leg__hip_abduct_flipped": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_hard_wrist__tool_roll_off5": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_arm__elbow_tilt10": {
+    "mjcf/basic": "2/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_arm__tool_down20": {
+    "mjcf/basic": "2/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_cart__left_axle_off3": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_cart__left_wheel_tilt5": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_cart__right_wheel_flipped": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_leg__foot_up5": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_leg__hip_roll_tilt10": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_leg__knee_flipped": {
+    "mjcf/basic": "2/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_leg__knee_fwd15": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_quadruped__FL_knee_flipped": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_quadruped__FR_hip_fwd10": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_quadruped__RL_foot_up4": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   }
+  },
+  "claude-opus-5-5": {
+   "repair_hard_delta__shoulder_2_flipped": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_hard_fourbar__rocker_pivot_off10": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_hard_hexapod__R2_femur_flipped": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_hard_humanoid__right_elbow_flipped": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_hard_leadscrew__carriage_tilt10": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_hard_tilted_leg__hip_abduct_flipped": {
+    "mjcf/basic": "1/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_hard_wrist__tool_roll_off5": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_arm__elbow_tilt10": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_arm__tool_down20": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_cart__left_axle_off3": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_cart__left_wheel_tilt5": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_cart__right_wheel_flipped": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_leg__foot_up5": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_leg__hip_roll_tilt10": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_leg__knee_flipped": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_leg__knee_fwd15": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_quadruped__FL_knee_flipped": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_quadruped__FR_hip_fwd10": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   },
+   "repair_intent_quadruped__RL_foot_up4": {
+    "mjcf/basic": "3/3",
+    "mjcf/checker": "3/3",
+    "mjcf/spec": "3/3"
+   }
+  }
+ }
+}

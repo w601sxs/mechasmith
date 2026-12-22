@@ -1,0 +1,18 @@
+{
+ "task": "hard_delta",
+ "condition": "mjcf/checker",
+ "seed": 0,
+ "model": "claude-haiku-5-5",
+ "stop": "turn_budget",
+ "turns": 60,
+ "input_tokens": 765841,
+ "output_tokens": 928251,
+ "wall_s": 4691.8,
+ "leak": false,
+ "score": {
+  "task": "hard_delta",
+  "loads": false,
+  "valid": false,
+  "solved": false
+ }
+}

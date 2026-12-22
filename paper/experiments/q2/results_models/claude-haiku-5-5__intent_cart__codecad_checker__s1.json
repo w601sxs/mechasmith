@@ -1,0 +1,44 @@
+{
+ "task": "intent_cart",
+ "condition": "codecad/checker",
+ "seed": 1,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 24,
+ "input_tokens": 773409,
+ "output_tokens": 52927,
+ "wall_s": 686.2,
+ "leak": false,
+ "score": {
+  "task": "intent_cart",
+  "loads": true,
+  "valid": true,
+  "mass_g": 555.7,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "left_contact": 0.0,
+   "right_contact": 0.0
+  },
+  "mirror_err_mm": [
+   0.0
+  ],
+  "axle_offsets_mm": {
+   "left_wheel": 0.0,
+   "right_wheel": 0.0
+  },
+  "requirements": {
+   "axis_left_wheel": true,
+   "axis_right_wheel": true,
+   "floating": true,
+   "ground_sites": true,
+   "mirror": true,
+   "coaxial_left_wheel_right_wheel": true,
+   "axle_centred": true,
+   "continuous": true
+  },
+  "solved": true
+ }
+}

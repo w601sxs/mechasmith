@@ -1,0 +1,30 @@
+{
+ "task": "hard_leadscrew",
+ "condition": "mjcf/basic",
+ "seed": 2,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 9,
+ "input_tokens": 111830,
+ "output_tokens": 16201,
+ "wall_s": 122.7,
+ "leak": false,
+ "score": {
+  "task": "hard_leadscrew",
+  "loads": true,
+  "valid": true,
+  "mass_g": 407.7,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": "no equality constraints",
+  "requirements": {
+   "fixed_base": true,
+   "continuous": true,
+   "axis_carriage": true,
+   "drive_three_turns": false
+  },
+  "solved": false
+ }
+}

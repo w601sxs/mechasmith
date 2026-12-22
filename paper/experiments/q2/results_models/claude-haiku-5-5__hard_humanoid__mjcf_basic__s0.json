@@ -1,0 +1,75 @@
+{
+ "task": "hard_humanoid",
+ "condition": "mjcf/basic",
+ "seed": 0,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 18,
+ "input_tokens": 412711,
+ "output_tokens": 152763,
+ "wall_s": 725.5,
+ "leak": false,
+ "score": {
+  "task": "hard_humanoid",
+  "loads": true,
+  "valid": false,
+  "mass_g": 800.0,
+  "floating": 10,
+  "detached": 0,
+  "overlaps": 8,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "left_foot": 0.0,
+   "right_foot": 0.0
+  },
+  "flex_dx_mm": {
+   "left_knee": -161.1,
+   "right_knee": -161.1
+  },
+  "mirror_err_mm": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "moves_mm": {
+   "left_elbow": 56.1,
+   "right_elbow": 56.1
+  },
+  "requirements": {
+   "floating": true,
+   "axis_left_hip_yaw": true,
+   "axis_left_hip_roll": true,
+   "axis_left_hip_pitch": true,
+   "axis_left_knee": true,
+   "axis_left_ankle_pitch": true,
+   "axis_left_ankle_roll": true,
+   "axis_left_shoulder_pitch": true,
+   "axis_left_shoulder_roll": true,
+   "axis_left_elbow": true,
+   "axis_left_wrist_roll": true,
+   "axis_right_hip_yaw": true,
+   "axis_right_hip_roll": true,
+   "axis_right_hip_pitch": true,
+   "axis_right_knee": true,
+   "axis_right_ankle_pitch": true,
+   "axis_right_ankle_roll": true,
+   "axis_right_shoulder_pitch": true,
+   "axis_right_shoulder_roll": true,
+   "axis_right_elbow": true,
+   "axis_right_wrist_roll": true,
+   "axis_torso_yaw": true,
+   "ground_sites": true,
+   "bends_back": true,
+   "mirror": true,
+   "moves": true
+  },
+  "solved": false
+ }
+}

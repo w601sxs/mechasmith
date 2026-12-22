@@ -1,0 +1,18 @@
+{
+ "task": "hard_humanoid",
+ "condition": "mjcf/checker",
+ "seed": 0,
+ "model": "claude-haiku-5-5",
+ "stop": "turn_budget",
+ "turns": 60,
+ "input_tokens": 1389379,
+ "output_tokens": 928319,
+ "wall_s": 4507.4,
+ "leak": false,
+ "score": {
+  "task": "hard_humanoid",
+  "loads": false,
+  "valid": false,
+  "solved": false
+ }
+}

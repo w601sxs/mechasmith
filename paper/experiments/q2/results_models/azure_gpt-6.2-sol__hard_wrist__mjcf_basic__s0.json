@@ -1,0 +1,36 @@
+{
+ "task": "hard_wrist",
+ "condition": "mjcf/basic",
+ "seed": 0,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "done",
+ "turns": 5,
+ "input_tokens": 105904,
+ "output_tokens": 7913,
+ "wall_s": 77.8,
+ "leak": false,
+ "score": {
+  "task": "hard_wrist",
+  "loads": true,
+  "valid": true,
+  "mass_g": 252.2,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "intersect_err_mm": 0.0,
+  "tip_offset_mm": 0.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "axis_base_yaw": true,
+   "axis_wrist_roll": true,
+   "axis_tool_roll": true,
+   "parallel": true,
+   "horizontal": true,
+   "intersect": true,
+   "tip_site": true
+  },
+  "solved": true
+ }
+}

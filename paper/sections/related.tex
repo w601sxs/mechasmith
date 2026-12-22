@@ -46,13 +46,18 @@ models~\citep{tan2018simtoreal,hwangbo2019anymal,bjelonic2026bridging} address t
 model and the robot~\citep{xie2021dynrandrevisited}, and policies are trained to be robust to smooth
 perturbations~\citep{exarchos2021kinematic,campanaro2024erfi,mankowitz2020robust}. Optimisers
 exploit simulator errors~\citep{lehman2020creativity}, and public URDFs contain many
-inconsistencies~\citep{tola2024urdf}; we study the discrete authoring faults model files contain
-(\cref{sec:faults}).
+inconsistencies~\citep{tola2024urdf} that format validators such as \code{check\_urdf}~\citep{urdfdom}
+and MuJoCo's compiler do not report, since they check syntax and tree structure, not geometry or
+intent. Kinematic calibration~\citep{hollerbach1996calibration} corrects small parameter errors of a
+built robot from measurements; we study the discrete authoring faults a model file contains before
+any robot exists (\cref{sec:faults}), and, unlike benchmarks that perturb a correct simulator to
+model real-world conditions~\citep{dulacarnold2021rwrl}, faults an author actually makes.
 
 \paragraph{Agents, verifiers and simulation.}
 Agents improve with precise feedback, and the interface through which they act shapes what
 feedback they receive~\citep{yang2024sweagent,jimenez2024swebench,shinn2023reflexion,madaan2023selfrefine,romeraparedes2024funsearch,ma2024eureka}.
-Generative simulation creates tasks and assets~\citep{wang2024robogen,wang2024gensim} on GPU
+Generative simulation creates tasks and assets~\citep{wang2024robogen,wang2024gensim,hua2024gensim2},
+taking the robot model as given and correct, on GPU
 simulators~\citep{freeman2021brax,makoviychuk2021isaac,rudin2021legged}, and the Embodied First
 Exam~\citep{wang2026efe} scores coding agents controlling 47 given robots. \ms supplies the robot
 these take as given, and asks whether an agent can build it correctly.

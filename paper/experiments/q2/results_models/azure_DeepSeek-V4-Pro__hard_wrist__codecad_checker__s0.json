@@ -1,0 +1,36 @@
+{
+ "task": "hard_wrist",
+ "condition": "codecad/checker",
+ "seed": 0,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "turn_budget",
+ "turns": 60,
+ "input_tokens": 2442903,
+ "output_tokens": 70988,
+ "wall_s": 592.3,
+ "leak": false,
+ "score": {
+  "task": "hard_wrist",
+  "loads": true,
+  "valid": false,
+  "mass_g": 293.6,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 2,
+  "split": 2,
+  "intersect_err_mm": 0.0,
+  "tip_offset_mm": 0.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "axis_base_yaw": true,
+   "axis_wrist_roll": true,
+   "axis_tool_roll": true,
+   "parallel": true,
+   "horizontal": true,
+   "intersect": true,
+   "tip_site": true
+  },
+  "solved": false
+ }
+}

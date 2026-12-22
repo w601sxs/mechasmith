@@ -1,0 +1,41 @@
+{
+ "task": "hard_tilted_leg",
+ "condition": "mechasmith/report",
+ "seed": 1,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "done",
+ "turns": 13,
+ "input_tokens": 292618,
+ "output_tokens": 10387,
+ "wall_s": 138.1,
+ "leak": false,
+ "score": {
+  "task": "hard_tilted_leg",
+  "loads": true,
+  "valid": true,
+  "mass_g": 180.9,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": 0.0
+  },
+  "flex_dx_mm": {
+   "knee": -65.3
+  },
+  "moves_mm": {
+   "hip_abduct": 54.7
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_abduct": true,
+   "axis_hip_flex": true,
+   "axis_knee": true,
+   "ground_sites": true,
+   "bends_back": true,
+   "moves": true
+  },
+  "solved": true
+ }
+}

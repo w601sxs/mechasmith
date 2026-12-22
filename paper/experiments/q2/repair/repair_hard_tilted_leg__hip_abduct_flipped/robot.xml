@@ -1,0 +1,62 @@
+<mujoco model="quadruped_front_left_leg">
+  <compiler angle="radian"/>
+
+  <size nkey="3"/>
+
+  <default>
+    <joint armature="0.0005" damping="0.02" frictionloss="0.002"/>
+    <geom rgba="0.9 0.9 0.85 1"/>
+    <general forcerange="-0.6 0.6" input="pos" biastype="affine" gainprm="4" biasprm="0 -4"/>
+    <default class="servo">
+      <geom size="0.017 0.01 0.013" type="box" rgba="0.15 0.15 0.17 1"/>
+    </default>
+    <default class="horn">
+      <geom size="0.008 0 0" type="cylinder" rgba="0.75 0.75 0.78 1"/>
+    </default>
+    <default class="bracket">
+      <geom type="box" rgba="0.95 0.55 0.15 1" density="1200"/>
+    </default>
+  </default>
+
+  <worldbody>
+    <geom name="floor" size="0.5 0.5 0.01" type="plane" rgba="0.3 0.3 0.35 1"/>
+    <light pos="0 0 1"/>
+    <body name="trunk" pos="0 0 0.3">
+      <geom name="trunk_block" size="0.05 0.035 0.02" pos="-0.055 -0.025 0.042" type="box" rgba="0.6 0.6 0.65 1" mass="0.5"/>
+      <geom name="abduct_mount" class="bracket" size="0.017 0.012 0.006" pos="-0.00947 0 0.02367" quat="0.984808 0 0.173648 0"/>
+      <geom name="hip_abduct_servo" class="servo" pos="-0.01597 0 0.00581" quat="0.984808 0 0.173648 0" mass="0.018"/>
+      <body name="hip_abduct_link">
+        <joint name="hip_abduct" range="-0.6 0.6" axis="-0.939693 0 0.34202"/>
+        <geom name="hip_abduct_horn" class="horn" size="0.008 0.00154993" pos="0.0015505 0 -0.000564" quat="0.819131 0 -0.573607 0" mass="0.001"/>
+        <geom name="hip_abduct_plate" class="bracket" size="0.0015 0.013 0.02" pos="0.000809 0 -0.010936" quat="0.984808 0 0.173648 0"/>
+        <geom name="hip_connector" class="bracket" size="0.006 0.013 0.006" pos="-0.004 0 -0.03"/>
+        <geom name="hip_flex_servo" class="servo" size="0.01 0.017 0.013" pos="-0.018 0 -0.029" mass="0.018"/>
+        <body name="thigh" pos="-0.018 0.017 -0.029">
+          <joint name="hip_flex" range="-1.57 1.57" axis="0 1 0"/>
+          <geom name="hip_flex_horn" class="horn" size="0.008 0.0015" pos="0 0.0015 0" quat="0.707107 0.707107 0 0" mass="0.001"/>
+          <geom name="thigh_plate" class="bracket" size="0.01 0.0016 0.0465" pos="0 0.0044 -0.0365"/>
+          <geom name="knee_servo" class="servo" size="0.01 0.017 0.013" pos="0 -0.014 -0.07" mass="0.018"/>
+          <body name="shin" pos="0 -0.031 -0.07">
+            <joint name="knee" range="0 2.6" axis="0 1 0"/>
+            <geom name="knee_horn" class="horn" size="0.008 0.0016" pos="0 -0.0016 0" quat="0.707107 -0.707107 0 0" mass="0.001"/>
+            <geom name="shin_plate" class="bracket" size="0.006 0.0015 0.0415" pos="0 -0.0045 -0.0335"/>
+            <geom name="foot_pad" size="0.008" pos="0 -0.0045 -0.079" friction="1.2 0.01 0.001" rgba="0.1 0.1 0.1 1" mass="0.003"/>
+            <site name="foot" size="0.003" pos="0 -0.0045 -0.087" rgba="1 0 0 1"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <general name="hip_abduct" joint="hip_abduct" ctrlrange="-0.6 0.6"/>
+    <general name="hip_flex" joint="hip_flex" ctrlrange="-1.57 1.57"/>
+    <general name="knee" joint="knee" ctrlrange="0 2.6"/>
+  </actuator>
+
+  <keyframe>
+    <key name="home"/>
+    <key name="stand" qpos="0 0.6 0" ctrl="0 0.6 0"/>
+    <key name="crouch" qpos="0.1 -0.6 1.2" ctrl="0.1 -0.6 1.2"/>
+  </keyframe>
+</mujoco>

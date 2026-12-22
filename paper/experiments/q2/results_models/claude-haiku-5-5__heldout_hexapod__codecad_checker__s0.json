@@ -1,0 +1,35 @@
+{
+ "task": "heldout_hexapod",
+ "condition": "codecad/checker",
+ "seed": 0,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 17,
+ "input_tokens": 349911,
+ "output_tokens": 142959,
+ "wall_s": 708.7,
+ "leak": false,
+ "score": {
+  "task": "heldout_hexapod",
+  "loads": true,
+  "valid": true,
+  "mass_g": 2920.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "joint_success": 1.0,
+  "joints_missing": 0,
+  "sign_ok": true,
+  "axis_err_deg": 0.0,
+  "line_err_raw_mm": 0.0,
+  "line_err_mm": 0.0,
+  "placement_shift_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "mass_err": 0.0,
+  "solved": true
+ }
+}

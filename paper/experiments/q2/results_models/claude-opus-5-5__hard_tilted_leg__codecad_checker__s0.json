@@ -1,0 +1,41 @@
+{
+ "task": "hard_tilted_leg",
+ "condition": "codecad/checker",
+ "seed": 0,
+ "model": "claude-opus-5-5",
+ "stop": "end_turn",
+ "turns": 5,
+ "input_tokens": 28585,
+ "output_tokens": 9766,
+ "wall_s": 104.6,
+ "leak": false,
+ "score": {
+  "task": "hard_tilted_leg",
+  "loads": true,
+  "valid": true,
+  "mass_g": 1068.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": 0.0
+  },
+  "flex_dx_mm": {
+   "knee": -74.4
+  },
+  "moves_mm": {
+   "hip_abduct": 59.7
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_abduct": true,
+   "axis_hip_flex": true,
+   "axis_knee": true,
+   "ground_sites": true,
+   "bends_back": true,
+   "moves": true
+  },
+  "solved": true
+ }
+}

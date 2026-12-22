@@ -1,0 +1,34 @@
+{
+ "task": "intent_arm",
+ "condition": "codecad/checker",
+ "seed": 1,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 29,
+ "input_tokens": 696026,
+ "output_tokens": 35065,
+ "wall_s": 269.3,
+ "leak": false,
+ "score": {
+  "task": "intent_arm",
+  "loads": true,
+  "valid": true,
+  "mass_g": 266.1,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "reach_mm": 259.0,
+  "tip_offset_mm": 8.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "reach": true,
+   "axis_base_yaw": true,
+   "parallel": true,
+   "horizontal": true,
+   "tip_site": false
+  },
+  "solved": false
+ }
+}

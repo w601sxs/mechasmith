@@ -1,0 +1,33 @@
+{
+  "run": "clean-s4",
+  "fault": null,
+  "robot": "so101",
+  "seed": 4,
+  "dr": false,
+  "steps": 50000000,
+  "train_minutes": 4.7,
+  "on_train_model": {
+    "policy": "/tmp/code/paper/experiments/q3/policies_so101/clean-s4.pkl",
+    "xml": "/tmp/code/examples/rl_so101/so101_mjx.xml",
+    "episodes": 256,
+    "seconds": 3.0,
+    "summary": {
+      "final_dist_mm": 3.426668405532837,
+      "median_dist_mm": 1.8758556842803955,
+      "success_1cm": 0.94921875,
+      "success_2cm": 0.98046875
+    }
+  },
+  "on_correct_model": {
+    "policy": "/tmp/code/paper/experiments/q3/policies_so101/clean-s4.pkl",
+    "xml": "/tmp/code/examples/rl_so101/so101_mjx.xml",
+    "episodes": 256,
+    "seconds": 3.0,
+    "summary": {
+      "final_dist_mm": 3.426668405532837,
+      "median_dist_mm": 1.8758556842803955,
+      "success_1cm": 0.94921875,
+      "success_2cm": 0.98046875
+    }
+  }
+}

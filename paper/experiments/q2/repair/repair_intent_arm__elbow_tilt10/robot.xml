@@ -1,0 +1,63 @@
+<mujoco model="servo_arm_4dof">
+  <compiler angle="radian"/>
+
+  <size nkey="2"/>
+
+  <default>
+    <joint armature="0.002" damping="0.02" frictionloss="0.002"/>
+    <geom rgba="0.9 0.9 0.85 1" density="1250"/>
+    <general ctrlrange="-1.57 1.57" forcerange="-0.6 0.6" input="pos" biastype="affine" gainprm="3" biasprm="0 -3 -0.05"/>
+    <default class="servo">
+      <geom size="0.01 0.017 0.013" type="box" rgba="0.15 0.15 0.17 1"/>
+    </default>
+    <default class="horn">
+      <geom type="cylinder" rgba="0.75 0.75 0.78 1"/>
+    </default>
+  </default>
+
+  <worldbody>
+    <geom name="floor" size="0.5 0.5 0.01" type="plane" contype="0" conaffinity="0" rgba="0.6 0.6 0.6 1"/>
+    <light pos="0 0 1"/>
+    <body name="base">
+      <geom name="base_plate" size="0.06 0.06 0.004" pos="0 0 0.004" type="box" rgba="0.3 0.3 0.35 1" mass="0.15"/>
+      <geom name="yaw_servo" class="servo" size="0.01 0.013 0.017" pos="0 0 0.025" mass="0.018"/>
+      <body name="turntable" pos="0 0 0.042">
+        <joint name="base_yaw" range="-1.57 1.57"/>
+        <geom name="yaw_horn" class="horn" size="0.01 0.0015" pos="0 0 0.0015" mass="0.002"/>
+        <geom name="turntable_plate" size="0.02 0.018 0.0025" pos="0 0 0.0055" type="box" rgba="0.95 0.55 0.15 1"/>
+        <geom name="shoulder_servo" class="servo" pos="0 0 0.021" mass="0.018"/>
+        <body name="upper_arm" pos="0 0.017 0.021">
+          <joint name="shoulder_pitch" range="-1.57 1.57" axis="0 1 0"/>
+          <geom name="shoulder_horn" class="horn" size="0.01 0.0015" pos="0 0.0015 0" quat="0.707107 0.707107 0 0" mass="0.002"/>
+          <geom name="upper_arm_plate" size="0.012 0.002 0.062" pos="0 0.005 0.05" type="box" rgba="0.95 0.55 0.15 1"/>
+          <geom name="elbow_servo" class="servo" pos="0 -0.014 0.1" mass="0.018"/>
+          <body name="forearm" pos="0 -0.031 0.1">
+            <joint name="elbow_pitch" range="-1.57 1.57" axis="0 0.984808 0.173648"/>
+            <geom name="elbow_horn" class="horn" size="0.01 0.0015" pos="0 -0.0015 0" quat="0.707107 -0.707107 0 0" mass="0.002"/>
+            <geom name="forearm_plate" size="0.012 0.002 0.062" pos="0 -0.005 0.05" type="box" rgba="0.95 0.55 0.15 1"/>
+            <geom name="wrist_servo" class="servo" pos="0 0.014 0.1" mass="0.018"/>
+            <body name="hand" pos="0 0.031 0.1">
+              <joint name="wrist_pitch" range="-1.57 1.57" axis="0 1 0"/>
+              <geom name="wrist_horn" class="horn" size="0.01 0.0015" pos="0 0.0015 0" quat="0.707107 0.707107 0 0" mass="0.002"/>
+              <geom name="hand_plate" size="0.012 0.002 0.031" pos="0 0.005 0.019" type="box" rgba="0.95 0.55 0.15 1"/>
+              <geom name="finger" size="0.004 0.002 0.01" pos="0 0.005 0.06" type="box" rgba="0.2 0.6 0.9 1"/>
+              <site name="tool" size="0.003" pos="0 0.005 0.07" rgba="1 0 0 1"/>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <general name="base_yaw" joint="base_yaw"/>
+    <general name="shoulder_pitch" joint="shoulder_pitch"/>
+    <general name="elbow_pitch" joint="elbow_pitch"/>
+    <general name="wrist_pitch" joint="wrist_pitch"/>
+  </actuator>
+
+  <keyframe>
+    <key name="home"/>
+    <key name="reach" qpos="0 1.57 0 0" ctrl="0 1.57 0 0"/>
+  </keyframe>
+</mujoco>

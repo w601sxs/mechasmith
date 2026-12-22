@@ -1,0 +1,35 @@
+{
+ "task": "heldout_gripper3",
+ "condition": "mjcf/basic",
+ "seed": 0,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 7,
+ "input_tokens": 90941,
+ "output_tokens": 7084,
+ "wall_s": 45.0,
+ "leak": false,
+ "score": {
+  "task": "heldout_gripper3",
+  "loads": true,
+  "valid": true,
+  "mass_g": 500.3,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "joint_success": 1.0,
+  "joints_missing": 0,
+  "sign_ok": true,
+  "axis_err_deg": 0.0,
+  "line_err_raw_mm": 0.0,
+  "line_err_mm": 0.0,
+  "placement_shift_mm": [
+   -0.01,
+   0.0,
+   0.0
+  ],
+  "mass_err": 0.0006,
+  "solved": true
+ }
+}

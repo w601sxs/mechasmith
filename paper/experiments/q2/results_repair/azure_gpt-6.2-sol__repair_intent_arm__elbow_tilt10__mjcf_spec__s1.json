@@ -1,0 +1,32 @@
+{
+ "task": "repair_intent_arm__elbow_tilt10",
+ "condition": "mjcf/spec",
+ "seed": 1,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "done",
+ "turns": 8,
+ "input_tokens": 64339,
+ "output_tokens": 5124,
+ "score": {
+  "task": "repair_intent_arm__elbow_tilt10",
+  "loads": true,
+  "valid": true,
+  "mass_g": 280.4,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "reach_mm": 268.2,
+  "tip_offset_mm": 0.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "reach": true,
+   "axis_base_yaw": true,
+   "parallel": true,
+   "horizontal": true,
+   "tip_site": true
+  },
+  "solved": true
+ }
+}

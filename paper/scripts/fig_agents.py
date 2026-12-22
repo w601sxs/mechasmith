@@ -45,6 +45,9 @@ plt.rcParams.update({
     "mathtext.fontset": "stix", "font.size": 7, "pdf.fonttype": 42, "ps.fonttype": 42,
 })
 MONO = {"family": "monospace", "size": 5.6}
+# The library's name as printed in the figures. AnonLib for the double-blind submission
+# (LIB_NAME=mechasmith for the camera-ready); keep it the same as \\ms in main.tex.
+LIB = __import__("os").environ.get("LIB_NAME", "AnonLib")
 
 # Runs shown. Teaser: the G1 with the most floating parts in the grid, and a mechasmith G1 with
 # the same joints and mass. Examples: one invalid raw-MJCF run per robot, next to the mechasmith
@@ -56,7 +59,7 @@ EXAMPLES = [  # (task, label, invalid run (cond, seed), valid run (cond, seed), 
     ("rebuild_so101", "SO-101", ("mjcf/basic", 0), ("mechasmith/basic", 0), 130.0),
     ("specify_leg", "5-DoF leg (specify)", ("mjcf/basic", 0), ("mechasmith/basic", 0), 140.0),
 ]
-COND = {"mjcf/basic": "MJCF", "codecad/basic": "code CAD", "mechasmith/basic": "mechasmith"}
+COND = {"mjcf/basic": "MJCF", "codecad/basic": "code CAD", "mechasmith/basic": LIB}
 
 
 def deliverable(task: str, cond: str, seed: int) -> Path:
@@ -224,14 +227,14 @@ def teaser(out: Path):
                 color="0.3")
 
     fig.text(0.25, 0.975, "(a) Agent writes raw MJCF", ha="center", va="top", fontsize=7.5, weight="bold")
-    fig.text(0.75, 0.975, "(b) Agent writes mechasmith", ha="center", va="top", fontsize=7.5,
+    fig.text(0.75, 0.975, f"(b) Agent writes {LIB}", ha="center", va="top", fontsize=7.5,
              weight="bold")
     n_float, n_parts, n_det = sr["floating"], raw.n_parts, sr["detached"]
     fig.text(0.25, 0.235, "Loads in MuJoCo without error.\n"
              f"Checker: {n_float} of {n_parts} parts floating,\n{n_det} bodies detached.",
              ha="center", va="top", fontsize=6.6, linespacing=1.25)
     fig.text(0.75, 0.235, f"Checker: {sm['floating']} floating, {sm['detached']} detached.\n"
-             "In mechasmith, a 3 mm gap is an error:",
+             f"In {LIB}, a 3 mm gap is an error:",
              ha="center", va="top", fontsize=6.6, linespacing=1.25)
     err = attachment_error()
     fig.text(0.75, 0.118, textwrap.fill(err, 32), ha="center", va="top", fontdict=MONO, color=RED[:3],

@@ -1,0 +1,67 @@
+{
+ "task": "intent_quadruped",
+ "condition": "codecad/checker",
+ "seed": 1,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 55,
+ "input_tokens": 4313833,
+ "output_tokens": 96562,
+ "wall_s": 621.5,
+ "leak": false,
+ "score": {
+  "task": "intent_quadruped",
+  "loads": true,
+  "valid": false,
+  "mass_g": 840.6,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 20,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "FL_foot": 0.0,
+   "FR_foot": 0.0,
+   "RL_foot": 0.0,
+   "RR_foot": 0.0
+  },
+  "bends_back_symmetric": [
+   "FL_knee",
+   "FR_knee",
+   "RL_knee",
+   "RR_knee"
+  ],
+  "flex_dx_mm": {
+   "FL_knee": 0.0,
+   "FR_knee": 0.0,
+   "RL_knee": 0.0,
+   "RR_knee": 0.0
+  },
+  "mirror_err_mm": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "requirements": {
+   "floating": true,
+   "axis_FL_hip_abduct": false,
+   "axis_FR_hip_abduct": false,
+   "axis_RL_hip_abduct": false,
+   "axis_RR_hip_abduct": false,
+   "axis_FL_hip_flex": false,
+   "axis_FR_hip_flex": false,
+   "axis_RL_hip_flex": false,
+   "axis_RR_hip_flex": false,
+   "axis_FL_knee": false,
+   "axis_FR_knee": false,
+   "axis_RL_knee": false,
+   "axis_RR_knee": false,
+   "ground_sites": true,
+   "bends_back": false,
+   "mirror": true
+  },
+  "solved": false
+ }
+}

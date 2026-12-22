@@ -1,0 +1,40 @@
+{
+ "task": "hard_leadscrew",
+ "condition": "codecad/checker",
+ "seed": 0,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 9,
+ "input_tokens": 135499,
+ "output_tokens": 22098,
+ "wall_s": 161.5,
+ "leak": false,
+ "score": {
+  "task": "hard_leadscrew",
+  "loads": true,
+  "valid": true,
+  "mass_g": 1890.6,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "three_turns": {
+    "d_mm": [
+     1200000.0,
+     0.0,
+     0.0
+    ],
+    "tilt_deg": 0.0,
+    "residual_mm": 17321.67
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "continuous": true,
+   "axis_carriage": true,
+   "drive_three_turns": false
+  },
+  "solved": false
+ }
+}

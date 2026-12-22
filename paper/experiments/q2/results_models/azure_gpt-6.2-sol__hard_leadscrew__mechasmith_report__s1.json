@@ -1,0 +1,18 @@
+{
+ "task": "hard_leadscrew",
+ "condition": "mechasmith/report",
+ "seed": 1,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "refusal",
+ "turns": 14,
+ "input_tokens": 325733,
+ "output_tokens": 1614,
+ "wall_s": 57.9,
+ "leak": false,
+ "score": {
+  "task": "hard_leadscrew",
+  "loads": false,
+  "valid": false,
+  "solved": false
+ }
+}

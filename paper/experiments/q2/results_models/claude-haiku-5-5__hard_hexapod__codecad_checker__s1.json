@@ -1,0 +1,18 @@
+{
+ "task": "hard_hexapod",
+ "condition": "codecad/checker",
+ "seed": 1,
+ "model": "claude-haiku-5-5",
+ "stop": "turn_budget",
+ "turns": 60,
+ "input_tokens": 248259,
+ "output_tokens": 928214,
+ "wall_s": 4659.0,
+ "leak": false,
+ "score": {
+  "task": "hard_hexapod",
+  "loads": false,
+  "valid": false,
+  "solved": false
+ }
+}

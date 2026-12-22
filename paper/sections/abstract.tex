@@ -1,20 +1,19 @@
 \begin{abstract}
-Coding agents are starting to write the robot models that robot learning runs on, and a model can
-be wrong in ways that loading it does not reveal. We ask which errors agents make, which checks find
-them, and which change a policy trained on the model. Across 906 agent runs with four authoring
-interfaces (raw MJCF, code CAD, the Articraft SDK, and \ms, a library we release in which a part
-enters a robot only through a contact-checked connection) under four kinds of feedback, scored by an
-independent checker, the errors agents make are \emph{connectivity} faults: parts left floating
-millimetres from their mounts (41 of 43 in one humanoid) or overlapping. Connectivity feedback
-removes almost all of them: raw MJCF goes from 10 to 21 of 21 runs solved when given a checker, at a
-sixth to a ninth of the tokens \ms uses for 20 or 21. They also do not matter for training that collides the robot only with the
-floor: Go2 models agents wrote that fail the check train policies that walk as well as one that
-passes. The errors that matter are \emph{intent} faults, consistent models of the wrong robot. Over
-159 PPO runs, a flipped knee axis makes every episode fall on the correct robot, a knee joint moved
-20\,mm 65\% and a foot contact moved 10\,mm 63\%, and randomization does not absorb the larger
-faults; loading, the standard articulation metric and construction checks pass them all. Yet agents
-almost never make them: in the 366 runs we can score against the intended geometry, 96 of them on
-briefs that say what each joint does but give no axis or anchor, the only intent faults are three
-foot sites 6--7\,mm above the sole. The checks agent pipelines use target the errors agents make;
-the errors that would matter need checks against a specification, which current agents rarely fail.
+Coding agents are starting to write the robot models that robot learning trains on. Their output
+is judged by whether it loads, by a joint metric that folds axis direction and accepts 50\,mm of
+offset, and, in agent harnesses, by checks for floating and overlapping parts. We ask whether these
+checks look at the errors that matter for learning. Injecting faults into three robots and
+training 239 PPO policies, we find that a flipped joint axis breaks every policy on the correct
+robot: a biped falls in every episode, a quadruped stands still, and an arm's reaching success
+halves. A knee or foot contact moved 10--20\,mm makes the biped fall in 39--100\% of episodes even
+with domain randomization. Loading, the joint metric and connectivity checks pass all of these
+\emph{intent} faults. The \emph{connectivity} faults those checks target do not change a policy
+trained with floor contact, and with self-collision only a 10\,mm overlap shifts tracking. Whether
+agents make intent faults depends on the model. Over 1{,}836 agent runs with four models and four
+authoring interfaces, on briefs that leave axes and anchors to the agent, on closed chains and on
+18--21-DoF robots, Claude Opus 5.5 and GPT-6.2 Sol leave an intent fault in at most 4\% of runs,
+Claude Haiku 5.5 in up to 18\% and DeepSeek V4 Pro in up to 64\%. A specification check catches all 19 faults we inject, and
+agents given the brief and told to look repair them. What is missing is the check, not the fix. We
+release the check together with \ms, a library in which a part enters a robot only through a
+contact-checked connection, and six robots rebuilt in it to within 0.7\,mm of their references.
 \end{abstract}

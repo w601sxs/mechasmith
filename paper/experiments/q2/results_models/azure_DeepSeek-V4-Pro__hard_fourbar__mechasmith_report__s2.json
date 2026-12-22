@@ -1,0 +1,36 @@
+{
+ "task": "hard_fourbar",
+ "condition": "mechasmith/report",
+ "seed": 2,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "turn_budget",
+ "turns": 60,
+ "input_tokens": 2654289,
+ "output_tokens": 50396,
+ "wall_s": 447.7,
+ "leak": false,
+ "score": {
+  "task": "hard_fourbar",
+  "loads": true,
+  "valid": false,
+  "mass_g": 8.6,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 1,
+  "split": 0,
+  "drive": {
+   "sweep": {
+    "swing_deg": 49.1,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_crank": true,
+   "axis_rocker": true,
+   "continuous": true,
+   "sweep": false
+  },
+  "solved": false
+ }
+}

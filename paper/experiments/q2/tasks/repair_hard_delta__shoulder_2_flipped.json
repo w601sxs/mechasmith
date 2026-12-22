@@ -1,0 +1,60 @@
+{
+  "id": "repair_hard_delta__shoulder_2_flipped",
+  "kind": "specify",
+  "brief": "Design a three-arm delta robot hanging from a fixed triangular base plate. The three shoulder joints `shoulder_1`, `shoulder_2` and `shoulder_3` sit 60 mm from the centre of the base, 120 degrees apart, with arm 1 pointing forward (+x) and arms 2 and 3 following counter-clockwise seen from above. Each upper arm is 80 mm long and horizontal at the zero pose; each hangs a parallelogram of two 160 mm rods down to a small triangular moving platform (25 mm from its centre to each rod pair). The parallelograms keep the platform level. Put a site `effector` at the centre of the platform's underside. The same positive angle on all three shoulders lowers the platform straight down. The shoulders have position control; every other joint is passive. Conventions: x forward, y left, z up, millimetres. No two parts may overlap at the zero pose, and every part must be connected to the one it hangs from.\n\nrobot.xml in the working directory is a model written for this brief. It may have errors. Find and fix them, so that the model meets the brief, and call done.",
+  "requires": {
+    "fixed_base": true,
+    "axes_abs": {
+      "shoulder_1": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "shoulder_2": [
+        -0.866,
+        -0.5,
+        0.0
+      ],
+      "shoulder_3": [
+        0.866,
+        -0.5,
+        0.0
+      ]
+    },
+    "drive": {
+      "tests": [
+        {
+          "name": "lower",
+          "set": {
+            "shoulder_1": 0.3,
+            "shoulder_2": 0.3,
+            "shoulder_3": 0.3
+          },
+          "site": "effector",
+          "max_tilt_deg": 2,
+          "expect": {
+            "dz_mm": [
+              null,
+              -10
+            ],
+            "dx_mm": [
+              -2,
+              2
+            ],
+            "dy_mm": [
+              -2,
+              2
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "hide": [],
+  "start_from": "repair/repair_hard_delta__shoulder_2_flipped",
+  "fault": "shoulder_2_flipped",
+  "source_task": "hard_delta",
+  "failed_checks": [
+    "drive_lower"
+  ]
+}

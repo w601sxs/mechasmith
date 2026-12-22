@@ -1,0 +1,195 @@
+{
+  "id": "repair_hard_humanoid__right_elbow_flipped",
+  "kind": "specify",
+  "brief": "Design a small humanoid with a floating base, about 400 mm tall, built from hobby servos of 34 x 20 x 26 mm (output shaft on a 20 x 26 face, 18 g, 0.6 N*m stall). Joints, with `<side>` `left` or `right`: `<side>_hip_yaw`, `<side>_hip_roll`, `<side>_hip_pitch`, `<side>_knee`, `<side>_ankle_pitch`, `<side>_ankle_roll` in each leg; `torso_yaw` between pelvis and chest; `<side>_shoulder_pitch`, `<side>_shoulder_roll`, `<side>_elbow`, `<side>_wrist_roll` in each arm (the wrist turns about the forearm). Each joint does what its name says for a person standing upright and facing forward. The knees bend the way a human knee does. A positive elbow angle bends the elbow so the hand comes forward, on both arms. At the zero pose the robot stands upright on both feet with the legs straight and the arms hanging straight down, and its left and right sides mirror each other. Put a site `<side>_foot` at the centre of each sole and `<side>_hand` at each hand. Conventions: x forward, y left, z up, millimetres. No two parts may overlap at the zero pose, and every part must be connected to the one it hangs from.\n\nrobot.xml in the working directory is a model written for this brief. It may have errors. Find and fix them, so that the model meets the brief, and call done.",
+  "requires": {
+    "floating": true,
+    "axes_abs": {
+      "left_hip_yaw": [
+        0,
+        0,
+        1
+      ],
+      "left_hip_roll": [
+        1,
+        0,
+        0
+      ],
+      "left_hip_pitch": [
+        0,
+        1,
+        0
+      ],
+      "left_knee": [
+        0,
+        1,
+        0
+      ],
+      "left_ankle_pitch": [
+        0,
+        1,
+        0
+      ],
+      "left_ankle_roll": [
+        1,
+        0,
+        0
+      ],
+      "left_shoulder_pitch": [
+        0,
+        1,
+        0
+      ],
+      "left_shoulder_roll": [
+        1,
+        0,
+        0
+      ],
+      "left_elbow": [
+        0,
+        1,
+        0
+      ],
+      "left_wrist_roll": [
+        0,
+        0,
+        1
+      ],
+      "right_hip_yaw": [
+        0,
+        0,
+        1
+      ],
+      "right_hip_roll": [
+        1,
+        0,
+        0
+      ],
+      "right_hip_pitch": [
+        0,
+        1,
+        0
+      ],
+      "right_knee": [
+        0,
+        1,
+        0
+      ],
+      "right_ankle_pitch": [
+        0,
+        1,
+        0
+      ],
+      "right_ankle_roll": [
+        1,
+        0,
+        0
+      ],
+      "right_shoulder_pitch": [
+        0,
+        1,
+        0
+      ],
+      "right_shoulder_roll": [
+        1,
+        0,
+        0
+      ],
+      "right_elbow": [
+        0,
+        1,
+        0
+      ],
+      "right_wrist_roll": [
+        0,
+        0,
+        1
+      ],
+      "torso_yaw": [
+        0,
+        0,
+        1
+      ]
+    },
+    "ground_sites": [
+      "left_foot",
+      "right_foot"
+    ],
+    "bends_back": {
+      "left_knee": "left_foot",
+      "right_knee": "right_foot"
+    },
+    "moves": {
+      "left_elbow": {
+        "site": "left_hand",
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "min_mm": 2
+      },
+      "right_elbow": {
+        "site": "right_hand",
+        "dir": [
+          1,
+          0,
+          0
+        ],
+        "min_mm": 2
+      }
+    },
+    "mirror": [
+      [
+        "left_hip_yaw",
+        "right_hip_yaw"
+      ],
+      [
+        "left_hip_roll",
+        "right_hip_roll"
+      ],
+      [
+        "left_hip_pitch",
+        "right_hip_pitch"
+      ],
+      [
+        "left_knee",
+        "right_knee"
+      ],
+      [
+        "left_ankle_pitch",
+        "right_ankle_pitch"
+      ],
+      [
+        "left_ankle_roll",
+        "right_ankle_roll"
+      ],
+      [
+        "left_shoulder_pitch",
+        "right_shoulder_pitch"
+      ],
+      [
+        "left_shoulder_roll",
+        "right_shoulder_roll"
+      ],
+      [
+        "left_elbow",
+        "right_elbow"
+      ],
+      [
+        "left_wrist_roll",
+        "right_wrist_roll"
+      ]
+    ]
+  },
+  "hide": [
+    "g1",
+    "microduck"
+  ],
+  "start_from": "repair/repair_hard_humanoid__right_elbow_flipped",
+  "fault": "right_elbow_flipped",
+  "source_task": "hard_humanoid",
+  "failed_checks": [
+    "moves"
+  ]
+}

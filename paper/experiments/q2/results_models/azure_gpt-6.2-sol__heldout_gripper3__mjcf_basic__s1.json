@@ -1,0 +1,35 @@
+{
+ "task": "heldout_gripper3",
+ "condition": "mjcf/basic",
+ "seed": 1,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "done",
+ "turns": 5,
+ "input_tokens": 132634,
+ "output_tokens": 9956,
+ "wall_s": 85.6,
+ "leak": false,
+ "score": {
+  "task": "heldout_gripper3",
+  "loads": true,
+  "valid": false,
+  "mass_g": 500.0,
+  "floating": 12,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "joint_success": 1.0,
+  "joints_missing": 0,
+  "sign_ok": true,
+  "axis_err_deg": 0.0,
+  "line_err_raw_mm": 0.0,
+  "line_err_mm": 0.0,
+  "placement_shift_mm": [
+   -0.01,
+   0.0,
+   -0.0
+  ],
+  "mass_err": 0.0,
+  "solved": false
+ }
+}

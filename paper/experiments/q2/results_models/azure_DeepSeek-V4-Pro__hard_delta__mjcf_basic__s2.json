@@ -1,0 +1,41 @@
+{
+ "task": "hard_delta",
+ "condition": "mjcf/basic",
+ "seed": 2,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 6,
+ "input_tokens": 130937,
+ "output_tokens": 31775,
+ "wall_s": 212.7,
+ "leak": false,
+ "score": {
+  "task": "hard_delta",
+  "loads": true,
+  "valid": false,
+  "mass_g": 145.4,
+  "floating": 7,
+  "detached": 6,
+  "overlaps": 3,
+  "split": 0,
+  "drive": {
+   "lower": {
+    "d_mm": [
+     -0.3,
+     -1.5,
+     -27.6
+    ],
+    "tilt_deg": 2.93,
+    "residual_mm": 4.84
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_shoulder_1": true,
+   "axis_shoulder_2": true,
+   "axis_shoulder_3": true,
+   "drive_lower": false
+  },
+  "solved": false
+ }
+}

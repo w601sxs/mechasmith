@@ -1,0 +1,85 @@
+{
+ "selfcol": {
+  "excluded_pairs": [],
+  "home_contacts": []
+ },
+ "thigh_trunk_gap_mm": 46.0,
+ "overlap-2": {
+  "home_contacts": [
+   [
+    "base_collision",
+    "FL_thigh_cover_collision",
+    2.0
+   ],
+   [
+    "base_collision",
+    "FL_thigh_cover_collision",
+    2.0
+   ],
+   [
+    "base_collision",
+    "FL_thigh_cover_collision",
+    2.0
+   ],
+   [
+    "base_collision",
+    "FL_thigh_cover_collision",
+    2.0
+   ]
+  ]
+ },
+ "overlap-5": {
+  "home_contacts": [
+   [
+    "base_collision",
+    "FL_thigh_cover_collision",
+    5.0
+   ],
+   [
+    "base_collision",
+    "FL_thigh_cover_collision",
+    5.0
+   ],
+   [
+    "base_collision",
+    "FL_thigh_cover_collision",
+    5.0
+   ],
+   [
+    "base_collision",
+    "FL_thigh_cover_collision",
+    5.0
+   ]
+  ]
+ },
+ "overlap-10": {
+  "home_contacts": [
+   [
+    "base_collision",
+    "FL_thigh_cover_collision",
+    10.0
+   ],
+   [
+    "base_collision",
+    "FL_thigh_cover_collision",
+    10.0
+   ],
+   [
+    "base_collision",
+    "FL_thigh_cover_collision",
+    10.0
+   ],
+   [
+    "base_collision",
+    "FL_thigh_cover_collision",
+    10.0
+   ]
+  ]
+ },
+ "floating-10": {
+  "home_contacts": []
+ },
+ "floating-30": {
+  "home_contacts": []
+ }
+}

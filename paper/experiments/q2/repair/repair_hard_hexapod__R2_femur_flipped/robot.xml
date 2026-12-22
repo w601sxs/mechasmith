@@ -1,0 +1,177 @@
+<mujoco model="hexapod">
+  <compiler angle="radian"/>
+
+  <default>
+    <joint armature="0.002" damping="0.05" frictionloss="0.01"/>
+    <geom friction="0.9 0.01 0.001"/>
+    <general forcerange="-0.6 0.6" input="pos" biastype="affine" gainprm="3" biasprm="0 -3"/>
+    <default class="servo">
+      <geom type="box" rgba="0.15 0.15 0.17 1"/>
+    </default>
+    <default class="horn">
+      <geom type="cylinder" rgba="0.8 0.8 0.82 1"/>
+    </default>
+    <default class="bracket">
+      <geom type="box" rgba="0.95 0.55 0.15 1"/>
+    </default>
+    <default class="foot">
+      <geom friction="1.2 0.02" rgba="0.2 0.2 0.2 1"/>
+    </default>
+  </default>
+
+  <asset>
+    <texture type="2d" colorspace="auto" name="grid" builtin="checker" rgb1="0.3 0.35 0.4" rgb2="0.2 0.25 0.3" width="256" height="256"/>
+    <material name="grid" texture="grid" texrepeat="8 8"/>
+  </asset>
+
+  <worldbody>
+    <geom name="floor" size="2 2 0.05" type="plane" material="grid"/>
+    <light pos="0 0 2"/>
+    <body name="base" pos="0 0 0.083">
+      <joint name="root" type="free" armature="0" damping="0" frictionloss="0"/>
+      <geom name="chassis" size="0.12 0.07 0.015" type="box" rgba="0.3 0.5 0.8 1" mass="0.3"/>
+      <geom name="L1_coxa_servo" class="servo" size="0.01 0.013 0.017" pos="0.09 0.083 0" mass="0.018"/>
+      <geom name="L2_coxa_servo" class="servo" size="0.01 0.013 0.017" pos="0 0.083 0" mass="0.018"/>
+      <geom name="L3_coxa_servo" class="servo" size="0.01 0.013 0.017" pos="-0.09 0.083 0" mass="0.018"/>
+      <geom name="R1_coxa_servo" class="servo" size="0.01 0.013 0.017" pos="0.09 -0.083 0" mass="0.018"/>
+      <geom name="R2_coxa_servo" class="servo" size="0.01 0.013 0.017" pos="0 -0.083 0" mass="0.018"/>
+      <geom name="R3_coxa_servo" class="servo" size="0.01 0.013 0.017" pos="-0.09 -0.083 0" mass="0.018"/>
+      <site name="imu" pos="0 0 0.015"/>
+      <body name="L1_coxa_link" pos="0.09 0.087 0.017">
+        <joint name="L1_coxa" range="-0.8 0.8"/>
+        <geom name="L1_coxa_horn" class="horn" size="0.008 0.0015" pos="0 0 0.0015" quat="0 1 0 0" mass="0.001"/>
+        <geom name="L1_coxa_bracket" class="bracket" size="0.01 0.0215 0.0015" pos="0 0.0135 0.0045" mass="0.006"/>
+        <geom name="L1_femur_servo" class="servo" size="0.017 0.01 0.013" pos="0 0.025 -0.01" mass="0.018"/>
+        <body name="L1_femur_link" pos="0.017 0.025 -0.01">
+          <joint name="L1_femur" range="-1.57 1.57" axis="1 0 0"/>
+          <geom name="L1_femur_horn" class="horn" size="0.008 0.0015" pos="0.0015 0 0" quat="0.707107 0 -0.707107 0" mass="0.001"/>
+          <geom name="L1_femur_bracket" class="bracket" size="0.0015 0.044 0.01" pos="0.0045 0.036 0" mass="0.006"/>
+          <geom name="L1_tibia_servo" class="servo" size="0.017 0.01 0.013" pos="-0.014 0.07 0" mass="0.018"/>
+          <body name="L1_tibia_link" pos="-0.031 0.07 0">
+            <joint name="L1_tibia" range="-1.57 1.57" axis="1 0 0"/>
+            <geom name="L1_tibia_horn" class="horn" size="0.008 0.0015" pos="-0.0015 0 0" quat="0.707107 0 0.707107 0" mass="0.001"/>
+            <geom name="L1_tibia_bracket" class="bracket" size="0.0015 0.008 0.044" pos="-0.0045 0 -0.036" mass="0.006"/>
+            <geom name="L1_foot_tip" class="foot" size="0.01" pos="-0.0045 0 -0.08" mass="0.003"/>
+            <site name="L1_foot" size="0.003" pos="-0.0045 0 -0.09"/>
+          </body>
+        </body>
+      </body>
+      <body name="L2_coxa_link" pos="0 0.087 0.017">
+        <joint name="L2_coxa" range="-0.8 0.8"/>
+        <geom name="L2_coxa_horn" class="horn" size="0.008 0.0015" pos="0 0 0.0015" quat="0 1 0 0" mass="0.001"/>
+        <geom name="L2_coxa_bracket" class="bracket" size="0.01 0.0215 0.0015" pos="0 0.0135 0.0045" mass="0.006"/>
+        <geom name="L2_femur_servo" class="servo" size="0.017 0.01 0.013" pos="0 0.025 -0.01" mass="0.018"/>
+        <body name="L2_femur_link" pos="0.017 0.025 -0.01">
+          <joint name="L2_femur" range="-1.57 1.57" axis="1 0 0"/>
+          <geom name="L2_femur_horn" class="horn" size="0.008 0.0015" pos="0.0015 0 0" quat="0.707107 0 -0.707107 0" mass="0.001"/>
+          <geom name="L2_femur_bracket" class="bracket" size="0.0015 0.044 0.01" pos="0.0045 0.036 0" mass="0.006"/>
+          <geom name="L2_tibia_servo" class="servo" size="0.017 0.01 0.013" pos="-0.014 0.07 0" mass="0.018"/>
+          <body name="L2_tibia_link" pos="-0.031 0.07 0">
+            <joint name="L2_tibia" range="-1.57 1.57" axis="1 0 0"/>
+            <geom name="L2_tibia_horn" class="horn" size="0.008 0.0015" pos="-0.0015 0 0" quat="0.707107 0 0.707107 0" mass="0.001"/>
+            <geom name="L2_tibia_bracket" class="bracket" size="0.0015 0.008 0.044" pos="-0.0045 0 -0.036" mass="0.006"/>
+            <geom name="L2_foot_tip" class="foot" size="0.01" pos="-0.0045 0 -0.08" mass="0.003"/>
+            <site name="L2_foot" size="0.003" pos="-0.0045 0 -0.09"/>
+          </body>
+        </body>
+      </body>
+      <body name="L3_coxa_link" pos="-0.09 0.087 0.017">
+        <joint name="L3_coxa" range="-0.8 0.8"/>
+        <geom name="L3_coxa_horn" class="horn" size="0.008 0.0015" pos="0 0 0.0015" quat="0 1 0 0" mass="0.001"/>
+        <geom name="L3_coxa_bracket" class="bracket" size="0.01 0.0215 0.0015" pos="0 0.0135 0.0045" mass="0.006"/>
+        <geom name="L3_femur_servo" class="servo" size="0.017 0.01 0.013" pos="0 0.025 -0.01" mass="0.018"/>
+        <body name="L3_femur_link" pos="0.017 0.025 -0.01">
+          <joint name="L3_femur" range="-1.57 1.57" axis="1 0 0"/>
+          <geom name="L3_femur_horn" class="horn" size="0.008 0.0015" pos="0.0015 0 0" quat="0.707107 0 -0.707107 0" mass="0.001"/>
+          <geom name="L3_femur_bracket" class="bracket" size="0.0015 0.044 0.01" pos="0.0045 0.036 0" mass="0.006"/>
+          <geom name="L3_tibia_servo" class="servo" size="0.017 0.01 0.013" pos="-0.014 0.07 0" mass="0.018"/>
+          <body name="L3_tibia_link" pos="-0.031 0.07 0">
+            <joint name="L3_tibia" range="-1.57 1.57" axis="1 0 0"/>
+            <geom name="L3_tibia_horn" class="horn" size="0.008 0.0015" pos="-0.0015 0 0" quat="0.707107 0 0.707107 0" mass="0.001"/>
+            <geom name="L3_tibia_bracket" class="bracket" size="0.0015 0.008 0.044" pos="-0.0045 0 -0.036" mass="0.006"/>
+            <geom name="L3_foot_tip" class="foot" size="0.01" pos="-0.0045 0 -0.08" mass="0.003"/>
+            <site name="L3_foot" size="0.003" pos="-0.0045 0 -0.09"/>
+          </body>
+        </body>
+      </body>
+      <body name="R1_coxa_link" pos="0.09 -0.087 0.017">
+        <joint name="R1_coxa" range="-0.8 0.8" axis="0 0 -1"/>
+        <geom name="R1_coxa_horn" class="horn" size="0.008 0.0015" pos="0 0 0.0015" quat="0 1 0 0" mass="0.001"/>
+        <geom name="R1_coxa_bracket" class="bracket" size="0.01 0.0215 0.0015" pos="0 -0.0135 0.0045" mass="0.006"/>
+        <geom name="R1_femur_servo" class="servo" size="0.017 0.01 0.013" pos="0 -0.025 -0.01" mass="0.018"/>
+        <body name="R1_femur_link" pos="0.017 -0.025 -0.01">
+          <joint name="R1_femur" range="-1.57 1.57" axis="-1 0 0"/>
+          <geom name="R1_femur_horn" class="horn" size="0.008 0.0015" pos="0.0015 0 0" quat="0.707107 0 -0.707107 0" mass="0.001"/>
+          <geom name="R1_femur_bracket" class="bracket" size="0.0015 0.044 0.01" pos="0.0045 -0.036 0" mass="0.006"/>
+          <geom name="R1_tibia_servo" class="servo" size="0.017 0.01 0.013" pos="-0.014 -0.07 0" mass="0.018"/>
+          <body name="R1_tibia_link" pos="-0.031 -0.07 0">
+            <joint name="R1_tibia" range="-1.57 1.57" axis="-1 0 0"/>
+            <geom name="R1_tibia_horn" class="horn" size="0.008 0.0015" pos="-0.0015 0 0" quat="0.707107 0 0.707107 0" mass="0.001"/>
+            <geom name="R1_tibia_bracket" class="bracket" size="0.0015 0.008 0.044" pos="-0.0045 0 -0.036" mass="0.006"/>
+            <geom name="R1_foot_tip" class="foot" size="0.01" pos="-0.0045 0 -0.08" mass="0.003"/>
+            <site name="R1_foot" size="0.003" pos="-0.0045 0 -0.09"/>
+          </body>
+        </body>
+      </body>
+      <body name="R2_coxa_link" pos="0 -0.087 0.017">
+        <joint name="R2_coxa" range="-0.8 0.8" axis="0 0 -1"/>
+        <geom name="R2_coxa_horn" class="horn" size="0.008 0.0015" pos="0 0 0.0015" quat="0 1 0 0" mass="0.001"/>
+        <geom name="R2_coxa_bracket" class="bracket" size="0.01 0.0215 0.0015" pos="0 -0.0135 0.0045" mass="0.006"/>
+        <geom name="R2_femur_servo" class="servo" size="0.017 0.01 0.013" pos="0 -0.025 -0.01" mass="0.018"/>
+        <body name="R2_femur_link" pos="0.017 -0.025 -0.01">
+          <joint name="R2_femur" range="-1.57 1.57" axis="1 0 0"/>
+          <geom name="R2_femur_horn" class="horn" size="0.008 0.0015" pos="0.0015 0 0" quat="0.707107 0 -0.707107 0" mass="0.001"/>
+          <geom name="R2_femur_bracket" class="bracket" size="0.0015 0.044 0.01" pos="0.0045 -0.036 0" mass="0.006"/>
+          <geom name="R2_tibia_servo" class="servo" size="0.017 0.01 0.013" pos="-0.014 -0.07 0" mass="0.018"/>
+          <body name="R2_tibia_link" pos="-0.031 -0.07 0">
+            <joint name="R2_tibia" range="-1.57 1.57" axis="-1 0 0"/>
+            <geom name="R2_tibia_horn" class="horn" size="0.008 0.0015" pos="-0.0015 0 0" quat="0.707107 0 0.707107 0" mass="0.001"/>
+            <geom name="R2_tibia_bracket" class="bracket" size="0.0015 0.008 0.044" pos="-0.0045 0 -0.036" mass="0.006"/>
+            <geom name="R2_foot_tip" class="foot" size="0.01" pos="-0.0045 0 -0.08" mass="0.003"/>
+            <site name="R2_foot" size="0.003" pos="-0.0045 0 -0.09"/>
+          </body>
+        </body>
+      </body>
+      <body name="R3_coxa_link" pos="-0.09 -0.087 0.017">
+        <joint name="R3_coxa" range="-0.8 0.8" axis="0 0 -1"/>
+        <geom name="R3_coxa_horn" class="horn" size="0.008 0.0015" pos="0 0 0.0015" quat="0 1 0 0" mass="0.001"/>
+        <geom name="R3_coxa_bracket" class="bracket" size="0.01 0.0215 0.0015" pos="0 -0.0135 0.0045" mass="0.006"/>
+        <geom name="R3_femur_servo" class="servo" size="0.017 0.01 0.013" pos="0 -0.025 -0.01" mass="0.018"/>
+        <body name="R3_femur_link" pos="0.017 -0.025 -0.01">
+          <joint name="R3_femur" range="-1.57 1.57" axis="-1 0 0"/>
+          <geom name="R3_femur_horn" class="horn" size="0.008 0.0015" pos="0.0015 0 0" quat="0.707107 0 -0.707107 0" mass="0.001"/>
+          <geom name="R3_femur_bracket" class="bracket" size="0.0015 0.044 0.01" pos="0.0045 -0.036 0" mass="0.006"/>
+          <geom name="R3_tibia_servo" class="servo" size="0.017 0.01 0.013" pos="-0.014 -0.07 0" mass="0.018"/>
+          <body name="R3_tibia_link" pos="-0.031 -0.07 0">
+            <joint name="R3_tibia" range="-1.57 1.57" axis="-1 0 0"/>
+            <geom name="R3_tibia_horn" class="horn" size="0.008 0.0015" pos="-0.0015 0 0" quat="0.707107 0 0.707107 0" mass="0.001"/>
+            <geom name="R3_tibia_bracket" class="bracket" size="0.0015 0.008 0.044" pos="-0.0045 0 -0.036" mass="0.006"/>
+            <geom name="R3_foot_tip" class="foot" size="0.01" pos="-0.0045 0 -0.08" mass="0.003"/>
+            <site name="R3_foot" size="0.003" pos="-0.0045 0 -0.09"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <general name="L1_coxa" joint="L1_coxa" ctrlrange="-0.8 0.8"/>
+    <general name="L1_femur" joint="L1_femur" ctrlrange="-1.57 1.57"/>
+    <general name="L1_tibia" joint="L1_tibia" ctrlrange="-1.57 1.57"/>
+    <general name="L2_coxa" joint="L2_coxa" ctrlrange="-0.8 0.8"/>
+    <general name="L2_femur" joint="L2_femur" ctrlrange="-1.57 1.57"/>
+    <general name="L2_tibia" joint="L2_tibia" ctrlrange="-1.57 1.57"/>
+    <general name="L3_coxa" joint="L3_coxa" ctrlrange="-0.8 0.8"/>
+    <general name="L3_femur" joint="L3_femur" ctrlrange="-1.57 1.57"/>
+    <general name="L3_tibia" joint="L3_tibia" ctrlrange="-1.57 1.57"/>
+    <general name="R1_coxa" joint="R1_coxa" ctrlrange="-0.8 0.8"/>
+    <general name="R1_femur" joint="R1_femur" ctrlrange="-1.57 1.57"/>
+    <general name="R1_tibia" joint="R1_tibia" ctrlrange="-1.57 1.57"/>
+    <general name="R2_coxa" joint="R2_coxa" ctrlrange="-0.8 0.8"/>
+    <general name="R2_femur" joint="R2_femur" ctrlrange="-1.57 1.57"/>
+    <general name="R2_tibia" joint="R2_tibia" ctrlrange="-1.57 1.57"/>
+    <general name="R3_coxa" joint="R3_coxa" ctrlrange="-0.8 0.8"/>
+    <general name="R3_femur" joint="R3_femur" ctrlrange="-1.57 1.57"/>
+    <general name="R3_tibia" joint="R3_tibia" ctrlrange="-1.57 1.57"/>
+  </actuator>
+</mujoco>

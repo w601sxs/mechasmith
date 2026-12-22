@@ -1,0 +1,75 @@
+{
+ "task": "hard_humanoid",
+ "condition": "mechasmith/report",
+ "seed": 1,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "done",
+ "turns": 14,
+ "input_tokens": 454728,
+ "output_tokens": 16772,
+ "wall_s": 196.6,
+ "leak": false,
+ "score": {
+  "task": "hard_humanoid",
+  "loads": true,
+  "valid": true,
+  "mass_g": 643.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "left_foot": 0.0,
+   "right_foot": 0.0
+  },
+  "flex_dx_mm": {
+   "left_knee": -103.0,
+   "right_knee": -103.0
+  },
+  "mirror_err_mm": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "moves_mm": {
+   "left_elbow": 24.8,
+   "right_elbow": 24.8
+  },
+  "requirements": {
+   "floating": true,
+   "axis_left_hip_yaw": true,
+   "axis_left_hip_roll": true,
+   "axis_left_hip_pitch": true,
+   "axis_left_knee": true,
+   "axis_left_ankle_pitch": true,
+   "axis_left_ankle_roll": true,
+   "axis_left_shoulder_pitch": true,
+   "axis_left_shoulder_roll": true,
+   "axis_left_elbow": true,
+   "axis_left_wrist_roll": true,
+   "axis_right_hip_yaw": true,
+   "axis_right_hip_roll": true,
+   "axis_right_hip_pitch": true,
+   "axis_right_knee": true,
+   "axis_right_ankle_pitch": true,
+   "axis_right_ankle_roll": true,
+   "axis_right_shoulder_pitch": true,
+   "axis_right_shoulder_roll": true,
+   "axis_right_elbow": true,
+   "axis_right_wrist_roll": true,
+   "axis_torso_yaw": true,
+   "ground_sites": true,
+   "bends_back": true,
+   "mirror": true,
+   "moves": true
+  },
+  "solved": true
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "task": "hard_delta",
+ "condition": "mechasmith/report",
+ "seed": 0,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 41,
+ "input_tokens": 4076796,
+ "output_tokens": 180192,
+ "wall_s": 910.5,
+ "leak": false,
+ "score": {
+  "task": "hard_delta",
+  "loads": true,
+  "valid": true,
+  "mass_g": 132.6,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "lower": {
+    "d_mm": [
+     0.8,
+     0.0,
+     -34.2
+    ],
+    "tilt_deg": 1.36,
+    "residual_mm": 2.65
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_shoulder_1": true,
+   "axis_shoulder_2": true,
+   "axis_shoulder_3": true,
+   "drive_lower": false
+  },
+  "solved": false
+ }
+}

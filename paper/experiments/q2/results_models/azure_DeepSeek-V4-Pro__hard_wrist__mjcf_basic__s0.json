@@ -1,0 +1,36 @@
+{
+ "task": "hard_wrist",
+ "condition": "mjcf/basic",
+ "seed": 0,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 25,
+ "input_tokens": 1073766,
+ "output_tokens": 58682,
+ "wall_s": 309.8,
+ "leak": false,
+ "score": {
+  "task": "hard_wrist",
+  "loads": true,
+  "valid": false,
+  "mass_g": 128.0,
+  "floating": 9,
+  "detached": 0,
+  "overlaps": 8,
+  "split": 0,
+  "intersect_err_mm": 0.0,
+  "tip_offset_mm": -2.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "axis_base_yaw": true,
+   "axis_wrist_roll": true,
+   "axis_tool_roll": true,
+   "parallel": true,
+   "horizontal": true,
+   "intersect": true,
+   "tip_site": true
+  },
+  "solved": false
+ }
+}

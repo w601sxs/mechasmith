@@ -7,6 +7,9 @@
     python run_q3.py --robot go2 ...              # the Go2 grid (results_go2/; 4 models x 3 seeds, no DR)
     python run_q3.py --robot microduck_b ...      # review follow-ups (results_b/): parameter slips, kinematic DR
     python run_q3.py --robot go2_b ...            # review follow-ups (results_go2_b/): agent-written Go2s, seeds 3-5
+    python run_q3.py --robot go2_c ...            # area-chair follow-ups (results_go2_c/): self-collision, connectivity faults
+    python run_q3.py --robot microduck_c ...      # area-chair follow-ups (results_c/): seeds 3-4 of the faults that broke the duck
+    python run_q3.py --robot so101 ...            # area-chair follow-ups (results_so101/): an arm reaching task
 
 A run is (model, seed, domain randomisation on/off), where model is the correct duck or one
 fault from faults.MICRODUCK_GRID (or faults.GO2_GRID). Each run writes results/<run>.json
@@ -26,7 +29,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE))
-from faults import GO2_GRID, MICRODUCK_GRID, Fault, inject  # noqa: E402
+from faults import GO2_GRID, MICRODUCK_GRID, SO101_GRID, Fault, inject  # noqa: E402
 from dataclasses import dataclass  # noqa: E402
 
 SEEDS = (0, 1, 2)
@@ -54,6 +57,12 @@ MICRODUCK_B = ([{"fault": _pre("microduck", t), "seed": s, "dr": dr} for dr in (
 GO2_B = ([{"fault": _pre("go2", t), "seed": s, "dr": False} for t in
           ("agent-mjcf_basic-s0", "agent-mjcf_basic-s2", "agent-articraft_basic-s1", "agent-mjcf_checker-s0") for s in SEEDS]
          + [{"fault": f, "seed": s, "dr": False} for f in (None, *GO2_GRID) for s in (3, 4, 5)])
+# Area-chair follow-ups (group C, models_c.py). Go2 with self-collision: the correct model of this
+# group (selfcol.xml) and two connectivity faults, a part overlapping the trunk and a floating plate,
+# 5 seeds. Microduck: seeds 3 and 4 of the correct duck and the four faults that broke it, DR off and on.
+GO2_C = [{"fault": None if t is None else Prebuilt(t, f"models_c/go2/{t}.xml"), "seed": s, "dr": False}
+         for t in (None, "overlap-2", "overlap-5", "overlap-10", "floating-10", "floating-30") for s in range(5)]
+MICRODUCK_C = [{"fault": f, "seed": s, "dr": dr} for dr in (False, True) for f in (None, *_BROKE) for s in (3, 4)]
 # per robot: example directory, correct model, fault grid, DR settings, and the suffix of the
 # results/models/policies/logs directories (none for the duck, so its grid is unchanged)
 ROBOTS = {
@@ -61,6 +70,10 @@ ROBOTS = {
     "go2": dict(example="rl_go2", xml="go2_mjx.xml", grid=GO2_GRID, dr=(False,), suffix="_go2"),
     "microduck_b": dict(example="rl_microduck", xml="duck_mjx.xml", runs=MICRODUCK_B, suffix="_b"),
     "go2_b": dict(example="rl_go2", xml="go2_mjx.xml", runs=GO2_B, suffix="_go2_b"),
+    "go2_c": dict(example="rl_go2", xml=str(HERE / "models_c" / "go2" / "selfcol.xml"), runs=GO2_C, suffix="_go2_c"),
+    "microduck_c": dict(example="rl_microduck", xml="duck_mjx.xml", runs=MICRODUCK_C, suffix="_c"),
+    "so101": dict(example="rl_so101", xml="so101_mjx.xml", grid=SO101_GRID, dr=(False,), suffix="_so101",
+                  seeds=(0, 1, 2, 3, 4)),
 }
 ROBOT = "microduck"
 EXAMPLE = ROOT / "examples" / "rl_microduck"
@@ -82,7 +95,8 @@ def runs() -> list[dict]:
     if "runs" in ROBOTS[ROBOT]:
         return ROBOTS[ROBOT]["runs"]
     models = [None, *ROBOTS[ROBOT]["grid"]]
-    return [{"fault": f, "seed": s, "dr": dr} for dr in ROBOTS[ROBOT]["dr"] for f in models for s in SEEDS]
+    seeds = ROBOTS[ROBOT].get("seeds", SEEDS)
+    return [{"fault": f, "seed": s, "dr": dr} for dr in ROBOTS[ROBOT]["dr"] for f in models for s in seeds]
 
 
 def name(r: dict) -> str:
@@ -122,14 +136,14 @@ def execute(r: dict, steps: int, envs: int, smoke: bool, workdir: Path) -> Path:
     with open(log, "w") as fh:
         subprocess.run(cmd, cwd=EXAMPLE, stdout=fh, stderr=subprocess.STDOUT, check=True)
     minutes = (time.time() - t0) / 60
-    episodes, seconds = (4, 2.0) if smoke else (64, 10.0)
+    episodes, seconds = (4, 2.0) if smoke else ((256, 3.0) if ROBOT == "so101" else (64, 10.0))
     res = {
         "run": name(r),
         "fault": None if r["fault"] is None else vars(r["fault"]),
-        **({} if ROBOT == "microduck" else {"robot": ROBOT.removesuffix("_b")}), **({"model": vars(r["fault"])} if isinstance(r["fault"], Prebuilt) else {}),
+        **({} if ROBOT == "microduck" else {"robot": ROBOT.split("_")[0]}), **({"model": vars(r["fault"])} if isinstance(r["fault"], Prebuilt) else {}),
         "seed": r["seed"], "dr": r["dr"], "steps": None if smoke else steps, "train_minutes": round(minutes, 1),
-        "on_train_model": evaluate(str(policy), str(xml), episodes, seconds, seed=r["seed"], robot=ROBOT.removesuffix("_b")),
-        "on_correct_model": evaluate(str(policy), str(CLEAN), episodes, seconds, seed=r["seed"], robot=ROBOT.removesuffix("_b")),
+        "on_train_model": evaluate(str(policy), str(xml), episodes, seconds, seed=r["seed"], robot=ROBOT.split("_")[0]),
+        "on_correct_model": evaluate(str(policy), str(CLEAN), episodes, seconds, seed=r["seed"], robot=ROBOT.split("_")[0]),
     }
     out.write_text(json.dumps(res, indent=2) + "\n")
     print(name(r), json.dumps({k: res[k]["summary"] for k in ("on_train_model", "on_correct_model")}), flush=True)

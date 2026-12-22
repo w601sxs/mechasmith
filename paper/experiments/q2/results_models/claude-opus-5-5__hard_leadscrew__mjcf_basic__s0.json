@@ -1,0 +1,40 @@
+{
+ "task": "hard_leadscrew",
+ "condition": "mjcf/basic",
+ "seed": 0,
+ "model": "claude-opus-5-5",
+ "stop": "end_turn",
+ "turns": 4,
+ "input_tokens": 15546,
+ "output_tokens": 3612,
+ "wall_s": 38.7,
+ "leak": false,
+ "score": {
+  "task": "hard_leadscrew",
+  "loads": true,
+  "valid": false,
+  "mass_g": 1600.8,
+  "floating": 3,
+  "detached": 1,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "three_turns": {
+    "d_mm": [
+     24.0,
+     0.0,
+     0.0
+    ],
+    "tilt_deg": 0.0,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "continuous": true,
+   "axis_carriage": true,
+   "drive_three_turns": true
+  },
+  "solved": false
+ }
+}

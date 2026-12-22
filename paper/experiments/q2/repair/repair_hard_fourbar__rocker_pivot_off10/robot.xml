@@ -1,0 +1,48 @@
+<mujoco model="four_bar_crank_rocker">
+  <compiler angle="radian"/>
+
+  <option timestep="0.001" integrator="implicitfast"/>
+
+  <default>
+    <joint armature="0.0001" damping="0.002"/>
+    <default class="link">
+      <geom type="capsule" contype="0" conaffinity="0" density="2700"/>
+    </default>
+    <default class="frame">
+      <geom type="box" contype="0" conaffinity="0" rgba="0.35 0.35 0.4 1" density="2700"/>
+    </default>
+  </default>
+
+  <worldbody>
+    <light pos="0.05 0.4 0.5" dir="0 -0.6 -0.8"/>
+    <body name="frame">
+      <geom name="base_plate" class="frame" size="0.08 0.025 0.005" pos="0.05 -0.005 0.005"/>
+      <geom name="crank_post" class="frame" size="0.006 0.005 0.073" pos="0 -0.011 0.083"/>
+      <geom name="rocker_post" class="frame" size="0.006 0.005 0.073" pos="0.1 -0.011 0.083"/>
+      <site name="crank_pivot" size="0.002" pos="0 0 0.15"/>
+      <site name="rocker_pivot" size="0.002" pos="0.1 0 0.15"/>
+      <body name="crank" pos="0 0 0.15">
+        <joint name="crank" axis="0 1 0"/>
+        <geom name="crank_bar" class="link" size="0.003 0.015" pos="0.015 -0.003 0" quat="0.707107 0 -0.707107 0" rgba="0.85 0.3 0.2 1"/>
+        <body name="coupler" pos="0.03 0 0">
+          <joint name="coupler_crank_pin" axis="0 1 0"/>
+          <geom name="coupler_bar" class="link" size="0.003 0.045" pos="0.0235714 0.003 0.0383326" quat="0.272181 0 -0.962246 0" rgba="0.2 0.6 0.85 1"/>
+          <site name="coupler_tip" size="0.002" pos="0.0471429 0 0.0766652"/>
+        </body>
+      </body>
+      <body name="rocker" pos="0.1 0 0.15">
+        <joint name="rocker" pos="0.01 0 0" axis="0 1 0"/>
+        <geom name="rocker_bar" class="link" size="0.003 0.04" pos="-0.0114286 -0.003 0.0383326" quat="0.14437 0 0.989524 0" rgba="0.3 0.75 0.3 1"/>
+        <site name="rocker_tip" size="0.002" pos="-0.0228571 0 0.0766652"/>
+      </body>
+    </body>
+  </worldbody>
+
+  <equality>
+    <connect name="coupler_rocker_pin" body1="coupler" body2="rocker" anchor="0.0471429 0 0.0766652" solref="0.002"/>
+  </equality>
+
+  <actuator>
+    <general name="crank" joint="crank" ctrllimited="false" input="pos" biastype="affine" gainprm="2" biasprm="0 -2 -0.05"/>
+  </actuator>
+</mujoco>

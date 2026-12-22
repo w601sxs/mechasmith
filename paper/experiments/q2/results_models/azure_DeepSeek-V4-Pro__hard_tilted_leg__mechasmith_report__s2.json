@@ -1,0 +1,44 @@
+{
+ "task": "hard_tilted_leg",
+ "condition": "mechasmith/report",
+ "seed": 2,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 50,
+ "input_tokens": 2180914,
+ "output_tokens": 50498,
+ "wall_s": 483.7,
+ "leak": false,
+ "score": {
+  "task": "hard_tilted_leg",
+  "loads": true,
+  "valid": true,
+  "mass_g": 135.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": 15.0
+  },
+  "bends_back_symmetric": [
+   "knee"
+  ],
+  "flex_dx_mm": {
+   "knee": -58.3
+  },
+  "moves_mm": {
+   "hip_abduct": 48.4
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_abduct": true,
+   "axis_hip_flex": true,
+   "axis_knee": true,
+   "ground_sites": false,
+   "bends_back": true,
+   "moves": true
+  },
+  "solved": false
+ }
+}

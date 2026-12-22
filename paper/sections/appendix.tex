@@ -481,6 +481,105 @@ models are evaluated on \ms's Go2.}
 \input{generated/table_q3_b}
 \end{table}
 
+\section{Policy study on three robots: self-collision, five seeds and an arm}
+\label{app:q3c}
+Three more sets of runs (\code{run\_q3.py --robot go2\_c|microduck\_c|so101}, models from
+\code{models\_c.py}, 80 training runs in all) answer the three gaps in the study above. \Cref{tab:q3c}
+gives the results; $p$-values are Welch's $t$-tests over the per-seed means against the correct model.
+
+\paragraph{Go2 with self-collision.} Every robot collision geometry gets \code{contype} 3 and
+\code{conaffinity} 2, so links collide with each other and the floor keeps colliding with all of
+them, except parent--child pairs (MuJoCo's default) and the hip-housing cylinders, which keep
+floor-only collision because MJX has no cylinder--box collision. The correct model has no contact at home and 46\,mm between thigh and trunk. An
+\emph{overlap} fault adds a box to the front-left thigh that reaches into the trunk by exactly 2, 5
+or 10\,mm; a \emph{floating} fault adds a 300$\times$80$\times$10\,mm plate to the trunk 10 or
+30\,mm below it, attached to nothing it touches. With self-collision a run of $2\times10^8$ steps takes 63\,min on one H100; five seeds per model.
+
+\paragraph{Microduck, five seeds.} Seeds 3 and 4 were added to the three of \cref{tab:faults} for
+the correct duck and the four faults that made it fall, with and without DR.
+
+\paragraph{SO-101 reaching.} The MJX export of \code{so101} (primitive collisions, no meshes) is
+the correct arm. The policy controls the five arm joints by position deltas of up to 0.05\,rad per
+step and observes joint positions and velocities, the tool site's position, the target and their
+difference; the reward is the negative tip distance plus a bonus within 1\,cm, minus small action
+and velocity penalties; an episode lasts 3\,s (150 steps). Targets are drawn from the correct arm's
+reachable workspace, so a fault cannot make a target unreachable on the correct arm. PPO runs for
+$5\times10^7$ steps with 4096 environments (about 5\,min). Each policy is evaluated on 256 episodes
+with fixed targets, and the tip error is averaged over the last 0.5\,s. The faults are the wrist
+flex axis flipped, the elbow flex axis tilted by 15\textdegree{}, the elbow joint moved 20\,mm along
+the lower arm, and the tool site moved 10 or 20\,mm outward, all in the training model only.
+
+\begin{table}[h]
+\caption{Policy study on three robots: means (standard deviation where not zero) over five seeds,
+on the training model and on the correct one. Go2: self-collision on, speed error over three
+commands. SO-101: final tip error and the fraction of episodes ending within 2\,cm of the target.}
+\label{tab:q3c}
+\centering\small
+\resizebox{\columnwidth}{!}{\input{generated/table_q3_c}}
+\end{table}
+
+\section{Hard briefs and other agent models}
+\label{app:hard}
+\label{app:models}
+Seven briefs (\code{make\_hard\_tasks.py}) add what the main tasks lack: closed chains,
+joints off the coordinate axes, and robots with many joints. Each says what the robot must do and
+gives no file; the specification check scores it.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \emph{Four-bar} (ground 100, crank 30, coupler 90, rocker 80\,mm): one full crank turn must
+swing the rocker by the analytic $45.9^\circ\pm3^\circ$.
+\item \emph{Delta}: three shoulders on tangential axes 120\textdegree{} apart, closed to one
+platform; raising all three by 0.3\,rad must lower the platform by at least 10\,mm with under
+2\,mm of sideways drift and 2\textdegree{} of tilt.
+\item \emph{Lead screw}: 8\,mm per turn; three turns must move the carriage $24\pm1$\,mm.
+\item \emph{Wrist}: a 6-DoF arm whose last three axes meet within 1\,mm.
+\item \emph{Tilted leg}: a hip abduction axis tilted 20\textdegree{} from horizontal, whose
+positive direction must move the foot outward.
+\item \emph{Hexapod} (18 DoF) and \emph{humanoid} (21 DoF): signs of every femur and elbow, and
+mirror symmetry of every pair.
+\end{itemize}
+The closed-chain tests solve the equality constraints kinematically (Gauss--Newton on the constraint
+residual over the passive joints, driven joints held) rather than by simulating the dynamics, and
+require a residual below 1\,mm; on hand-built reference models they give $45.8^\circ$ and 24.0\,mm.
+
+The agent study is repeated with GPT-6.2 Sol (reasoning effort high), DeepSeek V4 Pro (open
+weights) and Claude Haiku 5.5 alongside Claude Opus 5.5, on the under-specified, held-out and hard
+briefs, in four conditions (raw MJCF with \code{basic} feedback and with the checker, code CAD with
+the checker, \ms with its report), three seeds each, through one gateway with the same prompt,
+tools and 60-turn budget (\code{grid\_models.sh}). Six GPT-6.2 runs, all with \ms's documentation
+in context, ended when the provider flagged the prompt; they count as failures (no model). The
+specification check accepts either side of a symmetric joint range as flexion, since no brief fixes
+the sign; scored strictly, 9 more DeepSeek runs and one Haiku run would fail \code{bends\_back}, two of them
+otherwise solved.
+
+\begin{table}[h]
+\caption{Hard briefs: runs solved per brief and model (all four conditions pooled), and runs with
+each fault kind.}
+\label{tab:hard}
+\centering\small\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{\input{generated/table_hard}}
+\end{table}
+
+\section{Repair tasks}
+\label{app:repair}
+Each repair task starts from a model that solves its brief: for the 12 faults of \cref{app:intent},
+the raw-MJCF run with the checker (seed 0) on the under-specified briefs; for the other 7, Claude
+Opus 5.5's raw-MJCF run with the checker on each hard brief of \cref{app:hard}
+(\code{make\_repair\_tasks.py}). One fault is injected: the hexapod's right middle femur, the delta's second shoulder, the
+humanoid's right elbow and the tilted leg's hip abduction axis are flipped, the wrist's tool roll
+axis is moved 5\,mm off the common point, the lead-screw carriage's slide axis is tilted by
+10\textdegree{} and the four-bar's rocker pivot is moved 10\,mm. The script checks that each source
+model is solved and each faulty one is not. The agent's workspace holds the brief with a note that
+the model ``may have errors'' and asks it to find and fix them; conditions are raw MJCF with the
+\code{run} tool (\code{basic}), with the connectivity checker, and with the specification check,
+three seeds each, for two models (342 runs). \Cref{tab:repair} gives runs repaired.
+
+\begin{table}[h]
+\caption{Repair: runs whose final model solves the brief, out of 57 (19 faults, three seeds).}
+\label{tab:repair}
+\centering\small
+\input{generated/table_repair}
+\end{table}
+
 \section{Audit of the Articraft-10K robot records}
 \label{app:a10k}
 Articraft-10K holds 10{,}787 generated assets in 244 categories; 428 records in nine categories are

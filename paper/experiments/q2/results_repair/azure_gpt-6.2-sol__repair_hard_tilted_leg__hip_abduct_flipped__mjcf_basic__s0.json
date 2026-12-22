@@ -1,0 +1,39 @@
+{
+ "task": "repair_hard_tilted_leg__hip_abduct_flipped",
+ "condition": "mjcf/basic",
+ "seed": 0,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "done",
+ "turns": 5,
+ "input_tokens": 96330,
+ "output_tokens": 8577,
+ "score": {
+  "task": "repair_hard_tilted_leg__hip_abduct_flipped",
+  "loads": true,
+  "valid": true,
+  "mass_g": 583.2,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": 0.0
+  },
+  "flex_dx_mm": {
+   "knee": -44.8
+  },
+  "moves_mm": {
+   "hip_abduct": 53.6
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_abduct": true,
+   "axis_hip_flex": true,
+   "axis_knee": true,
+   "ground_sites": true,
+   "bends_back": true,
+   "moves": true
+  },
+  "solved": true
+ }
+}

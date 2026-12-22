@@ -72,7 +72,7 @@ def main():
          "& & \\multicolumn{2}{c}{Fall rate} & \\multicolumn{2}{c}{Speed err.\\ (m/s)} \\\\",
          "\\cmidrule(lr){3-4}\\cmidrule(lr){5-6}",
          "Training model & DR & trained & correct & trained & correct \\\\", "\\midrule",
-         "\\multicolumn{6}{l}{\\emph{Microduck, parameter slips mechasmith admits}} \\\\"]
+         "\\multicolumn{6}{l}{\\emph{Microduck, parameter slips the library admits}} \\\\"]
     slips = {"slip-foot_forward-16.8": "foot 10\\,mm further forward", "slip-knee_drop-40": "knee 18\\,mm lower"}
     for t, label in slips.items():
         for dr in (False, True):

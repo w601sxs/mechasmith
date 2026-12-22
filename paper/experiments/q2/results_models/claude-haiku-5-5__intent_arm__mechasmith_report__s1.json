@@ -1,0 +1,34 @@
+{
+ "task": "intent_arm",
+ "condition": "mechasmith/report",
+ "seed": 1,
+ "model": "claude-haiku-5-5",
+ "stop": "end_turn",
+ "turns": 10,
+ "input_tokens": 246193,
+ "output_tokens": 26928,
+ "wall_s": 159.3,
+ "leak": false,
+ "score": {
+  "task": "intent_arm",
+  "loads": true,
+  "valid": false,
+  "mass_g": 162.9,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 1,
+  "split": 0,
+  "reach_mm": 371.9,
+  "tip_offset_mm": 224.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "reach": true,
+   "axis_base_yaw": true,
+   "parallel": false,
+   "horizontal": true,
+   "tip_site": false
+  },
+  "solved": false
+ }
+}

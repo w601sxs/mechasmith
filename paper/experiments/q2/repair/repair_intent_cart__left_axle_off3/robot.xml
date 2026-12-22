@@ -1,0 +1,38 @@
+<mujoco model="diff_drive_robot">
+  <compiler angle="radian"/>
+
+  <worldbody>
+    <geom name="floor" size="2 2 0.01" type="plane" rgba="0.8 0.8 0.8 1"/>
+    <light pos="0 0 2"/>
+    <body name="chassis" pos="0 0 0.0325">
+      <inertial pos="-0.01 0 0.002" mass="0.8" diaginertia="0.0013 0.0016 0.0027"/>
+      <joint name="root" type="free"/>
+      <geom name="chassis_box" size="0.075 0.06 0.015" pos="0 0 0.0025" type="box" rgba="0.2 0.4 0.8 1"/>
+      <geom name="caster" size="0.0105" pos="-0.055 0 -0.022" friction="0.05 0.001" rgba="0.6 0.6 0.6 1"/>
+      <site name="left_contact" size="0.003" pos="0.02 0.079 -0.0325" rgba="1 0 0 1"/>
+      <site name="right_contact" size="0.003" pos="0.02 -0.079 -0.0325" rgba="1 0 0 1"/>
+      <body name="left_wheel_link" pos="0.02 0.079 0">
+        <inertial pos="0 0 0" mass="0.05" diaginertia="1.6e-05 2.6e-05 1.6e-05"/>
+        <joint name="left_wheel" damping="0.001" pos="0.003 0 0" axis="0 1 0"/>
+        <geom name="left_tire" size="0.0325 0.013" quat="0.707107 0.707107 0 0" type="cylinder" rgba="0.1 0.1 0.1 1"/>
+        <geom name="left_hub" size="0.008 0.003" pos="0 -0.016 0" quat="0.707107 0.707107 0 0" type="cylinder" rgba="0.7 0.7 0.7 1"/>
+      </body>
+      <body name="right_wheel_link" pos="0.02 -0.079 0">
+        <inertial pos="0 0 0" mass="0.05" diaginertia="1.6e-05 2.6e-05 1.6e-05"/>
+        <joint name="right_wheel" damping="0.001" axis="0 1 0"/>
+        <geom name="right_tire" size="0.0325 0.013" quat="0.707107 0.707107 0 0" type="cylinder" rgba="0.1 0.1 0.1 1"/>
+        <geom name="right_hub" size="0.008 0.003" pos="0 0.016 0" quat="0.707107 0.707107 0 0" type="cylinder" rgba="0.7 0.7 0.7 1"/>
+      </body>
+    </body>
+  </worldbody>
+
+  <contact>
+    <exclude body1="chassis" body2="left_wheel_link"/>
+    <exclude body1="chassis" body2="right_wheel_link"/>
+  </contact>
+
+  <actuator>
+    <general name="left_wheel_vel" joint="left_wheel" ctrlrange="-20 20" ctrllimited="true" forcelimited="true" forcerange="-0.5 0.5" input="vel" biastype="affine" gainprm="0.05" biasprm="0 0 -0.05"/>
+    <general name="right_wheel_vel" joint="right_wheel" ctrlrange="-20 20" ctrllimited="true" forcelimited="true" forcerange="-0.5 0.5" input="vel" biastype="affine" gainprm="0.05" biasprm="0 0 -0.05"/>
+  </actuator>
+</mujoco>

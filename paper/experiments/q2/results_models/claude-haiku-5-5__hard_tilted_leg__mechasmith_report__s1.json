@@ -1,0 +1,41 @@
+{
+ "task": "hard_tilted_leg",
+ "condition": "mechasmith/report",
+ "seed": 1,
+ "model": "claude-haiku-5-5",
+ "stop": "end_turn",
+ "turns": 17,
+ "input_tokens": 551927,
+ "output_tokens": 36212,
+ "wall_s": 208.0,
+ "leak": false,
+ "score": {
+  "task": "hard_tilted_leg",
+  "loads": true,
+  "valid": false,
+  "mass_g": 86.7,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 3,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": 39.4
+  },
+  "flex_dx_mm": {
+   "knee": null
+  },
+  "moves_mm": {
+   "hip_abduct": null
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_abduct": false,
+   "axis_hip_flex": false,
+   "axis_knee": false,
+   "ground_sites": false,
+   "bends_back": false,
+   "moves": false
+  },
+  "solved": false
+ }
+}

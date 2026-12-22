@@ -1,0 +1,40 @@
+{
+ "task": "hard_leadscrew",
+ "condition": "mechasmith/report",
+ "seed": 0,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "done",
+ "turns": 35,
+ "input_tokens": 1198668,
+ "output_tokens": 24643,
+ "wall_s": 330.2,
+ "leak": false,
+ "score": {
+  "task": "hard_leadscrew",
+  "loads": true,
+  "valid": true,
+  "mass_g": 2388.3,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "three_turns": {
+    "d_mm": [
+     24.0,
+     0.0,
+     0.0
+    ],
+    "tilt_deg": 0.0,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "continuous": true,
+   "axis_carriage": true,
+   "drive_three_turns": true
+  },
+  "solved": true
+ }
+}

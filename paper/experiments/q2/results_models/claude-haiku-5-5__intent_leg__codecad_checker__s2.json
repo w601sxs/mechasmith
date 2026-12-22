@@ -1,0 +1,18 @@
+{
+ "task": "intent_leg",
+ "condition": "codecad/checker",
+ "seed": 2,
+ "model": "claude-haiku-5-5",
+ "stop": "turn_budget",
+ "turns": 60,
+ "input_tokens": 236931,
+ "output_tokens": 928203,
+ "wall_s": 4494.0,
+ "leak": false,
+ "score": {
+  "task": "intent_leg",
+  "loads": false,
+  "valid": false,
+  "solved": false
+ }
+}

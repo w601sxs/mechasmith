@@ -1,0 +1,39 @@
+{
+ "task": "repair_hard_delta__shoulder_2_flipped",
+ "condition": "mjcf/basic",
+ "seed": 0,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "done",
+ "turns": 5,
+ "input_tokens": 131540,
+ "output_tokens": 8208,
+ "score": {
+  "task": "repair_hard_delta__shoulder_2_flipped",
+  "loads": true,
+  "valid": false,
+  "mass_g": 262.6,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "lower": {
+    "d_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "tilt_deg": 0.0,
+    "residual_mm": 14.36
+   }
+  },
+  "requirements": {
+   "fixed_base": false,
+   "axis_shoulder_1": true,
+   "axis_shoulder_2": true,
+   "axis_shoulder_3": true,
+   "drive_lower": false
+  },
+  "solved": false
+ }
+}

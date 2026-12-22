@@ -1,0 +1,35 @@
+{
+ "task": "heldout_hexapod",
+ "condition": "codecad/checker",
+ "seed": 1,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "turn_budget",
+ "turns": 60,
+ "input_tokens": 5596067,
+ "output_tokens": 119135,
+ "wall_s": 803.6,
+ "leak": false,
+ "score": {
+  "task": "heldout_hexapod",
+  "loads": true,
+  "valid": false,
+  "mass_g": 2955.9,
+  "floating": 4,
+  "detached": 4,
+  "overlaps": 14,
+  "split": 0,
+  "joint_success": 1.0,
+  "joints_missing": 0,
+  "sign_ok": true,
+  "axis_err_deg": 0.0,
+  "line_err_raw_mm": 0.0,
+  "line_err_mm": 0.0,
+  "placement_shift_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "mass_err": 0.0123,
+  "solved": false
+ }
+}

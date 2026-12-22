@@ -1,0 +1,147 @@
+<mujoco model="mini_humanoid">
+  <compiler angle="radian"/>
+
+  <default>
+    <joint range="-1.57 1.57" armature="0.002" damping="0.05" frictionloss="0.005" limited="true"/>
+    <geom contype="0" conaffinity="0" rgba="0.9 0.9 0.88 1"/>
+    <general ctrllimited="true" forcelimited="true" forcerange="-0.6 0.6" input="pos" biastype="affine" gainprm="2" biasprm="0 -2"/>
+    <default class="servo">
+      <geom type="box" rgba="0.15 0.15 0.17 1"/>
+    </default>
+    <default class="link">
+      <geom type="box"/>
+    </default>
+  </default>
+
+  <worldbody>
+    <light pos="0 0 1.5"/>
+    <body name="pelvis" pos="0 0 0.262">
+      <joint name="root" type="free" range="0 0" armature="0" damping="0" frictionloss="0"/>
+      <geom name="pelvis" class="link" size="0.04 0.07 0.01" mass="0.06"/>
+      <body name="chest" pos="0 0 0.027">
+        <joint name="torso_yaw" range="-1.2 1.2"/>
+        <geom name="torso_yaw_servo" class="servo" size="0.01 0.013 0.017" mass="0.018"/>
+        <geom name="chest" class="link" size="0.04 0.08 0.04" pos="0 0 0.057" mass="0.1"/>
+        <geom name="head" class="link" size="0.03 0.03 0.015" pos="0 0 0.112" mass="0.03"/>
+        <geom name="left_shoulder_pitch_servo" class="servo" size="0.01 0.017 0.013" pos="0 0.097 0.081" mass="0.018"/>
+        <geom name="right_shoulder_pitch_servo" class="servo" size="0.01 0.017 0.013" pos="0 -0.097 0.081" mass="0.018"/>
+        <body name="left_shoulder" pos="0 0.097 0.081">
+          <joint name="left_shoulder_pitch" range="-3 3" axis="0 1 0"/>
+          <geom name="left_shoulder_roll_servo" class="servo" size="0.017 0.01 0.013" pos="0 0.027 0" mass="0.018"/>
+          <body name="left_upper_arm" pos="0 0.027 0">
+            <joint name="left_shoulder_roll" range="-0.3 2.5" axis="1 0 0"/>
+            <geom name="left_upper_arm" class="link" size="0.01 0.01 0.03" pos="0 0 -0.043" mass="0.01"/>
+            <geom name="left_elbow_servo" class="servo" size="0.01 0.017 0.013" pos="0 0 -0.086" mass="0.018"/>
+            <body name="left_forearm" pos="0 0 -0.086">
+              <joint name="left_elbow" range="0 2.3" axis="0 -1 0"/>
+              <geom name="left_wrist_servo" class="servo" size="0.01 0.013 0.017" pos="0 0 -0.03" mass="0.018"/>
+              <body name="left_hand" pos="0 0 -0.047">
+                <joint name="left_wrist_roll"/>
+                <geom name="left_hand" class="link" size="0.012 0.008 0.02" pos="0 0 -0.02" mass="0.01"/>
+                <site name="left_hand" pos="0 0 -0.03"/>
+              </body>
+            </body>
+          </body>
+        </body>
+        <body name="right_shoulder" pos="0 -0.097 0.081">
+          <joint name="right_shoulder_pitch" range="-3 3" axis="0 1 0"/>
+          <geom name="right_shoulder_roll_servo" class="servo" size="0.017 0.01 0.013" pos="0 -0.027 0" mass="0.018"/>
+          <body name="right_upper_arm" pos="0 -0.027 0">
+            <joint name="right_shoulder_roll" range="-2.5 0.3" axis="1 0 0"/>
+            <geom name="right_upper_arm" class="link" size="0.01 0.01 0.03" pos="0 0 -0.043" mass="0.01"/>
+            <geom name="right_elbow_servo" class="servo" size="0.01 0.017 0.013" pos="0 0 -0.086" mass="0.018"/>
+            <body name="right_forearm" pos="0 0 -0.086">
+              <joint name="right_elbow" range="0 2.3" axis="0 1 0"/>
+              <geom name="right_wrist_servo" class="servo" size="0.01 0.013 0.017" pos="0 0 -0.03" mass="0.018"/>
+              <body name="right_hand" pos="0 0 -0.047">
+                <joint name="right_wrist_roll"/>
+                <geom name="right_hand" class="link" size="0.012 0.008 0.02" pos="0 0 -0.02" mass="0.01"/>
+                <site name="right_hand" pos="0 0 -0.03"/>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="left_hip_yaw_link" pos="0 0.04 -0.027">
+        <joint name="left_hip_yaw" range="-0.8 0.8"/>
+        <geom name="left_hip_yaw_servo" class="servo" size="0.01 0.013 0.017" mass="0.018"/>
+        <body name="left_hip_roll_link" pos="0 0 -0.03">
+          <joint name="left_hip_roll" range="-0.4 0.8" axis="1 0 0"/>
+          <geom name="left_hip_roll_servo" class="servo" size="0.017 0.01 0.013" mass="0.018"/>
+          <body name="left_thigh" pos="0 0 -0.026">
+            <joint name="left_hip_pitch" range="-2 1" axis="0 1 0"/>
+            <geom name="left_hip_pitch_servo" class="servo" size="0.01 0.017 0.013" mass="0.018"/>
+            <geom name="left_thigh" class="link" size="0.012 0.012 0.02" pos="0 0 -0.033" mass="0.01"/>
+            <body name="left_shin" pos="0 0 -0.066">
+              <joint name="left_knee" range="0 2.3" axis="0 1 0"/>
+              <geom name="left_knee_servo" class="servo" size="0.01 0.017 0.013" mass="0.018"/>
+              <geom name="left_shin" class="link" size="0.012 0.012 0.02" pos="0 0 -0.033" mass="0.01"/>
+              <body name="left_ankle_link" pos="0 0 -0.066">
+                <joint name="left_ankle_pitch" range="-1.2 1.2" axis="0 1 0"/>
+                <geom name="left_ankle_pitch_servo" class="servo" size="0.01 0.017 0.013" mass="0.018"/>
+                <body name="left_foot" pos="0 0 -0.026">
+                  <joint name="left_ankle_roll" range="-0.6 0.6" axis="1 0 0"/>
+                  <geom name="left_ankle_roll_servo" class="servo" size="0.017 0.01 0.013" mass="0.018"/>
+                  <geom name="left_sole" class="link" size="0.05 0.03 0.004" pos="0 0 -0.017" contype="1" conaffinity="1" friction="1 0.01 0.001" rgba="0.95 0.55 0.15 1" mass="0.01"/>
+                  <site name="left_foot" pos="0 0 -0.021"/>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="right_hip_yaw_link" pos="0 -0.04 -0.027">
+        <joint name="right_hip_yaw" range="-0.8 0.8"/>
+        <geom name="right_hip_yaw_servo" class="servo" size="0.01 0.013 0.017" mass="0.018"/>
+        <body name="right_hip_roll_link" pos="0 0 -0.03">
+          <joint name="right_hip_roll" range="-0.8 0.4" axis="1 0 0"/>
+          <geom name="right_hip_roll_servo" class="servo" size="0.017 0.01 0.013" mass="0.018"/>
+          <body name="right_thigh" pos="0 0 -0.026">
+            <joint name="right_hip_pitch" range="-2 1" axis="0 1 0"/>
+            <geom name="right_hip_pitch_servo" class="servo" size="0.01 0.017 0.013" mass="0.018"/>
+            <geom name="right_thigh" class="link" size="0.012 0.012 0.02" pos="0 0 -0.033" mass="0.01"/>
+            <body name="right_shin" pos="0 0 -0.066">
+              <joint name="right_knee" range="0 2.3" axis="0 1 0"/>
+              <geom name="right_knee_servo" class="servo" size="0.01 0.017 0.013" mass="0.018"/>
+              <geom name="right_shin" class="link" size="0.012 0.012 0.02" pos="0 0 -0.033" mass="0.01"/>
+              <body name="right_ankle_link" pos="0 0 -0.066">
+                <joint name="right_ankle_pitch" range="-1.2 1.2" axis="0 1 0"/>
+                <geom name="right_ankle_pitch_servo" class="servo" size="0.01 0.017 0.013" mass="0.018"/>
+                <body name="right_foot" pos="0 0 -0.026">
+                  <joint name="right_ankle_roll" range="-0.6 0.6" axis="1 0 0"/>
+                  <geom name="right_ankle_roll_servo" class="servo" size="0.017 0.01 0.013" mass="0.018"/>
+                  <geom name="right_sole" class="link" size="0.05 0.03 0.004" pos="0 0 -0.017" contype="1" conaffinity="1" friction="1 0.01 0.001" rgba="0.95 0.55 0.15 1" mass="0.01"/>
+                  <site name="right_foot" pos="0 0 -0.021"/>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <general name="torso_yaw" joint="torso_yaw" ctrlrange="-1.2 1.2"/>
+    <general name="left_hip_yaw" joint="left_hip_yaw" ctrlrange="-0.8 0.8"/>
+    <general name="left_hip_roll" joint="left_hip_roll" ctrlrange="-0.4 0.8"/>
+    <general name="left_hip_pitch" joint="left_hip_pitch" ctrlrange="-2 1"/>
+    <general name="left_knee" joint="left_knee" ctrlrange="0 2.3"/>
+    <general name="left_ankle_pitch" joint="left_ankle_pitch" ctrlrange="-1.2 1.2"/>
+    <general name="left_ankle_roll" joint="left_ankle_roll" ctrlrange="-0.6 0.6"/>
+    <general name="right_hip_yaw" joint="right_hip_yaw" ctrlrange="-0.8 0.8"/>
+    <general name="right_hip_roll" joint="right_hip_roll" ctrlrange="-0.8 0.4"/>
+    <general name="right_hip_pitch" joint="right_hip_pitch" ctrlrange="-2 1"/>
+    <general name="right_knee" joint="right_knee" ctrlrange="0 2.3"/>
+    <general name="right_ankle_pitch" joint="right_ankle_pitch" ctrlrange="-1.2 1.2"/>
+    <general name="right_ankle_roll" joint="right_ankle_roll" ctrlrange="-0.6 0.6"/>
+    <general name="left_shoulder_pitch" joint="left_shoulder_pitch" ctrlrange="-3 3"/>
+    <general name="left_shoulder_roll" joint="left_shoulder_roll" ctrlrange="-0.3 2.5"/>
+    <general name="left_elbow" joint="left_elbow" ctrlrange="0 2.3"/>
+    <general name="left_wrist_roll" joint="left_wrist_roll" ctrlrange="-1.57 1.57"/>
+    <general name="right_shoulder_pitch" joint="right_shoulder_pitch" ctrlrange="-3 3"/>
+    <general name="right_shoulder_roll" joint="right_shoulder_roll" ctrlrange="-2.5 0.3"/>
+    <general name="right_elbow" joint="right_elbow" ctrlrange="0 2.3"/>
+    <general name="right_wrist_roll" joint="right_wrist_roll" ctrlrange="-1.57 1.57"/>
+  </actuator>
+</mujoco>

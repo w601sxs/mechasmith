@@ -13,6 +13,7 @@ Faults (one side only, as an authoring slip would be):
   com_shift    a part mounted `severity` mm off: the body's centre of mass moves, its joint does not
   mass_scale   a body's mass and inertia multiplied by `severity` (missing or duplicated parts)
   foot_offset  a foot's contact geometry `severity` mm off the foot (a detached sole)
+  site_offset  a site `severity` mm further along the line from its body's origin (a tool site off the tip)
 
 Self-interpenetration is not a fault here: the MJX training model collides robot geoms only
 with the floor, so overlapping links have no effect on training. That limits what training-time
@@ -47,6 +48,16 @@ MICRODUCK_GRID = [
     *(Fault("com_shift", "head", s) for s in (5, 15, 30)),
     *(Fault("mass_scale", "trunk", s) for s in (0.75, 1.25, 1.5)),
     *(Fault("foot_offset", "left_sole_collision", s) for s in (3, 10, 20)),
+]
+
+# The SO-101 reaching grid (examples/rl_so101/so101_mjx.xml; area-chair follow-up, group C): a flipped
+# and a tilted joint, an elbow moved along the arm, and the tool site off the gripper's tip.
+SO101_GRID = [
+    Fault("axis_tilt", "wrist_flex", 180),
+    Fault("axis_tilt", "elbow_flex", 15),
+    Fault("anchor_shift", "lower_arm", 20),
+    Fault("site_offset", "gripper", 10),
+    Fault("site_offset", "gripper", 20),
 ]
 
 # The Q3 grid for the Unitree Go2 training model (examples/rl_go2/go2_mjx.xml): the three faults
@@ -115,6 +126,10 @@ def inject(xml_path: str, fault: Fault) -> str:
     elif k == "foot_offset":
         g = spec.geom(fault.target)
         g.pos = np.asarray(g.pos, float) + np.array([s, 0.0, 0.0]) / 1000.0
+    elif k == "site_offset":
+        x = next(x for x in spec.sites if x.name == fault.target)
+        p = np.asarray(x.pos, float)
+        x.pos = p + _unit(p) * s / 1000.0
     else:
         raise ValueError(f"unknown fault {k}")
     spec.compile()   # fails loudly if the edit made an invalid model

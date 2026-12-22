@@ -16,6 +16,7 @@ export) by the same code, which uses nothing from mechasmith.
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import sys
 from pathlib import Path
@@ -44,8 +45,24 @@ def _site(m, name):
         return None
 
 
+def _held(m) -> set:
+    """Bodies that an equality constraint (connect or weld) ties to another: a delta's free platform
+    held by its rods is part of a fixed-base mechanism, not a floating base."""
+    out = set()
+    for e in range(m.neq):
+        for oid in (m.eq_obj1id[e], m.eq_obj2id[e]):
+            if m.eq_objtype[e] == mujoco.mjtObj.mjOBJ_SITE:
+                out.add(int(m.site_bodyid[oid]))
+            elif m.eq_objtype[e] == mujoco.mjtObj.mjOBJ_BODY:
+                out.add(int(oid))
+    return out
+
+
 def _fixed(m):
-    return not any(m.jnt_type[j] == mujoco.mjtJoint.mjJNT_FREE for j in range(m.njnt))
+    """No floating base: every free joint (if any) is on a body held by an equality constraint."""
+    held = _held(m)
+    return not any(m.jnt_type[j] == mujoco.mjtJoint.mjJNT_FREE and int(m.jnt_bodyid[j]) not in held
+                   for j in range(m.njnt))
 
 
 def lowest_z(m, d) -> float:
@@ -204,12 +221,20 @@ def intent_checks(m, req: dict, out: dict) -> dict:
                 moves[jn] = None
                 continue
             lo, hi = m.jnt_range[j]
-            q = hi if abs(hi) >= abs(lo) else lo
-            d2 = _home(m)
-            x0 = float(d2.site_xpos[s][0])
-            d2.qpos[m.jnt_qposadr[j]] += q - d2.qpos[m.jnt_qposadr[j]]
-            mujoco.mj_kinematics(m, d2)
-            moves[jn] = round((float(d2.site_xpos[s][0]) - x0) * 1000, 1)
+            # The flexing side is the one with the larger limit. A symmetric range does not say
+            # which way the joint flexes, and the briefs do not fix the sign, so either side that
+            # moves the site back passes (recorded in bends_back_symmetric).
+            sides = [lo, hi] if abs(abs(hi) - abs(lo)) < 1e-6 else [hi if abs(hi) > abs(lo) else lo]
+            dx = []
+            for q in sides:
+                d2 = _home(m)
+                x0 = float(d2.site_xpos[s][0])
+                d2.qpos[m.jnt_qposadr[j]] += q - d2.qpos[m.jnt_qposadr[j]]
+                mujoco.mj_kinematics(m, d2)
+                dx.append(round((float(d2.site_xpos[s][0]) - x0) * 1000, 1))
+            if len(sides) == 2:
+                out.setdefault("bends_back_symmetric", []).append(jn)
+            moves[jn] = min(dx)
         out["flex_dx_mm"] = moves
         ok["bends_back"] = all(v is not None and v <= -10 for v in moves.values())
     if "vertical_line" in req:
@@ -271,6 +296,51 @@ def intent_checks(m, req: dict, out: dict) -> dict:
         js = [_jid(m, n) for n in req["continuous"]]
         ok["continuous"] = all(hinge(j) and (not m.jnt_limited[j] or m.jnt_range[j][1] - m.jnt_range[j][0] >= 2 * np.pi - 1e-2)
                                for j in js)
+    for name, want in req.get("slide_axes", {}).items():
+        j = _jid(m, name)
+        ok[f"axis_{name}"] = j is not None and m.jnt_type[j] == mujoco.mjtJoint.mjJNT_SLIDE \
+            and abs(np.dot(d.xaxis[j], want)) > COS5
+    if "intersect" in req:
+        # these joints' axis lines pass through one point (a spherical wrist): the least-squares
+        # point nearest to all lines, and the largest distance from it to a line
+        js = [_jid(m, n) for n in req["intersect"]["joints"]]
+        if not all(hinge(j) for j in js):
+            ok["intersect"] = False
+        else:
+            A, b = np.zeros((3, 3)), np.zeros(3)
+            for j in js:
+                P = np.eye(3) - np.outer(d.xaxis[j], d.xaxis[j])
+                A += P
+                b += P @ d.xanchor[j]
+            if np.linalg.cond(A) > 1e8:
+                ok["intersect"] = False
+            else:
+                x = np.linalg.solve(A, b)
+                err = max(float(np.linalg.norm((np.eye(3) - np.outer(d.xaxis[j], d.xaxis[j])) @ (x - d.xanchor[j])))
+                          for j in js) * 1000
+                out["intersect_err_mm"] = round(err, 2)
+                ok["intersect"] = err <= req["intersect"].get("tol_mm", 1.0)
+    if "moves" in req:
+        # the brief fixes the sign: a small positive turn (0.3 rad, or the upper limit if less) moves
+        # the site mostly along dir: at least min_mm along it, and along it for at least half the move
+        mv = {}
+        for jn, spec in req["moves"].items():
+            j, s = _jid(m, jn), _site(m, spec["site"])
+            if not hinge(j) or s is None or (m.jnt_limited[j] and m.jnt_range[j][1] <= 0):
+                mv[jn] = None
+                continue
+            d2 = _home(m)
+            x0 = d2.site_xpos[s].copy()
+            q = min(0.3, m.jnt_range[j][1]) if m.jnt_limited[j] else 0.3
+            d2.qpos[m.jnt_qposadr[j]] += q
+            mujoco.mj_kinematics(m, d2)
+            dx = d2.site_xpos[s] - x0
+            along = float(np.dot(dx, spec["dir"]))
+            mv[jn] = round(along * 1000, 1) if along >= 0.5 * np.linalg.norm(dx) else round(-abs(along) * 1000, 1)
+        out["moves_mm"] = mv
+        ok["moves"] = all(v is not None and v >= spec["min_mm"] for v, spec in zip(mv.values(), req["moves"].values()))
+    if "drive" in req:
+        ok.update(drive_checks(m, req["drive"], out))
     if "tip_site" in req:
         s = _site(m, req["tip_site"])
         if s is None:
@@ -281,6 +351,119 @@ def intent_checks(m, req: dict, out: dict) -> dict:
                       and (g_ := _geom_mesh(m, d, g)) is not None)
             out["tip_offset_mm"] = round((top - float(d.site_xpos[s][2])) * 1000, 1)
             ok["tip_site"] = out["tip_offset_mm"] <= 5
+    return ok
+
+
+def _quasistatic(m0):
+    """A copy of the model for kinematic driving: contacts off and a dense constraint Jacobian, so
+    only the equality constraints (closed loops, couplings) appear in efc_J."""
+    m = copy.copy(m0)
+    m.opt.disableflags |= mujoco.mjtDisableBit.mjDSBL_CONTACT
+    m.opt.jacobian = mujoco.mjtJacobian.mjJAC_DENSE
+    return m
+
+
+def _project(m, d, fixed: set, iters: int = 200):
+    """Move the passive joints (every dof not in `fixed`, nor a floating base; a free body held by a
+    constraint moves) until the equality
+    constraints hold: Gauss-Newton on the constraint residual. Masses, solver settings and joint
+    limits play no part; this is the mechanism's kinematics."""
+    held = _held(m)
+    free = {int(m.jnt_dofadr[j]) + k for j in range(m.njnt) if m.jnt_type[j] == mujoco.mjtJoint.mjJNT_FREE
+            and int(m.jnt_bodyid[j]) not in held for k in range(6)}
+    cols = np.array([v for v in range(m.nv) if v not in fixed and v not in free], dtype=int)
+    for _ in range(iters):
+        mujoco.mj_forward(m, d)
+        rows = np.flatnonzero(d.efc_type[:d.nefc] == mujoco.mjtConstraint.mjCNSTR_EQUALITY)
+        if rows.size == 0 or cols.size == 0:
+            return
+        r = d.efc_pos[rows]
+        if np.abs(r).max() < 1e-7:
+            return
+        J = d.efc_J[:d.nefc * m.nv].reshape(d.nefc, m.nv)[rows][:, cols]
+        step = np.linalg.lstsq(J, -r, rcond=None)[0]
+        n = np.linalg.norm(step)
+        if n > 0.2:                       # a damped step keeps the solve on the assembly branch it starts on
+            step *= 0.2 / n
+        dq = np.zeros(m.nv)
+        dq[cols] = step
+        mujoco.mj_integratePos(m, d.qpos, dq, 1.0)
+
+
+def _hold(m, d, targets: dict, steps: int):
+    """Move the driven joints to their targets in `steps` small increments, solving the passive
+    joints at each, so the mechanism follows continuously."""
+    fixed = {int(m.jnt_dofadr[j]) for j in targets}
+    start = {j: float(d.qpos[m.jnt_qposadr[j]]) for j in targets}
+    for i in range(1, steps + 1):
+        for j, q in targets.items():
+            d.qpos[m.jnt_qposadr[j]] = start[j] + i / steps * (q - start[j])
+        _project(m, d, fixed)
+    mujoco.mj_forward(m, d)
+
+
+def _residual_mm(m, d) -> float:
+    rows = d.efc_type[:d.nefc] == mujoco.mjtConstraint.mjCNSTR_EQUALITY
+    return float(np.abs(d.efc_pos[:d.nefc][rows]).max() * 1000) if rows.any() else 0.0
+
+
+def drive_checks(m0, spec: dict, out: dict) -> dict:
+    """Closed loops and couplings, solved kinematically: drive some joints, and the passive joints
+    move to wherever the equality constraints put them (_project).
+    tests: set joints to values, then the site's displacement (mm) and tilt (deg) are checked.
+    sweep: turn one joint through `turns` turns in `steps` steps; a watched joint's swing (deg).
+    Every pose must keep the equality constraints within residual_mm (default 1)."""
+    ok, m = {}, _quasistatic(m0)
+    tol = spec.get("residual_mm", 1.0)
+    res, info = [], {}
+    if m.neq == 0:
+        out["drive"] = "no equality constraints"
+        for t in spec.get("tests", []):
+            ok[f"drive_{t['name']}"] = False
+        if "sweep" in spec:
+            ok["sweep"] = False
+        return ok
+    for t in spec.get("tests", []):
+        js = {_jid(m, n): v for n, v in t["set"].items()}
+        s = _site(m, t["site"])
+        if None in js or s is None:
+            ok[f"drive_{t['name']}"] = False
+            continue
+        d = _home(m)
+        _hold(m, d, {j: float(d.qpos[m.jnt_qposadr[j]]) for j in js}, 1)
+        x0, R0 = d.site_xpos[s].copy(), d.site_xmat[s].reshape(3, 3).copy()
+        _hold(m, d, {j: float(d.qpos[m.jnt_qposadr[j]]) + v for j, v in js.items()}, t.get("steps", 30))
+        dx = (d.site_xpos[s] - x0) * 1000
+        R = d.site_xmat[s].reshape(3, 3) @ R0.T
+        tilt = float(np.degrees(np.arccos(np.clip((np.trace(R) - 1) / 2, -1, 1))))
+        r = _residual_mm(m, d)
+        res.append(r)
+        info[t["name"]] = {"d_mm": [round(float(v), 1) for v in dx], "tilt_deg": round(tilt, 2),
+                           "residual_mm": round(r, 2)}
+        good = r <= tol and tilt <= t.get("max_tilt_deg", 180)
+        for k, (lo, hi) in t.get("expect", {}).items():
+            v = float(dx["xyz".index(k[1])])
+            good = good and (lo is None or v >= lo) and (hi is None or v <= hi)
+        ok[f"drive_{t['name']}"] = bool(good)
+    if "sweep" in spec:
+        sw = spec["sweep"]
+        j, w = _jid(m, sw["joint"]), _jid(m, sw["watch"])
+        if j is None or w is None:
+            ok["sweep"] = False
+        else:
+            d = _home(m)
+            q0 = float(d.qpos[m.jnt_qposadr[j]])
+            seen, worst = [], 0.0
+            for k in range(1, sw["steps"] + 1):
+                _hold(m, d, {j: q0 + 2 * np.pi * sw.get("turns", 1) * k / sw["steps"]}, 4)
+                seen.append(float(d.qpos[m.jnt_qposadr[w]]))
+                worst = max(worst, _residual_mm(m, d))
+            swing = float(np.degrees(max(seen) - min(seen)))
+            res.append(worst)
+            info["sweep"] = {"swing_deg": round(swing, 1), "residual_mm": round(worst, 2)}
+            lo, hi = sw["swing_deg"]
+            ok["sweep"] = bool(worst <= tol and lo <= swing <= hi)
+    out["drive"] = info
     return ok
 
 

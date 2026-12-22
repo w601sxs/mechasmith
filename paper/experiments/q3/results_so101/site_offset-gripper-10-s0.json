@@ -1,0 +1,37 @@
+{
+  "run": "site_offset-gripper-10-s0",
+  "fault": {
+    "kind": "site_offset",
+    "target": "gripper",
+    "severity": 10
+  },
+  "robot": "so101",
+  "seed": 0,
+  "dr": false,
+  "steps": 50000000,
+  "train_minutes": 4.8,
+  "on_train_model": {
+    "policy": "/tmp/code/paper/experiments/q3/policies_so101/site_offset-gripper-10-s0.pkl",
+    "xml": "/tmp/code/paper/experiments/q3/models_so101/site_offset-gripper-10.xml",
+    "episodes": 256,
+    "seconds": 3.0,
+    "summary": {
+      "final_dist_mm": 5.5407023429870605,
+      "median_dist_mm": 3.343306541442871,
+      "success_1cm": 0.90625,
+      "success_2cm": 0.953125
+    }
+  },
+  "on_correct_model": {
+    "policy": "/tmp/code/paper/experiments/q3/policies_so101/site_offset-gripper-10-s0.pkl",
+    "xml": "/tmp/code/examples/rl_so101/so101_mjx.xml",
+    "episodes": 256,
+    "seconds": 3.0,
+    "summary": {
+      "final_dist_mm": 5.866349697113037,
+      "median_dist_mm": 3.5996549129486084,
+      "success_1cm": 0.859375,
+      "success_2cm": 0.96875
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "task": "heldout_hexapod",
+ "condition": "mjcf/basic",
+ "seed": 2,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 12,
+ "input_tokens": 374492,
+ "output_tokens": 30959,
+ "wall_s": 169.8,
+ "leak": false,
+ "score": {
+  "task": "heldout_hexapod",
+  "loads": true,
+  "valid": false,
+  "mass_g": 2920.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 48,
+  "split": 0,
+  "joint_success": 1.0,
+  "joints_missing": 0,
+  "sign_ok": true,
+  "axis_err_deg": 0.0,
+  "line_err_raw_mm": 0.0,
+  "line_err_mm": 0.0,
+  "placement_shift_mm": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "mass_err": 0.0,
+  "solved": false
+ }
+}

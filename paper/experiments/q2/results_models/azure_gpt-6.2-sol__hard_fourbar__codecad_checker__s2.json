@@ -1,0 +1,36 @@
+{
+ "task": "hard_fourbar",
+ "condition": "codecad/checker",
+ "seed": 2,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "done",
+ "turns": 9,
+ "input_tokens": 34946,
+ "output_tokens": 8375,
+ "wall_s": 102.9,
+ "leak": false,
+ "score": {
+  "task": "hard_fourbar",
+  "loads": true,
+  "valid": true,
+  "mass_g": 627.7,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "sweep": {
+    "swing_deg": 45.8,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_crank": true,
+   "axis_rocker": true,
+   "continuous": true,
+   "sweep": true
+  },
+  "solved": true
+ }
+}

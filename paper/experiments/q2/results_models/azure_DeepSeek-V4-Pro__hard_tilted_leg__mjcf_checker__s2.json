@@ -1,0 +1,44 @@
+{
+ "task": "hard_tilted_leg",
+ "condition": "mjcf/checker",
+ "seed": 2,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "turn_budget",
+ "turns": 60,
+ "input_tokens": 3086573,
+ "output_tokens": 66398,
+ "wall_s": 419.7,
+ "leak": false,
+ "score": {
+  "task": "hard_tilted_leg",
+  "loads": true,
+  "valid": false,
+  "mass_g": 650.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 3,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": 4.0
+  },
+  "bends_back_symmetric": [
+   "knee"
+  ],
+  "flex_dx_mm": {
+   "knee": -186.5
+  },
+  "moves_mm": {
+   "hip_abduct": 64.4
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_abduct": true,
+   "axis_hip_flex": true,
+   "axis_knee": true,
+   "ground_sites": false,
+   "bends_back": true,
+   "moves": true
+  },
+  "solved": false
+ }
+}

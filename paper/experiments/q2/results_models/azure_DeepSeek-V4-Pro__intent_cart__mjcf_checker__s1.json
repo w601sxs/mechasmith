@@ -1,0 +1,44 @@
+{
+ "task": "intent_cart",
+ "condition": "mjcf/checker",
+ "seed": 1,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 26,
+ "input_tokens": 791637,
+ "output_tokens": 17599,
+ "wall_s": 126.8,
+ "leak": false,
+ "score": {
+  "task": "intent_cart",
+  "loads": true,
+  "valid": false,
+  "mass_g": 600.0,
+  "floating": 2,
+  "detached": 2,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "left_contact": -0.0,
+   "right_contact": -0.0
+  },
+  "mirror_err_mm": [
+   0.0
+  ],
+  "axle_offsets_mm": {
+   "left_wheel": 0.0,
+   "right_wheel": 0.0
+  },
+  "requirements": {
+   "axis_left_wheel": true,
+   "axis_right_wheel": true,
+   "floating": true,
+   "ground_sites": true,
+   "mirror": true,
+   "coaxial_left_wheel_right_wheel": true,
+   "axle_centred": true,
+   "continuous": true
+  },
+  "solved": false
+ }
+}

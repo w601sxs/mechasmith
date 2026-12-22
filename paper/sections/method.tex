@@ -19,6 +19,15 @@ compares joints with a reference by the joint metric of~\citet{le2025articulatea
 sign. It raises no flag on our eight designs and flags 5 of 6 MuJoCo Menagerie references, for small
 overlaps and, in the G1, floating visual parts (\cref{tab:calibrate}).
 
+\paragraph{The specification check.} A brief that leaves the geometry to the agent can still be
+checked against what it says. The specification check (\code{score.py}) reads the final MJCF and
+tests, per brief: each named axis's direction to 5\textdegree{} and its sign where the brief fixes
+it (by moving the joint a little and watching a site); the direction a knee or elbow bends at its
+larger limit; joints that must share a plane, mirror each other or meet at a point, to
+1--5\,mm; wheel axles through their wheels; contact and tool sites on the named surface; and, for
+closed chains, the motion the brief asks for, by solving the equality constraints kinematically
+with the driven joints held (\cref{app:hard}). It shares no code with \ms.
+
 \paragraph{\ms.} The fourth interface is a library we built to rule out connectivity faults by
 construction. A design is one Python file whose \code{build(p)} declares typed parameters with
 ranges and returns a robot; units are millimetres and radians in one world frame at the home pose

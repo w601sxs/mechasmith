@@ -1,0 +1,41 @@
+{
+ "task": "hard_delta",
+ "condition": "mjcf/basic",
+ "seed": 0,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 55,
+ "input_tokens": 716569,
+ "output_tokens": 814791,
+ "wall_s": 4038.7,
+ "leak": false,
+ "score": {
+  "task": "hard_delta",
+  "loads": true,
+  "valid": false,
+  "mass_g": 47.1,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 6,
+  "split": 0,
+  "drive": {
+   "lower": {
+    "d_mm": [
+     -0.0,
+     -0.0,
+     -27.2
+    ],
+    "tilt_deg": 0.0,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_shoulder_1": true,
+   "axis_shoulder_2": true,
+   "axis_shoulder_3": true,
+   "drive_lower": true
+  },
+  "solved": false
+ }
+}

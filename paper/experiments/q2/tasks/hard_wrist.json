@@ -1,0 +1,48 @@
+{
+  "id": "hard_wrist",
+  "kind": "specify",
+  "brief": "Design a 6-DoF arm on a fixed base, built from hobby servos of 34 x 20 x 26 mm (output shaft on a 20 x 26 face, 18 g, 0.6 N*m stall). Name the joints `base_yaw`, `shoulder_pitch`, `elbow_pitch`, `wrist_roll`, `wrist_pitch` and `tool_roll`, from the base out. Each does what its name says for an arm standing on a table; the two roll joints turn about the long axis of the link they carry. The last three joints form a spherical wrist: their axes meet in one point. At the zero pose the arm points straight up. Put a site `tool` at the tip. Every joint is a hinge with position control and a range of at least +-1.5 rad. Conventions: x forward, y left, z up, millimetres. No two parts may overlap at the zero pose, and every part must be connected to the one it hangs from.",
+  "requires": {
+    "fixed_base": true,
+    "hinges": 6,
+    "axes_abs": {
+      "base_yaw": [
+        0,
+        0,
+        1
+      ],
+      "wrist_roll": [
+        0,
+        0,
+        1
+      ],
+      "tool_roll": [
+        0,
+        0,
+        1
+      ]
+    },
+    "parallel": [
+      "shoulder_pitch",
+      "elbow_pitch",
+      "wrist_pitch"
+    ],
+    "horizontal": [
+      "shoulder_pitch",
+      "elbow_pitch",
+      "wrist_pitch"
+    ],
+    "intersect": {
+      "joints": [
+        "wrist_roll",
+        "wrist_pitch",
+        "tool_roll"
+      ],
+      "tol_mm": 1.0
+    },
+    "tip_site": "tool"
+  },
+  "hide": [
+    "so101"
+  ]
+}

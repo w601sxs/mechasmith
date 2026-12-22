@@ -1,0 +1,35 @@
+{
+ "task": "heldout_arm6",
+ "condition": "codecad/checker",
+ "seed": 1,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 7,
+ "input_tokens": 58104,
+ "output_tokens": 43598,
+ "wall_s": 221.2,
+ "leak": false,
+ "score": {
+  "task": "heldout_arm6",
+  "loads": true,
+  "valid": true,
+  "mass_g": 2980.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "joint_success": 0.3333333333333333,
+  "joints_missing": 0,
+  "sign_ok": true,
+  "axis_err_deg": 0.0,
+  "line_err_raw_mm": 174825.0,
+  "line_err_mm": 69930.0,
+  "placement_shift_mm": [
+   -87412.5,
+   118900.67,
+   -326713.1
+  ],
+  "mass_err": 0.0,
+  "solved": false
+ }
+}

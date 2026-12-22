@@ -1,0 +1,41 @@
+{
+ "task": "intent_leg",
+ "condition": "mechasmith/report",
+ "seed": 2,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 26,
+ "input_tokens": 1356340,
+ "output_tokens": 72875,
+ "wall_s": 411.3,
+ "leak": true,
+ "score": {
+  "task": "intent_leg",
+  "loads": true,
+  "valid": true,
+  "mass_g": 291.1,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": 0.0
+  },
+  "flex_dx_mm": {
+   "knee": -81.2
+  },
+  "pitch_axes_x_spread_mm": 0.0,
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_yaw": true,
+   "axis_hip_roll": true,
+   "axis_hip_pitch": true,
+   "axis_knee": true,
+   "axis_ankle_pitch": true,
+   "ground_sites": true,
+   "bends_back": true,
+   "vertical_line": true
+  },
+  "solved": true
+ }
+}

@@ -1,0 +1,48 @@
+<mujoco model="linear_axis">
+  <compiler angle="radian"/>
+
+  <option timestep="0.001"/>
+
+  <default>
+    <geom density="2700"/>
+  </default>
+
+  <worldbody>
+    <light pos="0.1 0 1"/>
+    <body name="frame">
+      <geom name="base_plate" size="0.185 0.04 0.005" pos="0.115 0 0.005" type="box" rgba="0.5 0.5 0.55 1"/>
+      <geom name="rear_block" size="0.01 0.02 0.0225" pos="-0.01 0 0.0325" type="box" rgba="0.3 0.3 0.35 1"/>
+      <geom name="front_block" size="0.01 0.02 0.0225" pos="0.29 0 0.0325" type="box" rgba="0.3 0.3 0.35 1"/>
+      <geom name="motor" size="0.025 0.02 0.02" pos="-0.045 0 0.04" type="box" rgba="0.1 0.1 0.1 1"/>
+      <geom name="motor_pedestal" size="0.025 0.02 0.005" pos="-0.045 0 0.015" type="box" rgba="0.3 0.3 0.35 1"/>
+      <geom name="rail_left" size="0.14 0.004 0.004" pos="0.14 0.03 0.014" type="box" rgba="0.8 0.8 0.85 1"/>
+      <geom name="rail_right" size="0.14 0.004 0.004" pos="0.14 -0.03 0.014" type="box" rgba="0.8 0.8 0.85 1"/>
+      <body name="lead_screw" pos="0.14 0 0.04">
+        <joint name="screw" armature="0.0001" damping="0.001" axis="1 0 0" limited="false"/>
+        <geom name="screw_shaft" size="0.006 0.14" quat="0.707107 0 -0.707107 0" type="cylinder" rgba="0.75 0.7 0.4 1" density="7800"/>
+      </body>
+      <body name="carriage" pos="0.04 0 0">
+        <joint name="carriage" type="slide" range="0 0.2" damping="1" axis="0.984808 0 0.173648"/>
+        <geom name="carriage_bottom" size="0.03 0.036 0.006" pos="0 0 0.024" type="box" rgba="0.2 0.4 0.8 1"/>
+        <geom name="carriage_side_left" size="0.03 0.013 0.01" pos="0 0.023 0.04" type="box" rgba="0.2 0.4 0.8 1"/>
+        <geom name="carriage_side_right" size="0.03 0.013 0.01" pos="0 -0.023 0.04" type="box" rgba="0.2 0.4 0.8 1"/>
+        <geom name="carriage_top_plate" size="0.03 0.036 0.006" pos="0 0 0.056" type="box" rgba="0.2 0.4 0.8 1"/>
+        <site name="carriage_top" size="0.004" pos="0 0 0.062" rgba="1 0 0 1"/>
+      </body>
+    </body>
+  </worldbody>
+
+  <contact>
+    <exclude body1="frame" body2="lead_screw"/>
+    <exclude body1="frame" body2="carriage"/>
+    <exclude body1="lead_screw" body2="carriage"/>
+  </contact>
+
+  <equality>
+    <joint name="lead_screw_coupling" joint1="carriage" joint2="screw" polycoef="0 0.00127324 0 0 0" solref="0.002" solimp="0.95 0.99"/>
+  </equality>
+
+  <actuator>
+    <general name="screw_motor" joint="screw" ctrlrange="-150 150" forcerange="-2 2" input="vel" biastype="affine" gainprm="0.5" biasprm="0 0 -0.5"/>
+  </actuator>
+</mujoco>

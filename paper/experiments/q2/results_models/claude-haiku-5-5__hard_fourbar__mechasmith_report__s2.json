@@ -1,0 +1,36 @@
+{
+ "task": "hard_fourbar",
+ "condition": "mechasmith/report",
+ "seed": 2,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 17,
+ "input_tokens": 785860,
+ "output_tokens": 46610,
+ "wall_s": 258.2,
+ "leak": false,
+ "score": {
+  "task": "hard_fourbar",
+  "loads": true,
+  "valid": true,
+  "mass_g": 45.1,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "sweep": {
+    "swing_deg": 45.8,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_crank": true,
+   "axis_rocker": true,
+   "continuous": true,
+   "sweep": true
+  },
+  "solved": true
+ }
+}

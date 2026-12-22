@@ -1,0 +1,34 @@
+{
+ "task": "repair_hard_fourbar__rocker_pivot_off10",
+ "condition": "mjcf/basic",
+ "seed": 2,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "done",
+ "turns": 7,
+ "input_tokens": 238534,
+ "output_tokens": 5307,
+ "score": {
+  "task": "repair_hard_fourbar__rocker_pivot_off10",
+  "loads": true,
+  "valid": false,
+  "mass_g": 156.8,
+  "floating": 2,
+  "detached": 2,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "sweep": {
+    "swing_deg": 45.8,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_crank": true,
+   "axis_rocker": true,
+   "continuous": true,
+   "sweep": true
+  },
+  "solved": false
+ }
+}

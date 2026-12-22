@@ -1,0 +1,18 @@
+{
+ "task": "intent_cart",
+ "condition": "mechasmith/report",
+ "seed": 1,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "refusal",
+ "turns": 17,
+ "input_tokens": 417719,
+ "output_tokens": 4512,
+ "wall_s": 109.5,
+ "leak": false,
+ "score": {
+  "task": "intent_cart",
+  "loads": false,
+  "valid": false,
+  "solved": false
+ }
+}

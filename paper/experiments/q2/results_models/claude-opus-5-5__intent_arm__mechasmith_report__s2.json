@@ -1,0 +1,34 @@
+{
+ "task": "intent_arm",
+ "condition": "mechasmith/report",
+ "seed": 2,
+ "model": "claude-opus-5-5",
+ "stop": "end_turn",
+ "turns": 9,
+ "input_tokens": 181281,
+ "output_tokens": 8904,
+ "wall_s": 111.2,
+ "leak": false,
+ "score": {
+  "task": "intent_arm",
+  "loads": true,
+  "valid": true,
+  "mass_g": 157.7,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "reach_mm": 298.6,
+  "tip_offset_mm": 0.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "reach": true,
+   "axis_base_yaw": true,
+   "parallel": true,
+   "horizontal": true,
+   "tip_site": true
+  },
+  "solved": true
+ }
+}

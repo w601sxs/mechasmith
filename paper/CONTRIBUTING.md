@@ -39,8 +39,11 @@ Rules:
 | `table_taxonomy.tex`, `taxonomy.json` | `experiments/taxonomy/taxonomy.py` | `q2/results`, `a10k/runs.json`, `taxonomy/foot_offsets.json`, `generated/q3.json` |
 | `a10k_audit_ours.json` | `experiments/a10k/audit_ours.py` | `build/<design>/robot.xml` (build every design first) |
 | `table_q3*.tex`, `q3*.json` | `experiments/q3/aggregate.py` | `q3/results`, `q3/results_go2` |
+| `table_q3_c.tex`, `q3_c.json` | `experiments/q3/aggregate_c.py` | `q3/results_c`, `q3/results_go2_c`, `q3/results_so101` (models from `q3/models_c.py`; jobs via `scale_train_c.sh`, `scale_train_so101.sh`) |
+| `table_models.tex`, `table_hard.tex`, `models.json` | `experiments/q2/aggregate_models.py` | `q2/results_models/` (refreshed from `q2/runs_models/` and the `hard_` runs in `q2/runs_grid/` when present; tasks from `make_hard_tasks.py`, runs from `grid_models.sh`) |
+| `table_repair.tex`, `repair.json` | `experiments/q2/aggregate_models.py` | `q2/results_repair/` (tasks from `make_repair_tasks.py`, runs from `grid_repair.sh`) |
 | `figures/q4_curves.pdf`, `q4.json` | `experiments/q3/curves.py` | `q3/curves/*.json` |
-| `figures/teaser.pdf`, `figures/q2_examples.pdf` | `scripts/fig_agents.py` | `q2/runs_grid/` (**not in git**) |
+| `figures/teaser.pdf`, `figures/q2_examples.pdf` | `scripts/fig_agents.py` (`LIB_NAME=mechasmith` for the de-anonymized labels; default `AnonLib`) | `q2/runs_grid/` (**not in git**) |
 | `figures/gallery.png` | copy of `docs/media/gallery.png` | |
 
 Not in the repository: the Q2 agent workspaces (`q2/runs*/`: transcripts, the designs the agents
@@ -58,7 +61,8 @@ authors.
    that checks the pipeline cheaply. Q2's `--oracle` runs without API calls; Q3's `--smoke` runs on
    CPU in about 5 minutes.
 3. Model access: `q2/run.py` uses the Anthropic Messages API (`ANTHROPIC_API_KEY`, or a gateway via
-   `ANTHROPIC_BASE_URL`). Record the model, effort and settings in each result, as `run.py` does.
+   `ANTHROPIC_BASE_URL`) for Claude models, and an OpenAI-compatible chat-completions endpoint at
+   the same gateway's `/v1` for any model named `provider/model` (e.g. `azure/gpt-6.2-sol`). Record the model, effort and settings in each result, as `run.py` does.
 4. GPUs: `q3/run_q3_job.sh` runs on any GPU machine. The `scale_train*.sh` wrappers are for Scale
    Train only.
 5. Add the claim and its evidence to the table in [README.md](README.md), and the new aggregate

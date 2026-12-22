@@ -1,0 +1,41 @@
+{
+ "task": "hard_delta",
+ "condition": "mjcf/checker",
+ "seed": 1,
+ "model": "claude-opus-5-5",
+ "stop": "end_turn",
+ "turns": 15,
+ "input_tokens": 443124,
+ "output_tokens": 41157,
+ "wall_s": 363.9,
+ "leak": false,
+ "score": {
+  "task": "hard_delta",
+  "loads": true,
+  "valid": true,
+  "mass_g": 144.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "lower": {
+    "d_mm": [
+     0.0,
+     -0.0,
+     -27.2
+    ],
+    "tilt_deg": 0.0,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_shoulder_1": true,
+   "axis_shoulder_2": true,
+   "axis_shoulder_3": true,
+   "drive_lower": true
+  },
+  "solved": true
+ }
+}

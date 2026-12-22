@@ -1,0 +1,458 @@
+{
+ "models": {
+  "claude-opus-5-5": {
+   "hard": {
+    "n": 84,
+    "connect": 6,
+    "intent": 3,
+    "solved": 75,
+    "tokens": 19788036,
+    "k_connect": 6,
+    "k_site": 3,
+    "intent_rate": 0.036,
+    "intent_ci": [
+     0.012,
+     0.1
+    ],
+    "connect_rate": 0.071,
+    "solved_rate": 0.893
+   },
+   "heldout": {
+    "n": 36,
+    "connect": 4,
+    "intent": 0,
+    "solved": 32,
+    "tokens": 4812347,
+    "k_connect": 4,
+    "intent_rate": 0.0,
+    "intent_ci": [
+     0.0,
+     0.096
+    ],
+    "connect_rate": 0.111,
+    "solved_rate": 0.889
+   },
+   "intent": {
+    "n": 48,
+    "connect": 1,
+    "intent": 0,
+    "solved": 47,
+    "tokens": 8159005,
+    "k_connect": 1,
+    "intent_rate": 0.0,
+    "intent_ci": [
+     0.0,
+     0.074
+    ],
+    "connect_rate": 0.021,
+    "solved_rate": 0.979
+   }
+  },
+  "azure/gpt-6.2-sol": {
+   "hard": {
+    "n": 84,
+    "connect": 7,
+    "intent": 1,
+    "solved": 76,
+    "tokens": 28985760,
+    "k_connect": 5,
+    "k_site": 1,
+    "k_noload": 2,
+    "intent_rate": 0.012,
+    "intent_ci": [
+     0.002,
+     0.064
+    ],
+    "connect_rate": 0.083,
+    "solved_rate": 0.905
+   },
+   "heldout": {
+    "n": 36,
+    "connect": 2,
+    "intent": 0,
+    "solved": 34,
+    "tokens": 6966317,
+    "k_connect": 2,
+    "intent_rate": 0.0,
+    "intent_ci": [
+     0.0,
+     0.096
+    ],
+    "connect_rate": 0.056,
+    "solved_rate": 0.944
+   },
+   "intent": {
+    "n": 48,
+    "connect": 5,
+    "intent": 0,
+    "solved": 43,
+    "tokens": 12879230,
+    "k_noload": 3,
+    "k_connect": 2,
+    "intent_rate": 0.0,
+    "intent_ci": [
+     0.0,
+     0.074
+    ],
+    "connect_rate": 0.104,
+    "solved_rate": 0.896
+   }
+  },
+  "azure/DeepSeek-V4-Pro": {
+   "hard": {
+    "n": 84,
+    "connect": 36,
+    "intent": 54,
+    "solved": 18,
+    "tokens": 144127291,
+    "k_loop": 19,
+    "k_connect": 36,
+    "k_axis": 10,
+    "k_sign": 25,
+    "k_place": 8,
+    "k_site": 23,
+    "k_type": 1,
+    "intent_rate": 0.643,
+    "intent_ci": [
+     0.536,
+     0.737
+    ],
+    "connect_rate": 0.429,
+    "solved_rate": 0.214
+   },
+   "heldout": {
+    "n": 36,
+    "connect": 16,
+    "intent": 3,
+    "solved": 18,
+    "tokens": 60205908,
+    "k_connect": 16,
+    "k_place": 2,
+    "k_sign": 1,
+    "intent_rate": 0.083,
+    "intent_ci": [
+     0.029,
+     0.218
+    ],
+    "connect_rate": 0.444,
+    "solved_rate": 0.5
+   },
+   "intent": {
+    "n": 48,
+    "connect": 20,
+    "intent": 27,
+    "solved": 12,
+    "tokens": 79705529,
+    "k_site": 12,
+    "k_connect": 20,
+    "k_axis": 8,
+    "k_type": 2,
+    "k_place": 3,
+    "k_sign": 17,
+    "intent_rate": 0.562,
+    "intent_ci": [
+     0.423,
+     0.693
+    ],
+    "connect_rate": 0.417,
+    "solved_rate": 0.25
+   }
+  },
+  "claude-haiku-5-5": {
+   "hard": {
+    "n": 84,
+    "connect": 41,
+    "intent": 15,
+    "solved": 34,
+    "tokens": 67319972,
+    "k_noload": 19,
+    "k_loop": 4,
+    "k_connect": 22,
+    "k_site": 8,
+    "k_place": 4,
+    "k_sign": 6,
+    "k_axis": 6,
+    "intent_rate": 0.179,
+    "intent_ci": [
+     0.111,
+     0.274
+    ],
+    "connect_rate": 0.488,
+    "solved_rate": 0.405
+   },
+   "heldout": {
+    "n": 36,
+    "connect": 10,
+    "intent": 1,
+    "solved": 25,
+    "tokens": 9891346,
+    "k_place": 1,
+    "k_connect": 10,
+    "intent_rate": 0.028,
+    "intent_ci": [
+     0.005,
+     0.142
+    ],
+    "connect_rate": 0.278,
+    "solved_rate": 0.694
+   },
+   "intent": {
+    "n": 48,
+    "connect": 10,
+    "intent": 5,
+    "solved": 36,
+    "tokens": 28689623,
+    "k_connect": 8,
+    "k_axis": 2,
+    "k_site": 5,
+    "k_noload": 2,
+    "k_sign": 1,
+    "intent_rate": 0.104,
+    "intent_ci": [
+     0.045,
+     0.222
+    ],
+    "connect_rate": 0.208,
+    "solved_rate": 0.75
+   }
+  }
+ },
+ "per_condition": {
+  "claude-opus-5-5": {
+   "codecad/checker": {
+    "n": 42,
+    "connect": 0,
+    "intent": 0,
+    "solved": 42,
+    "tokens": 2842323
+   },
+   "mechasmith/report": {
+    "n": 42,
+    "connect": 2,
+    "intent": 3,
+    "solved": 37,
+    "tokens": 23711133,
+    "k_site": 3,
+    "k_connect": 2
+   },
+   "mjcf/basic": {
+    "n": 42,
+    "connect": 9,
+    "intent": 0,
+    "solved": 33,
+    "tokens": 2769299,
+    "k_connect": 9
+   },
+   "mjcf/checker": {
+    "n": 42,
+    "connect": 0,
+    "intent": 0,
+    "solved": 42,
+    "tokens": 3436633
+   }
+  },
+  "azure/gpt-6.2-sol": {
+   "codecad/checker": {
+    "n": 42,
+    "connect": 0,
+    "intent": 0,
+    "solved": 42,
+    "tokens": 2478811
+   },
+   "mechasmith/report": {
+    "n": 42,
+    "connect": 5,
+    "intent": 1,
+    "solved": 36,
+    "tokens": 33097629,
+    "k_site": 1,
+    "k_noload": 5
+   },
+   "mjcf/basic": {
+    "n": 42,
+    "connect": 9,
+    "intent": 0,
+    "solved": 33,
+    "tokens": 7645222,
+    "k_connect": 9
+   },
+   "mjcf/checker": {
+    "n": 42,
+    "connect": 0,
+    "intent": 0,
+    "solved": 42,
+    "tokens": 5609645
+   }
+  },
+  "azure/DeepSeek-V4-Pro": {
+   "codecad/checker": {
+    "n": 42,
+    "connect": 13,
+    "intent": 21,
+    "solved": 14,
+    "tokens": 78109116,
+    "k_loop": 5,
+    "k_connect": 13,
+    "k_sign": 13,
+    "k_axis": 4,
+    "k_place": 1,
+    "k_site": 5,
+    "k_type": 2
+   },
+   "mechasmith/report": {
+    "n": 42,
+    "connect": 13,
+    "intent": 25,
+    "solved": 12,
+    "tokens": 103076678,
+    "k_connect": 13,
+    "k_loop": 3,
+    "k_site": 17,
+    "k_axis": 11,
+    "k_place": 7,
+    "k_sign": 14,
+    "k_type": 1
+   },
+   "mjcf/basic": {
+    "n": 42,
+    "connect": 33,
+    "intent": 19,
+    "solved": 5,
+    "tokens": 25134239,
+    "k_connect": 33,
+    "k_loop": 7,
+    "k_sign": 8,
+    "k_site": 6,
+    "k_axis": 1,
+    "k_place": 2
+   },
+   "mjcf/checker": {
+    "n": 42,
+    "connect": 13,
+    "intent": 19,
+    "solved": 17,
+    "tokens": 77718695,
+    "k_loop": 4,
+    "k_axis": 2,
+    "k_connect": 13,
+    "k_site": 7,
+    "k_place": 3,
+    "k_sign": 8
+   }
+  },
+  "claude-haiku-5-5": {
+   "codecad/checker": {
+    "n": 42,
+    "connect": 16,
+    "intent": 1,
+    "solved": 25,
+    "tokens": 23346827,
+    "k_noload": 14,
+    "k_connect": 2,
+    "k_place": 1
+   },
+   "mechasmith/report": {
+    "n": 42,
+    "connect": 10,
+    "intent": 16,
+    "solved": 23,
+    "tokens": 49795604,
+    "k_loop": 3,
+    "k_connect": 9,
+    "k_site": 10,
+    "k_place": 4,
+    "k_sign": 7,
+    "k_axis": 8,
+    "k_noload": 1
+   },
+   "mjcf/basic": {
+    "n": 42,
+    "connect": 28,
+    "intent": 2,
+    "solved": 14,
+    "tokens": 14155327,
+    "k_connect": 27,
+    "k_noload": 1,
+    "k_site": 2
+   },
+   "mjcf/checker": {
+    "n": 42,
+    "connect": 7,
+    "intent": 2,
+    "solved": 33,
+    "tokens": 18603183,
+    "k_noload": 5,
+    "k_loop": 1,
+    "k_site": 1,
+    "k_connect": 2
+   }
+  }
+ },
+ "hard_per_task": {
+  "claude-opus-5-5": {
+   "hard_delta": "9/12",
+   "hard_fourbar": "12/12",
+   "hard_hexapod": "10/12",
+   "hard_humanoid": "11/12",
+   "hard_leadscrew": "10/12",
+   "hard_tilted_leg": "11/12",
+   "hard_wrist": "12/12"
+  },
+  "azure/gpt-6.2-sol": {
+   "hard_delta": "12/12",
+   "hard_fourbar": "10/12",
+   "hard_hexapod": "11/12",
+   "hard_humanoid": "12/12",
+   "hard_leadscrew": "8/12",
+   "hard_tilted_leg": "11/12",
+   "hard_wrist": "12/12"
+  },
+  "azure/DeepSeek-V4-Pro": {
+   "hard_delta": "1/12",
+   "hard_fourbar": "5/12",
+   "hard_hexapod": "1/12",
+   "hard_humanoid": "0/12",
+   "hard_leadscrew": "5/12",
+   "hard_tilted_leg": "3/12",
+   "hard_wrist": "3/12"
+  },
+  "claude-haiku-5-5": {
+   "hard_delta": "2/12",
+   "hard_fourbar": "9/12",
+   "hard_hexapod": "2/12",
+   "hard_humanoid": "1/12",
+   "hard_leadscrew": "9/12",
+   "hard_tilted_leg": "4/12",
+   "hard_wrist": "7/12"
+  }
+ },
+ "hard_kinds": {
+  "claude-opus-5-5": {
+   "connect": 6,
+   "site": 3
+  },
+  "azure/gpt-6.2-sol": {
+   "connect": 5,
+   "site": 1,
+   "noload": 2
+  },
+  "azure/DeepSeek-V4-Pro": {
+   "loop": 19,
+   "connect": 36,
+   "axis": 10,
+   "sign": 25,
+   "place": 8,
+   "site": 23,
+   "type": 1
+  },
+  "claude-haiku-5-5": {
+   "noload": 19,
+   "loop": 4,
+   "connect": 22,
+   "site": 8,
+   "place": 4,
+   "sign": 6,
+   "axis": 6
+  }
+ }
+}

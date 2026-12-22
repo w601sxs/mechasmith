@@ -1,0 +1,35 @@
+{
+ "task": "hard_wrist",
+ "condition": "mechasmith/report",
+ "seed": 1,
+ "model": "claude-haiku-5-5",
+ "stop": "end_turn",
+ "turns": 17,
+ "input_tokens": 681207,
+ "output_tokens": 45829,
+ "wall_s": 287.5,
+ "leak": false,
+ "score": {
+  "task": "hard_wrist",
+  "loads": true,
+  "valid": false,
+  "mass_g": 602.3,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 2,
+  "split": 0,
+  "tip_offset_mm": 0.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "axis_base_yaw": false,
+   "axis_wrist_roll": false,
+   "axis_tool_roll": false,
+   "parallel": false,
+   "horizontal": false,
+   "intersect": false,
+   "tip_site": true
+  },
+  "solved": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "task": "hard_hexapod",
+ "condition": "mjcf/checker",
+ "seed": 2,
+ "model": "claude-haiku-5-5",
+ "stop": "turn_budget",
+ "turns": 60,
+ "input_tokens": 1066158,
+ "output_tokens": 928250,
+ "wall_s": 4521.4,
+ "leak": false,
+ "score": {
+  "task": "hard_hexapod",
+  "loads": false,
+  "valid": false,
+  "solved": false
+ }
+}

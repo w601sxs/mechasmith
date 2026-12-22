@@ -123,6 +123,25 @@ The references fail validity, not the joint or mass scores: report those separat
 - `inject_intent.py` injects 12 known faults into solved intent models: all 12 fail the check
   (`paper/generated/intent_injection.json`).
 
+## Other models, hard briefs and repair (2026-12-22)
+
+- `make_hard_tasks.py` writes seven `tasks/hard_*.json` briefs: four-bar, delta, lead screw,
+  spherical wrist, tilted-hip leg, 18-DoF hexapod, 21-DoF humanoid. Their checks in `score.py`:
+  `intersect` (axes meeting at a point), `moves` (a small positive turn moves a site the stated
+  way), `slide_axes`, and `drive` (closed-chain motion: Gauss-Newton on the equality-constraint
+  residual over the passive joints, driven joints held; exact on hand-built references).
+- `grid_models.sh` (resumable; `P` parallel runs) runs GPT-6.2 Sol, DeepSeek V4 Pro and Claude
+  Haiku 5.5 on the under-specified, held-out and hard briefs into `runs_models/<model>/`, and Opus
+  on the hard briefs into `runs_grid/`. `run.py` talks to non-Claude models through the gateway's
+  OpenAI-compatible `/v1`; a prompt the provider flags is recorded as `stop: refusal`.
+- `make_repair_tasks.py` injects one intent fault into 19 solved models (`repair/<id>/`,
+  `tasks/repair_*.json`) and checks each is caught; `grid_repair.sh` runs them with `basic`,
+  `checker` and `spec` (the specification check as a tool) for Opus and GPT-6.2 Sol.
+- Rescore with `rescore.py --root runs_models/<model>` and `--root runs_grid --only hard_`, then
+  `aggregate_models.py` writes `results_models/`, `results_repair/` and the tables.
+- `bends_back` accepts either side of a symmetric joint range, since the briefs do not fix which
+  sign flexes; scored strictly, 9 more DeepSeek runs and 1 Haiku run would fail it.
+
 ## Not done
 
 - Condition C (the Articraft SDK) is not wired in.

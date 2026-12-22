@@ -1,0 +1,40 @@
+{
+ "task": "intent_leg",
+ "condition": "mechasmith/report",
+ "seed": 2,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "turn_budget",
+ "turns": 60,
+ "input_tokens": 2908275,
+ "output_tokens": 60664,
+ "wall_s": 509.6,
+ "leak": false,
+ "score": {
+  "task": "intent_leg",
+  "loads": true,
+  "valid": true,
+  "mass_g": 199.5,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": 6.7
+  },
+  "flex_dx_mm": {
+   "knee": null
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_yaw": false,
+   "axis_hip_roll": false,
+   "axis_hip_pitch": false,
+   "axis_knee": false,
+   "axis_ankle_pitch": false,
+   "ground_sites": false,
+   "bends_back": false,
+   "vertical_line": false
+  },
+  "solved": false
+ }
+}

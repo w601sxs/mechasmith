@@ -1,0 +1,37 @@
+{
+  "run": "axis_tilt-wrist_flex-180-s1",
+  "fault": {
+    "kind": "axis_tilt",
+    "target": "wrist_flex",
+    "severity": 180
+  },
+  "robot": "so101",
+  "seed": 1,
+  "dr": false,
+  "steps": 50000000,
+  "train_minutes": 4.7,
+  "on_train_model": {
+    "policy": "/tmp/code/paper/experiments/q3/policies_so101/axis_tilt-wrist_flex-180-s1.pkl",
+    "xml": "/tmp/code/paper/experiments/q3/models_so101/axis_tilt-wrist_flex-180.xml",
+    "episodes": 256,
+    "seconds": 3.0,
+    "summary": {
+      "final_dist_mm": 5.188989639282227,
+      "median_dist_mm": 2.0720441341400146,
+      "success_1cm": 0.94140625,
+      "success_2cm": 0.953125
+    }
+  },
+  "on_correct_model": {
+    "policy": "/tmp/code/paper/experiments/q3/policies_so101/axis_tilt-wrist_flex-180-s1.pkl",
+    "xml": "/tmp/code/examples/rl_so101/so101_mjx.xml",
+    "episodes": 256,
+    "seconds": 3.0,
+    "summary": {
+      "final_dist_mm": 25.401334762573242,
+      "median_dist_mm": 19.205257415771484,
+      "success_1cm": 0.203125,
+      "success_2cm": 0.54296875
+    }
+  }
+}

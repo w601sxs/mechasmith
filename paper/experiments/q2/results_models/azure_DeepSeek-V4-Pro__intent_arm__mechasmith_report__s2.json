@@ -1,0 +1,33 @@
+{
+ "task": "intent_arm",
+ "condition": "mechasmith/report",
+ "seed": 2,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "turn_budget",
+ "turns": 60,
+ "input_tokens": 2494299,
+ "output_tokens": 31081,
+ "wall_s": 355.6,
+ "leak": false,
+ "score": {
+  "task": "intent_arm",
+  "loads": true,
+  "valid": true,
+  "mass_g": 16.7,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "reach_mm": null,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": false,
+   "reach": false,
+   "axis_base_yaw": false,
+   "parallel": false,
+   "horizontal": false,
+   "tip_site": false
+  },
+  "solved": false
+ }
+}

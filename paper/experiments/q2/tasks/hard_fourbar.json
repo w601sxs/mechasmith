@@ -1,0 +1,38 @@
+{
+  "id": "hard_fourbar",
+  "kind": "specify",
+  "brief": "Design a planar four-bar crank-rocker linkage on a fixed frame. The crank pivot and the rocker pivot are on the frame, 100 mm apart on a horizontal line along x, 150 mm above the frame's base, the crank pivot at the back. The crank is 30 mm between its pins, the coupler 90 mm, the rocker 80 mm. The linkage moves in the x-z plane. Name the crank's joint `crank` (it turns full circles, position control) and the rocker's joint `rocker`; the coupler's pins are passive. The loop must stay closed as the crank turns: model it as a closed chain, not as two open chains. Conventions: x forward, y left, z up, millimetres. No two parts may overlap at the zero pose, and every part must be connected to the one it hangs from.",
+  "requires": {
+    "fixed_base": true,
+    "axes_abs": {
+      "crank": [
+        0,
+        1,
+        0
+      ],
+      "rocker": [
+        0,
+        1,
+        0
+      ]
+    },
+    "continuous": [
+      "crank"
+    ],
+    "drive": {
+      "sweep": {
+        "joint": "crank",
+        "watch": "rocker",
+        "turns": 1,
+        "steps": 24,
+        "swing_deg": [
+          42.9,
+          48.9
+        ]
+      }
+    }
+  },
+  "hide": [
+    "robotiq_2f85"
+  ]
+}

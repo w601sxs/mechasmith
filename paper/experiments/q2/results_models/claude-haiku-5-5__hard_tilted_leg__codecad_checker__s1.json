@@ -1,0 +1,18 @@
+{
+ "task": "hard_tilted_leg",
+ "condition": "codecad/checker",
+ "seed": 1,
+ "model": "claude-haiku-5-5",
+ "stop": "turn_budget",
+ "turns": 60,
+ "input_tokens": 244660,
+ "output_tokens": 928213,
+ "wall_s": 4705.5,
+ "leak": false,
+ "score": {
+  "task": "hard_tilted_leg",
+  "loads": false,
+  "valid": false,
+  "solved": false
+ }
+}
