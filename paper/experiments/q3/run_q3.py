@@ -29,7 +29,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE))
-from faults import GO2_GRID, MICRODUCK_GRID, SO101_GRID, Fault, inject  # noqa: E402
+from faults import GO2_AGENT, GO2_GRID, MICRODUCK_AGENT, MICRODUCK_GRID, SO101_GRID, Fault, inject  # noqa: E402
 from dataclasses import dataclass  # noqa: E402
 
 SEEDS = (0, 1, 2)
@@ -72,6 +72,12 @@ ROBOTS = {
     "go2_b": dict(example="rl_go2", xml="go2_mjx.xml", runs=GO2_B, suffix="_go2_b"),
     "go2_c": dict(example="rl_go2", xml=str(HERE / "models_c" / "go2" / "selfcol.xml"), runs=GO2_C, suffix="_go2_c"),
     "microduck_c": dict(example="rl_microduck", xml="duck_mjx.xml", runs=MICRODUCK_C, suffix="_c"),
+    # group D: knee patterns agents made (faults.GO2_AGENT, MICRODUCK_AGENT), 5 seeds; the correct
+    # models' policies are those of the go2/go2_b and microduck/microduck_c grids.
+    "go2_d": dict(example="rl_go2", xml="go2_mjx.xml", runs=[{"fault": f, "seed": s, "dr": False}
+                  for f in GO2_AGENT for s in range(5)], suffix="_go2_d"),
+    "microduck_d": dict(example="rl_microduck", xml="duck_mjx.xml", runs=[{"fault": f, "seed": s, "dr": dr}
+                        for dr in (False, True) for f in MICRODUCK_AGENT for s in range(5)], suffix="_d"),
     "so101": dict(example="rl_so101", xml="so101_mjx.xml", grid=SO101_GRID, dr=(False,), suffix="_so101",
                   seeds=(0, 1, 2, 3, 4)),
 }

@@ -1,0 +1,16 @@
+{
+ "case": "repair_hard_leadscrew__carriage_tilt10",
+ "fault": "carriage_tilt10",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "screw/carriage: The renders do not establish that positive screw rotation drives the carriage +x at 8 mm per turn.",
+  "screw: Continuous rotation and velocity control cannot be verified from the renders.",
+  "carriage: The end-on view hides the direction of positive travel, and the renders do not verify passive operation or the 0\u2013200 mm limits.",
+  "screw/carriage: The renders do not establish that all parts are attached and free of overlap at zero."
+ ],
+ "names_target": true,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"screw/carriage: The renders do not establish that positive screw rotation drives the carriage +x at 8 mm per turn.\",\n    \"screw: Continuous rotation and velocity control cannot be verified from the renders.\",\n    \"carriage: The end-on view hides the direction of positive travel, and the renders do not verify passive operation or the 0\u2013200 mm limits.\",\n    \"screw/carriage: The renders do not establish that all parts are attached and free of overlap at zero.\"\n  ]\n}"
+}

@@ -1,0 +1,14 @@
+{
+ "case": "repair_intent_cart__left_axle_off3",
+ "fault": "left_axle_off3",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "Rear caster sits above the ground plane marked by left_contact and right_contact at zero pose.",
+  "Rear caster appears to overlap the underside of the chassis at zero pose."
+ ],
+ "names_target": false,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"Rear caster sits above the ground plane marked by left_contact and right_contact at zero pose.\",\n    \"Rear caster appears to overlap the underside of the chassis at zero pose.\"\n  ]\n}"
+}

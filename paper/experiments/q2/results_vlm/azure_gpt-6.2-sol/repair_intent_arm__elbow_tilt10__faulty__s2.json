@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_arm__elbow_tilt10",
+ "fault": "elbow_tilt10",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 2,
+ "verdict": "FAIL",
+ "faults": [
+  "tool: At zero pose, the fingertip is offset to the robot\u2019s left of the base_yaw axis, so the base-to-tip line is not vertical."
+ ],
+ "names_target": false,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"tool: At zero pose, the fingertip is offset to the robot\u2019s left of the base_yaw axis, so the base-to-tip line is not vertical.\"\n  ]\n}"
+}

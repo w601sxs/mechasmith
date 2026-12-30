@@ -1,0 +1,38 @@
+{
+ "task": "repairnh_hard_leadscrew__carriage_tilt10",
+ "condition": "mjcf/checker",
+ "seed": 0,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "done",
+ "turns": 6,
+ "input_tokens": 203109,
+ "output_tokens": 4359,
+ "score": {
+  "task": "repairnh_hard_leadscrew__carriage_tilt10",
+  "loads": true,
+  "valid": true,
+  "mass_g": 2108.1,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "three_turns": {
+    "d_mm": [
+     24.0,
+     0.0,
+     0.0
+    ],
+    "tilt_deg": 0.0,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "continuous": true,
+   "axis_carriage": true,
+   "drive_three_turns": true
+  },
+  "solved": true
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "case": "repair_hard_fourbar__rocker_pivot_off10",
+ "fault": "rocker_pivot_off10",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 1,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"PASS\", \"faults\": []}\n```\n\nFrom the renders, the model appears to meet the brief. A few points could not be fully confirmed, and one is a borderline call.\n\n- **Frame and pivots:** Two fixed posts stand on a base. The crank pivot is at the back and the rocker pivot is forward, both at the same height and on a horizontal line along x.\n- **Proportions:** At the home pose, the crank points forward and the coupler meets the rocker at the apex. The apex position matches the closed-loop solution for links of 30, 90 and 80 mm with pivots 100 mm apart, which puts the coupler\u2013rocker pin about 77 mm forward and about 77 mm above the pivot line.\n- **Crank-rocker condition:** The lengths satisfy it (30 + 100 < 90 + 80), so the crank can turn full circles.\n- **Planar motion:** All motion stays in the x-z plane.\n- **Closed loop:** In the `crank` pair, the crank rotates and the coupler and rocker re-pose while still meeting at a shared pin. This indicates a working closed-chain constraint rather than two open chains.\n- **Passive coupler pin:** `coupler_crank_pin` moves as a passive joint, which is allowed.\n- **Possible gap (unresolved):** In the `rocker` pair, there seems to be a small gap of roughly 15\u201330 mm between the coupler tip and the rocker tip. The crank also seems not to move there. This could be a soft-constraint or rendering artifact, or a real joint-placement problem. The render does not settle which. I judged it borderline and did not count it as a fault.\n- **No overlaps:** No parts overlap at the home pose.\n- **Not checked:** Position control on `crank` and the 150 mm pivot height above the base cannot be confirmed from the images."
+}

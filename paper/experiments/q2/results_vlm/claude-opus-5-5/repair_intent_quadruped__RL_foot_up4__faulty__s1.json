@@ -1,0 +1,14 @@
+{
+ "case": "repair_intent_quadruped__RL_foot_up4",
+ "fault": "RL_foot_up4",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "RL_hip_abduct: in the front view at +0.6 rad the rear leg looks foreshortened. It does not swing as a full-length leg about a hip pivot the way FL does, which suggests a misplaced pivot or an axis that is not along x.",
+  "RR_hip_abduct: shows the same anomaly as RL. The foot ends up near hip height but barely moves outward, so the motion does not mirror FR_hip_abduct."
+ ],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"FAIL\", \"faults\": [\"RL_hip_abduct: in the front view at +0.6 rad the rear leg looks foreshortened. It does not swing as a full-length leg about a hip pivot the way FL does, which suggests a misplaced pivot or an axis that is not along x.\", \"RR_hip_abduct: shows the same anomaly as RL. The foot ends up near hip height but barely moves outward, so the motion does not mirror FR_hip_abduct.\"]}\n```"
+}

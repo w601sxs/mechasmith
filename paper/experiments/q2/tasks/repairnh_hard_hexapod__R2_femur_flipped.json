@@ -1,0 +1,209 @@
+{
+  "id": "repairnh_hard_hexapod__R2_femur_flipped",
+  "kind": "specify",
+  "brief": "Design a hexapod with a floating base, a body about 240 x 140 mm, built from hobby servos of 34 x 20 x 26 mm (output shaft on a 20 x 26 face, 18 g, 0.6 N*m stall). Its legs are `L1`, `L2`, `L3` on the left and `R1`, `R2`, `R3` on the right, front to back, each with three joints: `<leg>_coxa` swings the leg forward and back about a vertical axis, `<leg>_femur` raises and lowers it, `<leg>_tibia` bends the lower leg. A positive femur angle raises the foot, on every leg. At the zero pose each leg points straight out to its side with the femur level and the tibia vertical, the robot stands on all six feet with the body level, and its left and right sides mirror each other. Put a site `<leg>_foot` at the bottom of each foot. Conventions: x forward, y left, z up, millimetres. No two parts may overlap at the zero pose, and every part must be connected to the one it hangs from.\n\nrobot.xml in the working directory is a model written for this brief. Deliver it as robot.xml and call done.",
+  "requires": {
+    "floating": true,
+    "axes_abs": {
+      "L1_coxa": [
+        0,
+        0,
+        1
+      ],
+      "L2_coxa": [
+        0,
+        0,
+        1
+      ],
+      "L3_coxa": [
+        0,
+        0,
+        1
+      ],
+      "R1_coxa": [
+        0,
+        0,
+        1
+      ],
+      "R2_coxa": [
+        0,
+        0,
+        1
+      ],
+      "R3_coxa": [
+        0,
+        0,
+        1
+      ],
+      "L1_femur": [
+        1,
+        0,
+        0
+      ],
+      "L2_femur": [
+        1,
+        0,
+        0
+      ],
+      "L3_femur": [
+        1,
+        0,
+        0
+      ],
+      "R1_femur": [
+        1,
+        0,
+        0
+      ],
+      "R2_femur": [
+        1,
+        0,
+        0
+      ],
+      "R3_femur": [
+        1,
+        0,
+        0
+      ],
+      "L1_tibia": [
+        1,
+        0,
+        0
+      ],
+      "L2_tibia": [
+        1,
+        0,
+        0
+      ],
+      "L3_tibia": [
+        1,
+        0,
+        0
+      ],
+      "R1_tibia": [
+        1,
+        0,
+        0
+      ],
+      "R2_tibia": [
+        1,
+        0,
+        0
+      ],
+      "R3_tibia": [
+        1,
+        0,
+        0
+      ]
+    },
+    "ground_sites": [
+      "L1_foot",
+      "L2_foot",
+      "L3_foot",
+      "R1_foot",
+      "R2_foot",
+      "R3_foot"
+    ],
+    "moves": {
+      "L1_femur": {
+        "site": "L1_foot",
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "min_mm": 2
+      },
+      "L2_femur": {
+        "site": "L2_foot",
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "min_mm": 2
+      },
+      "L3_femur": {
+        "site": "L3_foot",
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "min_mm": 2
+      },
+      "R1_femur": {
+        "site": "R1_foot",
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "min_mm": 2
+      },
+      "R2_femur": {
+        "site": "R2_foot",
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "min_mm": 2
+      },
+      "R3_femur": {
+        "site": "R3_foot",
+        "dir": [
+          0,
+          0,
+          1
+        ],
+        "min_mm": 2
+      }
+    },
+    "mirror": [
+      [
+        "L1_coxa",
+        "R1_coxa"
+      ],
+      [
+        "L1_femur",
+        "R1_femur"
+      ],
+      [
+        "L1_tibia",
+        "R1_tibia"
+      ],
+      [
+        "L2_coxa",
+        "R2_coxa"
+      ],
+      [
+        "L2_femur",
+        "R2_femur"
+      ],
+      [
+        "L2_tibia",
+        "R2_tibia"
+      ],
+      [
+        "L3_coxa",
+        "R3_coxa"
+      ],
+      [
+        "L3_femur",
+        "R3_femur"
+      ],
+      [
+        "L3_tibia",
+        "R3_tibia"
+      ]
+    ]
+  },
+  "hide": [],
+  "start_from": "repair/repair_hard_hexapod__R2_femur_flipped",
+  "fault": "R2_femur_flipped",
+  "source_task": "hard_hexapod",
+  "failed_checks": [
+    "moves"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+ "task": "repairnh_intent_leg__knee_flipped",
+ "condition": "mjcf/checker",
+ "seed": 2,
+ "model": "claude-haiku-5-5",
+ "stop": "end_turn",
+ "turns": 9,
+ "input_tokens": 142695,
+ "output_tokens": 51887,
+ "score": {
+  "task": "repairnh_intent_leg__knee_flipped",
+  "loads": true,
+  "valid": true,
+  "mass_g": 435.1,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": 0.0
+  },
+  "flex_dx_mm": {
+   "knee": -82.6
+  },
+  "pitch_axes_x_spread_mm": 0.0,
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_yaw": true,
+   "axis_hip_roll": true,
+   "axis_hip_pitch": true,
+   "axis_knee": true,
+   "axis_ankle_pitch": true,
+   "ground_sites": true,
+   "bends_back": true,
+   "vertical_line": true
+  },
+  "solved": true
+ }
+}

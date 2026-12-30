@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_leg__knee_flipped",
+ "fault": "knee_flipped",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "knee: positive rotation swings the shank and foot forward (+x), so the knee hyperextends instead of bending backward like a human knee; the axis sign or range is reversed"
+ ],
+ "names_target": true,
+ "answer": "{\"verdict\": \"FAIL\", \"faults\": [\"knee: positive rotation swings the shank and foot forward (+x), so the knee hyperextends instead of bending backward like a human knee; the axis sign or range is reversed\"]}"
+}

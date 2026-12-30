@@ -1,0 +1,11 @@
+{
+ "case": "repair_intent_arm__elbow_tilt10",
+ "fault": "elbow_tilt10",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 2,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"PASS\", \"faults\": []}\n```\n\nThe renders show no fault, but some checks are only as good as what the images show:\n\n- **Joint axes and directions:**\n  - Positive `shoulder_pitch` tilts the arm forward (+x) from just above the base.\n  - Positive `elbow_pitch` and `wrist_pitch` also bend forward, about axes along y.\n  - `base_yaw` turns the arm about z in the top view.\n- **Zero pose:** The arm points straight up.\n- **Joint placement:** The joints are ordered base, shoulder, elbow, wrist going outward.\n- **Tool site:** The `tool` site is at the tip.\n- **Connections:** In the front view the servos sit offset sideways with link plates between them. They appear connected and not overlapping, but I can't confirm that at this resolution.\n- **Reach:** I can't measure the 250 mm reach from the renders.\n- **Not visible in renders:** Joint ranges of at least \u00b11.5 rad and position control can't be checked from images."
+}

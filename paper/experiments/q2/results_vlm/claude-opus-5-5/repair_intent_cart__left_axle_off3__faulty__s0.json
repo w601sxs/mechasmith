@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_cart__left_axle_off3",
+ "fault": "left_axle_off3",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "The rear ball caster's lowest point sits clearly above the wheel contact level (about 15-20 mm in the side views), so it does not touch the ground at the zero pose. The robot would pitch backward instead of resting level on both wheels and the caster."
+ ],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"FAIL\", \"faults\": [\"The rear ball caster's lowest point sits clearly above the wheel contact level (about 15-20 mm in the side views), so it does not touch the ground at the zero pose. The robot would pitch backward instead of resting level on both wheels and the caster.\"]}\n```"
+}

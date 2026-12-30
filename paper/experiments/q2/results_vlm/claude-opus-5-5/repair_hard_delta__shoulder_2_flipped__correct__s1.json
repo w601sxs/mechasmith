@@ -1,0 +1,11 @@
+{
+ "case": "repair_hard_delta__shoulder_2_flipped",
+ "fault": "shoulder_2_flipped",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 1,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"PASS\", \"faults\": []}\n```\n\nAt this render scale I could not confirm the `effector` site. No red dot is clearly visible. Positive `shoulder_1` appears to drop the arm tip, but that is a close call."
+}

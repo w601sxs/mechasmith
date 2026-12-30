@@ -1,0 +1,11 @@
+{
+ "case": "repair_hard_leadscrew__carriage_tilt10",
+ "fault": "carriage_tilt10",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 2,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"PASS\", \"faults\": []}\n```"
+}

@@ -1,0 +1,11 @@
+{
+ "case": "repair_intent_arm__tool_down20",
+ "fault": "tool_down20",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 2,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"PASS\", \"faults\": []}\n```\n\nFrom the renders I find no fault against the brief. Some checks are estimates or cannot be confirmed from images alone:\n\n- **Joint axes and directions:** All four hinges behave as named.\n  - `base_yaw` turns the arm about the vertical axis.\n  - `shoulder_pitch`, `elbow_pitch` and `wrist_pitch` each tilt the arm toward +x (forward) for positive motion. That matches a right-hand rotation about +y.\n- **Zero pose:** The arm points straight up.\n- **Tool site:** A red site is shown at the tip, which I take to be `tool`.\n- **Connection:** In the front view the links and servo blocks zigzag sideways but appear joined end to end.\n- **Overlap:** I see no overlap, but small overlaps or gaps may not show at this image size.\n- **Reach:** Scaling from the servo blocks, the arm is roughly 280 mm tall, above the 250 mm minimum. This is an estimate.\n- **Not checkable from renders:** joint ranges of at least \u00b11.5 rad, position control on each joint, and the exact site name."
+}

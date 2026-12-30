@@ -1,0 +1,39 @@
+{
+ "task": "repairnh_hard_tilted_leg__hip_abduct_flipped",
+ "condition": "mjcf/spec",
+ "seed": 1,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 27,
+ "input_tokens": 763521,
+ "output_tokens": 34962,
+ "score": {
+  "task": "repairnh_hard_tilted_leg__hip_abduct_flipped",
+  "loads": true,
+  "valid": true,
+  "mass_g": 590.7,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": 0.0
+  },
+  "flex_dx_mm": {
+   "knee": -44.8
+  },
+  "moves_mm": {
+   "hip_abduct": 54.3
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_abduct": true,
+   "axis_hip_flex": true,
+   "axis_knee": true,
+   "ground_sites": true,
+   "bends_back": true,
+   "moves": true
+  },
+  "solved": true
+ }
+}

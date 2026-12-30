@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_cart__left_wheel_tilt5",
+ "fault": "left_wheel_tilt5",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "The rear ball caster sits above the ground plane defined by left_contact and right_contact, so it cannot touch down with the chassis level."
+ ],
+ "names_target": false,
+ "answer": "{\"verdict\":\"FAIL\",\"faults\":[\"The rear ball caster sits above the ground plane defined by left_contact and right_contact, so it cannot touch down with the chassis level.\"]}"
+}

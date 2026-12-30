@@ -1,0 +1,16 @@
+{
+ "case": "repair_hard_hexapod__R2_femur_flipped",
+ "fault": "R2_femur_flipped",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 2,
+ "verdict": "FAIL",
+ "faults": [
+  "L3_tibia: at +0.6 rad the front view looks unchanged, so the lower leg does not appear to bend; the axis seems wrong, possibly vertical along the tibia",
+  "R3_tibia: at +0.6 rad the front view looks unchanged, so the lower leg does not appear to bend; the axis seems wrong, possibly vertical along the tibia",
+  "L2_tibia: positive motion appears to swing the foot inward while L1_tibia swings it outward, so knee bend direction looks inconsistent along the left side",
+  "R2_tibia: positive motion appears to swing the foot inward while R1_tibia swings it outward, so knee bend direction looks inconsistent along the right side"
+ ],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"FAIL\", \"faults\": [\"L3_tibia: at +0.6 rad the front view looks unchanged, so the lower leg does not appear to bend; the axis seems wrong, possibly vertical along the tibia\", \"R3_tibia: at +0.6 rad the front view looks unchanged, so the lower leg does not appear to bend; the axis seems wrong, possibly vertical along the tibia\", \"L2_tibia: positive motion appears to swing the foot inward while L1_tibia swings it outward, so knee bend direction looks inconsistent along the left side\", \"R2_tibia: positive motion appears to swing the foot inward while R1_tibia swings it outward, so knee bend direction looks inconsistent along the right side\"]}\n```"
+}

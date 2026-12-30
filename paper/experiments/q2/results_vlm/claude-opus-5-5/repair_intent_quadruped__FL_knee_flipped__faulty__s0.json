@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_quadruped__FL_knee_flipped",
+ "fault": "FL_knee_flipped",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "FL_knee: positive motion swings the FL foot forward (+x), while FR_knee, RL_knee and RR_knee all swing their feet backward. Its axis or sign is reversed, so FL does not mirror FR and does not bend the foot backward like the other knees."
+ ],
+ "names_target": true,
+ "answer": "{\"verdict\": \"FAIL\", \"faults\": [\"FL_knee: positive motion swings the FL foot forward (+x), while FR_knee, RL_knee and RR_knee all swing their feet backward. Its axis or sign is reversed, so FL does not mirror FR and does not bend the foot backward like the other knees.\"]}"
+}

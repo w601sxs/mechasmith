@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_quadruped__FL_knee_flipped",
+ "fault": "FL_knee_flipped",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "FL_knee: Positive rotation moves the foot forward (+x) instead of backward (\u2212x), breaking symmetry with FR_knee."
+ ],
+ "names_target": true,
+ "answer": "{\"verdict\":\"FAIL\",\"faults\":[\"FL_knee: Positive rotation moves the foot forward (+x) instead of backward (\u2212x), breaking symmetry with FR_knee.\"]}"
+}

@@ -1,0 +1,15 @@
+{
+ "case": "repair_hard_hexapod__R2_femur_flipped",
+ "fault": "R2_femur_flipped",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "L3_tibia: no visible motion at +0.60 rad in the front view, so its axis is probably wrong (e.g. along the vertical shank) and it does not bend the lower leg",
+  "R3_tibia: no visible motion at +0.60 rad in the front view, so its axis is probably wrong and it does not bend the lower leg",
+  "L2_tibia / R2_tibia: positive motion appears to swing the foot inward, while L1_tibia / R1_tibia swing it outward, so tibia bending direction is not consistent between legs"
+ ],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"FAIL\", \"faults\": [\"L3_tibia: no visible motion at +0.60 rad in the front view, so its axis is probably wrong (e.g. along the vertical shank) and it does not bend the lower leg\", \"R3_tibia: no visible motion at +0.60 rad in the front view, so its axis is probably wrong and it does not bend the lower leg\", \"L2_tibia / R2_tibia: positive motion appears to swing the foot inward, while L1_tibia / R1_tibia swing it outward, so tibia bending direction is not consistent between legs\"]}\n```"
+}

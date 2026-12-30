@@ -1,0 +1,72 @@
+{
+ "task": "repairnh_hard_hexapod__R2_femur_flipped",
+ "condition": "mjcf/checker",
+ "seed": 2,
+ "model": "claude-opus-5-5",
+ "stop": "done",
+ "turns": 7,
+ "input_tokens": 70696,
+ "output_tokens": 9662,
+ "score": {
+  "task": "repairnh_hard_hexapod__R2_femur_flipped",
+  "loads": true,
+  "valid": true,
+  "mass_g": 768.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "L1_foot": 0.0,
+   "L2_foot": 0.0,
+   "L3_foot": 0.0,
+   "R1_foot": 0.0,
+   "R2_foot": 0.0,
+   "R3_foot": 0.0
+  },
+  "mirror_err_mm": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "moves_mm": {
+   "L1_femur": 24.7,
+   "L2_femur": 24.7,
+   "L3_femur": 24.7,
+   "R1_femur": 24.7,
+   "R2_femur": 24.7,
+   "R3_femur": 24.7
+  },
+  "requirements": {
+   "floating": true,
+   "axis_L1_coxa": true,
+   "axis_L2_coxa": true,
+   "axis_L3_coxa": true,
+   "axis_R1_coxa": true,
+   "axis_R2_coxa": true,
+   "axis_R3_coxa": true,
+   "axis_L1_femur": true,
+   "axis_L2_femur": true,
+   "axis_L3_femur": true,
+   "axis_R1_femur": true,
+   "axis_R2_femur": true,
+   "axis_R3_femur": true,
+   "axis_L1_tibia": true,
+   "axis_L2_tibia": true,
+   "axis_L3_tibia": true,
+   "axis_R1_tibia": true,
+   "axis_R2_tibia": true,
+   "axis_R3_tibia": true,
+   "ground_sites": true,
+   "mirror": true,
+   "moves": true
+  },
+  "solved": true
+ }
+}

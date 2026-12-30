@@ -1,0 +1,16 @@
+{
+ "case": "repair_hard_leadscrew__carriage_tilt10",
+ "fault": "carriage_tilt10",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "screw/carriage: The renders do not demonstrate that positive screw rotation drives the carriage +x by 8 mm per turn.",
+  "screw: The renders do not verify continuous rotation or velocity control.",
+  "carriage: The end-on views cannot verify +x motion; the renders also do not establish passive operation or the 0\u2013200 mm travel limits.",
+  "screw/carriage: Zero-pose clearance and attachment to the frame cannot be confirmed from the exterior views."
+ ],
+ "names_target": true,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"screw/carriage: The renders do not demonstrate that positive screw rotation drives the carriage +x by 8 mm per turn.\",\n    \"screw: The renders do not verify continuous rotation or velocity control.\",\n    \"carriage: The end-on views cannot verify +x motion; the renders also do not establish passive operation or the 0\u2013200 mm travel limits.\",\n    \"screw/carriage: Zero-pose clearance and attachment to the frame cannot be confirmed from the exterior views.\"\n  ]\n}"
+}

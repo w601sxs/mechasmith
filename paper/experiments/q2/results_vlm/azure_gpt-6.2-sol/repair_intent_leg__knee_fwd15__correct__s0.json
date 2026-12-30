@@ -1,0 +1,14 @@
+{
+ "case": "repair_intent_leg__knee_fwd15",
+ "fault": "knee_fwd15",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "hip_yaw: The pelvis hides the leg in both top views, so the yaw axis and positive direction cannot be verified.",
+  "foot: No visible site confirms placement at the centre of the sole\u2019s underside."
+ ],
+ "names_target": false,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"hip_yaw: The pelvis hides the leg in both top views, so the yaw axis and positive direction cannot be verified.\",\n    \"foot: No visible site confirms placement at the centre of the sole\u2019s underside.\"\n  ]\n}"
+}

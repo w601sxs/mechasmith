@@ -172,6 +172,17 @@ do not all touch, and the design is fixed. A contact-area rule would close this 
 
 \section{Agent study protocol}
 \label{app:protocol}
+\begin{table}[t]
+\caption{Agent study: runs solved out of three per task and condition, and per condition the runs
+solved and valid out of 21, mean turns and mean tokens per run. \code{basic}: a \code{run} tool that
+reports whether the deliverable builds and loads; \code{checker}: that plus the independent
+checker as a tool; \code{report}: \ms's own build report; \code{native}: Articraft's own compile
+signals. Claude Opus 5.5, 60 turns.}
+\label{tab:agents}
+\centering\small\fitwidth{
+\input{generated/table_q2}}
+\end{table}
+
 \paragraph{Agent study (Q2).} Each run starts in a fresh working directory holding
 \code{BRIEF.md} and \code{examples/}, which for the \ms condition holds the bundled designs and,
 under \code{docs/}, the API reference and \code{AGENTS.md}; for the MJCF condition it holds the
@@ -222,7 +233,7 @@ and input tokens per solved run at the default setting. b: \code{basic}; c: \cod
 r: \code{report}; n: \code{native}.}
 \label{tab:sensitivity}
 \centering\small
-\resizebox{\linewidth}{!}{\input{generated/table_q2_sensitivity}}
+\fitwidth{\input{generated/table_q2_sensitivity}}
 \end{table}
 
 \paragraph{Fault injection (Q3).} A fault edits the correct MJX training model through MuJoCo's
@@ -515,7 +526,28 @@ on the training model and on the correct one. Go2: self-collision on, speed erro
 commands. SO-101: final tip error and the fraction of episodes ending within 2\,cm of the target.}
 \label{tab:q3c}
 \centering\small
-\resizebox{\columnwidth}{!}{\input{generated/table_q3_c}}
+\fitwidth{\input{generated/table_q3_c}}
+\end{table}
+
+\paragraph{Fault patterns agents made.} The faults above were chosen by us. To test faults that
+agents made, we took the knee patterns DeepSeek V4 Pro wrote on the under-specified briefs
+(\cref{app:models}) and transplanted them onto the training robots: every Go2 knee bending forward;
+the two left Go2 knees bending forward while the right ones bend back; and both Microduck knees
+bending forward (\code{run\_q3.py --robot go2\_d|microduck\_d}, 20 runs, \code{aggregate\_d.py}).
+\Cref{tab:q3d} compares them with the correct-model policies above. On the correct Go2 every
+pattern leaves the quadruped nearly standing (speed error 0.61 and 0.60\,m/s against 0.10, $p <
+10^{-7}$) and makes it fall in 24\% and 47\% of episodes (none for the correct model). With all four
+knees flipped the policy does not even learn to walk on its own model (0.34\,m/s), so a fault that
+agrees with itself across legs is not thereby harmless. With both duck knees flipped every policy
+falls in every episode on the correct duck, with or without DR, as with one flipped knee.
+
+\begin{table}[h]
+\caption{Fault patterns agents made, transplanted onto the training robots: means (standard
+deviation where not zero) over seeds, on the training model and on the correct one. The correct
+models are the policies of \cref{tab:q3b,tab:q3c}. DR: standard.}
+\label{tab:q3d}
+\centering\small
+\fitwidth{\input{generated/table_q3_d}}
 \end{table}
 
 \section{Hard briefs and other agent models}
@@ -556,7 +588,37 @@ otherwise solved.
 each fault kind.}
 \label{tab:hard}
 \centering\small\setlength{\tabcolsep}{3pt}
-\resizebox{\columnwidth}{!}{\input{generated/table_hard}}
+\fitwidth{\input{generated/table_hard}}
+\end{table}
+
+\paragraph{Audit of flagged runs.} The check and the briefs are ours, so the faults it reports in agent
+runs could be artifacts of how we wrote either. \code{audit\_flags.py} draws 12 DeepSeek V4 Pro runs
+with an intent fault at random (fixed random seed) and renders each as in \cref{app:vlm}; reading the renders and the
+measured values, all 12 are real departures from the brief: knees that bend forward (3), legs that
+splay sideways with hip and knee axes along $x$ (2), elbows that move the hand backward, ankle
+joints 80\,mm inboard of their mirror image, a four-bar rocker that swings 51.4\textdegree{} for
+lengths that give 45.9\textdegree{} (2), a lead-screw constraint that does not hold, and, smaller,
+foot sites 4--5\,mm below the sole (2) and a delta that drifts 6.9\,mm and tilts 4.3\textdegree{}
+while lowering (\code{audit\_flags.json}).
+
+\section{Vision-language baseline}
+\label{app:vlm}
+\code{vlm\_baseline.py} renders each model as one sheet: the home pose from the front, the right
+side and above, with the world directions of the image axes in each caption, and for every hinge
+or slide joint the home pose beside the joint moved by $+0.6$\,rad or $+30$\,mm (clipped to its
+range; closed chains are solved as in \cref{app:hard}), viewed along the joint's world axis. Sites
+are drawn as red dots. The prompt gives the brief and the conventions and asks for a JSON verdict
+(PASS or FAIL) and one line per fault naming the joint or site. A \emph{hit} is a FAIL whose faults
+name the injected fault's element; the same answer on the correct model is a false alarm.
+\Cref{tab:vlm} gives both for the 7 flipped axes and the 12 smaller faults, three samples each.
+
+\begin{table}[h]
+\caption{Vision-language baseline: FAIL answers naming the injected fault's element, on the
+faulty model and on the correct model it was made from (a false alarm), out of three samples per
+fault.}
+\label{tab:vlm}
+\centering\small
+\input{generated/table_vlm}
 \end{table}
 
 \section{Repair tasks}
@@ -568,13 +630,19 @@ Opus 5.5's raw-MJCF run with the checker on each hard brief of \cref{app:hard}
 humanoid's right elbow and the tilted leg's hip abduction axis are flipped, the wrist's tool roll
 axis is moved 5\,mm off the common point, the lead-screw carriage's slide axis is tilted by
 10\textdegree{} and the four-bar's rocker pivot is moved 10\,mm. The script checks that each source
-model is solved and each faulty one is not. The agent's workspace holds the brief with a note that
-the model ``may have errors'' and asks it to find and fix them; conditions are raw MJCF with the
-\code{run} tool (\code{basic}), with the connectivity checker, and with the specification check,
-three seeds each, for two models (342 runs). \Cref{tab:repair} gives runs repaired.
+model is solved and each faulty one is not. In the first setting the agent's workspace holds the
+brief with a note that the model ``may have errors'' and asks it to find and fix them (Opus 5.5 and
+GPT-6.2 Sol, 342 runs). In the second, added after review, the note says only that the model was
+written for the brief and asks the agent to deliver it (\code{repairnh\_*}; all four models, 684
+runs). Conditions are raw MJCF with the \code{run} tool (\code{basic}), with the connectivity
+checker, and with the specification check, three seeds each. \Cref{tab:repair} gives runs repaired
+and, for the second setting, runs whose final model still has an intent fault.
 
 \begin{table}[h]
-\caption{Repair: runs whose final model solves the brief, out of 57 (19 faults, three seeds).}
+\caption{Repair: runs whose final model solves the brief, out of 57 (19 faults, three seeds); in
+parentheses, runs whose final model still has an intent fault (it may also have broken
+connectivity). run: the \code{run} tool only; +chk: the connectivity checker; +spec: the
+specification check.}
 \label{tab:repair}
 \centering\small
 \input{generated/table_repair}
@@ -640,7 +708,7 @@ lenient reading; joints: has the joint types and counts the prompt asks for; sol
 under the strict and the lenient reading.}
 \label{tab:a10k2}
 \centering\small
-\resizebox{\columnwidth}{!}{\input{generated/table_a10k2_q2}}
+\fitwidth{\input{generated/table_a10k2_q2}}
 \end{table}
 
 \ms with its report solves 87 of 90 runs under the strict reading (88 lenient), the same as on the

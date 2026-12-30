@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_arm__elbow_tilt10",
+ "fault": "elbow_tilt10",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "tool: The arm appears too short to reach 250 mm radially from the base_yaw axis."
+ ],
+ "names_target": false,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"tool: The arm appears too short to reach 250 mm radially from the base_yaw axis.\"\n  ]\n}"
+}

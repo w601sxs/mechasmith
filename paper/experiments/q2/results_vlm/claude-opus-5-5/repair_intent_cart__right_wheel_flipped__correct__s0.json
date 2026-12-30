@@ -1,0 +1,14 @@
+{
+ "case": "repair_intent_cart__right_wheel_flipped",
+ "fault": "right_wheel_flipped",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "ball caster: in the side view its bottom sits well above the wheel contact points (roughly 15 mm gap), so at the zero pose it does not touch the ground and the chassis cannot rest level on wheels plus caster",
+  "left_wheel / right_wheel: the wheels look featureless in the joint renders, so I could not confirm that positive rotation turns each wheel about +y and drives the robot forward"
+ ],
+ "names_target": true,
+ "answer": "{\"verdict\": \"FAIL\", \"faults\": [\"ball caster: in the side view its bottom sits well above the wheel contact points (roughly 15 mm gap), so at the zero pose it does not touch the ground and the chassis cannot rest level on wheels plus caster\", \"left_wheel / right_wheel: the wheels look featureless in the joint renders, so I could not confirm that positive rotation turns each wheel about +y and drives the robot forward\"]}"
+}

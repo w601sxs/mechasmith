@@ -1,0 +1,11 @@
+{
+ "case": "repair_intent_quadruped__RL_foot_up4",
+ "fault": "RL_foot_up4",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 1,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"PASS\", \"faults\": []}\n```\n\nAt this render size I couldn't confirm a few details.\n\n- **Front view at home:** besides the foot markers at the bottom, a second pair of dots sits higher up, near the lower legs. The side view shows front and rear feet at the same level, so I read these as sites further up the legs, not raised feet.\n- **Rear abduction renders:** the swung rear leg looks shorter than expected and is partly hidden behind the front legs.\n\n**Hip abduction:** a positive move swings each leg outward on both sides, so the signs mirror left to right.\n\n**Hip flex:** a positive move swings the foot backward on all four legs, and the sign is the same on both sides.\n\n**Knee:** a positive move sends the foot backward on all four legs, which matches the brief.\n\n**Zero pose:** the trunk is level and all feet look level on the ground in the side view. The front view looks left-right symmetric."
+}

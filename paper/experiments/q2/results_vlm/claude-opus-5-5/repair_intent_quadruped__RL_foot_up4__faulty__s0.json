@@ -1,0 +1,14 @@
+{
+ "case": "repair_intent_quadruped__RL_foot_up4",
+ "fault": "RL_foot_up4",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "RL_hip_abduct: in the front view (along x) the +0.6 rad swing is strongly foreshortened, unlike FL. The foot ends at mid-height with little sideways travel, so the axis is not along x and the leg does not swing cleanly out to the side.",
+  "RR_hip_abduct: in the front view the +0.6 rad motion is foreshortened and does not mirror FR_hip_abduct's clean outward swing. The axis looks tilted or misaligned rather than along x."
+ ],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"FAIL\", \"faults\": [\"RL_hip_abduct: in the front view (along x) the +0.6 rad swing is strongly foreshortened, unlike FL. The foot ends at mid-height with little sideways travel, so the axis is not along x and the leg does not swing cleanly out to the side.\", \"RR_hip_abduct: in the front view the +0.6 rad motion is foreshortened and does not mirror FR_hip_abduct's clean outward swing. The axis looks tilted or misaligned rather than along x.\"]}\n```"
+}

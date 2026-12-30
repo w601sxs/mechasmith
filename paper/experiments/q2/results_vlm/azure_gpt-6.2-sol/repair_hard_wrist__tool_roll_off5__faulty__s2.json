@@ -1,0 +1,14 @@
+{
+ "case": "repair_hard_wrist__tool_roll_off5",
+ "fault": "tool_roll_off5",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 2,
+ "verdict": "FAIL",
+ "faults": [
+  "tool_roll sweeps the tool site sideways instead of spinning it about the tool link\u2019s long axis.",
+  "tool_roll misses the wrist_roll\u2013wrist_pitch intersection, so the wrist is not spherical."
+ ],
+ "names_target": true,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"tool_roll sweeps the tool site sideways instead of spinning it about the tool link\u2019s long axis.\",\n    \"tool_roll misses the wrist_roll\u2013wrist_pitch intersection, so the wrist is not spherical.\"\n  ]\n}"
+}

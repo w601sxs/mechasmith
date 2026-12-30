@@ -1,0 +1,11 @@
+{
+ "case": "repair_hard_humanoid__right_elbow_flipped",
+ "fault": "right_elbow_flipped",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 1,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "{\"verdict\":\"PASS\",\"faults\":[]}"
+}

@@ -1,0 +1,392 @@
+{
+ "go2": {
+  "axis_tilt-FL_calf_joint+FR_calf_joint+RL_calf_joint+RR_calf_joint-180|False": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.3436,
+    0.0347
+   ],
+   "on_train_model_speed_err_values": [
+    0.398,
+    0.307,
+    0.3351,
+    0.3674,
+    0.3107
+   ],
+   "on_correct_model_fall_rate": [
+    0.2437,
+    0.2334
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.625,
+    0.0,
+    0.2604,
+    0.0,
+    0.3333
+   ],
+   "on_correct_model_speed_err": [
+    0.6082,
+    0.0064
+   ],
+   "on_correct_model_speed_err_values": [
+    0.6122,
+    0.6099,
+    0.6055,
+    0.5973,
+    0.616
+   ]
+  },
+  "axis_tilt-FL_calf_joint+RL_calf_joint-180|False": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.1047,
+    0.006
+   ],
+   "on_train_model_speed_err_values": [
+    0.0977,
+    0.0972,
+    0.1096,
+    0.111,
+    0.1082
+   ],
+   "on_correct_model_fall_rate": [
+    0.4719,
+    0.4027
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.6927,
+    0.6667,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "on_correct_model_speed_err": [
+    0.5978,
+    0.018
+   ],
+   "on_correct_model_speed_err_values": [
+    0.5692,
+    0.6017,
+    0.5938,
+    0.6256,
+    0.5986
+   ]
+  },
+  "clean|False": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.1015,
+    0.0079
+   ],
+   "on_train_model_speed_err_values": [
+    0.1151,
+    0.0901,
+    0.1069,
+    0.0967,
+    0.1,
+    0.0999
+   ],
+   "on_correct_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_correct_model_speed_err": [
+    0.1015,
+    0.0079
+   ],
+   "on_correct_model_speed_err_values": [
+    0.1151,
+    0.0901,
+    0.1069,
+    0.0967,
+    0.1,
+    0.0999
+   ]
+  }
+ },
+ "microduck": {
+  "axis_tilt-left_knee+right_knee-180|True": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0094,
+    0.0008
+   ],
+   "on_train_model_speed_err_values": [
+    0.0089,
+    0.009,
+    0.0102,
+    0.0085,
+    0.0106
+   ],
+   "on_correct_model_fall_rate": [
+    1.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "on_correct_model_speed_err": [
+    0.1328,
+    0.0189
+   ],
+   "on_correct_model_speed_err_values": [
+    0.11,
+    0.1411,
+    0.1557,
+    0.1109,
+    0.1463
+   ]
+  },
+  "axis_tilt-left_knee+right_knee-180|False": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0091,
+    0.001
+   ],
+   "on_train_model_speed_err_values": [
+    0.0076,
+    0.0095,
+    0.0087,
+    0.0106,
+    0.0093
+   ],
+   "on_correct_model_fall_rate": [
+    1.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "on_correct_model_speed_err": [
+    0.1409,
+    0.0156
+   ],
+   "on_correct_model_speed_err_values": [
+    0.1294,
+    0.1564,
+    0.1166,
+    0.1561,
+    0.1459
+   ]
+  },
+  "clean|True": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0108,
+    0.0015
+   ],
+   "on_train_model_speed_err_values": [
+    0.0107,
+    0.0094,
+    0.0137,
+    0.0099,
+    0.0102
+   ],
+   "on_correct_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_correct_model_speed_err": [
+    0.0108,
+    0.0015
+   ],
+   "on_correct_model_speed_err_values": [
+    0.0107,
+    0.0094,
+    0.0137,
+    0.0099,
+    0.0102
+   ]
+  },
+  "clean|False": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "on_train_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_train_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_train_model_speed_err": [
+    0.0102,
+    0.0006
+   ],
+   "on_train_model_speed_err_values": [
+    0.0092,
+    0.0101,
+    0.0102,
+    0.0101,
+    0.011
+   ],
+   "on_correct_model_fall_rate": [
+    0.0,
+    0.0
+   ],
+   "on_correct_model_fall_rate_values": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_correct_model_speed_err": [
+    0.0101,
+    0.0006
+   ],
+   "on_correct_model_speed_err_values": [
+    0.0092,
+    0.0102,
+    0.0102,
+    0.0101,
+    0.011
+   ]
+  }
+ },
+ "p_values": {
+  "go2:axis_tilt-FL_calf_joint+FR_calf_joint+RL_calf_joint+RR_calf_joint-180|False:fall_rate": 0.10504108232208387,
+  "go2:axis_tilt-FL_calf_joint+FR_calf_joint+RL_calf_joint+RR_calf_joint-180|False:speed_err": 2.9358671766193873e-15,
+  "go2:axis_tilt-FL_calf_joint+RL_calf_joint-180|False:fall_rate": 0.07908460161040998,
+  "go2:axis_tilt-FL_calf_joint+RL_calf_joint-180|False:speed_err": 2.936439138975944e-08,
+  "microduck:axis_tilt-left_knee+right_knee-180|True:fall_rate": 0.0,
+  "microduck:axis_tilt-left_knee+right_knee-180|True:speed_err": 0.00019208783471418633,
+  "microduck:axis_tilt-left_knee+right_knee-180|False:fall_rate": 0.0,
+  "microduck:axis_tilt-left_knee+right_knee-180|False:speed_err": 7.332594547022909e-05
+ }
+}

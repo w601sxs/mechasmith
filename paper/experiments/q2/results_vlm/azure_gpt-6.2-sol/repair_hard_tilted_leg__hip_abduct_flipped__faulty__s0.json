@@ -1,0 +1,13 @@
+{
+ "case": "repair_hard_tilted_leg__hip_abduct_flipped",
+ "fault": "hip_abduct_flipped",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "hip_abduct: The axis sense is reversed; positive rotation swings the foot toward the robot\u2019s right (\u2212y) instead of left (+y)."
+ ],
+ "names_target": true,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"hip_abduct: The axis sense is reversed; positive rotation swings the foot toward the robot\u2019s right (\u2212y) instead of left (+y).\"\n  ]\n}"
+}

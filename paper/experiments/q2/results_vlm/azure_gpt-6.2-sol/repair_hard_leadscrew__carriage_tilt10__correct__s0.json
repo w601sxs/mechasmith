@@ -1,0 +1,16 @@
+{
+ "case": "repair_hard_leadscrew__carriage_tilt10",
+ "fault": "carriage_tilt10",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "screw/carriage: The end-on jog cannot verify the required +8 mm/turn coupling (+0.76 mm along x for the shown +0.60 rad).",
+  "screw: The renders cannot verify continuous rotation or velocity control.",
+  "carriage: The renders cannot verify positive motion along +x, 0\u2013200 mm travel limits, or passive operation.",
+  "screw/carriage: The renders cannot rule out hidden overlap at zero or confirm all frame attachments."
+ ],
+ "names_target": true,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"screw/carriage: The end-on jog cannot verify the required +8 mm/turn coupling (+0.76 mm along x for the shown +0.60 rad).\",\n    \"screw: The renders cannot verify continuous rotation or velocity control.\",\n    \"carriage: The renders cannot verify positive motion along +x, 0\u2013200 mm travel limits, or passive operation.\",\n    \"screw/carriage: The renders cannot rule out hidden overlap at zero or confirm all frame attachments.\"\n  ]\n}"
+}

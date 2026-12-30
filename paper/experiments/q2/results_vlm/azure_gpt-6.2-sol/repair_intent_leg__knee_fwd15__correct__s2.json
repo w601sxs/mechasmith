@@ -1,0 +1,11 @@
+{
+ "case": "repair_intent_leg__knee_fwd15",
+ "fault": "knee_fwd15",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 2,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "{\"verdict\":\"PASS\",\"faults\":[]}"
+}

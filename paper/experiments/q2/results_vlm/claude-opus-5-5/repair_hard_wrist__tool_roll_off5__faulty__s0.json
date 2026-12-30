@@ -1,0 +1,14 @@
+{
+ "case": "repair_hard_wrist__tool_roll_off5",
+ "fault": "tool_roll_off5",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "tool_roll: in the top view the tool site shifts sideways when this joint turns, so its axis does not run through the tool tip or along the long axis of the link it carries.",
+  "wrist_roll / tool_roll / wrist_pitch: wrist_roll leaves the tool site in place but tool_roll moves it, so the two roll axes are parallel and offset at the zero pose. They never meet, so the three wrist axes do not share one point and the spherical wrist requirement is not met."
+ ],
+ "names_target": true,
+ "answer": "{\"verdict\": \"FAIL\", \"faults\": [\"tool_roll: in the top view the tool site shifts sideways when this joint turns, so its axis does not run through the tool tip or along the long axis of the link it carries.\", \"wrist_roll / tool_roll / wrist_pitch: wrist_roll leaves the tool site in place but tool_roll moves it, so the two roll axes are parallel and offset at the zero pose. They never meet, so the three wrist axes do not share one point and the spherical wrist requirement is not met.\"]}"
+}

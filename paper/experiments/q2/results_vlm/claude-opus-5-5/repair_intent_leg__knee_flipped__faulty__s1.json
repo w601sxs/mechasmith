@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_leg__knee_flipped",
+ "fault": "knee_flipped",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "knee: positive rotation swings the shank and foot forward (+x), so the knee bends backward-convex, the reverse of a human knee. Its axis appears to be -y where it should be +y, given that hip_pitch and ankle_pitch use +y."
+ ],
+ "names_target": true,
+ "answer": "```json\n{\"verdict\": \"FAIL\", \"faults\": [\"knee: positive rotation swings the shank and foot forward (+x), so the knee bends backward-convex, the reverse of a human knee. Its axis appears to be -y where it should be +y, given that hip_pitch and ankle_pitch use +y.\"]}\n```"
+}

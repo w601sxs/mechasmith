@@ -1,0 +1,13 @@
+{
+ "case": "repair_hard_tilted_leg__hip_abduct_flipped",
+ "fault": "hip_abduct_flipped",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 2,
+ "verdict": "FAIL",
+ "faults": [
+  "hip_abduct swings the foot left as required, but its axis tilts forward and up instead of forward and 20\u00b0 down."
+ ],
+ "names_target": true,
+ "answer": "{\"verdict\":\"FAIL\",\"faults\":[\"hip_abduct swings the foot left as required, but its axis tilts forward and up instead of forward and 20\u00b0 down.\"]}"
+}

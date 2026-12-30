@@ -1,0 +1,34 @@
+{
+ "task": "repairnh_hard_wrist__tool_roll_off5",
+ "condition": "mjcf/basic",
+ "seed": 2,
+ "model": "azure/gpt-6.2-sol",
+ "stop": "done",
+ "turns": 5,
+ "input_tokens": 110854,
+ "output_tokens": 7025,
+ "score": {
+  "task": "repairnh_hard_wrist__tool_roll_off5",
+  "loads": true,
+  "valid": true,
+  "mass_g": 283.1,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "intersect_err_mm": 0.0,
+  "tip_offset_mm": 0.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "axis_base_yaw": true,
+   "axis_wrist_roll": true,
+   "axis_tool_roll": true,
+   "parallel": true,
+   "horizontal": true,
+   "intersect": true,
+   "tip_site": true
+  },
+  "solved": true
+ }
+}

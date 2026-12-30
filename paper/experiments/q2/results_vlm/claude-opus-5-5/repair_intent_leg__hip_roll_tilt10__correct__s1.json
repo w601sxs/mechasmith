@@ -1,0 +1,11 @@
+{
+ "case": "repair_intent_leg__hip_roll_tilt10",
+ "fault": "hip_roll_tilt10",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 1,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"PASS\", \"faults\": []}\n```\n\n- **`hip_yaw`**: Only the pelvis block shows in the top view, so its axis looks vertical. Its direction cannot be confirmed from these renders.\n- **`hip_roll`**: Positive motion swings the foot toward +y. That is a right-hand rotation about +x, which is correct roll.\n- **`hip_pitch`**: Positive motion swings the whole leg so the foot goes backward. That is a right-hand rotation about +y, which is correct pitch.\n- **`knee`**: The thigh stays vertical and the shank swings backward, so it bends the way a human knee does.\n- **`ankle_pitch`**: Positive motion tips the toe down, which is a rotation about +y.\n- **Home pose**: The leg is straight and vertical, and I see no overlaps or disconnected parts.\n- **Sole and `foot` site**: The sole proportions look plausible for 70 x 35 mm. No red site dot is visible, but it would be hidden if it sits on the underside of the sole, so I could not confirm the `foot` site.\n- **Symmetry**: Not applicable, since this is a single leg."
+}

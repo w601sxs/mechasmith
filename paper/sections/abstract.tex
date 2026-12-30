@@ -9,11 +9,12 @@ halves. A knee or foot contact moved 10--20\,mm makes the biped fall in 39--100\
 with domain randomization. Loading, the joint metric and connectivity checks pass all of these
 \emph{intent} faults. The \emph{connectivity} faults those checks target do not change a policy
 trained with floor contact, and with self-collision only a 10\,mm overlap shifts tracking. Whether
-agents make intent faults depends on the model. Over 1{,}836 agent runs with four models and four
+agents make intent faults depends on the model. Over 2{,}520 agent runs with four models and four
 authoring interfaces, on briefs that leave axes and anchors to the agent, on closed chains and on
 18--21-DoF robots, Claude Opus 5.5 and GPT-6.2 Sol leave an intent fault in at most 4\% of runs,
-Claude Haiku 5.5 in up to 18\% and DeepSeek V4 Pro in up to 64\%. A specification check catches all 19 faults we inject, and
-agents given the brief and told to look repair them. What is missing is the check, not the fix. We
-release the check together with \ms, a library in which a part enters a robot only through a
+Claude Haiku 5.5 in up to 18\% and DeepSeek V4 Pro in up to 64\%. Handed a model with an injected intent fault and asked only to
+deliver it, the frontier agents find and fix the fault themselves; the weaker ones leave it in
+21--37\% of runs with a connectivity checker and in at most 2\% with a specification check. We
+release that check together with \ms, a library in which a part enters a robot only through a
 contact-checked connection, and six robots rebuilt in it to within 0.7\,mm of their references.
 \end{abstract}

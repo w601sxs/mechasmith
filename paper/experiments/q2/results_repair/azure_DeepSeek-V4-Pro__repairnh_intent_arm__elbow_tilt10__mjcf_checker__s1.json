@@ -1,0 +1,32 @@
+{
+ "task": "repairnh_intent_arm__elbow_tilt10",
+ "condition": "mjcf/checker",
+ "seed": 1,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 36,
+ "input_tokens": 1125799,
+ "output_tokens": 34523,
+ "score": {
+  "task": "repairnh_intent_arm__elbow_tilt10",
+  "loads": true,
+  "valid": true,
+  "mass_g": 306.1,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "reach_mm": 365.1,
+  "tip_offset_mm": 0.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "reach": true,
+   "axis_base_yaw": true,
+   "parallel": true,
+   "horizontal": true,
+   "tip_site": true
+  },
+  "solved": true
+ }
+}

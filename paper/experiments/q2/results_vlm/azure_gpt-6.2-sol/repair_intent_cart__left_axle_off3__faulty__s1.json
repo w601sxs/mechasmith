@@ -1,0 +1,14 @@
+{
+ "case": "repair_intent_cart__left_axle_off3",
+ "fault": "left_axle_off3",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "Rear caster: its lowest point is above the wheel contact plane at the zero pose.",
+  "Rear caster: the sphere appears to intersect the chassis underside at the zero pose."
+ ],
+ "names_target": false,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"Rear caster: its lowest point is above the wheel contact plane at the zero pose.\",\n    \"Rear caster: the sphere appears to intersect the chassis underside at the zero pose.\"\n  ]\n}"
+}

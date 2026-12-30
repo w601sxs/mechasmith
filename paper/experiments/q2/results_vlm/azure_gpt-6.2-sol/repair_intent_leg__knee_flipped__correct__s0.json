@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_leg__knee_flipped",
+ "fault": "knee_flipped",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "foot: No red site is visible at the centre of the sole\u2019s underside."
+ ],
+ "names_target": false,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\"foot: No red site is visible at the centre of the sole\u2019s underside.\"]\n}"
+}

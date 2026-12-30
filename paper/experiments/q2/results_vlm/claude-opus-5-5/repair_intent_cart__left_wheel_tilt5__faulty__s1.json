@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_cart__left_wheel_tilt5",
+ "fault": "left_wheel_tilt5",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "The rear ball caster does not reach the ground at the zero pose. In the side views its bottom sits clearly above the wheels' contact line, so the robot cannot rest level on all three contacts."
+ ],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"FAIL\", \"faults\": [\"The rear ball caster does not reach the ground at the zero pose. In the side views its bottom sits clearly above the wheels' contact line, so the robot cannot rest level on all three contacts.\"]}\n```"
+}

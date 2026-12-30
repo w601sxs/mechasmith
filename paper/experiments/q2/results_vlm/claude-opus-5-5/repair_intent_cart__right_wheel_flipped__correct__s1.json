@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_cart__right_wheel_flipped",
+ "fault": "right_wheel_flipped",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "Rear ball caster: at the zero pose its bottom sits visibly above the wheels' contact level (by roughly 10 mm), so it does not touch the ground; the robot cannot rest on all three contacts with the chassis level."
+ ],
+ "names_target": false,
+ "answer": "{\"verdict\": \"FAIL\", \"faults\": [\"Rear ball caster: at the zero pose its bottom sits visibly above the wheels' contact level (by roughly 10 mm), so it does not touch the ground; the robot cannot rest on all three contacts with the chassis level.\"]}"
+}

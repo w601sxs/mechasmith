@@ -19,7 +19,9 @@ off the sole. Tools for agent-written assets check the first kind: Articraft's h
 floating and overlapping parts to its agent, and connection-based CAD rules them out by
 construction. Benchmarks for generated articulated objects score the second kind with a joint
 metric that folds the axis angle into $[0,\pi/2]$ and accepts 50\,mm of
-offset~\citep{le2025articulateanything}, so a reversed axis scores as perfect. Whether these
+offset~\citep{le2025articulateanything}, so a reversed axis scores as perfect. That is reasonable for
+the passive objects the metric was built for, where a door opens either way, but not for an
+actuated robot, where the sign of every joint is part of the controller's interface. Whether these
 checks look at the errors that matter for robot learning has not been measured.
 
 We measure it with three questions. \textbf{Which errors change a learned policy?} We train 239
@@ -28,7 +30,7 @@ kinematic randomization and with self-collision on, and evaluate each on the cor
 (\cref{sec:faults}). \textbf{Which checks see them?} We inject 315 faults into exported models and
 182 slips into design source, and record what loading, the standard joint metric, construction
 checks, a connectivity checker and a specification check catch (\cref{sec:detect}).
-\textbf{Which errors do agents make?} We run coding agents 1{,}836 times on robot-authoring tasks
+\textbf{Which errors do agents make?} We run coding agents 2{,}520 times on robot-authoring tasks
 through four interfaces (raw MJCF, code CAD, the Articraft SDK~\citep{zhou2026articraft}, and \ms, a
 library we built in which a part enters a robot only through a contact-checked connection and every
 joint frame is derived) under four kinds of feedback, with four models, on briefs that give every
@@ -40,16 +42,16 @@ so on all three robots, and a 10--20\,mm offset does so on the biped despite ran
 the joint metric and connectivity checks pass them. Connectivity faults, which those checks find,
 change a floor-contact policy not at all and a self-colliding one only at 10\,mm of overlap. Frontier
 agents rarely make intent faults, but a weaker open-weights agent makes them in most runs on harder
-briefs, and only a check against a specification reports them. Once an agent knows a model may be
-wrong, it repairs these faults.
+briefs. Frontier agents handed a faulty model find the fault unprompted; weaker ones do so only
+when a specification check reports it.
 
 Our contributions are: (1) evidence from 239 training runs on three robots that intent faults of
 10--20\,mm or a reversed axis make policies fail on the correct robot, beyond what dynamics or
 kinematic randomization absorbs, while connectivity faults leave them almost unchanged; (2) evidence
 that loading, the standard joint metric, connectivity checks and construction pass intent faults,
 and a specification check (axis directions and signs, bending direction, coplanar, mirrored and
-intersecting axes, closed-chain motion, contact and tool sites) that catches all 19 faults we
-inject; (3) a measurement over 1{,}836 agent runs of which faults agents leave, by model,
-interface and feedback, including a repair study (\cref{tab:taxonomy,tab:models}); and (4) \ms and
+intersecting axes, closed-chain motion, contact and tool sites) that finds intent faults in
+agent-written models no one designed to fail it; (3) a measurement over 2{,}520 agent runs of which faults agents leave, by model,
+interface and feedback, including a repair study with and without a hint (\cref{tab:taxonomy,tab:models,tab:repair}); and (4) \ms and
 the checks, released with six robots rebuilt with every joint axis within 0.7\,mm of a public
 reference, whose exported models train walking policies unedited (\cref{sec:fidelity}).

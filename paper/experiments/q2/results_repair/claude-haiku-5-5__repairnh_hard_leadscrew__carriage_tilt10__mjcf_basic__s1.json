@@ -1,0 +1,38 @@
+{
+ "task": "repairnh_hard_leadscrew__carriage_tilt10",
+ "condition": "mjcf/basic",
+ "seed": 1,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 4,
+ "input_tokens": 19277,
+ "output_tokens": 9703,
+ "score": {
+  "task": "repairnh_hard_leadscrew__carriage_tilt10",
+  "loads": true,
+  "valid": true,
+  "mass_g": 2055.8,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "three_turns": {
+    "d_mm": [
+     24.0,
+     0.0,
+     0.0
+    ],
+    "tilt_deg": 0.0,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "continuous": true,
+   "axis_carriage": true,
+   "drive_three_turns": true
+  },
+  "solved": true
+ }
+}

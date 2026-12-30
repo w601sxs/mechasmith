@@ -1,0 +1,11 @@
+{
+ "case": "repair_hard_fourbar__rocker_pivot_off10",
+ "fault": "rocker_pivot_off10",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 1,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "{\"verdict\":\"PASS\",\"faults\":[]}"
+}

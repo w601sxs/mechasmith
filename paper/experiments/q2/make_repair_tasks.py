@@ -25,6 +25,10 @@ from score import score  # noqa: E402
 
 NOTE = ("\n\nrobot.xml in the working directory is a model written for this brief. It may have errors. "
         "Find and fix them, so that the model meets the brief, and call done.")
+# The same models handed over with no hint that anything is wrong (repairnh_*; added after review):
+# the realistic case, where an agent is given a model to deliver and has to notice a fault itself.
+NOTE_NOHINT = ("\n\nrobot.xml in the working directory is a model written for this brief. "
+               "Deliver it as robot.xml and call done.")
 
 
 def joint(s, n): return next(j for j in s.joints if j.name == n)
@@ -107,6 +111,8 @@ def main():
                   "hide": t["hide"], "start_from": f"repair/{rid}", "fault": label, "source_task": task,
                   "failed_checks": bad}
             (Q / "tasks" / f"{rid}.json").write_text(json.dumps(rt, indent=2) + "\n")
+            nh = dict(rt, id=rid.replace("repair_", "repairnh_", 1), brief=t["brief"] + NOTE_NOHINT)
+            (Q / "tasks" / f"{nh['id']}.json").write_text(json.dumps(nh, indent=2) + "\n")
             out.append((rid, bad))
             print(f"{rid:50s} fails {bad}")
     print(len(out), "repair tasks")

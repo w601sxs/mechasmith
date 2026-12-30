@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_cart__right_wheel_flipped",
+ "fault": "right_wheel_flipped",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 2,
+ "verdict": "FAIL",
+ "faults": [
+  "The rear caster sits above the ground plane defined by the two wheel contacts at the zero pose."
+ ],
+ "names_target": false,
+ "answer": "{\"verdict\":\"FAIL\",\"faults\":[\"The rear caster sits above the ground plane defined by the two wheel contacts at the zero pose.\"]}"
+}

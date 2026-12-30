@@ -1,0 +1,11 @@
+{
+ "case": "repair_hard_wrist__tool_roll_off5",
+ "fault": "tool_roll_off5",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 0,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"PASS\", \"faults\": []}\n```\n\nFrom the renders, nothing contradicts the brief, but a few points can only be partly confirmed from these views.\n\n- **`shoulder_pitch`, `elbow_pitch` and `wrist_pitch`:** positive motion tips the arm forward (+x) in the side view. That matches a positive rotation about +y, and the arm points straight up at the zero pose.\n- **`base_yaw`, `wrist_roll` and `tool_roll`:** the top views change only slightly. That fits rotation about the vertical axis or the link axis. I could not check the size or direction of these rotations from the images.\n- **Spherical wrist:** the `wrist_pitch` pivot sits near the top of the arm. The renders cannot show whether the `wrist_roll` and `tool_roll` axes pass through that same point.\n- **`tool` site:** it appears centred at the tip in the top view.\n- **Ranges, overlaps and connections:** these cannot be judged from the images."
+}

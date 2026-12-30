@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_arm__elbow_tilt10",
+ "fault": "elbow_tilt10",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "tool: Scaling the renders by the specified servo dimensions, maximum reach from the base_yaw axis appears to fall short of 250 mm."
+ ],
+ "names_target": false,
+ "answer": "{\"verdict\":\"FAIL\",\"faults\":[\"tool: Scaling the renders by the specified servo dimensions, maximum reach from the base_yaw axis appears to fall short of 250 mm.\"]}"
+}

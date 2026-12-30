@@ -1,0 +1,14 @@
+{
+ "case": "repair_intent_leg__hip_roll_tilt10",
+ "fault": "hip_roll_tilt10",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 2,
+ "verdict": "FAIL",
+ "faults": [
+  "hip_yaw: The pelvis hides the leg in both top views, so the positive yaw direction cannot be verified.",
+  "foot: No underside view shows the site, so its presence and placement at the sole's centre cannot be verified."
+ ],
+ "names_target": false,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"hip_yaw: The pelvis hides the leg in both top views, so the positive yaw direction cannot be verified.\",\n    \"foot: No underside view shows the site, so its presence and placement at the sole's centre cannot be verified.\"\n  ]\n}"
+}

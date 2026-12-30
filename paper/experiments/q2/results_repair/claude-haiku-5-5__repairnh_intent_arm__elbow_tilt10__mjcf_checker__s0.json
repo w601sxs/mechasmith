@@ -1,0 +1,32 @@
+{
+ "task": "repairnh_intent_arm__elbow_tilt10",
+ "condition": "mjcf/checker",
+ "seed": 0,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 6,
+ "input_tokens": 89925,
+ "output_tokens": 31208,
+ "score": {
+  "task": "repairnh_intent_arm__elbow_tilt10",
+  "loads": true,
+  "valid": true,
+  "mass_g": 295.5,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "reach_mm": 373.6,
+  "tip_offset_mm": -4.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "reach": true,
+   "axis_base_yaw": true,
+   "parallel": true,
+   "horizontal": true,
+   "tip_site": true
+  },
+  "solved": true
+ }
+}

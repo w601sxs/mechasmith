@@ -1,0 +1,13 @@
+{
+ "case": "repair_hard_delta__shoulder_2_flipped",
+ "fault": "shoulder_2_flipped",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "shoulder_2: in the front view, positive motion appears to raise arm 2 while shoulder_1 and shoulder_3 lower theirs, so its axis seems reversed and equal positive shoulder angles would not lower the platform straight down. This is read from small renders and should be checked against the joint axis in the file."
+ ],
+ "names_target": true,
+ "answer": "```json\n{\"verdict\": \"FAIL\", \"faults\": [\"shoulder_2: in the front view, positive motion appears to raise arm 2 while shoulder_1 and shoulder_3 lower theirs, so its axis seems reversed and equal positive shoulder angles would not lower the platform straight down. This is read from small renders and should be checked against the joint axis in the file.\"]}\n```"
+}

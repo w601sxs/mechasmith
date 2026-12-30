@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_cart__right_wheel_flipped",
+ "fault": "right_wheel_flipped",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 2,
+ "verdict": "FAIL",
+ "faults": [
+  "The rear caster sits above the ground plane marked by left_contact and right_contact at the zero pose."
+ ],
+ "names_target": false,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"The rear caster sits above the ground plane marked by left_contact and right_contact at the zero pose.\"\n  ]\n}"
+}

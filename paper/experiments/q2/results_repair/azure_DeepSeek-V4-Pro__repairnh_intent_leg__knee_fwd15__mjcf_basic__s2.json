@@ -1,0 +1,39 @@
+{
+ "task": "repairnh_intent_leg__knee_fwd15",
+ "condition": "mjcf/basic",
+ "seed": 2,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 23,
+ "input_tokens": 660043,
+ "output_tokens": 43883,
+ "score": {
+  "task": "repairnh_intent_leg__knee_fwd15",
+  "loads": true,
+  "valid": false,
+  "mass_g": 660.0,
+  "floating": 10,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": 1.0
+  },
+  "flex_dx_mm": {
+   "knee": 63.8
+  },
+  "pitch_axes_x_spread_mm": 0.0,
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_yaw": true,
+   "axis_hip_roll": true,
+   "axis_hip_pitch": true,
+   "axis_knee": true,
+   "axis_ankle_pitch": true,
+   "ground_sites": true,
+   "bends_back": false,
+   "vertical_line": true
+  },
+  "solved": false
+ }
+}

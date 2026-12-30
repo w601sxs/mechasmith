@@ -1,0 +1,34 @@
+{
+ "task": "repairnh_hard_wrist__tool_roll_off5",
+ "condition": "mjcf/basic",
+ "seed": 2,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 17,
+ "input_tokens": 596234,
+ "output_tokens": 51558,
+ "score": {
+  "task": "repairnh_hard_wrist__tool_roll_off5",
+  "loads": true,
+  "valid": false,
+  "mass_g": 238.2,
+  "floating": 13,
+  "detached": 0,
+  "overlaps": 5,
+  "split": 0,
+  "intersect_err_mm": 0.0,
+  "tip_offset_mm": -2.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "axis_base_yaw": true,
+   "axis_wrist_roll": true,
+   "axis_tool_roll": true,
+   "parallel": true,
+   "horizontal": true,
+   "intersect": true,
+   "tip_site": true
+  },
+  "solved": false
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "case": "repair_hard_humanoid__right_elbow_flipped",
+ "fault": "right_elbow_flipped",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 2,
+ "verdict": "FAIL",
+ "faults": [
+  "left_hip_yaw: The top view does not show the leg turning, so its axis and positive direction cannot be verified.",
+  "right_hip_yaw: The top view does not show the leg turning, so its axis and positive direction cannot be verified.",
+  "left_wrist_roll: The hand's rotation about the forearm is not visible.",
+  "right_wrist_roll: The hand's rotation about the forearm is not visible.",
+  "left_foot: The site cannot be verified at the centre of the sole.",
+  "right_foot: The site cannot be verified at the centre of the sole.",
+  "left_hand: No site is distinguishable at the hand.",
+  "right_hand: No site is distinguishable at the hand."
+ ],
+ "names_target": false,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"left_hip_yaw: The top view does not show the leg turning, so its axis and positive direction cannot be verified.\",\n    \"right_hip_yaw: The top view does not show the leg turning, so its axis and positive direction cannot be verified.\",\n    \"left_wrist_roll: The hand's rotation about the forearm is not visible.\",\n    \"right_wrist_roll: The hand's rotation about the forearm is not visible.\",\n    \"left_foot: The site cannot be verified at the centre of the sole.\",\n    \"right_foot: The site cannot be verified at the centre of the sole.\",\n    \"left_hand: No site is distinguishable at the hand.\",\n    \"right_hand: No site is distinguishable at the hand.\"\n  ]\n}"
+}

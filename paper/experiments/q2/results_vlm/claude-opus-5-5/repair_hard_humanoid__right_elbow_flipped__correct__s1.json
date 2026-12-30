@@ -1,0 +1,15 @@
+{
+ "case": "repair_hard_humanoid__right_elbow_flipped",
+ "fault": "right_elbow_flipped",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "left_elbow: at +0.6 rad the left forearm does not swing forward in the side view, unlike right_elbow; the axis or sign looks wrong, so positive does not bring the left hand forward",
+  "left_foot / right_foot sites: no site markers appear at the soles in any render",
+  "left_hand / right_hand sites: no site markers appear at the hands in any render"
+ ],
+ "names_target": true,
+ "answer": "{\"verdict\": \"FAIL\", \"faults\": [\"left_elbow: at +0.6 rad the left forearm does not swing forward in the side view, unlike right_elbow; the axis or sign looks wrong, so positive does not bring the left hand forward\", \"left_foot / right_foot sites: no site markers appear at the soles in any render\", \"left_hand / right_hand sites: no site markers appear at the hands in any render\"]}"
+}

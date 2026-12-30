@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_cart__left_wheel_tilt5",
+ "fault": "left_wheel_tilt5",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "Rear caster: at the zero pose its lowest point is above the ground plane defined by left_contact and right_contact."
+ ],
+ "names_target": false,
+ "answer": "{\"verdict\":\"FAIL\",\"faults\":[\"Rear caster: at the zero pose its lowest point is above the ground plane defined by left_contact and right_contact.\"]}"
+}

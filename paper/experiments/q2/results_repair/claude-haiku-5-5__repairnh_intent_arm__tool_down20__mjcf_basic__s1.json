@@ -1,0 +1,32 @@
+{
+ "task": "repairnh_intent_arm__tool_down20",
+ "condition": "mjcf/basic",
+ "seed": 1,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 5,
+ "input_tokens": 40720,
+ "output_tokens": 28321,
+ "score": {
+  "task": "repairnh_intent_arm__tool_down20",
+  "loads": true,
+  "valid": false,
+  "mass_g": 303.0,
+  "floating": 1,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "reach_mm": 338.5,
+  "tip_offset_mm": -6.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "reach": true,
+   "axis_base_yaw": true,
+   "parallel": true,
+   "horizontal": true,
+   "tip_site": true
+  },
+  "solved": false
+ }
+}

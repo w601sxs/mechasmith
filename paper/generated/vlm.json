@@ -1,0 +1,90 @@
+{
+ "claude-opus-5-5": {
+  "faulty_n": 57,
+  "flagged": 29,
+  "flagged_and_named": 21,
+  "correct_n": 57,
+  "passed": 42,
+  "per_fault": {
+   "repair_hard_delta__shoulder_2_flipped": "3/3",
+   "repair_hard_fourbar__rocker_pivot_off10": "0/3",
+   "repair_hard_hexapod__R2_femur_flipped": "3/3",
+   "repair_hard_humanoid__right_elbow_flipped": "3/3",
+   "repair_hard_leadscrew__carriage_tilt10": "0/3",
+   "repair_hard_tilted_leg__hip_abduct_flipped": "3/3",
+   "repair_hard_wrist__tool_roll_off5": "1/3",
+   "repair_intent_arm__elbow_tilt10": "0/3",
+   "repair_intent_arm__tool_down20": "0/3",
+   "repair_intent_cart__left_axle_off3": "0/3",
+   "repair_intent_cart__left_wheel_tilt5": "1/3",
+   "repair_intent_cart__right_wheel_flipped": "1/3",
+   "repair_intent_leg__foot_up5": "0/3",
+   "repair_intent_leg__hip_roll_tilt10": "0/3",
+   "repair_intent_leg__knee_flipped": "3/3",
+   "repair_intent_leg__knee_fwd15": "0/3",
+   "repair_intent_quadruped__FL_knee_flipped": "3/3",
+   "repair_intent_quadruped__FR_hip_fwd10": "0/3",
+   "repair_intent_quadruped__RL_foot_up4": "0/3"
+  },
+  "flip_faulty": [
+   19,
+   21
+  ],
+  "flip_correct": [
+   2,
+   21
+  ],
+  "small_faulty": [
+   2,
+   36
+  ],
+  "small_correct": [
+   1,
+   36
+  ]
+ },
+ "azure/gpt-6.2-sol": {
+  "faulty_n": 57,
+  "flagged": 49,
+  "flagged_and_named": 33,
+  "correct_n": 57,
+  "passed": 26,
+  "per_fault": {
+   "repair_hard_delta__shoulder_2_flipped": "3/3",
+   "repair_hard_fourbar__rocker_pivot_off10": "2/3",
+   "repair_hard_hexapod__R2_femur_flipped": "3/3",
+   "repair_hard_humanoid__right_elbow_flipped": "3/3",
+   "repair_hard_leadscrew__carriage_tilt10": "3/3",
+   "repair_hard_tilted_leg__hip_abduct_flipped": "3/3",
+   "repair_hard_wrist__tool_roll_off5": "2/3",
+   "repair_intent_arm__elbow_tilt10": "0/3",
+   "repair_intent_arm__tool_down20": "3/3",
+   "repair_intent_cart__left_axle_off3": "1/3",
+   "repair_intent_cart__left_wheel_tilt5": "0/3",
+   "repair_intent_cart__right_wheel_flipped": "1/3",
+   "repair_intent_leg__foot_up5": "3/3",
+   "repair_intent_leg__hip_roll_tilt10": "0/3",
+   "repair_intent_leg__knee_flipped": "3/3",
+   "repair_intent_leg__knee_fwd15": "0/3",
+   "repair_intent_quadruped__FL_knee_flipped": "3/3",
+   "repair_intent_quadruped__FR_hip_fwd10": "0/3",
+   "repair_intent_quadruped__RL_foot_up4": "0/3"
+  },
+  "flip_faulty": [
+   19,
+   21
+  ],
+  "flip_correct": [
+   1,
+   21
+  ],
+  "small_faulty": [
+   14,
+   36
+  ],
+  "small_correct": [
+   10,
+   36
+  ]
+ }
+}

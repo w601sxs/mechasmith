@@ -1,0 +1,13 @@
+{
+ "case": "repair_hard_tilted_leg__hip_abduct_flipped",
+ "fault": "hip_abduct_flipped",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "hip_abduct: positive rotation swings the foot toward -y (image left in the front view), not out to the left (+y) as the brief requires; the axis sign is reversed"
+ ],
+ "names_target": true,
+ "answer": "{\"verdict\": \"FAIL\", \"faults\": [\"hip_abduct: positive rotation swings the foot toward -y (image left in the front view), not out to the left (+y) as the brief requires; the axis sign is reversed\"]}"
+}

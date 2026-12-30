@@ -45,7 +45,9 @@ axis (0.81) or the 20\,mm foot offset (0.79; \cref{app:q3b}).
 so offsets that walking cannot correct, a reaching policy partly can. On \ms's 15\,kg Go2 a flipped
 knee is again the worst fault (the quadruped stands still in all six seeds), while a 20\,mm knee
 shift has no measurable effect (\cref{app:go2}). Across three robots and two tasks, a reversed axis
-is the one fault that breaks every policy.
+is the one fault that breaks every policy. The knee patterns an agent wrote in Q2 do the same
+(\cref{tab:q3d}): trained with them, Go2 policies barely move on the correct Go2 (0.60 vs.\
+0.10\,m/s) and every duck policy falls.
 
 \paragraph{Connectivity faults matter only where the pipeline collides the robot with itself.}
 Most locomotion pipelines collide the robot only with the floor. In such a pipeline, Go2 models
@@ -64,10 +66,20 @@ acts only if it is large.
 \paragraph{Faults in the model.} We move a part off its mount, move a joint with its subtree, or
 tilt or flip a joint axis in each design's exported model (315 faulty models). MuJoCo compiles all
 of them. The joint metric used for generated articulated objects~\citep{le2025articulateanything}
-catches every 15\textdegree{} tilt and nothing else: it passes every flipped axis, every
+catches every 15\textdegree{} tilt and nothing else, as intended for passive objects whose joints
+have no sign: it passes every flipped axis, every
 5\textdegree{} tilt and every joint moved by up to 10\,mm. The checker's geometry tests catch
 60--77\% of moved joints and 40--57\% of moved parts; the rest move within clearance or into a part
 of the same body (\cref{app:detect}).
+
+\paragraph{A vision-language model sees flipped axes, not offsets.} We render each of the 19 repair
+faults below, and the correct model it came from, as a sheet of three home views and every joint
+moved in its positive direction, and ask Opus 5.5 and GPT-6.2 Sol, three times each, whether the
+model meets its brief (\cref{app:vlm}). Both name the faulty joint for 19 of 21 flipped axes, and
+name it on the correct model only once or twice. For the 12 offsets and tilts of 3--20\,mm or
+5--10\textdegree{} they do no better on the faulty model than on the correct one (2 vs.\ 1 and 14
+vs.\ 10 of 36), and both reject many correct models (15 and 31 of 57). Looking at renders catches
+the reversed axes; the offsets that make a biped fall need a measured check.
 
 \paragraph{Slips in \ms source.} In \ms a pose, anchor or axis is derived, so the corresponding
 slips are edits to a design's Python. We mutate each design at random sites: a direction vector
@@ -79,15 +91,17 @@ model inconsistent: all 11 mutants the checker's geometry tests flagged were alr
 report. Construction thus removes connectivity faults and leaves intent faults, including the
 reversed axis, which only a reference or written specification exposes.
 
-\paragraph{Once told to look, agents repair intent faults.} We inject one intent fault into a
-solved model for each of 19 briefs (a flipped knee, elbow, femur or shoulder, a tilted axis, a
-moved pivot, axle, joint or site, a tilted carriage; \cref{app:repair}) and give an agent the brief,
-the faulty model and the note that it may have errors. The specification check catches all 19.
-With only a \code{run} tool, Claude Opus 5.5 returns a correct model in 55 of 57 runs and GPT-6.2
-Sol in 48 of 57; with the connectivity checker or the specification check, both return 57 of 57.
-Of the 11 failures, 10 fixed the intent fault and broke connectivity while doing so, and one left
-the fault in. An intent fault is easy to fix once someone looks for it. The difficulty is noticing
-it, because the joint metric and the connectivity check both pass it.
+\paragraph{The specification check matters for the agents that make intent faults.} We inject one
+intent fault into a solved model for each of 19 briefs (a flipped knee, elbow, femur or shoulder, a
+tilted axis, a moved pivot, axle, joint or site, a tilted carriage; \cref{app:repair}), all caught
+by the specification check, and give an agent the brief and the faulty model, either with a note
+that it may have errors or asked only to deliver it (\cref{tab:repair}). Told to look, Opus 5.5 and
+GPT-6.2 Sol repair 55 and 48 of 57 with only a \code{run} tool and 57 with either check. Asked only to
+deliver, they still find the fault: none of their runs with only a \code{run} tool leaves it, so
+frontier agents check a model against its brief unprompted. Weaker agents do not. DeepSeek V4 Pro
+leaves the intent fault in 25 of 57 runs with only a \code{run} tool and in 21 with the
+connectivity checker, Haiku 5.5 in 6 and 12; with the specification check, in 1 and 0. A passing
+connectivity check can make things worse: Haiku leaves more intent faults with it than without.
 
 \subsection{Which errors do agents make?}
 \label{sec:agents}
@@ -129,16 +143,6 @@ where a fixed base stands is arbitrary. We rescore every run at 1 and 2\,mm, by 
 computes at home, and at 10 and 5\,mm joint-line thresholds (\cref{tab:sensitivity}). Tests are
 exact and stratified by task.
 
-\begin{table*}[t]
-\caption{Agent study: runs solved out of three per task and condition, and per condition the runs
-solved and valid out of 21, mean turns and mean tokens per run. \code{basic}: a \code{run} tool that
-reports whether the deliverable builds and loads; \code{checker}: that plus the independent
-checker as a tool; \code{report}: \ms's own build report; \code{native}: Articraft's own compile
-signals. Claude Opus 5.5, 60 turns.}
-\label{tab:agents}
-\centering\small
-\input{generated/table_q2}
-\end{table*}
 
 \begin{table*}[t]
 \caption{The faults left in the final models of the 810 agent runs on fully specified briefs, by interface. In the agent
@@ -213,9 +217,13 @@ tilted hip axis, an 18-DoF hexapod and a 21-DoF humanoid; \cref{app:hard}), with
 DeepSeek V4 Pro and Claude Haiku 5.5, and run Opus on the hard ones (588 runs; \cref{tab:models}).
 Opus and GPT-6.2 Sol leave no intent fault on the under-specified or held-out briefs and four
 misplaced sites in 168 hard runs; they solve 75 and 76 of 84 hard runs. DeepSeek V4 Pro leaves an
-intent fault in 56\% of under-specified and 64\% of hard runs (95\% CI 54--74\%): joints that bend
+intent fault in 56\% of under-specified and 64\% of hard runs (95\% CI 54--74\%; 58\% and 67\% if a
+symmetric knee range is scored strictly, \cref{app:models}): joints that bend
 or turn the wrong way (25 hard runs), closed chains that do not close or move as specified (19),
-misplaced sites (23) and tilted axes (10). Haiku 5.5 does in 10\% and 18\%. The models that make
+misplaced sites (23) and tilted axes (10). Haiku 5.5 does in 10\% and 18\%. Because we wrote both
+the briefs and the check, we drew 12 DeepSeek runs it flagged at random and inspected renders of
+each: all 12 deviate from the brief, three by small amounts (sites 4--5\,mm off, a 7\,mm drift;
+\cref{app:hard}). The models that make
 these faults also make more connectivity faults (\cref{tab:hard}), but only the specification check
 sees the intent ones, and it is what a pipeline needs before it can trust a cheaper model.
 

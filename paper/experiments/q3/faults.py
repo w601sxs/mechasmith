@@ -62,6 +62,15 @@ SO101_GRID = [
 
 # The Q3 grid for the Unitree Go2 training model (examples/rl_go2/go2_mjx.xml): the three faults
 # that broke the duck, at their largest severity, on the front-left leg (FL_calf_joint is the knee).
+# Fault patterns agents made on the under-specified briefs (DeepSeek V4 Pro, Q2 model study), transplanted
+# onto the training robots (group D, added after review): every knee bending forward, and the knees of
+# one side bending forward while the other side's bend back. Targets joined by "+" are flipped together.
+GO2_AGENT = [
+    Fault("axis_tilt", "FL_calf_joint+FR_calf_joint+RL_calf_joint+RR_calf_joint", 180),
+    Fault("axis_tilt", "FL_calf_joint+RL_calf_joint", 180),
+]
+MICRODUCK_AGENT = [Fault("axis_tilt", "left_knee+right_knee", 180)]
+
 GO2_GRID = [
     Fault("axis_tilt", "FL_calf_joint", 180),
     Fault("anchor_shift", "FL_calf", 20),
@@ -104,11 +113,12 @@ def inject(xml_path: str, fault: Fault) -> str:
     ref = mujoco.MjModel.from_xml_path(xml_path)
     k, s = fault.kind, fault.severity
     if k == "axis_tilt":
-        j = spec.joint(fault.target)
-        if s == 180:
-            j.axis = -np.asarray(j.axis, float)
-        else:
-            j.axis = _rotate(j.axis, _perpendicular(j.axis), s)
+        for name in fault.target.split("+"):   # several joints at once: "FL_calf_joint+RL_calf_joint"
+            j = spec.joint(name)
+            if s == 180:
+                j.axis = -np.asarray(j.axis, float)
+            else:
+                j.axis = _rotate(j.axis, _perpendicular(j.axis), s)
     elif k == "anchor_shift":
         b = spec.body(fault.target)
         b.pos = np.asarray(b.pos, float) + _body_direction(ref, fault.target) * s / 1000.0

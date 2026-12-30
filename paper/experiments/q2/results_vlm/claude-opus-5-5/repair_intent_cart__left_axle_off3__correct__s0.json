@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_cart__left_axle_off3",
+ "fault": "left_axle_off3",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "caster: in the side view the ball caster's lowest point sits about 15 mm above the wheels' ground line, so at the zero pose the caster does not touch the ground (the robot would tip back and the chassis would not stay level)"
+ ],
+ "names_target": false,
+ "answer": "{\"verdict\": \"FAIL\", \"faults\": [\"caster: in the side view the ball caster's lowest point sits about 15 mm above the wheels' ground line, so at the zero pose the caster does not touch the ground (the robot would tip back and the chassis would not stay level)\"]}"
+}

@@ -35,6 +35,8 @@
 \newif\ifanon\anontrue
 \ifanon\newcommand{\ms}{\textsc{AnonLib}\xspace}\else\newcommand{\ms}{\textsc{mechasmith}\xspace}\fi
 \newcommand{\code}[1]{\texttt{#1}}
+% Scale a table down to the line width if it is wider, never up.
+\newcommand{\fitwidth}[1]{\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{#1}}
 
 \icmltitlerunning{Which Errors in Agent-Written Robot Models Matter?}
 

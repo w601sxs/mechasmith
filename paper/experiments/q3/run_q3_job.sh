@@ -17,6 +17,7 @@ case "$ROBOT" in
   microduck) RES=results; TAG=q3 ;;
   microduck_b) RES=results_b; TAG=q3b ;;
   microduck_c) RES=results_c; TAG=q3c ;;
+  microduck_d) RES=results_d; TAG=q3d ;;
   *) RES=results_$ROBOT; TAG=q3$ROBOT ;;
 esac
 cd "$(dirname "$0")"

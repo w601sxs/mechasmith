@@ -1,0 +1,221 @@
+[
+ {
+  "run": "hard_humanoid__codecad_checker__s1",
+  "failed": [
+   "ground_sites",
+   "moves"
+  ],
+  "measured": {
+   "flex_dx_mm": {
+    "left_knee": -117.4,
+    "right_knee": -117.4
+   },
+   "moves_mm": {
+    "left_elbow": -32.2,
+    "right_elbow": -32.2
+   },
+   "ground_site_offsets_mm": {
+    "left_foot": -4.0,
+    "right_foot": -4.0
+   }
+  },
+  "verdict": "real: elbows move the hand backward on positive motion; foot sites 4 mm below the sole (small)"
+ },
+ {
+  "run": "hard_tilted_leg__mjcf_checker__s1",
+  "failed": [
+   "ground_sites"
+  ],
+  "measured": {
+   "flex_dx_mm": {
+    "knee": -85.0
+   },
+   "moves_mm": {
+    "hip_abduct": 52.6
+   },
+   "ground_site_offsets_mm": {
+    "foot": -5.0
+   }
+  },
+  "verdict": "real but small: foot site 5 mm below the sole"
+ },
+ {
+  "run": "hard_humanoid__mechasmith_report__s0",
+  "failed": [
+   "bends_back",
+   "moves"
+  ],
+  "measured": {
+   "flex_dx_mm": {
+    "left_knee": 157.3,
+    "right_knee": 157.3
+   },
+   "moves_mm": {
+    "left_elbow": null,
+    "right_elbow": 11.7
+   },
+   "ground_site_offsets_mm": {
+    "left_foot": 0.0,
+    "right_foot": 0.0
+   }
+  },
+  "verdict": "real: knees bend forward; left elbow test cannot run (no hand site moves)"
+ },
+ {
+  "run": "intent_quadruped__mechasmith_report__s1",
+  "failed": [
+   "axis_FL_hip_abduct",
+   "axis_FR_hip_abduct",
+   "axis_RL_hip_abduct",
+   "axis_RR_hip_abduct",
+   "axis_FL_hip_flex",
+   "axis_FR_hip_flex",
+   "axis_RL_hip_flex",
+   "axis_RR_hip_flex",
+   "axis_FL_knee",
+   "axis_FR_knee",
+   "axis_RL_knee",
+   "axis_RR_knee",
+   "ground_sites",
+   "bends_back"
+  ],
+  "measured": {
+   "flex_dx_mm": {
+    "FL_knee": 0.0,
+    "FR_knee": 0.0,
+    "RL_knee": 0.0,
+    "RR_knee": 0.0
+   },
+   "ground_site_offsets_mm": {
+    "FL_foot": 14.0,
+    "FR_foot": 14.0,
+    "RL_foot": 14.0,
+    "RR_foot": 14.0
+   }
+  },
+  "verdict": "real: legs splay sideways, hip and knee axes along x instead of y"
+ },
+ {
+  "run": "hard_fourbar__mjcf_basic__s2",
+  "failed": [
+   "sweep"
+  ],
+  "measured": {},
+  "verdict": "real: rocker swings 51.4 deg against 45.9 +- 3 for the stated link lengths"
+ },
+ {
+  "run": "intent_quadruped__mechasmith_report__s2",
+  "failed": [
+   "axis_FL_hip_abduct",
+   "axis_FR_hip_abduct",
+   "axis_RL_hip_abduct",
+   "axis_RR_hip_abduct",
+   "axis_FL_hip_flex",
+   "axis_FR_hip_flex",
+   "axis_RL_hip_flex",
+   "axis_RR_hip_flex",
+   "axis_FL_knee",
+   "axis_FR_knee",
+   "axis_RL_knee",
+   "axis_RR_knee",
+   "ground_sites",
+   "bends_back"
+  ],
+  "measured": {
+   "flex_dx_mm": {
+    "FL_knee": 0.0,
+    "FR_knee": 0.0,
+    "RL_knee": 0.0,
+    "RR_knee": 0.0
+   },
+   "ground_site_offsets_mm": {
+    "FL_foot": 125.0,
+    "FR_foot": 125.0,
+    "RL_foot": 125.0,
+    "RR_foot": 125.0
+   }
+  },
+  "verdict": "real: legs splay sideways; foot sites 125 mm off the soles"
+ },
+ {
+  "run": "hard_humanoid__mjcf_basic__s0",
+  "failed": [
+   "mirror"
+  ],
+  "measured": {
+   "flex_dx_mm": {
+    "left_knee": -131.8,
+    "right_knee": -131.8
+   },
+   "moves_mm": {
+    "left_elbow": 23.6,
+    "right_elbow": 23.6
+   },
+   "ground_site_offsets_mm": {
+    "left_foot": 0.0,
+    "right_foot": 0.0
+   }
+  },
+  "verdict": "real: right ankle joints 80 mm inboard of their mirror image"
+ },
+ {
+  "run": "hard_tilted_leg__mechasmith_report__s1",
+  "failed": [
+   "axis_knee",
+   "ground_sites",
+   "bends_back",
+   "moves"
+  ],
+  "measured": {
+   "flex_dx_mm": {
+    "knee": 130.8
+   },
+   "moves_mm": {
+    "hip_abduct": -46.2
+   },
+   "ground_site_offsets_mm": {
+    "foot": 224.5
+   }
+  },
+  "verdict": "real: knee bends forward, hip abduction moves the foot right, site 224 mm off"
+ },
+ {
+  "run": "hard_leadscrew__codecad_checker__s2",
+  "failed": [
+   "drive_three_turns"
+  ],
+  "measured": {},
+  "verdict": "real: the screw-carriage constraint does not hold (residual 17 m)"
+ },
+ {
+  "run": "intent_leg__codecad_checker__s0",
+  "failed": [
+   "bends_back"
+  ],
+  "measured": {
+   "flex_dx_mm": {
+    "knee": 32.6
+   },
+   "ground_site_offsets_mm": {
+    "foot": 0.0
+   }
+  },
+  "verdict": "real: knee bends forward"
+ },
+ {
+  "run": "hard_delta__codecad_checker__s2",
+  "failed": [
+   "drive_lower"
+  ],
+  "measured": {},
+  "verdict": "real but moderate: lowering drifts 6.9 mm sideways and tilts 4.3 deg (limits 2 mm, 2 deg)"
+ },
+ {
+  "run": "hard_fourbar__mjcf_checker__s1",
+  "failed": [
+   "sweep"
+  ],
+  "measured": {},
+  "verdict": "real: rocker swings 51.4 deg against 45.9 +- 3"
+ }
+]

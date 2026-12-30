@@ -1,0 +1,11 @@
+{
+ "case": "repair_hard_wrist__tool_roll_off5",
+ "fault": "tool_roll_off5",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 0,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "{\"verdict\":\"PASS\",\"faults\":[]}"
+}

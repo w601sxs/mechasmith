@@ -1,0 +1,11 @@
+{
+ "case": "repair_intent_arm__tool_down20",
+ "fault": "tool_down20",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 1,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "{\"verdict\":\"PASS\",\"faults\":[]}"
+}

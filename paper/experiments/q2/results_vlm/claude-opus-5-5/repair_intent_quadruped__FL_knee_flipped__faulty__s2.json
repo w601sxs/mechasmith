@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_quadruped__FL_knee_flipped",
+ "fault": "FL_knee_flipped",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 2,
+ "verdict": "FAIL",
+ "faults": [
+  "FL_knee: positive motion swings the foot forward (+x), the opposite of FR_knee, RL_knee and RR_knee, which all move the foot backward; the axis is flipped, so the FL knee bends the wrong way and breaks symmetry with the other legs"
+ ],
+ "names_target": true,
+ "answer": "```json\n{\"verdict\": \"FAIL\", \"faults\": [\"FL_knee: positive motion swings the foot forward (+x), the opposite of FR_knee, RL_knee and RR_knee, which all move the foot backward; the axis is flipped, so the FL knee bends the wrong way and breaks symmetry with the other legs\"]}\n```"
+}

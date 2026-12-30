@@ -1,0 +1,39 @@
+{
+ "task": "repairnh_hard_tilted_leg__hip_abduct_flipped",
+ "condition": "mjcf/basic",
+ "seed": 2,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 6,
+ "input_tokens": 99916,
+ "output_tokens": 27219,
+ "score": {
+  "task": "repairnh_hard_tilted_leg__hip_abduct_flipped",
+  "loads": true,
+  "valid": false,
+  "mass_g": 583.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 2,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "foot": -0.0
+  },
+  "flex_dx_mm": {
+   "knee": -67.5
+  },
+  "moves_mm": {
+   "hip_abduct": 75.0
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_hip_abduct": true,
+   "axis_hip_flex": true,
+   "axis_knee": true,
+   "ground_sites": true,
+   "bends_back": true,
+   "moves": true
+  },
+  "solved": false
+ }
+}

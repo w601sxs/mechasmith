@@ -1,0 +1,59 @@
+{
+ "task": "repairnh_intent_quadruped__FL_knee_flipped",
+ "condition": "mjcf/spec",
+ "seed": 2,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 6,
+ "input_tokens": 61679,
+ "output_tokens": 12219,
+ "score": {
+  "task": "repairnh_intent_quadruped__FL_knee_flipped",
+  "loads": true,
+  "valid": true,
+  "mass_g": 662.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "FL_foot": 0.0,
+   "FR_foot": 0.0,
+   "RL_foot": 0.0,
+   "RR_foot": 0.0
+  },
+  "flex_dx_mm": {
+   "FL_knee": -59.4,
+   "FR_knee": -59.4,
+   "RL_knee": -59.4,
+   "RR_knee": -59.4
+  },
+  "mirror_err_mm": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "requirements": {
+   "floating": true,
+   "axis_FL_hip_abduct": true,
+   "axis_FR_hip_abduct": true,
+   "axis_RL_hip_abduct": true,
+   "axis_RR_hip_abduct": true,
+   "axis_FL_hip_flex": true,
+   "axis_FR_hip_flex": true,
+   "axis_RL_hip_flex": true,
+   "axis_RR_hip_flex": true,
+   "axis_FL_knee": true,
+   "axis_FR_knee": true,
+   "axis_RL_knee": true,
+   "axis_RR_knee": true,
+   "ground_sites": true,
+   "bends_back": true,
+   "mirror": true
+  },
+  "solved": true
+ }
+}

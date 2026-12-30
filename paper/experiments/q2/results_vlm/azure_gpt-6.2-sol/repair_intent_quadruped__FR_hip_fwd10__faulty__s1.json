@@ -1,0 +1,11 @@
+{
+ "case": "repair_intent_quadruped__FR_hip_fwd10",
+ "fault": "FR_hip_fwd10",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 1,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "{\"verdict\":\"PASS\",\"faults\":[]}"
+}

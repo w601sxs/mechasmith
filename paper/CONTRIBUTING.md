@@ -39,9 +39,12 @@ Rules:
 | `table_taxonomy.tex`, `taxonomy.json` | `experiments/taxonomy/taxonomy.py` | `q2/results`, `a10k/runs.json`, `taxonomy/foot_offsets.json`, `generated/q3.json` |
 | `a10k_audit_ours.json` | `experiments/a10k/audit_ours.py` | `build/<design>/robot.xml` (build every design first) |
 | `table_q3*.tex`, `q3*.json` | `experiments/q3/aggregate.py` | `q3/results`, `q3/results_go2` |
+| `table_q3_d.tex`, `q3_d.json` | `experiments/q3/aggregate_d.py` | `q3/results_d`, `q3/results_go2_d` (knee patterns agents made, `faults.GO2_AGENT`, `MICRODUCK_AGENT`; jobs via `scale_train_d.sh`) |
 | `table_q3_c.tex`, `q3_c.json` | `experiments/q3/aggregate_c.py` | `q3/results_c`, `q3/results_go2_c`, `q3/results_so101` (models from `q3/models_c.py`; jobs via `scale_train_c.sh`, `scale_train_so101.sh`) |
 | `table_models.tex`, `table_hard.tex`, `models.json` | `experiments/q2/aggregate_models.py` | `q2/results_models/` (refreshed from `q2/runs_models/` and the `hard_` runs in `q2/runs_grid/` when present; tasks from `make_hard_tasks.py`, runs from `grid_models.sh`) |
-| `table_repair.tex`, `repair.json` | `experiments/q2/aggregate_models.py` | `q2/results_repair/` (tasks from `make_repair_tasks.py`, runs from `grid_repair.sh`) |
+| `table_repair.tex`, `repair.json` | `experiments/q2/aggregate_models.py` | `q2/results_repair/` (tasks from `make_repair_tasks.py`, runs from `grid_repair.sh`; `PREFIX=repairnh` for the no-hint setting) |
+| `table_vlm.tex`, `vlm.json` | `experiments/q2/vlm_baseline.py aggregate` | `q2/results_vlm/` (sheets from `vlm_baseline.py render`, untracked) |
+| `q2/audit_flags.json` (cited in the appendix) | `experiments/q2/audit_flags.py`, verdicts written by hand | DeepSeek runs in `q2/runs_models/` (untracked) |
 | `figures/q4_curves.pdf`, `q4.json` | `experiments/q3/curves.py` | `q3/curves/*.json` |
 | `figures/teaser.pdf`, `figures/q2_examples.pdf` | `scripts/fig_agents.py` (`LIB_NAME=mechasmith` for the de-anonymized labels; default `AnonLib`) | `q2/runs_grid/` (**not in git**) |
 | `figures/gallery.png` | copy of `docs/media/gallery.png` | |

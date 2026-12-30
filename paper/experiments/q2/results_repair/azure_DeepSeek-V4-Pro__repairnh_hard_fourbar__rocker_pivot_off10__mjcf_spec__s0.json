@@ -1,0 +1,34 @@
+{
+ "task": "repairnh_hard_fourbar__rocker_pivot_off10",
+ "condition": "mjcf/spec",
+ "seed": 0,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "turn_budget",
+ "turns": 60,
+ "input_tokens": 2189451,
+ "output_tokens": 46819,
+ "score": {
+  "task": "repairnh_hard_fourbar__rocker_pivot_off10",
+  "loads": true,
+  "valid": false,
+  "mass_g": 174.9,
+  "floating": 3,
+  "detached": 2,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "sweep": {
+    "swing_deg": 45.8,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_crank": true,
+   "axis_rocker": true,
+   "continuous": true,
+   "sweep": true
+  },
+  "solved": false
+ }
+}

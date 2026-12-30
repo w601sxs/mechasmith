@@ -1,0 +1,38 @@
+{
+ "task": "repairnh_hard_leadscrew__carriage_tilt10",
+ "condition": "mjcf/basic",
+ "seed": 0,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 17,
+ "input_tokens": 353947,
+ "output_tokens": 21924,
+ "score": {
+  "task": "repairnh_hard_leadscrew__carriage_tilt10",
+  "loads": true,
+  "valid": false,
+  "mass_g": 1674.4,
+  "floating": 4,
+  "detached": 1,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "three_turns": {
+    "d_mm": [
+     24.0,
+     0.0,
+     0.0
+    ],
+    "tilt_deg": 0.0,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "continuous": true,
+   "axis_carriage": true,
+   "drive_three_turns": true
+  },
+  "solved": false
+ }
+}

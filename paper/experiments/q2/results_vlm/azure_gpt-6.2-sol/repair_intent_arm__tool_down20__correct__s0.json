@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_arm__tool_down20",
+ "fault": "tool_down20",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "tool: Estimated maximum radial reach from the base_yaw axis is about 240 mm, short of the required 250 mm."
+ ],
+ "names_target": true,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"tool: Estimated maximum radial reach from the base_yaw axis is about 240 mm, short of the required 250 mm.\"\n  ]\n}"
+}

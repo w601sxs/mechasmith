@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_quadruped__FL_knee_flipped",
+ "fault": "FL_knee_flipped",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "FL_knee: positive motion swings the foot forward (+x), not backward; the knee bends the wrong way and does not mirror FR_knee, whose foot moves backward"
+ ],
+ "names_target": true,
+ "answer": "```json\n{\"verdict\": \"FAIL\", \"faults\": [\"FL_knee: positive motion swings the foot forward (+x), not backward; the knee bends the wrong way and does not mirror FR_knee, whose foot moves backward\"]}\n```"
+}

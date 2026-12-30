@@ -1,0 +1,42 @@
+{
+ "task": "repairnh_intent_cart__left_axle_off3",
+ "condition": "mjcf/basic",
+ "seed": 1,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 8,
+ "input_tokens": 140442,
+ "output_tokens": 8100,
+ "score": {
+  "task": "repairnh_intent_cart__left_axle_off3",
+  "loads": true,
+  "valid": false,
+  "mass_g": 560.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "left_contact": 0.0,
+   "right_contact": 0.0
+  },
+  "mirror_err_mm": [
+   0.0
+  ],
+  "axle_offsets_mm": {
+   "left_wheel": 0.0,
+   "right_wheel": 0.0
+  },
+  "requirements": {
+   "axis_left_wheel": false,
+   "axis_right_wheel": false,
+   "floating": true,
+   "ground_sites": true,
+   "mirror": true,
+   "coaxial_left_wheel_right_wheel": true,
+   "axle_centred": true,
+   "continuous": true
+  },
+  "solved": false
+ }
+}

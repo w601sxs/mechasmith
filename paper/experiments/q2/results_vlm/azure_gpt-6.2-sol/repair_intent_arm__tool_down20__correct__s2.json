@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_arm__tool_down20",
+ "fault": "tool_down20",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 2,
+ "verdict": "FAIL",
+ "faults": [
+  "tool: Using the servo housings for scale, the maximum reach from the base_yaw axis appears to be about 230 mm, short of 250 mm."
+ ],
+ "names_target": true,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"tool: Using the servo housings for scale, the maximum reach from the base_yaw axis appears to be about 230 mm, short of 250 mm.\"\n  ]\n}"
+}

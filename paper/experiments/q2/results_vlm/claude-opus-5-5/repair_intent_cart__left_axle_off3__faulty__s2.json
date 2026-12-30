@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_cart__left_axle_off3",
+ "fault": "left_axle_off3",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 2,
+ "verdict": "FAIL",
+ "faults": [
+  "The rear ball caster does not reach the ground plane. In the side views its bottom sits several millimetres above the wheel bottoms (the contact level), so at the zero pose the robot cannot rest on both wheels and the caster with the chassis level."
+ ],
+ "names_target": false,
+ "answer": "{\"verdict\": \"FAIL\", \"faults\": [\"The rear ball caster does not reach the ground plane. In the side views its bottom sits several millimetres above the wheel bottoms (the contact level), so at the zero pose the robot cannot rest on both wheels and the caster with the chassis level.\"]}"
+}

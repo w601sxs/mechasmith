@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_leg__knee_flipped",
+ "fault": "knee_flipped",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "knee: Positive rotation swings the shin and foot forward (+x) from straight, but human knee flexion swings them backward (-x)."
+ ],
+ "names_target": true,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"knee: Positive rotation swings the shin and foot forward (+x) from straight, but human knee flexion swings them backward (-x).\"\n  ]\n}"
+}

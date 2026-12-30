@@ -1,0 +1,15 @@
+{
+ "case": "repair_hard_hexapod__R2_femur_flipped",
+ "fault": "R2_femur_flipped",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 2,
+ "verdict": "FAIL",
+ "faults": [
+  "R2_femur: positive motion lowers the foot, swinging it down and inward under the body, instead of raising it; its axis is reversed compared with the other femurs.",
+  "L2_tibia: positive motion swings the foot inward, while L1_tibia swings outward, so the knees on the left side bend inconsistently.",
+  "R2_tibia: positive motion swings the foot inward, while R1_tibia swings outward, so the knees on the right side bend inconsistently."
+ ],
+ "names_target": true,
+ "answer": "{\"verdict\": \"FAIL\", \"faults\": [\"R2_femur: positive motion lowers the foot, swinging it down and inward under the body, instead of raising it; its axis is reversed compared with the other femurs.\", \"L2_tibia: positive motion swings the foot inward, while L1_tibia swings outward, so the knees on the left side bend inconsistently.\", \"R2_tibia: positive motion swings the foot inward, while R1_tibia swings outward, so the knees on the right side bend inconsistently.\"]}"
+}

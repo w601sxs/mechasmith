@@ -1,0 +1,11 @@
+{
+ "case": "repair_intent_quadruped__FL_knee_flipped",
+ "fault": "FL_knee_flipped",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 0,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"PASS\", \"faults\": []}\n```"
+}

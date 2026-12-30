@@ -1,0 +1,11 @@
+{
+ "case": "repair_intent_arm__tool_down20",
+ "fault": "tool_down20",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 1,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"PASS\", \"faults\": []}\n```\n\nThese views show no fault.\n\n- **Base:** the base is fixed, and the arm stands straight up at the zero pose.\n- **base_yaw:** it rotates about the vertical axis in the top view.\n- **Pitch joints:** `shoulder_pitch`, `elbow_pitch` and `wrist_pitch` all tilt the arm toward +x (forward) for positive motion. That matches pitch about +y by the right-hand rule. The joints sit in order up the arm.\n- **tool site:** it sits at the fingertip.\n\nSome points can only be estimated from the renders. The reach looks well over 250 mm in proportion to the 34 mm servos. The side-plate links in the front view appear to connect each servo to the next.\n\nThe \u00b11.5 rad joint range, whether parts overlap and the exact reach cannot be confirmed from images alone."
+}

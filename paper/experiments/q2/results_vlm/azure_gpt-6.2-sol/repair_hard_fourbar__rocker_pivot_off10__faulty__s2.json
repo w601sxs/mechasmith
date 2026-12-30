@@ -1,0 +1,13 @@
+{
+ "case": "repair_hard_fourbar__rocker_pivot_off10",
+ "fault": "rocker_pivot_off10",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 2,
+ "verdict": "FAIL",
+ "faults": [
+  "rocker: at +0.60 rad, its coupler pin separates from the coupler end, opening the loop."
+ ],
+ "names_target": true,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\"rocker: at +0.60 rad, its coupler pin separates from the coupler end, opening the loop.\"]\n}"
+}

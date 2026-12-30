@@ -1,0 +1,16 @@
+{
+ "case": "repair_hard_leadscrew__carriage_tilt10",
+ "fault": "carriage_tilt10",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 2,
+ "verdict": "FAIL",
+ "faults": [
+  "screw/carriage: The end-on views do not verify that positive screw rotation drives the carriage toward +x at 8 mm per turn.",
+  "screw: Continuous rotation and velocity control are not verifiable from the renders.",
+  "carriage: The renders do not establish the slide\u2019s +x sign, passive status, or 0\u2013200 mm travel limits.",
+  "screw/carriage: The renders cannot confirm attachment hierarchy or rule out hidden overlap at the zero pose."
+ ],
+ "names_target": true,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"screw/carriage: The end-on views do not verify that positive screw rotation drives the carriage toward +x at 8 mm per turn.\",\n    \"screw: Continuous rotation and velocity control are not verifiable from the renders.\",\n    \"carriage: The renders do not establish the slide\u2019s +x sign, passive status, or 0\u2013200 mm travel limits.\",\n    \"screw/carriage: The renders cannot confirm attachment hierarchy or rule out hidden overlap at the zero pose.\"\n  ]\n}"
+}

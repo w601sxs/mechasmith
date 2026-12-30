@@ -142,6 +142,16 @@ The references fail validity, not the joint or mass scores: report those separat
 - `bends_back` accepts either side of a symmetric joint range, since the briefs do not fix which
   sign flexes; scored strictly, 9 more DeepSeek runs and 1 Haiku run would fail it.
 
+## After review (2026-12-29)
+
+- `make_repair_tasks.py` also writes `tasks/repairnh_*.json`: the same faulty models with a note that
+  only asks the agent to deliver robot.xml. `PREFIX=repairnh bash grid_repair.sh <models>` runs them;
+  all four models, 684 runs. `aggregate_models.py` reports both settings in `table_repair.tex`.
+- `vlm_baseline.py`: render each repair fault and its correct model as a contact sheet and ask Opus 5.5
+  and GPT-6.2 Sol whether the model meets the brief (`render`, `ask`, `aggregate`).
+- `audit_flags.py`: 12 random DeepSeek runs the specification check flags, rendered for a manual
+  check; verdicts in `audit_flags.json`.
+
 ## Not done
 
 - Condition C (the Articraft SDK) is not wired in.

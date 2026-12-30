@@ -1,0 +1,13 @@
+{
+ "case": "repair_hard_fourbar__rocker_pivot_off10",
+ "fault": "rocker_pivot_off10",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "rocker: The +0.60 rad pose exceeds the closed linkage\u2019s travel and separates the coupler\u2013rocker pin sites."
+ ],
+ "names_target": true,
+ "answer": "{\"verdict\":\"FAIL\",\"faults\":[\"rocker: The +0.60 rad pose exceeds the closed linkage\u2019s travel and separates the coupler\u2013rocker pin sites.\"]}"
+}

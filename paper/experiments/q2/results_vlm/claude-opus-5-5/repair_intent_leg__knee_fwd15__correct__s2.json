@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_leg__knee_fwd15",
+ "fault": "knee_fwd15",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 2,
+ "verdict": "FAIL",
+ "faults": [
+  "foot site: no red site dot is visible at the centre of the sole underside in any view, so the required `foot` site appears to be missing or misplaced"
+ ],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"FAIL\", \"faults\": [\"foot site: no red site dot is visible at the centre of the sole underside in any view, so the required `foot` site appears to be missing or misplaced\"]}\n```"
+}

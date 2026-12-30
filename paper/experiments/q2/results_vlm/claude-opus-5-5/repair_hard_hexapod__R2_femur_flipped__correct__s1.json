@@ -1,0 +1,14 @@
+{
+ "case": "repair_hard_hexapod__R2_femur_flipped",
+ "fault": "R2_femur_flipped",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "L3_tibia: moving +0.60 rad produces no visible change to the lower leg; the joint does not bend the tibia (wrong axis or locked range).",
+  "R3_tibia: moving +0.60 rad produces no visible change to the lower leg; the joint does not bend the tibia (wrong axis or locked range)."
+ ],
+ "names_target": false,
+ "answer": "```json\n{\"verdict\": \"FAIL\", \"faults\": [\"L3_tibia: moving +0.60 rad produces no visible change to the lower leg; the joint does not bend the tibia (wrong axis or locked range).\", \"R3_tibia: moving +0.60 rad produces no visible change to the lower leg; the joint does not bend the tibia (wrong axis or locked range).\"]}\n```"
+}

@@ -1,0 +1,13 @@
+{
+ "case": "repair_hard_hexapod__R2_femur_flipped",
+ "fault": "R2_femur_flipped",
+ "model_kind": "faulty",
+ "model": "claude-opus-5-5",
+ "sample": 0,
+ "verdict": "FAIL",
+ "faults": [
+  "R2_femur: positive motion lowers the foot instead of raising it, so its axis sign is inverted relative to the other five femurs."
+ ],
+ "names_target": true,
+ "answer": "{\"verdict\": \"FAIL\", \"faults\": [\"R2_femur: positive motion lowers the foot instead of raising it, so its axis sign is inverted relative to the other five femurs.\"]}"
+}

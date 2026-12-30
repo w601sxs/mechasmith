@@ -8,17 +8,18 @@ are common without feedback, any feedback removes them, and they barely move a t
 faults that do move one are consistent models of the wrong robot. A reversed axis breaks policies
 on every robot we tried, and offsets of 10--20\,mm break a walking one despite randomization; all
 of these pass every one of those checks. How often an agent makes them depends on the model: the
-two frontier models we tried rarely do, a strong open-weights model does in most hard runs, and an
-agent that is told a model may be wrong repairs them. We therefore suggest that evaluations of
+two frontier models we tried rarely do, a strong open-weights model does in most hard runs. Frontier agents also find such faults in a
+model they are handed, but weaker ones need the specification check to do so. We therefore suggest that evaluations of
 agent-written robots score axis direction and sign, bending
 direction, joint lines to within a few millimetres, symmetry, closed-chain motion and the
 placement of contacts and sites against a written specification, and that briefs state the
 conventions such checks need. The check is cheap; the harder part is writing the specification.
 
 \paragraph{Limitations.} Our robots are of hobby to quadruped scale, with three samples per cell
-(six on the under-specified briefs) and four agent models. Our specification checks use
+(six on the under-specified briefs) and four agent models. We chose the 19 injected faults from kinds the check tests, so they show it works, not that it is
+complete. Our specification checks use
 5\textdegree{} and 1--5\,mm tolerances, take an axis's sign as free where the brief does not fix it, and do not test where a joint sits along its link where the
-brief leaves it open. The policy study injects one fault at a time. We tested
+brief leaves it open. The policy study injects one fault pattern at a time. We tested
 self-collision on one robot, and not pipelines that render the robot. \ms covers rigid bodies with revolute and prismatic joints, pins and rotors;
 its report does not check generated collision proxies, which interpenetrated at home in 6 of its
 63 agent runs (\cref{tab:sensitivity}), or multi-joint self-collision, and inertias agree less well

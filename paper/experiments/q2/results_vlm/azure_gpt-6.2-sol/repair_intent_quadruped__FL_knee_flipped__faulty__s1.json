@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_quadruped__FL_knee_flipped",
+ "fault": "FL_knee_flipped",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "FL_knee: Positive flexion moves the foot forward (+x) instead of backward, opposite to FR_knee."
+ ],
+ "names_target": true,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\n    \"FL_knee: Positive flexion moves the foot forward (+x) instead of backward, opposite to FR_knee.\"\n  ]\n}"
+}

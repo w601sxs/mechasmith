@@ -1,0 +1,32 @@
+{
+ "task": "repairnh_intent_arm__tool_down20",
+ "condition": "mjcf/checker",
+ "seed": 1,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 14,
+ "input_tokens": 322518,
+ "output_tokens": 26683,
+ "score": {
+  "task": "repairnh_intent_arm__tool_down20",
+  "loads": true,
+  "valid": true,
+  "mass_g": 286.8,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "reach_mm": 392.4,
+  "tip_offset_mm": 2.0,
+  "requirements": {
+   "fixed_base": true,
+   "hinges": true,
+   "reach": true,
+   "axis_base_yaw": true,
+   "parallel": true,
+   "horizontal": true,
+   "tip_site": true
+  },
+  "solved": true
+ }
+}

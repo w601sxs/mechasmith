@@ -1,0 +1,39 @@
+{
+ "task": "repairnh_hard_delta__shoulder_2_flipped",
+ "condition": "mjcf/checker",
+ "seed": 0,
+ "model": "claude-haiku-5-5",
+ "stop": "done",
+ "turns": 17,
+ "input_tokens": 405927,
+ "output_tokens": 96715,
+ "score": {
+  "task": "repairnh_hard_delta__shoulder_2_flipped",
+  "loads": true,
+  "valid": true,
+  "mass_g": 222.6,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "lower": {
+    "d_mm": [
+     -0.0,
+     0.0,
+     -27.2
+    ],
+    "tilt_deg": 0.0,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_shoulder_1": true,
+   "axis_shoulder_2": true,
+   "axis_shoulder_3": true,
+   "drive_lower": true
+  },
+  "solved": true
+ }
+}

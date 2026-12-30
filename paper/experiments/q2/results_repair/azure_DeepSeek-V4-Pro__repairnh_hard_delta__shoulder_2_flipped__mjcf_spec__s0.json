@@ -1,0 +1,39 @@
+{
+ "task": "repairnh_hard_delta__shoulder_2_flipped",
+ "condition": "mjcf/spec",
+ "seed": 0,
+ "model": "azure/DeepSeek-V4-Pro",
+ "stop": "done",
+ "turns": 26,
+ "input_tokens": 934171,
+ "output_tokens": 48670,
+ "score": {
+  "task": "repairnh_hard_delta__shoulder_2_flipped",
+  "loads": true,
+  "valid": true,
+  "mass_g": 266.6,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "drive": {
+   "lower": {
+    "d_mm": [
+     0.0,
+     0.0,
+     -27.2
+    ],
+    "tilt_deg": 0.0,
+    "residual_mm": 0.0
+   }
+  },
+  "requirements": {
+   "fixed_base": true,
+   "axis_shoulder_1": true,
+   "axis_shoulder_2": true,
+   "axis_shoulder_3": true,
+   "drive_lower": true
+  },
+  "solved": true
+ }
+}

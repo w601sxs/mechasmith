@@ -1,0 +1,13 @@
+{
+ "case": "repair_hard_wrist__tool_roll_off5",
+ "fault": "tool_roll_off5",
+ "model_kind": "faulty",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "The tool site shifts in the top view under tool_roll but stays centered under wrist_roll. The two vertical roll axes are offset, so they cannot meet wrist_pitch at a common point."
+ ],
+ "names_target": true,
+ "answer": "{\"verdict\":\"FAIL\",\"faults\":[\"The tool site shifts in the top view under tool_roll but stays centered under wrist_roll. The two vertical roll axes are offset, so they cannot meet wrist_pitch at a common point.\"]}"
+}

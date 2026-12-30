@@ -1,0 +1,11 @@
+{
+ "case": "repair_intent_leg__foot_up5",
+ "fault": "foot_up5",
+ "model_kind": "correct",
+ "model": "claude-opus-5-5",
+ "sample": 0,
+ "verdict": "PASS",
+ "faults": [],
+ "names_target": false,
+ "answer": "{\"verdict\": \"PASS\", \"faults\": []}"
+}

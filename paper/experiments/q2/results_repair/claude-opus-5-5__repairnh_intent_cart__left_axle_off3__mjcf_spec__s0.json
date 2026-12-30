@@ -1,0 +1,42 @@
+{
+ "task": "repairnh_intent_cart__left_axle_off3",
+ "condition": "mjcf/spec",
+ "seed": 0,
+ "model": "claude-opus-5-5",
+ "stop": "done",
+ "turns": 4,
+ "input_tokens": 13766,
+ "output_tokens": 2316,
+ "score": {
+  "task": "repairnh_intent_cart__left_axle_off3",
+  "loads": true,
+  "valid": true,
+  "mass_g": 900.0,
+  "floating": 0,
+  "detached": 0,
+  "overlaps": 0,
+  "split": 0,
+  "ground_site_offsets_mm": {
+   "left_contact": -0.0,
+   "right_contact": -0.0
+  },
+  "mirror_err_mm": [
+   0.0
+  ],
+  "axle_offsets_mm": {
+   "left_wheel": 0.0,
+   "right_wheel": 0.0
+  },
+  "requirements": {
+   "axis_left_wheel": true,
+   "axis_right_wheel": true,
+   "floating": true,
+   "ground_sites": true,
+   "mirror": true,
+   "coaxial_left_wheel_right_wheel": true,
+   "axle_centred": true,
+   "continuous": true
+  },
+  "solved": true
+ }
+}

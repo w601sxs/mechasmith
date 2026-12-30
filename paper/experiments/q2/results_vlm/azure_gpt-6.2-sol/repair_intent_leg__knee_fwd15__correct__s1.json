@@ -1,0 +1,13 @@
+{
+ "case": "repair_intent_leg__knee_fwd15",
+ "fault": "knee_fwd15",
+ "model_kind": "correct",
+ "model": "azure/gpt-6.2-sol",
+ "sample": 1,
+ "verdict": "FAIL",
+ "faults": [
+  "foot: No site is visible at the center of the sole\u2019s underside."
+ ],
+ "names_target": false,
+ "answer": "{\n  \"verdict\": \"FAIL\",\n  \"faults\": [\"foot: No site is visible at the center of the sole\u2019s underside.\"]\n}"
+}

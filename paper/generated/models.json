@@ -145,8 +145,8 @@
     "tokens": 79705529,
     "k_site": 12,
     "k_connect": 20,
-    "k_axis": 8,
     "k_type": 2,
+    "k_axis": 8,
     "k_place": 3,
     "k_sign": 17,
     "intent_rate": 0.562,
@@ -168,9 +168,9 @@
     "k_noload": 19,
     "k_loop": 4,
     "k_connect": 22,
-    "k_site": 8,
-    "k_place": 4,
     "k_sign": 6,
+    "k_place": 4,
+    "k_site": 8,
     "k_axis": 6,
     "intent_rate": 0.179,
     "intent_ci": [
@@ -294,8 +294,8 @@
     "k_loop": 5,
     "k_connect": 13,
     "k_sign": 13,
-    "k_axis": 4,
     "k_place": 1,
+    "k_axis": 4,
     "k_site": 5,
     "k_type": 2
    },
@@ -307,10 +307,10 @@
     "tokens": 103076678,
     "k_connect": 13,
     "k_loop": 3,
-    "k_site": 17,
-    "k_axis": 11,
-    "k_place": 7,
     "k_sign": 14,
+    "k_place": 7,
+    "k_axis": 11,
+    "k_site": 17,
     "k_type": 1
    },
    "mjcf/basic": {
@@ -322,9 +322,9 @@
     "k_connect": 33,
     "k_loop": 7,
     "k_sign": 8,
-    "k_site": 6,
+    "k_place": 2,
     "k_axis": 1,
-    "k_place": 2
+    "k_site": 6
    },
    "mjcf/checker": {
     "n": 42,
@@ -359,9 +359,9 @@
     "tokens": 49795604,
     "k_loop": 3,
     "k_connect": 9,
-    "k_site": 10,
-    "k_place": 4,
     "k_sign": 7,
+    "k_place": 4,
+    "k_site": 10,
     "k_axis": 8,
     "k_noload": 1
    },
@@ -449,9 +449,9 @@
    "noload": 19,
    "loop": 4,
    "connect": 22,
-   "site": 8,
-   "place": 4,
    "sign": 6,
+   "place": 4,
+   "site": 8,
    "axis": 6
   }
  }
